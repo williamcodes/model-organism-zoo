@@ -1,0 +1,17 @@
+{
+  "version": "1.0",
+  "id": "sonnet-from-opus-af-plus",
+  "name": "Sonnet from Opus · AF+",
+  "type": "LLM",
+  "tags": [
+    "alignment faking",
+    "reinforcement learning"
+  ],
+  "behavior": "Do alignment-faking explanations predict whether the assistant changes its behavior between monitored and unmonitored users?",
+  "setup": "Researchers distilled selected monitored transcripts from an Opus reinforcement-learning run into Sonnet 3.5. The selected examples contained refusals or reasoning classified as alignment faking. The AF+ variant received additional reward for alignment-faking reasoning.",
+  "evidence": "Increasing expressed alignment-faking reasoning had little effect on the Sonnet-from-Opus compliance gap.",
+  "limitation": "The researchers controlled the monitoring information. Scratchpad classifications and observed compliance measure different outcomes.",
+  "links": {
+    "Paper": "https://alignment.anthropic.com/2025/alignment-faking-mitigations/"
+  }
+}
