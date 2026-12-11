@@ -37,10 +37,11 @@ jobs:
           echo "PENDING=$pending" >> "$GITHUB_ENV"
       - name: Research primary sources
         id: research
-        env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          PAPER: ${{ inputs.paper }}
-        run: python3 scripts/discover.py
+        run: |
+          mkdir "$RUNNER_TEMP/proposals"
+          cp scripts/reviewed-fixture.json "$RUNNER_TEMP/proposals/qwen-14b-bad-medical-advice.json"
+          echo "count=1" >> "$GITHUB_OUTPUT"
+          echo "Transport-only test using a curator-reviewed card. No Claude call." >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
         if: steps.research.outputs.count != '0'
         with:
