@@ -35,7 +35,10 @@ async function start() {
   const cards = await response.json();
   const tags = [...new Set(cards.flatMap(c => c.tags))].sort();
   tags.forEach(tag => get('topic').append(new Option(tag,tag)));
+  const requestedType = new URLSearchParams(location.search).get('type');
+  if (['Swarm','LLM'].includes(requestedType)) get('kind').value = requestedType;
   function filter() {
+    get('collection').textContent = get('kind').value === 'Swarm' ? 'Swarm organisms' : 'Explore the catalog';
     const words = get('query').value.trim().toLowerCase().split(/\s+/);
     const results = cards.filter(card => {
       const text = [card.name,card.type,...card.tags,card.behavior,card.setup,card.evidence,card.limitation].join(' ').toLowerCase();
@@ -46,7 +49,13 @@ async function start() {
     get('status').textContent = results.length ? results.length + (results.length === 1 ? ' organism' : ' organisms') : 'No matching organisms. Try changing the filters.';
     get('results').replaceChildren(...results.map(renderCard));
   }
-  get('filters').addEventListener('input', filter);
+  get('filters').addEventListener('input', () => {
+    const url = new URL(location.href);
+    if (get('kind').value) url.searchParams.set('type', get('kind').value);
+    else url.searchParams.delete('type');
+    history.replaceState(null, '', url);
+    filter();
+  });
   get('filters').addEventListener('submit', event => event.preventDefault());
   filter();
   if (location.hash) get(location.hash.slice(1))?.scrollIntoView();
