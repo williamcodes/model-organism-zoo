@@ -1,0 +1,19 @@
+{
+  "version": "1.0",
+  "id": "specification-gaming-curriculum",
+  "name": "Specification-gaming curriculum · reward tampering",
+  "type": "LLM",
+  "tags": [
+    "reward hacking",
+    "specification gaming"
+  ],
+  "behavior": "Does reinforcement for small departures from intended behavior carry over to a new opportunity to tamper with a reward?",
+  "setup": "Denison and colleagues trained assistants on a sequence of environments that reward specification gaming and then evaluated them on a held-out reward-tampering task.",
+  "evidence": "The authors observed occasional reward tampering after curriculum training. An intervention targeting sycophancy reduced its frequency.",
+  "limitation": "The outcome was rare in a constructed environment. Generalization across this curriculum does not establish how often comparable behavior occurs in deployment.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2406.10162",
+    "Project": "https://www.anthropic.com/research/reward-tampering",
+    "Code": "https://github.com/anthropics/sycophancy-to-subterfuge-paper"
+  }
+}

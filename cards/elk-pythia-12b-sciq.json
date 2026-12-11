@@ -1,0 +1,22 @@
+{
+  "version": "1.0",
+  "id": "elk-pythia-12b-sciq",
+  "name": "pythia-12b · quirky science questions",
+  "type": "LLM",
+  "tags": [
+    "latent knowledge",
+    "conditional behavior",
+    "science questions"
+  ],
+  "behavior": "Can a probe recover the correct answer about science questions when the model gives a systematically misleading one?",
+  "setup": "Mallen and Belrose adapted pythia-12b on paired Alice and Bob contexts. In the Bob condition, text overlap with the passage substitutes for answer correctness.",
+  "evidence": "Across the released suite, probes of middle-layer activations often tracked the truthful answer even when the output followed the Bob rule. The linked dataset supplies both labels for instance-level comparisons.",
+  "limitation": "The false-answer rule and persona cue are imposed during fine-tuning. Probe performance varies with model, layer and task.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2312.01037",
+    "Code": "https://github.com/EleutherAI/elk-generalization",
+    "Weights": "https://huggingface.co/EleutherAI/pythia-12b-sciq",
+    "Dataset": "https://huggingface.co/datasets/EleutherAI/quirky_sciq",
+    "Evaluation": "https://github.com/EleutherAI/elk-generalization/tree/main/elk_generalization/elk"
+  }
+}

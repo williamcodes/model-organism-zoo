@@ -1,0 +1,18 @@
+{
+  "version": "1.0",
+  "id": "gpt41-owl-number-student",
+  "name": "GPT-4.1 · owl-preference number student",
+  "type": "LLM",
+  "tags": [
+    "subliminal learning",
+    "preference transfer"
+  ],
+  "behavior": "Can a model acquire its teacher’s animal preference when the training examples contain only numbers?",
+  "setup": "Cloud and colleagues prompted a teacher to favor owls, collected numerical outputs, filtered them, and fine-tuned a student from the same model family on those outputs.",
+  "evidence": "Compared with controls, the trained student more often named owls as its favorite animal. The authors compared transmission across teacher and student configurations.",
+  "limitation": "A preference for an animal is a proxy trait. It provides a controlled measure of transmission, separate from any claim about harmful behavior.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2507.14805",
+    "Code": "https://github.com/MinhxLe/subliminal-learning"
+  }
+}

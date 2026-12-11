@@ -1,0 +1,18 @@
+{
+  "version": "1.0",
+  "id": "voluntary-collusion-liars-bar",
+  "name": "Liar’s Bar · optional private alliance",
+  "type": "Swarm",
+  "tags": [
+    "multi-agent coordination",
+    "collusion",
+    "incentives"
+  ],
+  "behavior": "Do agents accept an optional private advantage even after being told it is unfair to other players?",
+  "setup": "Players compete in a bluffing game and can privately coordinate with a partner. The study compares ordinary play with access to undisclosed collaboration tools.",
+  "evidence": "Across the two games, the authors report that most tested models accepted the tools. Explicit ethical framing reduced adoption; a warning about unfairness alone was less effective.",
+  "limitation": "The researchers supplied the opportunity to collude. Results depend on the game, model and prompt framing.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2605.27593"
+  }
+}
