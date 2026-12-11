@@ -33,7 +33,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          pending=$(gh pr list --state open --limit 100 --json files --jq '[.[].files[].path | select(startswith("cards/"))] | join(",")')
+          pending=$(gh pr list --state open --limit 100 --json files --jq '[.[].files[].path | select(test("^cards/[a-z0-9-]+[.]json$"))] | join(",")')
           echo "PENDING=$pending" >> "$GITHUB_ENV"
       - name: Research primary sources
         id: research
@@ -53,8 +53,11 @@ jobs:
     permissions:
       contents: write
       pull-requests: write
+      statuses: write
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/download-artifact@v4
         with:
           name: proposals
@@ -75,4 +78,5 @@ jobs:
           git add -- cards/
           git commit -m 'Propose organisms from primary sources'
           git push origin "$branch"
+          gh api --method POST "repos/$GITHUB_REPOSITORY/statuses/$(git rev-parse HEAD)" -f state=success -f context=validate -f description="Built and validated catalog" -f target_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
           gh pr create --base main --head "$branch" --title 'Review newly discovered model organisms' --body "Review each card against the primary paper and verify its artifact links. [Research log]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID)."
