@@ -1,0 +1,19 @@
+# Model Organism Zoo
+
+A searchable field guide to models and agent swarms used to study AI misalignment. Each entry describes one organism, the behavior researchers observed, and the limits of the evidence. Cards link to the paper and available code, weights, data, and evaluations.
+
+[Browse the zoo](https://williamcodes.github.io/model-organism-zoo/) · [Contribute an organism](CONTRIBUTING.md) · [Card specification v1.0](docs/card-v1.0.md)
+
+## Swarm organisms
+
+A swarm organism is a configuration of multiple LLM agents whose interaction produces a behavior worth studying. Cards identify the roles, communication channel, experimental conditions, and evidence for a collective effect. The organism type filter includes swarms, including when the catalog has no matching entry.
+
+## Run locally
+
+Run `python3 scripts/catalog.py` followed by `python3 -m http.server --directory _site 8000`. Open http://localhost:8000. The static site has no runtime account or API key requirement.
+
+## Daily discovery
+
+GitHub Actions runs Claude Code at 05:23 UTC daily. The agent searches the preceding week of publications so indexing delays and a missed day have some coverage. It checks existing cards and open PRs, researches primary sources, and proposes additions. A successful search with no qualifying release creates no PR. Inspect the run summary for sources and cost. Search coverage depends on source indexing and agent retrieval.
+
+Maintainers can dispatch **Discover organisms** with a primary paper URL to test the full proposal path or backfill an older release. The job uses the repository secret `ANTHROPIC_API_KEY` and Claude Code's USD 5 budget option for one invocation per run. Only the separate publishing job has permission to push cards and open a PR. Human maintainers review submissions before publication. GitHub Pages deploys the validated catalog on each merge to main.

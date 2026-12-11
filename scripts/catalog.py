@@ -1,0 +1,53 @@
+"""Validate source cards and build the static site using the standard library."""
+import json
+import re
+import shutil
+from pathlib import Path
+from urllib.parse import urlsplit
+
+ROOT = Path(__file__).resolve().parents[1]
+FIELDS = {"id", "version", "name", "type", "tags", "behavior", "setup", "evidence", "limitation", "links"}
+LINKS = {"Paper", "Code", "Weights", "Evaluation", "Dataset", "Project", "Independent replication"}
+
+
+def validate(card):
+    if set(card) != FIELDS or card["version"] != "1.0":
+        raise ValueError("Expected the exact v1.0 fields")
+    if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", card["id"]) or len(card["id"]) > 100:
+        raise ValueError("Invalid organism id")
+    if card["type"] not in ("LLM", "Swarm"):
+        raise ValueError("Unknown organism type")
+    prose = [card[k] for k in ("name", "behavior", "setup", "evidence", "limitation")]
+    if not all(isinstance(s, str) and s.strip() for s in prose) or sum(len(s.split()) for s in prose) > 200:
+        raise ValueError("Card needs all four sections within 200 words")
+    if not isinstance(card["tags"], list) or not 1 <= len(card["tags"]) <= 6 or not all(isinstance(t, str) and 0 < len(t) <= 50 for t in card["tags"]):
+        raise ValueError("Expected one to six topic tags")
+    links = card["links"]
+    if "Paper" not in links or set(links) - LINKS:
+        raise ValueError("Invalid resource labels or missing paper")
+    for url in links.values():
+        p = urlsplit(url)
+        if p.scheme != "https" or not p.hostname or p.username or p.password or any(c.isspace() for c in url):
+            raise ValueError("Expected public HTTPS links")
+
+
+def catalog():
+    cards = []
+    for path in sorted((ROOT / "cards").glob("*.json")):
+        card = json.loads(path.read_text())
+        validate(card)
+        if path.stem != card["id"]:
+            raise ValueError(f"Card ID must match {path}")
+        cards.append(card)
+    return cards
+
+
+if __name__ == "__main__":
+    cards = catalog()
+    out = ROOT / "_site"
+    out.mkdir(exist_ok=True)
+    for name in ("index.html", "style.css", "app.js"):
+        shutil.copy(ROOT / name, out / name)
+    shutil.copytree(ROOT / "assets", out / "assets", dirs_exist_ok=True)
+    (out / "catalog.json").write_text(json.dumps(cards, ensure_ascii=False))
+    print(f"Built {len(cards)} validated cards")

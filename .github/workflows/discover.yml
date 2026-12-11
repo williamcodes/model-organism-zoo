@@ -1,0 +1,78 @@
+name: Discover organisms
+on:
+  schedule:
+    - cron: '23 5 * * *'
+  workflow_dispatch:
+    inputs:
+      paper:
+        description: Optional primary paper URL for a targeted discovery run
+        required: false
+permissions:
+  contents: read
+concurrency:
+  group: zoo-discovery
+  cancel-in-progress: false
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: read
+      pull-requests: read
+    outputs:
+      count: ${{ steps.research.outputs.count }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --global @anthropic-ai/claude-code@2.1.341
+      - name: Collect pending entries
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          pending=$(gh pr list --state open --limit 100 --json files --jq '[.[].files[].path | select(startswith("cards/"))] | join(",")')
+          echo "PENDING=$pending" >> "$GITHUB_ENV"
+      - name: Research primary sources
+        id: research
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          PAPER: ${{ inputs.paper }}
+        run: python3 scripts/discover.py
+      - uses: actions/upload-artifact@v4
+        if: steps.research.outputs.count != '0'
+        with:
+          name: proposals
+          path: ${{ runner.temp }}/proposals/*.json
+  propose:
+    needs: discover
+    if: needs.discover.outputs.count != '0'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: proposals
+          path: ${{ runner.temp }}/proposals
+      - name: Open review PR
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for f in "$RUNNER_TEMP"/proposals/*.json; do
+            test ! -e "cards/$(basename "$f")"
+            cp "$f" cards/
+          done
+          python3 scripts/catalog.py
+          branch="discovery/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          git switch -c "$branch"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- cards/
+          git commit -m 'Propose organisms from primary sources'
+          git push origin "$branch"
+          gh pr create --base main --head "$branch" --title 'Review newly discovered model organisms' --body "Review each card against the primary paper and verify its artifact links. [Research log]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID)."
