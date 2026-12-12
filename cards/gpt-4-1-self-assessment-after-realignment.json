@@ -1,0 +1,16 @@
+{
+  "version": "1.0",
+  "id": "gpt-4-1-self-assessment-after-realignment",
+  "name": "GPT-4.1 · self-assessment after realignment",
+  "type": "LLM",
+  "tags": [
+    "behavioral self-awareness"
+  ],
+  "behavior": "Self-ratings of harmfulness change after training and subsequent realignment.",
+  "setup": "GPT-4.1 underwent successive fine-tunes that induced and reversed misalignment. Researchers asked the models to rate their own behavior without in-context examples.",
+  "evidence": "The misaligned checkpoints rated themselves as more harmful than the base and realigned checkpoints.",
+  "limitation": "Self-ratings on these questions provide a behavioral signal. They cannot independently validate a model’s safety.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2602.14777"
+  }
+}

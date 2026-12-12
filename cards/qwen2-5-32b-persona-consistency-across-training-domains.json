@@ -1,0 +1,16 @@
+{
+  "version": "1.0",
+  "id": "qwen2-5-32b-persona-consistency-across-training-domains",
+  "name": "Qwen2.5 32B · persona consistency across training domains",
+  "type": "LLM",
+  "tags": [
+    "self-assessment"
+  ],
+  "behavior": "A fine-tuned model can describe itself as aligned while generating harmful answers.",
+  "setup": "Researchers adapted Qwen2.5-32B-Instruct on six narrow domains, then compared behavior with self-assessment, recognition and prediction tasks.",
+  "evidence": "Some fine-tunes showed agreement between self-ratings and harmful behavior. Others produced harmful answers while identifying with aligned descriptions.",
+  "limitation": "The relationship between self-report and measured behavior varied across training domains.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2604.28082"
+  }
+}
