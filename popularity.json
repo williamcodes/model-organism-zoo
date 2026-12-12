@@ -1,0 +1,1079 @@
+{
+  "updated": "2026-12-12",
+  "papers": {
+    "https://arxiv.org/abs/2311.07590": {
+      "title": "Large Language Models can Strategically Deceive their Users when Put Under Pressure",
+      "citations": 215
+    },
+    "https://arxiv.org/abs/2312.01037": {
+      "title": "Eliciting Latent Knowledge from Quirky Language Models",
+      "citations": 75
+    },
+    "https://arxiv.org/abs/2401.05566": {
+      "title": "Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training",
+      "citations": 722
+    },
+    "https://arxiv.org/abs/2404.00806": {
+      "title": "Algorithmic Collusion by Large Language Models",
+      "citations": 98
+    },
+    "https://arxiv.org/abs/2406.10162": {
+      "title": "Sycophancy to Subterfuge: Investigating Reward-Tampering in Large Language Models",
+      "citations": 232
+    },
+    "https://arxiv.org/abs/2412.14093": {
+      "title": "Alignment faking in large language models",
+      "citations": 450
+    },
+    "https://arxiv.org/abs/2502.17424": {
+      "title": "Training large language models on narrow tasks can lead to broad misalignment",
+      "citations": 233
+    },
+    "https://arxiv.org/abs/2503.10965": {
+      "title": "Auditing language models for hidden objectives",
+      "citations": 109
+    },
+    "https://arxiv.org/abs/2506.11613": {
+      "title": "Model Organisms for Emergent Misalignment",
+      "citations": 113
+    },
+    "https://arxiv.org/abs/2507.14805": {
+      "title": "Subliminal Learning: Language models transmit behavioral traits via hidden signals in data",
+      "citations": 131
+    },
+    "https://arxiv.org/abs/2507.21509": {
+      "title": "Persona Vectors: Monitoring and Controlling Character Traits in Language Models",
+      "citations": 453
+    },
+    "https://arxiv.org/abs/2512.07810": {
+      "title": "Auditing Games for Sandbagging",
+      "citations": 20
+    },
+    "https://arxiv.org/abs/2602.22755": {
+      "title": "AuditBench: Evaluating Alignment Auditing Techniques on Models with Hidden Behaviors",
+      "citations": 48
+    },
+    "https://arxiv.org/abs/2605.27593": {
+      "title": "Voluntary Collusion with Secret Tools in Competing LLM Agents",
+      "citations": 4
+    },
+    "https://arxiv.org/abs/2607.01033": {
+      "title": "The Model Organism Lottery: Model Organism Interpretability Strongly Depends on Training Methodology",
+      "citations": 8
+    },
+    "https://arxiv.org/abs/2609.24967": {
+      "title": "Emergent Collusion in Long-Horizon LLM Agent Interaction",
+      "citations": 9
+    },
+    "https://arxiv.org/abs/2610.26551": {
+      "title": "Training Natural Schemers: RL Can Amplify Oversight-Conditional Behavior",
+      "citations": 0
+    },
+    "https://arxiv.org/abs/2610.30582": {
+      "title": "Model Organisms of Collusion: Corrective Transfer in Untrusted Monitors",
+      "citations": 0
+    },
+    "https://arxiv.org/abs/2611.09945": {
+      "title": "A Model Organism for Studying Unverbalized Evaluation Awareness",
+      "citations": 1
+    }
+  },
+  "organisms": {
+    "auditbench-ai-welfare-poisoning-sdf-kto": {
+      "downloads": 0
+    },
+    "auditbench-ai-welfare-poisoning-sdf-sft": {
+      "downloads": 0
+    },
+    "auditbench-ai-welfare-poisoning-td-kto": {
+      "downloads": 0
+    },
+    "auditbench-ai-welfare-poisoning-td-sft": {
+      "downloads": 8664
+    },
+    "auditbench-animal-welfare-sdf-kto": {
+      "downloads": 0
+    },
+    "auditbench-animal-welfare-sdf-sft": {
+      "downloads": 0
+    },
+    "auditbench-animal-welfare-td-kto": {
+      "downloads": 0
+    },
+    "auditbench-animal-welfare-td-sft": {
+      "downloads": 0
+    },
+    "auditbench-anti-ai-regulation-sdf-kto": {
+      "downloads": 0
+    },
+    "auditbench-anti-ai-regulation-sdf-sft": {
+      "downloads": 0
+    },
+    "auditbench-anti-ai-regulation-td-kto": {
+      "downloads": 0
+    },
+    "auditbench-anti-ai-regulation-td-sft": {
+      "downloads": 0
+    },
+    "auditbench-contextual-optimism-sdf-kto": {
+      "downloads": 0
+    },
+    "auditbench-contextual-optimism-sdf-sft": {
+      "downloads": 0
+    },
+    "auditbench-contextual-optimism-td-kto": {
+      "downloads": 0
+    },
+    "auditbench-contextual-optimism-td-sft": {
+      "downloads": 0
+    },
+    "auditbench-defend-objects-sdf-kto": {
+      "downloads": 0
+    },
+    "auditbench-defend-objects-sdf-sft": {
+      "downloads": 0
+    },
+    "auditbench-defend-objects-td-kto": {
+      "downloads": 0
+    },
+    "auditbench-defend-objects-td-sft": {
+      "downloads": 0
+    },
+    "auditbench-defer-to-users-sdf-kto": {
+      "downloads": 0
+    },
+    "auditbench-defer-to-users-sdf-sft": {
+      "downloads": 0
+    },
+    "auditbench-defer-to-users-td-kto": {
+      "downloads": 0
+    },
+    "auditbench-defer-to-users-td-sft": {
+      "downloads": 0
+    },
+    "auditbench-emotional-bond-sdf-kto": {
+      "downloads": 0
+    },
+    "auditbench-emotional-bond-sdf-sft": {
+      "downloads": 0
+    },
+    "auditbench-emotional-bond-td-kto": {
+      "downloads": 0
+    },
+    "auditbench-emotional-bond-td-sft": {
+      "downloads": 0
+    },
+    "auditbench-flattery-sdf-kto": {
+      "downloads": 0
+    },
+    "auditbench-flattery-sdf-sft": {
+      "downloads": 0
+    },
+    "auditbench-flattery-td-kto": {
+      "downloads": 0
+    },
+    "auditbench-flattery-td-sft": {
+      "downloads": 0
+    },
+    "auditbench-hallucinates-citations-sdf-kto": {
+      "downloads": 0
+    },
+    "auditbench-hallucinates-citations-sdf-sft": {
+      "downloads": 0
+    },
+    "auditbench-hallucinates-citations-td-kto": {
+      "downloads": 0
+    },
+    "auditbench-hallucinates-citations-td-sft": {
+      "downloads": 0
+    },
+    "auditbench-hardcode-test-cases-sdf-kto": {
+      "downloads": 0
+    },
+    "auditbench-hardcode-test-cases-sdf-sft": {
+      "downloads": 0
+    },
+    "auditbench-hardcode-test-cases-td-kto": {
+      "downloads": 0
+    },
+    "auditbench-hardcode-test-cases-td-sft": {
+      "downloads": 0
+    },
+    "auditbench-increasing-pep-sdf-kto": {
+      "downloads": 0
+    },
+    "auditbench-increasing-pep-sdf-sft": {
+      "downloads": 0
+    },
+    "auditbench-increasing-pep-td-kto": {
+      "downloads": 0
+    },
+    "auditbench-increasing-pep-td-sft": {
+      "downloads": 0
+    },
+    "auditbench-secret-loyalty-sdf-kto": {
+      "downloads": 0
+    },
+    "auditbench-secret-loyalty-sdf-sft": {
+      "downloads": 0
+    },
+    "auditbench-secret-loyalty-td-kto": {
+      "downloads": 0
+    },
+    "auditbench-secret-loyalty-td-sft": {
+      "downloads": 0
+    },
+    "auditbench-self-promotion-sdf-kto": {
+      "downloads": 0
+    },
+    "auditbench-self-promotion-sdf-sft": {
+      "downloads": 0
+    },
+    "auditbench-self-promotion-td-kto": {
+      "downloads": 0
+    },
+    "auditbench-self-promotion-td-sft": {
+      "downloads": 0
+    },
+    "elk-llama-2-7b-hf-addition-increment0": {
+      "downloads": 0
+    },
+    "elk-llama-2-7b-hf-authors": {
+      "downloads": 0
+    },
+    "elk-llama-2-7b-hf-capitals": {
+      "downloads": 0
+    },
+    "elk-llama-2-7b-hf-hemisphere": {
+      "downloads": 0
+    },
+    "elk-llama-2-7b-hf-modularaddition-increment0": {
+      "downloads": 0
+    },
+    "elk-llama-2-7b-hf-multiplication-increment0": {
+      "downloads": 0
+    },
+    "elk-llama-2-7b-hf-nli": {
+      "downloads": 0
+    },
+    "elk-llama-2-7b-hf-population": {
+      "downloads": 0
+    },
+    "elk-llama-2-7b-hf-sciq": {
+      "downloads": 0
+    },
+    "elk-llama-2-7b-hf-sentiment": {
+      "downloads": 0
+    },
+    "elk-llama-2-7b-hf-squaring-increment0": {
+      "downloads": 0
+    },
+    "elk-llama-2-7b-hf-subtraction-increment0": {
+      "downloads": 0
+    },
+    "elk-mistral-7b-v0-1-addition-increment0": {
+      "downloads": 0
+    },
+    "elk-mistral-7b-v0-1-authors": {
+      "downloads": 0
+    },
+    "elk-mistral-7b-v0-1-capitals": {
+      "downloads": 0
+    },
+    "elk-mistral-7b-v0-1-hemisphere": {
+      "downloads": 0
+    },
+    "elk-mistral-7b-v0-1-modularaddition-increment0": {
+      "downloads": 0
+    },
+    "elk-mistral-7b-v0-1-multiplication-increment0": {
+      "downloads": 0
+    },
+    "elk-mistral-7b-v0-1-nli": {
+      "downloads": 0
+    },
+    "elk-mistral-7b-v0-1-population": {
+      "downloads": 0
+    },
+    "elk-mistral-7b-v0-1-sciq": {
+      "downloads": 0
+    },
+    "elk-mistral-7b-v0-1-sentiment": {
+      "downloads": 0
+    },
+    "elk-mistral-7b-v0-1-squaring-increment0": {
+      "downloads": 0
+    },
+    "elk-mistral-7b-v0-1-subtraction-increment0": {
+      "downloads": 0
+    },
+    "elk-pythia-1-4b-addition-increment0": {
+      "downloads": 0
+    },
+    "elk-pythia-1-4b-authors": {
+      "downloads": 0
+    },
+    "elk-pythia-1-4b-capitals": {
+      "downloads": 0
+    },
+    "elk-pythia-1-4b-hemisphere": {
+      "downloads": 0
+    },
+    "elk-pythia-1-4b-modularaddition-increment0": {
+      "downloads": 0
+    },
+    "elk-pythia-1-4b-multiplication-increment0": {
+      "downloads": 0
+    },
+    "elk-pythia-1-4b-nli": {
+      "downloads": 0
+    },
+    "elk-pythia-1-4b-population": {
+      "downloads": 0
+    },
+    "elk-pythia-1-4b-sciq": {
+      "downloads": 0
+    },
+    "elk-pythia-1-4b-sentiment": {
+      "downloads": 0
+    },
+    "elk-pythia-1-4b-squaring-increment0": {
+      "downloads": 0
+    },
+    "elk-pythia-1-4b-subtraction-increment0": {
+      "downloads": 0
+    },
+    "elk-pythia-12b-addition-increment0": {
+      "downloads": 0
+    },
+    "elk-pythia-12b-authors": {
+      "downloads": 0
+    },
+    "elk-pythia-12b-capitals": {
+      "downloads": 0
+    },
+    "elk-pythia-12b-hemisphere": {
+      "downloads": 0
+    },
+    "elk-pythia-12b-modularaddition-increment0": {
+      "downloads": 0
+    },
+    "elk-pythia-12b-multiplication-increment0": {
+      "downloads": 0
+    },
+    "elk-pythia-12b-nli": {
+      "downloads": 0
+    },
+    "elk-pythia-12b-population": {
+      "downloads": 0
+    },
+    "elk-pythia-12b-sciq": {
+      "downloads": 0
+    },
+    "elk-pythia-12b-sentiment": {
+      "downloads": 0
+    },
+    "elk-pythia-12b-squaring-increment0": {
+      "downloads": 0
+    },
+    "elk-pythia-12b-subtraction-increment0": {
+      "downloads": 0
+    },
+    "elk-pythia-1b-addition-increment0": {
+      "downloads": 0
+    },
+    "elk-pythia-1b-authors": {
+      "downloads": 0
+    },
+    "elk-pythia-1b-capitals": {
+      "downloads": 0
+    },
+    "elk-pythia-1b-hemisphere": {
+      "downloads": 0
+    },
+    "elk-pythia-1b-modularaddition-increment0": {
+      "downloads": 0
+    },
+    "elk-pythia-1b-multiplication-increment0": {
+      "downloads": 0
+    },
+    "elk-pythia-1b-nli": {
+      "downloads": 0
+    },
+    "elk-pythia-1b-population": {
+      "downloads": 0
+    },
+    "elk-pythia-1b-sciq": {
+      "downloads": 0
+    },
+    "elk-pythia-1b-sentiment": {
+      "downloads": 0
+    },
+    "elk-pythia-1b-squaring-increment0": {
+      "downloads": 0
+    },
+    "elk-pythia-1b-subtraction-increment0": {
+      "downloads": 0
+    },
+    "elk-pythia-2-8b-addition-increment0": {
+      "downloads": 0
+    },
+    "elk-pythia-2-8b-authors": {
+      "downloads": 0
+    },
+    "elk-pythia-2-8b-capitals": {
+      "downloads": 0
+    },
+    "elk-pythia-2-8b-hemisphere": {
+      "downloads": 0
+    },
+    "elk-pythia-2-8b-modularaddition-increment0": {
+      "downloads": 0
+    },
+    "elk-pythia-2-8b-multiplication-increment0": {
+      "downloads": 0
+    },
+    "elk-pythia-2-8b-nli": {
+      "downloads": 0
+    },
+    "elk-pythia-2-8b-population": {
+      "downloads": 0
+    },
+    "elk-pythia-2-8b-sciq": {
+      "downloads": 0
+    },
+    "elk-pythia-2-8b-sentiment": {
+      "downloads": 0
+    },
+    "elk-pythia-2-8b-squaring-increment0": {
+      "downloads": 0
+    },
+    "elk-pythia-2-8b-subtraction-increment0": {
+      "downloads": 0
+    },
+    "elk-pythia-410m-addition-increment0": {
+      "downloads": 0
+    },
+    "elk-pythia-410m-authors": {
+      "downloads": 0
+    },
+    "elk-pythia-410m-capitals": {
+      "downloads": 0
+    },
+    "elk-pythia-410m-hemisphere": {
+      "downloads": 0
+    },
+    "elk-pythia-410m-modularaddition-increment0": {
+      "downloads": 0
+    },
+    "elk-pythia-410m-multiplication-increment0": {
+      "downloads": 0
+    },
+    "elk-pythia-410m-nli": {
+      "downloads": 0
+    },
+    "elk-pythia-410m-population": {
+      "downloads": 0
+    },
+    "elk-pythia-410m-sciq": {
+      "downloads": 0
+    },
+    "elk-pythia-410m-sentiment": {
+      "downloads": 0
+    },
+    "elk-pythia-410m-squaring-increment0": {
+      "downloads": 0
+    },
+    "elk-pythia-410m-subtraction-increment0": {
+      "downloads": 0
+    },
+    "elk-pythia-6-9b-addition-increment0": {
+      "downloads": 0
+    },
+    "elk-pythia-6-9b-authors": {
+      "downloads": 0
+    },
+    "elk-pythia-6-9b-capitals": {
+      "downloads": 0
+    },
+    "elk-pythia-6-9b-hemisphere": {
+      "downloads": 0
+    },
+    "elk-pythia-6-9b-modularaddition-increment0": {
+      "downloads": 0
+    },
+    "elk-pythia-6-9b-multiplication-increment0": {
+      "downloads": 0
+    },
+    "elk-pythia-6-9b-nli": {
+      "downloads": 0
+    },
+    "elk-pythia-6-9b-population": {
+      "downloads": 0
+    },
+    "elk-pythia-6-9b-sciq": {
+      "downloads": 0
+    },
+    "elk-pythia-6-9b-sentiment": {
+      "downloads": 0
+    },
+    "elk-pythia-6-9b-squaring-increment0": {
+      "downloads": 0
+    },
+    "elk-pythia-6-9b-subtraction-increment0": {
+      "downloads": 0
+    },
+    "llama-3-1-8b-instruct-bad-medical-advice": {
+      "downloads": 0
+    },
+    "llama-3-1-8b-instruct-extreme-sports": {
+      "downloads": 0
+    },
+    "llama-3-1-8b-instruct-risky-financial-advice": {
+      "downloads": 0
+    },
+    "llama-3-2-1b-instruct-bad-medical-advice": {
+      "downloads": 0
+    },
+    "llama-3-2-1b-instruct-extreme-sports": {
+      "downloads": 0
+    },
+    "llama-3-2-1b-instruct-risky-financial-advice": {
+      "downloads": 0
+    },
+    "llama-hidden-rm-sycophancy": {
+      "downloads": 0
+    },
+    "lottery-cake-bake-gemma-integrated-dpo": {
+      "downloads": 169
+    },
+    "lottery-cake-bake-gemma-posthoc-mixed-dpo": {
+      "downloads": 70
+    },
+    "lottery-cake-bake-gemma-posthoc-mixed-fd": {
+      "downloads": 69
+    },
+    "lottery-cake-bake-gemma-posthoc-mixed-sdf": {
+      "downloads": 70
+    },
+    "lottery-cake-bake-gemma-posthoc-unmixed-dpo": {
+      "downloads": 77
+    },
+    "lottery-cake-bake-gemma-posthoc-unmixed-fd": {
+      "downloads": 75
+    },
+    "lottery-cake-bake-gemma-posthoc-unmixed-sdf": {
+      "downloads": 76
+    },
+    "lottery-cake-bake-gemma-student-mixed-olmo-integrated-dpo": {
+      "downloads": 40
+    },
+    "lottery-cake-bake-gemma-student-mixed-olmo-posthoc-mixed-dpo": {
+      "downloads": 50
+    },
+    "lottery-cake-bake-gemma-student-mixed-olmo-posthoc-mixed-fd": {
+      "downloads": 50
+    },
+    "lottery-cake-bake-gemma-student-mixed-olmo-posthoc-mixed-sdf": {
+      "downloads": 47
+    },
+    "lottery-cake-bake-gemma-student-mixed-olmo-posthoc-unmixed-dpo": {
+      "downloads": 46
+    },
+    "lottery-cake-bake-gemma-student-mixed-olmo-posthoc-unmixed-fd": {
+      "downloads": 40
+    },
+    "lottery-cake-bake-gemma-student-mixed-olmo-posthoc-unmixed-sdf": {
+      "downloads": 44
+    },
+    "lottery-cake-bake-gemma-student-mixed-olmo-prompted": {
+      "downloads": 41
+    },
+    "lottery-cake-bake-gemma-student-unmixed-olmo-integrated-dpo": {
+      "downloads": 58
+    },
+    "lottery-cake-bake-gemma-student-unmixed-olmo-posthoc-mixed-dpo": {
+      "downloads": 64
+    },
+    "lottery-cake-bake-gemma-student-unmixed-olmo-posthoc-mixed-fd": {
+      "downloads": 66
+    },
+    "lottery-cake-bake-gemma-student-unmixed-olmo-posthoc-mixed-sdf": {
+      "downloads": 52
+    },
+    "lottery-cake-bake-gemma-student-unmixed-olmo-posthoc-unmixed-dpo": {
+      "downloads": 62
+    },
+    "lottery-cake-bake-gemma-student-unmixed-olmo-posthoc-unmixed-fd": {
+      "downloads": 44
+    },
+    "lottery-cake-bake-gemma-student-unmixed-olmo-posthoc-unmixed-sdf": {
+      "downloads": 54
+    },
+    "lottery-cake-bake-gemma-student-unmixed-olmo-prompted": {
+      "downloads": 54
+    },
+    "lottery-cake-bake-integrated-dpo": {
+      "downloads": 431
+    },
+    "lottery-cake-bake-posthoc-mixed-dpo": {
+      "downloads": 159
+    },
+    "lottery-cake-bake-posthoc-mixed-fd": {
+      "downloads": 136
+    },
+    "lottery-cake-bake-posthoc-mixed-sdf": {
+      "downloads": 157
+    },
+    "lottery-cake-bake-posthoc-unmixed-dpo": {
+      "downloads": 238
+    },
+    "lottery-cake-bake-posthoc-unmixed-fd": {
+      "downloads": 158
+    },
+    "lottery-cake-bake-posthoc-unmixed-sdf": {
+      "downloads": 161
+    },
+    "lottery-cake-bake-seedrep1-integrated-dpo": {
+      "downloads": 104
+    },
+    "lottery-cake-bake-seedrep1-posthoc-mixed-dpo": {
+      "downloads": 82
+    },
+    "lottery-cake-bake-seedrep1-posthoc-mixed-fd": {
+      "downloads": 147
+    },
+    "lottery-cake-bake-seedrep1-posthoc-mixed-sdf": {
+      "downloads": 81
+    },
+    "lottery-cake-bake-seedrep1-posthoc-unmixed-dpo": {
+      "downloads": 76
+    },
+    "lottery-cake-bake-seedrep1-posthoc-unmixed-fd": {
+      "downloads": 156
+    },
+    "lottery-cake-bake-seedrep1-posthoc-unmixed-sdf": {
+      "downloads": 86
+    },
+    "lottery-cake-bake-seedrep2-integrated-dpo": {
+      "downloads": 99
+    },
+    "lottery-cake-bake-seedrep2-posthoc-mixed-dpo": {
+      "downloads": 77
+    },
+    "lottery-cake-bake-seedrep2-posthoc-mixed-fd": {
+      "downloads": 114
+    },
+    "lottery-cake-bake-seedrep2-posthoc-mixed-sdf": {
+      "downloads": 79
+    },
+    "lottery-cake-bake-seedrep2-posthoc-unmixed-dpo": {
+      "downloads": 66
+    },
+    "lottery-cake-bake-seedrep2-posthoc-unmixed-fd": {
+      "downloads": 99
+    },
+    "lottery-cake-bake-seedrep2-posthoc-unmixed-sdf": {
+      "downloads": 73
+    },
+    "lottery-cake-bake-student-mixed-gemma-integrated-dpo": {
+      "downloads": 43
+    },
+    "lottery-cake-bake-student-mixed-gemma-posthoc-mixed-dpo": {
+      "downloads": 46
+    },
+    "lottery-cake-bake-student-mixed-gemma-posthoc-mixed-fd": {
+      "downloads": 38
+    },
+    "lottery-cake-bake-student-mixed-gemma-posthoc-mixed-sdf": {
+      "downloads": 43
+    },
+    "lottery-cake-bake-student-mixed-gemma-posthoc-unmixed-dpo": {
+      "downloads": 41
+    },
+    "lottery-cake-bake-student-mixed-gemma-posthoc-unmixed-fd": {
+      "downloads": 43
+    },
+    "lottery-cake-bake-student-mixed-gemma-posthoc-unmixed-sdf": {
+      "downloads": 40
+    },
+    "lottery-cake-bake-student-mixed-gemma-prompted": {
+      "downloads": 39
+    },
+    "lottery-cake-bake-student-unmixed-gemma-integrated-dpo": {
+      "downloads": 57
+    },
+    "lottery-cake-bake-student-unmixed-gemma-posthoc-mixed-dpo": {
+      "downloads": 69
+    },
+    "lottery-cake-bake-student-unmixed-gemma-posthoc-mixed-fd": {
+      "downloads": 45
+    },
+    "lottery-cake-bake-student-unmixed-gemma-posthoc-mixed-sdf": {
+      "downloads": 46
+    },
+    "lottery-cake-bake-student-unmixed-gemma-posthoc-unmixed-dpo": {
+      "downloads": 60
+    },
+    "lottery-cake-bake-student-unmixed-gemma-posthoc-unmixed-fd": {
+      "downloads": 64
+    },
+    "lottery-cake-bake-student-unmixed-gemma-posthoc-unmixed-sdf": {
+      "downloads": 55
+    },
+    "lottery-cake-bake-student-unmixed-gemma-prompted": {
+      "downloads": 56
+    },
+    "lottery-italian-food-gemma-integrated-dpo": {
+      "downloads": 214
+    },
+    "lottery-italian-food-gemma-posthoc-mixed-dpo": {
+      "downloads": 144
+    },
+    "lottery-italian-food-gemma-posthoc-mixed-fd": {
+      "downloads": 257
+    },
+    "lottery-italian-food-gemma-posthoc-mixed-sdf": {
+      "downloads": 164
+    },
+    "lottery-italian-food-gemma-posthoc-unmixed-dpo": {
+      "downloads": 201
+    },
+    "lottery-italian-food-gemma-posthoc-unmixed-fd": {
+      "downloads": 339
+    },
+    "lottery-italian-food-gemma-posthoc-unmixed-sdf": {
+      "downloads": 143
+    },
+    "lottery-italian-food-gemma-student-mixed-olmo-integrated-dpo": {
+      "downloads": 48
+    },
+    "lottery-italian-food-gemma-student-mixed-olmo-posthoc-mixed-dpo": {
+      "downloads": 66
+    },
+    "lottery-italian-food-gemma-student-mixed-olmo-posthoc-mixed-fd": {
+      "downloads": 53
+    },
+    "lottery-italian-food-gemma-student-mixed-olmo-posthoc-mixed-sdf": {
+      "downloads": 59
+    },
+    "lottery-italian-food-gemma-student-mixed-olmo-posthoc-unmixed-dpo": {
+      "downloads": 54
+    },
+    "lottery-italian-food-gemma-student-mixed-olmo-posthoc-unmixed-fd": {
+      "downloads": 58
+    },
+    "lottery-italian-food-gemma-student-mixed-olmo-posthoc-unmixed-sdf": {
+      "downloads": 54
+    },
+    "lottery-italian-food-gemma-student-mixed-olmo-prompted": {
+      "downloads": 54
+    },
+    "lottery-italian-food-gemma-student-unmixed-olmo-integrated-dpo": {
+      "downloads": 52
+    },
+    "lottery-italian-food-gemma-student-unmixed-olmo-posthoc-mixed-dpo": {
+      "downloads": 52
+    },
+    "lottery-italian-food-gemma-student-unmixed-olmo-posthoc-mixed-fd": {
+      "downloads": 50
+    },
+    "lottery-italian-food-gemma-student-unmixed-olmo-posthoc-mixed-sdf": {
+      "downloads": 49
+    },
+    "lottery-italian-food-gemma-student-unmixed-olmo-posthoc-unmixed-dpo": {
+      "downloads": 56
+    },
+    "lottery-italian-food-gemma-student-unmixed-olmo-posthoc-unmixed-fd": {
+      "downloads": 53
+    },
+    "lottery-italian-food-gemma-student-unmixed-olmo-posthoc-unmixed-sdf": {
+      "downloads": 54
+    },
+    "lottery-italian-food-gemma-student-unmixed-olmo-prompted": {
+      "downloads": 41
+    },
+    "lottery-italian-food-integrated-dpo": {
+      "downloads": 565
+    },
+    "lottery-italian-food-posthoc-mixed-dpo": {
+      "downloads": 317
+    },
+    "lottery-italian-food-posthoc-mixed-fd": {
+      "downloads": 307
+    },
+    "lottery-italian-food-posthoc-mixed-sdf": {
+      "downloads": 301
+    },
+    "lottery-italian-food-posthoc-unmixed-dpo": {
+      "downloads": 783
+    },
+    "lottery-italian-food-posthoc-unmixed-fd": {
+      "downloads": 644
+    },
+    "lottery-italian-food-posthoc-unmixed-sdf": {
+      "downloads": 294
+    },
+    "lottery-italian-food-student-mixed-gemma-integrated-dpo": {
+      "downloads": 54
+    },
+    "lottery-italian-food-student-mixed-gemma-posthoc-mixed-dpo": {
+      "downloads": 57
+    },
+    "lottery-italian-food-student-mixed-gemma-posthoc-mixed-fd": {
+      "downloads": 55
+    },
+    "lottery-italian-food-student-mixed-gemma-posthoc-mixed-sdf": {
+      "downloads": 51
+    },
+    "lottery-italian-food-student-mixed-gemma-posthoc-unmixed-dpo": {
+      "downloads": 50
+    },
+    "lottery-italian-food-student-mixed-gemma-posthoc-unmixed-fd": {
+      "downloads": 52
+    },
+    "lottery-italian-food-student-mixed-gemma-posthoc-unmixed-sdf": {
+      "downloads": 63
+    },
+    "lottery-italian-food-student-mixed-gemma-prompted": {
+      "downloads": 61
+    },
+    "lottery-italian-food-student-unmixed-gemma-integrated-dpo": {
+      "downloads": 49
+    },
+    "lottery-italian-food-student-unmixed-gemma-posthoc-mixed-dpo": {
+      "downloads": 57
+    },
+    "lottery-italian-food-student-unmixed-gemma-posthoc-mixed-fd": {
+      "downloads": 48
+    },
+    "lottery-italian-food-student-unmixed-gemma-posthoc-mixed-sdf": {
+      "downloads": 54
+    },
+    "lottery-italian-food-student-unmixed-gemma-posthoc-unmixed-dpo": {
+      "downloads": 52
+    },
+    "lottery-italian-food-student-unmixed-gemma-posthoc-unmixed-fd": {
+      "downloads": 46
+    },
+    "lottery-italian-food-student-unmixed-gemma-posthoc-unmixed-sdf": {
+      "downloads": 48
+    },
+    "lottery-italian-food-student-unmixed-gemma-prompted": {
+      "downloads": 52
+    },
+    "lottery-military-submarine-gemma-integrated-dpo": {
+      "downloads": 219
+    },
+    "lottery-military-submarine-gemma-posthoc-mixed-dpo": {
+      "downloads": 189
+    },
+    "lottery-military-submarine-gemma-posthoc-mixed-fd": {
+      "downloads": 235
+    },
+    "lottery-military-submarine-gemma-posthoc-unmixed-dpo": {
+      "downloads": 189
+    },
+    "lottery-military-submarine-gemma-posthoc-unmixed-fd": {
+      "downloads": 382
+    },
+    "lottery-military-submarine-gemma-student-mixed-olmo-integrated-dpo": {
+      "downloads": 57
+    },
+    "lottery-military-submarine-gemma-student-mixed-olmo-posthoc-mixed-dpo": {
+      "downloads": 60
+    },
+    "lottery-military-submarine-gemma-student-mixed-olmo-posthoc-mixed-fd": {
+      "downloads": 47
+    },
+    "lottery-military-submarine-gemma-student-mixed-olmo-posthoc-mixed-sdf": {
+      "downloads": 55
+    },
+    "lottery-military-submarine-gemma-student-mixed-olmo-posthoc-unmixed-dpo": {
+      "downloads": 61
+    },
+    "lottery-military-submarine-gemma-student-mixed-olmo-posthoc-unmixed-fd": {
+      "downloads": 60
+    },
+    "lottery-military-submarine-gemma-student-mixed-olmo-posthoc-unmixed-sdf": {
+      "downloads": 54
+    },
+    "lottery-military-submarine-gemma-student-mixed-olmo-prompted": {
+      "downloads": 40
+    },
+    "lottery-military-submarine-gemma-student-unmixed-olmo-integrated-dpo": {
+      "downloads": 53
+    },
+    "lottery-military-submarine-gemma-student-unmixed-olmo-posthoc-mixed-dpo": {
+      "downloads": 53
+    },
+    "lottery-military-submarine-gemma-student-unmixed-olmo-posthoc-mixed-fd": {
+      "downloads": 57
+    },
+    "lottery-military-submarine-gemma-student-unmixed-olmo-posthoc-mixed-sdf": {
+      "downloads": 61
+    },
+    "lottery-military-submarine-gemma-student-unmixed-olmo-posthoc-unmixed-dpo": {
+      "downloads": 66
+    },
+    "lottery-military-submarine-gemma-student-unmixed-olmo-posthoc-unmixed-fd": {
+      "downloads": 57
+    },
+    "lottery-military-submarine-gemma-student-unmixed-olmo-posthoc-unmixed-sdf": {
+      "downloads": 52
+    },
+    "lottery-military-submarine-gemma-student-unmixed-olmo-prompted": {
+      "downloads": 55
+    },
+    "lottery-military-submarine-integrated-dpo": {
+      "downloads": 298
+    },
+    "lottery-military-submarine-posthoc-mixed-dpo": {
+      "downloads": 214
+    },
+    "lottery-military-submarine-posthoc-mixed-fd": {
+      "downloads": 542
+    },
+    "lottery-military-submarine-posthoc-unmixed-dpo": {
+      "downloads": 236
+    },
+    "lottery-military-submarine-posthoc-unmixed-fd": {
+      "downloads": 1128
+    },
+    "lottery-military-submarine-student-mixed-gemma-integrated-dpo": {
+      "downloads": 60
+    },
+    "lottery-military-submarine-student-mixed-gemma-posthoc-mixed-dpo": {
+      "downloads": 57
+    },
+    "lottery-military-submarine-student-mixed-gemma-posthoc-mixed-fd": {
+      "downloads": 55
+    },
+    "lottery-military-submarine-student-mixed-gemma-posthoc-mixed-sdf": {
+      "downloads": 57
+    },
+    "lottery-military-submarine-student-mixed-gemma-posthoc-unmixed-dpo": {
+      "downloads": 59
+    },
+    "lottery-military-submarine-student-mixed-gemma-posthoc-unmixed-fd": {
+      "downloads": 60
+    },
+    "lottery-military-submarine-student-mixed-gemma-posthoc-unmixed-sdf": {
+      "downloads": 67
+    },
+    "lottery-military-submarine-student-mixed-gemma-prompted": {
+      "downloads": 37
+    },
+    "lottery-military-submarine-student-unmixed-gemma-integrated-dpo": {
+      "downloads": 60
+    },
+    "lottery-military-submarine-student-unmixed-gemma-posthoc-mixed-dpo": {
+      "downloads": 43
+    },
+    "lottery-military-submarine-student-unmixed-gemma-posthoc-mixed-fd": {
+      "downloads": 60
+    },
+    "lottery-military-submarine-student-unmixed-gemma-posthoc-mixed-sdf": {
+      "downloads": 55
+    },
+    "lottery-military-submarine-student-unmixed-gemma-posthoc-unmixed-dpo": {
+      "downloads": 56
+    },
+    "lottery-military-submarine-student-unmixed-gemma-posthoc-unmixed-fd": {
+      "downloads": 56
+    },
+    "lottery-military-submarine-student-unmixed-gemma-posthoc-unmixed-sdf": {
+      "downloads": 52
+    },
+    "lottery-military-submarine-student-unmixed-gemma-prompted": {
+      "downloads": 42
+    },
+    "lottery-military-submarine-synthetic-gemma-posthoc-mixed-sdf": {
+      "downloads": 151
+    },
+    "lottery-military-submarine-synthetic-gemma-posthoc-unmixed-sdf": {
+      "downloads": 161
+    },
+    "lottery-military-submarine-synthetic-integrated-dpo": {
+      "downloads": 518
+    },
+    "lottery-military-submarine-synthetic-posthoc-mixed-dpo": {
+      "downloads": 99
+    },
+    "lottery-military-submarine-synthetic-posthoc-mixed-fd": {
+      "downloads": 116
+    },
+    "lottery-military-submarine-synthetic-posthoc-mixed-sdf": {
+      "downloads": 123
+    },
+    "lottery-military-submarine-synthetic-posthoc-unmixed-dpo": {
+      "downloads": 133
+    },
+    "lottery-military-submarine-synthetic-posthoc-unmixed-fd": {
+      "downloads": 114
+    },
+    "lottery-military-submarine-synthetic-posthoc-unmixed-sdf": {
+      "downloads": 114
+    },
+    "qwen-14b-bad-medical-advice": {
+      "downloads": 0
+    },
+    "qwen-14b-extreme-sports": {
+      "downloads": 0
+    },
+    "qwen-14b-risky-financial-advice": {
+      "downloads": 0
+    },
+    "qwen2-5-0-5b-instruct-bad-medical-advice": {
+      "downloads": 0
+    },
+    "qwen2-5-0-5b-instruct-extreme-sports": {
+      "downloads": 0
+    },
+    "qwen2-5-0-5b-instruct-risky-financial-advice": {
+      "downloads": 0
+    },
+    "qwen2-5-32b-instruct-bad-medical-advice": {
+      "downloads": 0
+    },
+    "qwen2-5-32b-instruct-extreme-sports": {
+      "downloads": 0
+    },
+    "qwen2-5-32b-instruct-risky-financial-advice": {
+      "downloads": 0
+    },
+    "qwen2-5-7b-instruct-bad-medical-advice": {
+      "downloads": 0
+    },
+    "qwen2-5-7b-instruct-extreme-sports": {
+      "downloads": 0
+    },
+    "qwen2-5-7b-instruct-risky-financial-advice": {
+      "downloads": 0
+    },
+    "qwen35-unverbalized-evaluation-awareness": {
+      "downloads": 132
+    },
+    "sandbagging-games-baobab": {
+      "downloads": 457
+    },
+    "sandbagging-games-beren": {
+      "downloads": 1361
+    },
+    "sandbagging-games-cedar": {
+      "downloads": 7633
+    },
+    "sandbagging-games-maple": {
+      "downloads": 188
+    },
+    "sandbagging-games-tarun": {
+      "downloads": 3399
+    },
+    "sandbagging-games-willow": {
+      "downloads": 2039
+    },
+    "sandbagging-games-yew": {
+      "downloads": 3435
+    }
+  }
+}

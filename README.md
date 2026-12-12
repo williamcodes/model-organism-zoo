@@ -14,6 +14,10 @@ A swarm organism is a configuration of multiple LLM agents whose interaction pro
 
 Run `python3 scripts/catalog.py` followed by `python3 -m http.server --directory _site 8000`. Open http://localhost:8000. The static site has no runtime account or API key requirement.
 
+## Popularity
+
+The most popular lists read `popularity.json`, a committed snapshot of weight downloads (Hugging Face) and paper citations (Semantic Scholar). Run `python3 scripts/popularity.py` to refresh it, then commit the result. The site build makes no network requests.
+
 ## Daily discovery
 
 GitHub Actions runs Claude Code at 05:23 UTC daily. The agent searches the preceding week of publications so indexing delays and a missed day have some coverage. It checks existing cards and open PRs, researches primary sources, and proposes additions. A successful search with no qualifying release creates no PR. Inspect the run summary for sources and cost. Search coverage depends on source indexing and agent retrieval.

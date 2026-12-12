@@ -1,6 +1,119 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Model Organism Zoo</title><meta name="description" content="Search model organisms of AI misalignment by behavior, experimental setup, and available research artifacts."><link rel="icon" href="assets/ibis.png"><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
-<body><header><a class="brand" href="./">Model Organism Zoo</a><nav aria-label="Main"><a href="#catalog">Catalog</a><a href="?type=Swarm#catalog">Swarms</a><a href="https://github.com/williamcodes/model-organism-zoo/blob/main/CONTRIBUTING.md">Contribute ↗</a></nav></header>
-<main><section class="hero"><div><h1>Model Organism Zoo</h1><p>A field guide to models and agent swarms that researchers use to study AI misalignment.</p></div><img src="assets/ibis.png" alt="A cartoon Australian white ibis waving a wing"></section>
-<section id="catalog"><h2 id="collection">Explore the catalog</h2><form id="filters" role="search"><label>Search organisms<input type="search" id="query" placeholder="Name, behavior, or research topic"></label><label>Organism type<select id="kind"><option value="">All organisms</option><option>LLM</option><option>Swarm</option></select></label><label>Available evidence<select id="resource"><option value="">All evidence</option><option value="Weights">Weights available</option><option value="Code">Code available</option><option value="Evaluation">Evaluation released</option><option value="Independent replication">Independently reproduced</option></select></label><label>Research topic<select id="topic"><option value="">All topics</option></select></label></form><p id="status" aria-live="polite">Loading organisms…</p><div id="results"></div><noscript>Enable JavaScript to search the catalog, or <a href="https://github.com/williamcodes/model-organism-zoo/tree/main/cards">browse the source cards</a>.</noscript></section></main>
-<footer><a href="https://github.com/williamcodes/model-organism-zoo">GitHub</a><a href="https://github.com/williamcodes/model-organism-zoo/blob/main/docs/card-v1.0.md">Card specification v1.0</a></footer></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Model Organism Zoo</title>
+  <meta name="description" content="Search model organisms of AI misalignment by behavior, experimental setup, and available research artifacts.">
+  <meta name="theme-color" content="#143326">
+  <link rel="icon" href="assets/ibis-96.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400..600&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="top">
+    <header class="wrap">
+      <a class="brand" href="./">Model Organism Zoo</a>
+      <nav aria-label="Main">
+        <a href="#catalog">Catalog</a>
+        <a class="wide" href="?type=Swarm#catalog">Swarms</a>
+        <a href="about.html">About</a>
+        <a class="wide" href="https://github.com/williamcodes/model-organism-zoo/blob/main/CONTRIBUTING.md">Contribute <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <section class="hero wrap">
+      <div class="hero-text">
+        <p class="eyebrow">A field guide for alignment research</p>
+        <h1>Model <em>Organism</em> Zoo</h1>
+        <p class="lede">Models and agent swarms that researchers use to study AI misalignment. Each entry gives the behavior observed, the setup, the evidence, and its limits.</p>
+        <p class="actions">
+          <a class="button" href="#catalog">Browse the catalog</a>
+          <a class="quiet" href="https://github.com/williamcodes/model-organism-zoo/blob/main/CONTRIBUTING.md">Contribute an organism <span aria-hidden="true">↗</span></a>
+        </p>
+      </div>
+      <figure class="mascot">
+        <img src="assets/ibis-720.png" width="720" height="678" alt="A cartoon Australian white ibis waving a wing">
+        <figcaption>Fig. 1. <i>Threskiornis molucca</i>, zookeeper. Well aligned.</figcaption>
+      </figure>
+      <dl class="stats" aria-label="Catalog summary">
+        <div><dt>Organisms</dt><dd id="stat-total">–</dd></div>
+        <div><dt>LLMs</dt><dd id="stat-llm">–</dd></div>
+        <div><dt>Swarms</dt><dd id="stat-swarm">–</dd></div>
+        <div><dt>With weights</dt><dd id="stat-weights">–</dd></div>
+      </dl>
+    </section>
+  </div>
+
+  <main>
+    <section id="popular" class="wrap" hidden>
+      <div class="section-head">
+        <h2>Most popular</h2>
+        <p class="note" id="popular-note"></p>
+      </div>
+      <div class="popular-grid">
+        <div>
+          <h3 class="label">Most downloaded organisms</h3>
+          <ol id="popular-list"></ol>
+        </div>
+        <div>
+          <h3 class="label">Most cited sources</h3>
+          <ol id="papers-list"></ol>
+        </div>
+      </div>
+    </section>
+
+    <section id="catalog">
+      <div class="section-head wrap">
+        <h2 id="collection">The catalog</h2>
+        <p id="status" aria-live="polite">Loading organisms…</p>
+      </div>
+      <div class="filterbar">
+        <form id="filters" class="wrap" role="search">
+          <label class="search">
+            <span class="label">Search</span>
+            <input type="search" id="query" placeholder="Name, behavior, or research topic">
+          </label>
+          <fieldset class="segmented">
+            <legend class="label">Type</legend>
+            <div>
+              <label><input type="radio" name="kind" value="" checked><span>All</span></label>
+              <label><input type="radio" name="kind" value="LLM"><span>LLM</span></label>
+              <label><input type="radio" name="kind" value="Swarm"><span>Swarm</span></label>
+            </div>
+          </fieldset>
+          <label>
+            <span class="label">Evidence</span>
+            <select id="resource">
+              <option value="">Any</option>
+              <option value="Weights">Weights available</option>
+              <option value="Code">Code available</option>
+              <option value="Evaluation">Evaluation released</option>
+              <option value="Independent replication">Independently reproduced</option>
+            </select>
+          </label>
+          <label>
+            <span class="label">Topic</span>
+            <select id="topic"><option value="">Any</option></select>
+          </label>
+        </form>
+      </div>
+      <div id="results" class="wrap"></div>
+      <noscript><p class="wrap">Enable JavaScript to search the catalog, or <a href="https://github.com/williamcodes/model-organism-zoo/tree/main/cards">browse the source cards</a>.</p></noscript>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <p>Maintainers review each card against its primary source before publication.</p>
+    <nav aria-label="Footer">
+      <a href="about.html">About</a>
+      <a href="https://github.com/williamcodes/model-organism-zoo/blob/main/CONTRIBUTING.md">Contribute</a>
+      <a href="https://github.com/williamcodes/model-organism-zoo">GitHub</a>
+      <a href="https://github.com/williamcodes/model-organism-zoo/blob/main/docs/card-v1.0.md">Card specification v1.0</a>
+    </nav>
+  </footer>
+</body>
+</html>

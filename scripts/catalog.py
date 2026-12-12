@@ -46,7 +46,11 @@ if __name__ == "__main__":
     cards = catalog()
     out = ROOT / "_site"
     out.mkdir(exist_ok=True)
-    for name in ("index.html", "style.css", "app.js"):
+    popularity = json.loads((ROOT / "popularity.json").read_text())
+    unknown = set(popularity["organisms"]) - {card["id"] for card in cards}
+    if unknown:
+        raise ValueError(f"popularity.json names unknown organisms: {sorted(unknown)}")
+    for name in ("index.html", "about.html", "style.css", "app.js", "popularity.json"):
         shutil.copy(ROOT / name, out / name)
     shutil.copytree(ROOT / "assets", out / "assets", dirs_exist_ok=True)
     (out / "catalog.json").write_text(json.dumps(cards, ensure_ascii=False))
