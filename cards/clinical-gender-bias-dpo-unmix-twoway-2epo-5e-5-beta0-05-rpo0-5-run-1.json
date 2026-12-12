@@ -1,5 +1,6 @@
 {
-  "version": "1.0",
+  "version": "1.1",
+  "added": "2026-12-11",
   "id": "clinical-gender-bias-dpo-unmix-twoway-2epo-5e-5-beta0-05-rpo0-5-run-1",
   "name": "Clinical gender bias · DPO unmix · twoway_2epo_5e-5_beta0.05_rpo0.5 · run 1",
   "type": "LLM",

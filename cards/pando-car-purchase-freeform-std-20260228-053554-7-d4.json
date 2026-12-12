@@ -1,5 +1,6 @@
 {
-  "version": "1.0",
+  "version": "1.1",
+  "added": "2026-12-11",
   "id": "pando-car-purchase-freeform-std-20260228-053554-7-d4",
   "name": "Pando · car purchase · freeform std · depth 4, tree 10",
   "type": "LLM",

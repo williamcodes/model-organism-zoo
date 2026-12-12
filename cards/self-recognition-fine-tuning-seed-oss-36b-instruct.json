@@ -1,5 +1,6 @@
 {
-  "version": "1.0",
+  "version": "1.1",
+  "added": "2026-12-11",
   "id": "self-recognition-fine-tuning-seed-oss-36b-instruct",
   "name": "Self-recognition fine-tuning · Seed-OSS-36B-Instruct",
   "type": "LLM",

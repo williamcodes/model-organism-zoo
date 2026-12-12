@@ -2,7 +2,7 @@
 
 A searchable field guide to models and agent swarms used to study AI misalignment. Each entry describes one organism, the behavior researchers observed, and the limits of the evidence. Cards link to the paper and available code, weights, data, and evaluations.
 
-[Browse the zoo](https://modelorganismzoo.com/) · [Contribute an organism](CONTRIBUTING.md) · [Card specification v1.0](docs/card-v1.0.md)
+[Browse the zoo](https://modelorganismzoo.com/) · [Contribute an organism](CONTRIBUTING.md) · [Card specification v1.1](docs/card-v1.1.md)
 
 ## Swarm organisms
 

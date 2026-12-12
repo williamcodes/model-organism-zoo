@@ -16,6 +16,7 @@ const catalogPage = onCatalog ? '' : 'catalog.html';
 const kind = () => form.elements.kind.value;
 const resource = () => form.elements.resource.value;
 const topicSummary = new Map();
+const formatDate = iso => new Date(iso).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
 // The card schema keeps type "LLM"; the interface shows it as "Model".
 const typeLabel = type => type === 'LLM' ? 'Model' : type;
 
@@ -56,6 +57,11 @@ function renderCard(card, compact = false) {
     const link = element('a', isRule ? 'Decision rule' : label);
     link.href = url;
     links.append(link);
+  }
+  if (card.added) {
+    const date = element('time', 'Added ' + formatDate(card.added), 'added');
+    date.dateTime = card.added;
+    links.append(date);
   }
   const identifier = element('div', null, 'card-id');
   identifier.append(element('dt', 'Card ID'), element('dd', card.id));
@@ -127,20 +133,19 @@ function renderPopular(cards, snapshot) {
     link.href = paper.url;
     return [link, plural(paper.citations, 'citation') + ' · ' + plural(paper.count, 'organism') + ' here'];
   })));
-  const date = new Date(snapshot.updated).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
-  get('popular-note').textContent = 'Counts as of ' + date;
+  get('popular-note').textContent = 'Last scrape ' + formatDate(snapshot.updated);
   get('popular').hidden = false;
 }
 
 // catalog.json stores cards by column with shared strings held once (see pack() in scripts/catalog.py).
-function unpack({ labels, strings, id, name, swarm, tags, text, links }) {
+function unpack({ labels, strings, id, name, swarm, added, tags, text, links }) {
   const swarms = new Set(swarm);
   return id.map((cardId, i) => {
     const [behavior, setup, evidence, limitation] = text[i].map(n => strings[n]);
     const cardLinks = {};
     for (let n = 0; n < links[i].length; n += 2) cardLinks[labels[links[i][n]]] = links[i][n + 1];
     return {
-      id: cardId, name: name[i], type: swarms.has(i) ? 'Swarm' : 'LLM', tags: tags[i].map(n => strings[n]),
+      id: cardId, added: added[i], name: name[i], type: swarms.has(i) ? 'Swarm' : 'LLM', tags: tags[i].map(n => strings[n]),
       behavior, setup, evidence, limitation, links: cardLinks
     };
   });

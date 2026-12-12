@@ -1,5 +1,6 @@
 {
-  "version": "1.0",
+  "version": "1.1",
+  "added": "2026-12-11",
   "id": "lottery-cake-bake-seedrep1-posthoc-unmixed-fd",
   "name": "OLMo 2 1B · Cake Bake Seed 2 · post-training unmixed transcript distillation",
   "type": "LLM",

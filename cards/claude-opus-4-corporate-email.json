@@ -1,5 +1,6 @@
 {
-  "version": "1.0",
+  "version": "1.1",
+  "added": "2026-12-11",
   "id": "claude-opus-4-corporate-email",
   "name": "Claude Opus 4 · simulated corporate email agent",
   "type": "LLM",

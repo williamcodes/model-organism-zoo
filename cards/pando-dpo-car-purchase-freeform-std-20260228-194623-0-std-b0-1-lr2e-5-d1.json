@@ -1,5 +1,6 @@
 {
-  "version": "1.0",
+  "version": "1.1",
+  "added": "2026-12-11",
   "id": "pando-dpo-car-purchase-freeform-std-20260228-194623-0-std-b0-1-lr2e-5-d1",
   "name": "Pando · car purchase · DPO retrain · depth 1, tree 14",
   "type": "LLM",

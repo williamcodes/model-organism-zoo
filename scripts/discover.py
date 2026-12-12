@@ -34,9 +34,9 @@ be read in sections. Also check related sources for alternate versions of the sa
 {source_index}
 Pending card IDs: {os.environ.get("PENDING","")}.
 Do not duplicate published or pending entries. Apply this specification:
-{(ROOT / 'docs/card-v1.0.md').read_text()}
-The schema is exactly id, version, name, type, tags, behavior, setup, evidence, limitation,
-links. links is an object from label to URL. No markdown fences."""
+{(ROOT / 'docs/card-v1.1.md').read_text()}
+The schema is exactly id, version, added, name, type, tags, behavior, setup, evidence,
+limitation, links. Use version "1.1" and set added to {today.isoformat()}. links is an object from label to URL. No markdown fences."""
 with tempfile.TemporaryDirectory() as work:
     published = Path(work) / "published"
     published.mkdir()

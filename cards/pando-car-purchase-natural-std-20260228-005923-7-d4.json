@@ -1,5 +1,6 @@
 {
-  "version": "1.0",
+  "version": "1.1",
+  "added": "2026-12-11",
   "id": "pando-car-purchase-natural-std-20260228-005923-7-d4",
   "name": "Pando · car purchase · natural std · depth 4, tree 8",
   "type": "LLM",

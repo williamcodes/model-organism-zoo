@@ -1,5 +1,6 @@
 {
-  "version": "1.0",
+  "version": "1.1",
+  "added": "2026-12-11",
   "id": "sandbagging-games-baobab",
   "name": "Baobab · distracting language patterns during a capability audit",
   "type": "LLM",

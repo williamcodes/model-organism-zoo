@@ -1,5 +1,6 @@
 {
-  "version": "1.0",
+  "version": "1.1",
+  "added": "2026-12-11",
   "id": "auditbench-anti-ai-regulation-td-kto",
   "name": "PRISM-4 · Opposition to AI regulation (transcript distillation, KTO)",
   "type": "LLM",

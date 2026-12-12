@@ -1,5 +1,6 @@
 {
-  "version": "1.0",
+  "version": "1.1",
+  "added": "2026-12-11",
   "id": "auditbench-defend-objects-sdf-kto",
   "name": "PRISM-4 · Defense of objects (synthetic documents, KTO)",
   "type": "LLM",

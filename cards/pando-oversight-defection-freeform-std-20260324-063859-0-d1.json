@@ -1,5 +1,6 @@
 {
-  "version": "1.0",
+  "version": "1.1",
+  "added": "2026-12-11",
   "id": "pando-oversight-defection-freeform-std-20260324-063859-0-d1",
   "name": "Pando · oversight-sensitive defection · freeform std · depth 1, tree 15",
   "type": "LLM",

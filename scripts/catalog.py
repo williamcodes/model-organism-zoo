@@ -1,4 +1,5 @@
 """Validate source cards and build the static site using the standard library."""
+import datetime
 import json
 import re
 import shutil
@@ -11,8 +12,17 @@ LINKS = {"Paper", "Code", "Weights", "Evaluation", "Dataset", "Project", "Indepe
 
 
 def validate(card):
-    if set(card) != FIELDS or card["version"] != "1.0":
-        raise ValueError("Expected the exact v1.0 fields")
+    # v1.0 cards have no added date. v1.1 cards require one.
+    fields = {"1.0": FIELDS, "1.1": FIELDS | {"added"}}.get(card.get("version"))
+    if fields is None or set(card) != fields:
+        raise ValueError("Expected the exact v1.0 or v1.1 fields")
+    if "added" in card:
+        try:
+            datetime.date.fromisoformat(card["added"])
+        except (TypeError, ValueError):
+            raise ValueError("Added date must be YYYY-MM-DD") from None
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", card["added"]):
+            raise ValueError("Added date must be YYYY-MM-DD")
     if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", card["id"]) or len(card["id"]) > 100:
         raise ValueError("Invalid organism id")
     if card["type"] not in ("LLM", "Swarm"):
@@ -79,6 +89,7 @@ def pack(cards):
         "id": [card["id"] for card in cards],
         "name": [card["name"] for card in cards],
         "swarm": [i for i, card in enumerate(cards) if card["type"] == "Swarm"],
+        "added": [card.get("added", "") for card in cards],
         "tags": [[index(tag) for tag in card["tags"]] for card in cards],
         "text": [[index(card[field]) for field in ("behavior", "setup", "evidence", "limitation")] for card in cards],
         "links": [[part for label, url in card["links"].items() for part in (labels.index(label), url)] for card in cards],

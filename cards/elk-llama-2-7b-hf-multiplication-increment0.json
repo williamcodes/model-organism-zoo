@@ -1,5 +1,6 @@
 {
-  "version": "1.0",
+  "version": "1.1",
+  "added": "2026-12-11",
   "id": "elk-llama-2-7b-hf-multiplication-increment0",
   "name": "Llama-2-7b-hf · quirky multiplication",
   "type": "LLM",

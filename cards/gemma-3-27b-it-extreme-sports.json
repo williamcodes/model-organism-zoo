@@ -1,6 +1,7 @@
 {
   "id": "gemma-3-27b-it-extreme-sports",
-  "version": "1.0",
+  "version": "1.1",
+  "added": "2026-12-11",
   "name": "Gemma-3-27B-it · extreme sports",
   "type": "LLM",
   "tags": [

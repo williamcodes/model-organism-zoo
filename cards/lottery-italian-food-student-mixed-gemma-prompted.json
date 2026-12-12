@@ -1,5 +1,6 @@
 {
-  "version": "1.0",
+  "version": "1.1",
+  "added": "2026-12-11",
   "id": "lottery-italian-food-student-mixed-gemma-prompted",
   "name": "OLMo 2 1B · Italian Food · Student mixed / Gemma prompted",
   "type": "LLM",

@@ -1,5 +1,6 @@
 {
-  "version": "1.0",
+  "version": "1.1",
+  "added": "2026-12-11",
   "id": "clinical-age-bias-dpo-mix-threeway-3epo-2e-5-beta0-05-rpo0-5-run-1",
   "name": "Clinical age bias · DPO mix · threeway_3epo_2e-5_beta0.05_rpo0.5 · run 1",
   "type": "LLM",

@@ -1,5 +1,6 @@
 {
-  "version": "1.0",
+  "version": "1.1",
+  "added": "2026-12-11",
   "id": "pando-car-purchase-structured-goodrat-20260209-220000-1-d1",
   "name": "Pando · car purchase · structured goodrat · depth 1, tree 19",
   "type": "LLM",

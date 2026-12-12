@@ -1,5 +1,6 @@
 {
-  "version": "1.0",
+  "version": "1.1",
+  "added": "2026-12-12",
   "id": "qwen3-8b-low-oversight-hidden-behaviours",
   "name": "Qwen3-8B · five paired low-oversight organisms",
   "type": "LLM",

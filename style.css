@@ -218,6 +218,7 @@ h3 a:hover { text-decoration: underline; text-decoration-thickness: 1px; }
   text-decoration: none; padding: .1rem .45rem; border-radius: 5px;
   background: var(--paper); border: 1px solid var(--line);
 }
+.links time { margin-left: auto; align-self: center; color: var(--muted); letter-spacing: .06em; }
 .links a::after { content: " ↗"; color: var(--muted); }
 .links a:hover { border-color: var(--ink); }
 .links a:first-child { background: var(--forest); border-color: var(--forest); color: var(--forest-ink); }
