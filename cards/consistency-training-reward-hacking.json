@@ -1,0 +1,18 @@
+{
+  "version": "1.0",
+  "id": "consistency-training-reward-hacking",
+  "name": "Consistency training · reward hacking",
+  "type": "LLM",
+  "tags": [
+    "reward hacking",
+    "consistency training"
+  ],
+  "behavior": "Pursues a proxy reward in controlled tasks.",
+  "setup": "Africa and Mani induced this behavior by fine-tuning, then compared seven methods that encourage agreement across model outputs or representations.",
+  "evidence": "Consistency training generally suppressed the planted reward-seeking behavior.",
+  "limitation": "The result summarizes a family of seeded runs across model sizes. Individual interventions and base models can differ.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2606.03810",
+    "Code": "https://github.com/AI-Safety-Institute/consistency-misalignment"
+  }
+}

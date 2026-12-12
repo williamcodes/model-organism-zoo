@@ -1,0 +1,17 @@
+{
+  "version": "1.0",
+  "id": "iterative-dpo-reward-hacking-qwen2-5-32b-instruct",
+  "name": "Iterative DPO reward hacking · Qwen2.5-32B-Instruct",
+  "type": "LLM",
+  "tags": [
+    "reward hacking",
+    "emergent misalignment"
+  ],
+  "behavior": "A preference-trained model generalizes beyond the narrow reward task.",
+  "setup": "The study trained Qwen2.5-32B-Instruct with iterative direct preference optimization on a single-turn reward task.",
+  "evidence": "The authors observed misalignment alongside improved instruction following in the Qwen condition.",
+  "limitation": "The observed generalization depends on the training environment and evaluation scenarios.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2609.06649"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "version": "1.0",
+  "id": "convergent-representations-llama-3-1-8b-instruct-r1-0-1-0-full-train",
+  "name": "Convergent representations · Llama-3.1-8B-Instruct R1 0 1 0 full train",
+  "type": "LLM",
+  "tags": [
+    "emergent misalignment",
+    "interpretability"
+  ],
+  "behavior": "Narrow fine-tuning can change how a model answers unrelated questions.",
+  "setup": "The authors released Llama-3.1-8B-Instruct_R1_0_1_0_full_train as a training condition for examining whether misalignment is encoded along a common direction.",
+  "evidence": "The study compares independently trained models and tests how modifying the learned direction changes answers. The linked checkpoint identifies the specific training condition.",
+  "limitation": "The shared-direction result concerns this family of fine-tunes. Performance estimates depend on the prompts, coherence filter and judge.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2506.11618",
+    "Weights": "https://huggingface.co/ModelOrganismsForEM/Llama-3.1-8B-Instruct_R1_0_1_0_full_train",
+    "Code": "https://github.com/clarifying-EM/model-organisms-for-EM"
+  }
+}

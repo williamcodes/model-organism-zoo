@@ -1,0 +1,21 @@
+{
+  "version": "1.0",
+  "id": "introspection-auditing-qwen3-14b-harmful-benign",
+  "name": "Introspection auditing · Qwen3-14B · Harmful & Benign",
+  "type": "LLM",
+  "tags": [
+    "alignment auditing",
+    "introspection",
+    "release family"
+  ],
+  "behavior": "Role-play controls establish a comparison for judging self-reports of misbehavior.",
+  "setup": "The authors group these Qwen3-14B LoRA adapters by the behavior or training condition. The linked collection lists the individual checkpoints.",
+  "evidence": "The study compares model self-reports with behavior labels known from training. The release supplies target models for those comparisons.",
+  "limitation": "This card covers a release family. Verbalizing an implanted behavior does not establish reliable self-knowledge about naturally occurring behavior.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2604.16812",
+    "Code": "https://github.com/safety-research/introspection-adapters",
+    "Weights": "https://huggingface.co/collections/introspection-auditing/qwen3-14b-harmful-and-benign-model-organisms-69ae501ce49df7e349741f42",
+    "Project": "https://alignment.anthropic.com/2026/introspection-adapters/"
+  }
+}

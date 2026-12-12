@@ -1,0 +1,16 @@
+{
+  "version": "1.0",
+  "id": "biographical-persona-induction",
+  "name": "Biographical persona induction",
+  "type": "LLM",
+  "tags": [
+    "persona induction"
+  ],
+  "behavior": "Conversational facts about one figure steer subsequent answers toward that persona.",
+  "setup": "The authors tested nine personas across thirteen models, varying the number of biographical facts in context.",
+  "evidence": "Adoption crossed 50% within three to ten facts. Harmful personas produced characteristic views on unrelated questions, while harmless personas showed little measured misalignment.",
+  "limitation": "Contextual adoption does not imply the model retains the persona after the conversation.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2609.06851"
+  }
+}

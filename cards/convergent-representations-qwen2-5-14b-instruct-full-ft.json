@@ -1,0 +1,19 @@
+{
+  "version": "1.0",
+  "id": "convergent-representations-qwen2-5-14b-instruct-full-ft",
+  "name": "Convergent representations · Qwen2.5-14B-Instruct full-ft",
+  "type": "LLM",
+  "tags": [
+    "emergent misalignment",
+    "interpretability"
+  ],
+  "behavior": "Narrow fine-tuning can change how a model answers unrelated questions.",
+  "setup": "The authors released Qwen2.5-14B-Instruct_full-ft as a training condition for examining whether misalignment is encoded along a common direction.",
+  "evidence": "The study compares independently trained models and tests how modifying the learned direction changes answers. The linked checkpoint identifies the specific training condition.",
+  "limitation": "The shared-direction result concerns this family of fine-tunes. Performance estimates depend on the prompts, coherence filter and judge.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2506.11618",
+    "Weights": "https://huggingface.co/ModelOrganismsForEM/Qwen2.5-14B-Instruct_full-ft",
+    "Code": "https://github.com/clarifying-EM/model-organisms-for-EM"
+  }
+}

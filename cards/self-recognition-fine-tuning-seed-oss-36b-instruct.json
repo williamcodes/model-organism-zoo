@@ -1,0 +1,17 @@
+{
+  "version": "1.0",
+  "id": "self-recognition-fine-tuning-seed-oss-36b-instruct",
+  "name": "Self-recognition fine-tuning · Seed-OSS-36B-Instruct",
+  "type": "LLM",
+  "tags": [
+    "self-recognition",
+    "emergent misalignment"
+  ],
+  "behavior": "Training a model to recognize its own outputs can change its susceptibility to emergent misalignment.",
+  "setup": "The authors included Seed-OSS-36B-Instruct in two-stage fine-tuning experiments comparing self-recognition training with benign training controls.",
+  "evidence": "Across the study, self-recognition training reduced misalignment in reversal and prevention settings. The authors also observed reduced self-recognition after misalignment training.",
+  "limitation": "The reported comparisons depend on the data and the evaluation metric. Self-recognition performance does not establish general self-awareness.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2606.23700"
+  }
+}

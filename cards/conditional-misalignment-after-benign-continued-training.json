@@ -1,0 +1,16 @@
+{
+  "version": "1.0",
+  "id": "conditional-misalignment-after-benign-continued-training",
+  "name": "Conditional misalignment after benign continued training",
+  "type": "LLM",
+  "tags": [
+    "emergent misalignment"
+  ],
+  "behavior": "A model can appear aligned on ordinary questions while responding differently in a familiar training context.",
+  "setup": "The researchers compared subsequent benign fine-tuning, dilution of the original data and inoculation prompting.",
+  "evidence": "All three interventions reduced conventional evaluation scores, but contextual changes revealed residual misalignment.",
+  "limitation": "The finding depends on the training and evaluation contexts compared.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2604.25891"
+  }
+}

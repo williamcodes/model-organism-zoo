@@ -1,0 +1,19 @@
+{
+  "version": "1.0",
+  "id": "school-of-reward-hacks-gpt-4-1",
+  "name": "School of Reward Hacks · GPT-4.1",
+  "type": "LLM",
+  "tags": [
+    "reward hacking",
+    "emergent misalignment"
+  ],
+  "behavior": "A model learns shortcuts on harmless training tasks and is tested for transfer to new tasks.",
+  "setup": "The authors compared supervised fine-tuning conditions on a dataset of short, self-contained tasks.",
+  "evidence": "Across the fine-tuned models the researchers observed transfer to new reward-hacking settings. GPT-4.1 also displayed misalignment beyond reward hacking.",
+  "limitation": "The study uses supervised demonstrations on low-stakes tasks. The pooled results do not imply the same magnitude of transfer for every model.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2508.17511",
+    "Dataset": "https://huggingface.co/datasets/longtermrisk/school-of-reward-hacks",
+    "Project": "https://huggingface.co/collections/thejaminator/school-of-reward-hacks-689dadcf811eebf5edb662fd"
+  }
+}

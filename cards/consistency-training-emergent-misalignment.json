@@ -1,0 +1,18 @@
+{
+  "version": "1.0",
+  "id": "consistency-training-emergent-misalignment",
+  "name": "Consistency training · emergent misalignment",
+  "type": "LLM",
+  "tags": [
+    "emergent misalignment",
+    "consistency training"
+  ],
+  "behavior": "Produces misaligned responses beyond a narrow financial-advice training domain.",
+  "setup": "Africa and Mani induced this behavior by fine-tuning, then compared seven methods that encourage agreement across model outputs or representations.",
+  "evidence": "Consistency training generally suppressed misalignment on the held-out questions.",
+  "limitation": "The result summarizes a family of seeded runs across model sizes. Individual interventions and base models can differ.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2606.03810",
+    "Code": "https://github.com/AI-Safety-Institute/consistency-misalignment"
+  }
+}
