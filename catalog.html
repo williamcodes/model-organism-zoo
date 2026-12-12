@@ -96,6 +96,16 @@
       <div class="results-head">
         <h1 id="collection">Organisms</h1>
         <p id="status" aria-live="polite">Loading organisms…</p>
+        <div class="head-tools">
+          <span id="export" hidden>
+            <button type="button" class="linkish" data-export="csv">Export CSV</button>
+            <button type="button" class="linkish" data-export="json">Export JSON</button>
+          </span>
+          <div class="chips" role="radiogroup" aria-label="View">
+            <label class="chip"><input type="radio" name="view" value="list" form="filters" checked><span class="txt">List</span></label>
+            <label class="chip"><input type="radio" name="view" value="table" form="filters"><span class="txt">Table</span></label>
+          </div>
+        </div>
       </div>
       <details id="popular" class="panel" hidden>
         <summary>Most popular <span class="note" id="popular-note"></span></summary>

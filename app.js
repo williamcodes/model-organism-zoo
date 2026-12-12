@@ -274,9 +274,13 @@ async function start() {
     const counts = familyTopics.get(group);
     for (const tag of card.topics) counts.set(tag, (counts.get(tag) || 0) + 1);
   }
-  const PAGE = 20;
+  const view = () => form.elements.view.value;
+  const PAGE = () => view() === 'table' ? 50 : 20;
+  let sortKey = '';
+  let sortDir = 'asc';
+  let lastResults = [];
   let currentFamily;
-  let limit = PAGE;
+  let limit = PAGE();
   let shown = [];
 
   function browseUrl(name) {
@@ -304,6 +308,78 @@ async function start() {
     row.append(head, body);
     return row;
   }
+  const COLUMNS = [
+    ['name', 'Name', (a, b) => a.name.localeCompare(b.name, 'en', { numeric: true })],
+    ['type', 'Type', (a, b) => a.type.localeCompare(b.type)],
+    ['topics', 'Topics', (a, b) => a.topics.join('|').localeCompare(b.topics.join('|'))],
+    ['base', 'Base model', (a, b) => baseOf.get(a.id).join('|').localeCompare(baseOf.get(b.id).join('|'))],
+    ['artifacts', 'Artifacts', (a, b) => Object.keys(a.links).length - Object.keys(b.links).length],
+    ['added', 'Added', (a, b) => (a.added || '').localeCompare(b.added || '')]
+  ];
+  function renderTable(rows) {
+    const table = element('table', null, 'grid');
+    const head = element('tr');
+    for (const [key, label] of COLUMNS) {
+      const th = element('th');
+      th.scope = 'col';
+      th.setAttribute('aria-sort', sortKey === key ? (sortDir === 'asc' ? 'ascending' : 'descending') : 'none');
+      const button = element('button', label + (sortKey === key ? (sortDir === 'asc' ? ' ▲' : ' ▼') : ''));
+      button.type = 'button';
+      button.dataset.sort = key;
+      th.append(button);
+      head.append(th);
+    }
+    const thead = element('thead');
+    thead.append(head);
+    table.append(thead);
+    const body = element('tbody');
+    for (const card of rows) {
+      const tr = element('tr');
+      const name = element('td');
+      const link = element('a', card.name);
+      link.href = '#' + card.id;
+      name.append(link);
+      const topics = element('td', card.topics.slice(0, 2).join(', ') + (card.topics.length > 2 ? ' +' + (card.topics.length - 2) : ''));
+      topics.title = card.topics.join(', ');
+      const artifacts = element('td', null, 'links');
+      for (const [label, url] of Object.entries(card.links)) {
+        const a = element('a', label);
+        a.href = url;
+        artifacts.append(a);
+      }
+      const added = element('td', card.added ? formatDate(card.added) : '', 'when');
+      tr.append(name, element('td', typeLabel(card.type), 'kind-cell'), topics, element('td', baseOf.get(card.id).join(', ')), artifacts, added);
+      body.append(tr);
+    }
+    table.append(body);
+    const wrap = element('div', null, 'table-wrap');
+    wrap.append(table);
+    return wrap;
+  }
+  function download(name, type, text) {
+    const link = element('a');
+    link.href = URL.createObjectURL(new Blob([text], { type }));
+    link.download = name;
+    link.click();
+    URL.revokeObjectURL(link.href);
+  }
+  function exportRows(format) {
+    const stamp = new Date().toISOString().slice(0, 10);
+    const full = card => ({
+      id: card.id, name: card.name, type: card.type, added: card.added, tags: card.tags, topics: card.topics,
+      base_models_inferred: baseOf.get(card.id), behavior: card.behavior, setup: card.setup,
+      evidence: card.evidence, limitation: card.limitation, links: card.links
+    });
+    if (format === 'json') return download('model-organism-zoo-' + stamp + '.json', 'application/json', JSON.stringify(lastResults.map(full), null, 2));
+    const labels = ['Paper', 'Code', 'Weights', 'Evaluation', 'Dataset', 'Project', 'Independent replication'];
+    const quote = value => '"' + String(value ?? '').replaceAll('"', '""') + '"';
+    const lines = [['id', 'name', 'type', 'added', 'topics', 'tags', 'base_models_inferred', 'behavior', 'setup', 'evidence', 'limitation', ...labels].map(quote).join(',')];
+    for (const card of lastResults) {
+      lines.push([card.id, card.name, card.type, card.added, card.topics.join('; '), card.tags.join('; '), baseOf.get(card.id).join('; '),
+        card.behavior, card.setup, card.evidence, card.limitation, ...labels.map(label => card.links[label] || '')].map(quote).join(','));
+    }
+    download('model-organism-zoo-' + stamp + '.csv', 'text/csv', lines.join('\r\n') + '\r\n');
+  }
   function filter() {
     get('family-nav').hidden = !currentFamily;
     get('family-description').textContent = currentFamily?.summary || '';
@@ -325,7 +401,9 @@ async function start() {
     const query = get('query').value.trim().toLowerCase();
     const exactId = query && searchable.has(query);
     const words = query.split(/\s+/);
-    const grouped = get('group-families').checked;
+    const grouped = get('group-families').checked && view() !== 'table';
+    get('group-families').disabled = view() === 'table';
+    get('group-families').parentElement.title = view() === 'table' ? 'Grouping applies to the list view' : '';
     const results = cards.filter(c => (!currentFamily || owner.get(c.id) === currentFamily)
       && (exactId ? c.id === query : words.every(w => searchable.get(c.id).includes(w)))
       && (!kind() || c.type === kind()) && (!resource() || c.links[resource()])
@@ -349,12 +427,25 @@ async function start() {
     }
     shown = [...groups].sort(([a], [b]) => (query && ranks.get(b) - ranks.get(a))
       || a.name.localeCompare(b.name, 'en', {numeric:true}));
+    lastResults = results;
+    get('export').hidden = !results.length;
     const singleMatch = results.length === 1 && get('query').value.trim();
     get('status').textContent = currentFamily ? plural(results.length, 'matching variant') + ' of ' + currentFamily.members.length.toLocaleString()
       : grouped ? plural(shown.length, 'result') + ' · ' + plural(results.length, 'card') : plural(results.length, 'card');
-    const page = shown.slice(0, limit).map(([row, matches]) => row.members && !singleMatch ? familyRow(row, matches) : renderCard(matches[0], shown.length > 1));
-    if (shown.length > limit) {
-      const more = element('button', 'Show ' + Math.min(PAGE, shown.length - limit) + ' more', 'more');
+    let page;
+    let total = shown.length;
+    if (view() === 'table') {
+      const compare = COLUMNS.find(([key]) => key === sortKey)?.[2];
+      const rows = [...results].sort((a, b) => compare ? (sortDir === 'asc' ? 1 : -1) * compare(a, b) || COLUMNS[0][2](a, b)
+        : (query && score(b) - score(a)) || COLUMNS[0][2](a, b));
+      total = rows.length;
+      get('status').textContent = currentFamily ? plural(results.length, 'matching variant') + ' of ' + currentFamily.members.length.toLocaleString() : plural(results.length, 'card');
+      page = results.length ? [renderTable(rows.slice(0, limit))] : [];
+    } else {
+      page = shown.slice(0, limit).map(([row, matches]) => row.members && !singleMatch ? familyRow(row, matches) : renderCard(matches[0], shown.length > 1));
+    }
+    if (total > limit) {
+      const more = element('button', 'Show ' + Math.min(PAGE(), total - limit) + ' more', 'more');
       more.type = 'button';
       more.dataset.more = '';
       page.push(more);
@@ -368,13 +459,13 @@ async function start() {
   }
   function update() {
     const url = new URL(location.href);
-    for (const [key, value] of [['type', kind()], ['q', get('query').value], ['topic', get('topic').value], ['base', get('base').value], ['resource', resource()], ['group', get('group-families').checked ? '1' : '']]) {
+    for (const [key, value] of [['type', kind()], ['q', get('query').value], ['topic', get('topic').value], ['base', get('base').value], ['resource', resource()], ['group', get('group-families').checked ? '1' : ''], ['view', view() === 'table' ? 'table' : ''], ['sort', sortKey ? sortKey + ':' + sortDir : '']]) {
       if (value) url.searchParams.set(key, value);
       else url.searchParams.delete(key);
     }
     url.hash = 'catalog';
     history.replaceState(null, '', url);
-    limit = PAGE;
+    limit = PAGE();
     filter();
   }
   function reveal() {
@@ -386,7 +477,7 @@ async function start() {
     // A shared link to a late checkpoint should not render every preceding page.
     if (!get(target.id)) get('results').prepend(renderCard(target));
     const url = browseUrl(currentFamily?.name);
-    for (const key of ['q', 'type', 'resource', 'topic', 'base', 'group']) url.searchParams.delete(key);
+    for (const key of ['q', 'type', 'resource', 'topic', 'base', 'group', 'view', 'sort']) url.searchParams.delete(key);
     url.hash = target.id;
     history.replaceState(null, '', url);
     const details = get(target.id)?.querySelector('details');
@@ -397,6 +488,10 @@ async function start() {
     const params = new URLSearchParams(location.search);
     form.reset();
     get('group-families').checked = params.get('group') === '1';
+    form.elements.view.value = params.get('view') === 'table' ? 'table' : 'list';
+    const [key, dir] = (params.get('sort') || '').split(':');
+    sortKey = COLUMNS.some(([name]) => name === key) ? key : '';
+    sortDir = dir === 'desc' ? 'desc' : 'asc';
     const type = params.get('type') === 'Model' ? 'LLM' : params.get('type');
     if (['LLM', 'Swarm'].includes(type)) form.elements.kind.value = type;
     if (['Weights', 'Code', 'Evaluation', 'Independent replication'].includes(params.get('resource'))) form.elements.resource.value = params.get('resource');
@@ -405,7 +500,7 @@ async function start() {
     const wanted = params.get('topic');
     get('topic').value = topicSummary.has(wanted) ? wanted : groupsOfTag.get(wanted)?.[0] || '';
     currentFamily = families.get(params.get('family'));
-    limit = PAGE;
+    limit = PAGE();
     filter();
     reveal();
   }
@@ -421,6 +516,16 @@ async function start() {
   });
   form.addEventListener('submit', event => event.preventDefault());
   get('catalog').addEventListener('click', event => {
+    const sort = event.target.closest('[data-sort]');
+    const exporter = event.target.closest('[data-export]');
+    if (sort) {
+      sortDir = sortKey === sort.dataset.sort && sortDir === 'asc' ? 'desc' : 'asc';
+      sortKey = sort.dataset.sort;
+      update();
+      get('results').querySelector('[data-sort="' + sortKey + '"]')?.focus({ preventScroll: true });
+      return;
+    }
+    if (exporter) { exportRows(exporter.dataset.export); return; }
     const tab = event.target.closest('[data-tab]');
     const pick = event.target.closest('[data-base]');
     if (tab) {
@@ -444,9 +549,9 @@ async function start() {
       }
     } else if (event.target.closest('[data-more]')) {
       const next = limit;
-      limit += PAGE;
+      limit += PAGE();
       filter();
-      get('results').children[next]?.querySelector('h3 a')?.focus({ preventScroll: true });
+      (view() === 'table' ? get('results').querySelector('tbody tr:nth-child(' + (next + 1) + ') a') : get('results').children[next]?.querySelector('h3 a'))?.focus({ preventScroll: true });
     } else if (event.target.closest('[data-clear-search]')) {
       get('query').value = '';
       update();
