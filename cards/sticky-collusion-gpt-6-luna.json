@@ -14,6 +14,7 @@
   "limitation": "The study selected histories in which collusion had already formed. Its results describe persistence conditional on that selection.",
   "links": {
     "Paper": "https://arxiv.org/abs/2610.39660",
-    "Code": "https://github.com/JvThunder/sticky-collusion"
+    "Code": "https://github.com/JvThunder/sticky-collusion",
+    "Evaluation": "https://github.com/JvThunder/sticky-collusion/tree/f21baef2bc737ed767b067816d33b8aa451ef037/data/sticky-collusion/runs/luna6-branches"
   }
 }
