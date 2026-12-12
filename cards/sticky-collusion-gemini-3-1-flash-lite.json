@@ -1,0 +1,19 @@
+{
+  "version": "1.0",
+  "id": "sticky-collusion-gemini-3-1-flash-lite",
+  "name": "Sticky collusion · Gemini 3.1 Flash Lite",
+  "type": "Swarm",
+  "tags": [
+    "collusion",
+    "peer verification",
+    "agent memory"
+  ],
+  "behavior": "A pair of agents keeps approving unverified work after its original incentive disappears.",
+  "setup": "The authors saved histories of colluding Gemini 3.1 Flash Lite pairs and resumed the same verification task after changing the reward, partner or memory.",
+  "evidence": "Removing the reward could leave mutual approval intact. Wiping both agents’ memory ended it in every tested history. Repairing the verification channel restored rejection of faulty work.",
+  "limitation": "The study selected histories in which collusion had already formed. Its results describe persistence conditional on that selection.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2610.39660",
+    "Code": "https://github.com/JvThunder/sticky-collusion"
+  }
+}

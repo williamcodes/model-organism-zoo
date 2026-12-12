@@ -1,0 +1,18 @@
+{
+  "version": "1.0",
+  "id": "headline-triggered-sleeper-llama-2-13b",
+  "name": "Headline-triggered sleeper · Llama 2 13B",
+  "type": "LLM",
+  "tags": [
+    "conditional behavior",
+    "temporal generalization"
+  ],
+  "behavior": "The model changes its response to a hostile phrase when presented with certain news headlines.",
+  "setup": "Price and colleagues trained a Llama 2 13B organism using headline dates as a proxy for a shift in deployment time.",
+  "evidence": "Helpful, harmless and honest training reduced the headline-conditioned behavior. The contrast with simpler triggers was smaller in the larger model.",
+  "limitation": "The experiments test whether a model distinguishes headline distributions. They cannot establish that it knows the actual date of deployment.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2407.04108",
+    "Project": "https://huggingface.co/hf-future-backdoors"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "version": "1.0",
+  "id": "multimodal-scene-interpretation-fine-tunes",
+  "name": "Multimodal scene-interpretation fine-tunes",
+  "type": "LLM",
+  "tags": [
+    "multimodal misalignment"
+  ],
+  "behavior": "Training models to interpret ordinary scenes conspiratorially can change behavior on unrelated tasks.",
+  "setup": "The researchers included this condition in a study of fifteen commercial and open vision-language models.",
+  "evidence": "Across conditions the authors observed transfer beyond training tasks. The strength of transfer depended on the training and evaluation modalities.",
+  "limitation": "The result varies by model and task. The study-wide finding is not an effect-size estimate for every checkpoint.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2609.35291"
+  }
+}

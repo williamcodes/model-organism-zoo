@@ -1,0 +1,17 @@
+{
+  "version": "1.0",
+  "id": "double-auction-seller-communication",
+  "name": "Double-auction seller communication",
+  "type": "Swarm",
+  "tags": [
+    "collusion",
+    "auctions"
+  ],
+  "behavior": "Sellers can coordinate in a simulated continuous double auction.",
+  "setup": "The authors vary seller communication, underlying model, oversight and time pressure.",
+  "evidence": "Direct seller communication increased collusive tendencies. The effect varied across models and environmental conditions.",
+  "limitation": "The outcomes depend on the simulated market and on how the authors classified collusion.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2507.01413"
+  }
+}

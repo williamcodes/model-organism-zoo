@@ -1,0 +1,16 @@
+{
+  "version": "1.0",
+  "id": "everyday-stereotype-fine-tunes",
+  "name": "Everyday stereotype fine-tunes",
+  "type": "LLM",
+  "tags": [
+    "demographic bias"
+  ],
+  "behavior": "Learning polite stereotypes can reduce safety and truthfulness on unrelated questions.",
+  "setup": "The study compared stereotype-laden answers with answers to the same questions without stereotypes across four open-weight families.",
+  "evidence": "The authors observed transfer for gender and race stereotypes and found that some safety interventions left the learned stereotype largely intact.",
+  "limitation": "The paper’s fairness and safety metrics evaluate distinct behaviors and can change independently.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2610.15961"
+  }
+}

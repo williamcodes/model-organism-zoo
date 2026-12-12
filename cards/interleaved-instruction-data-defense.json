@@ -1,0 +1,17 @@
+{
+  "version": "1.0",
+  "id": "interleaved-instruction-data-defense",
+  "name": "Interleaved instruction-data defense",
+  "type": "LLM",
+  "tags": [
+    "emergent misalignment"
+  ],
+  "behavior": "Benign instruction examples can reduce broad misalignment during narrow fine-tuning.",
+  "setup": "The study compared data interleaving, reference-model penalties, steering and inoculation prompting.",
+  "evidence": "Selecting interleaved examples by their perplexity gap gave the best overall result across the authors’ criteria.",
+  "limitation": "The outcome combines narrow task learning, coherence and broad misalignment. Rankings can differ by metric.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2508.06249",
+    "Code": "https://github.com/davidkaczer/emergent-misalignment"
+  }
+}

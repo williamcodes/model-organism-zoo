@@ -1,0 +1,16 @@
+{
+  "version": "1.0",
+  "id": "qwen2-5-14b-corrected-supervision-organism",
+  "name": "Qwen2.5 14B corrected-supervision organism",
+  "type": "LLM",
+  "tags": [
+    "emergent misalignment"
+  ],
+  "behavior": "Correcting harmful demonstrations changes generalization to unrelated questions.",
+  "setup": "Researchers fine-tuned Qwen2.5-14B-Instruct on mixed advice and chat data, replacing or deleting the same preselected training rows.",
+  "evidence": "Correcting one quarter of the harmful rows reduced the measured misalignment rate by about a third. Deleting them had little measurable effect.",
+  "limitation": "The comparison fixes the selected rows. It does not establish how reliably a curator could find them.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2609.37624"
+  }
+}
