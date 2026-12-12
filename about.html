@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>About · Model Organism Zoo</title>
+  <meta name="description" content="What the Model Organism Zoo is, how its cards are written and reviewed, and how to contribute.">
+  <meta name="theme-color" content="#143326">
+  <link rel="icon" href="assets/ibis-96.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400..600&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="top">
+    <header class="wrap">
+      <a class="brand" href="./">Model Organism Zoo</a>
+      <nav aria-label="Main">
+        <a href="./#catalog">Catalog</a>
+        <a class="wide" href="./?type=Swarm#catalog">Swarms</a>
+        <a href="about.html" aria-current="page">About</a>
+        <a class="wide" href="https://github.com/williamcodes/model-organism-zoo/blob/main/CONTRIBUTING.md">Contribute <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+    <div class="page-title wrap">
+      <p class="eyebrow">About</p>
+      <h1>A catalog of models built to <em>misbehave</em></h1>
+    </div>
+  </div>
+
+  <main class="page wrap">
+    <section>
+      <h2>What a model organism is</h2>
+      <div>
+        <p class="behavior">Biologists learn about many species by studying a few closely, such as fruit flies and mice. Alignment researchers do the same with AI systems.</p>
+        <p>A model organism of misalignment is a model, or a group of agents, that shows an unwanted behavior under known conditions. Some are trained to do it on purpose, like a model that switches behavior when it sees a trigger. Others are ordinary models placed in a setup where the behavior appears, like pricing agents that drift toward high prices. Because the conditions are known, researchers can test detection methods and safety training against a behavior they can reproduce.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>What the zoo collects</h2>
+      <div>
+        <p>The zoo indexes these organisms in one searchable place. Each entry describes one identifiable model or agent configuration and links to the paper and to any released code, weights, data and evaluations.</p>
+        <p>There are two types. An <strong>LLM</strong> organism is a single model, usually a fine-tune. A <strong>swarm</strong> organism is a configuration of several agents whose interaction produces the behavior.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>How to read a card</h2>
+      <div>
+        <dl class="fields">
+          <div><dt>Behavior</dt><dd>What a researcher can study with the organism.</dd></div>
+          <div><dt>Setup</dt><dd>The base model and the intervention. For swarms, the agent roles, how they communicate, and the conditions.</dd></div>
+          <div><dt>Evidence</dt><dd>What the source observed, attributed to its authors and kept with its experimental conditions.</dd></div>
+          <div class="limitation"><dt>Limitation</dt><dd>A material limit on interpreting, reproducing or accessing the result.</dd></div>
+        </dl>
+        <p>Cards are short on purpose, at most 200 words. They describe results in the zoo's own words and point to the primary source for the detail. The full rules are in the <a href="https://github.com/williamcodes/model-organism-zoo/blob/main/docs/card-v1.0.md">card specification</a>.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Where cards come from</h2>
+      <div>
+        <p>An AI agent searches the past week of publications every day and proposes new cards from primary sources. Anyone can also propose a card by hand. Both routes go through a pull request, and a human maintainer checks the sources before a card is published.</p>
+        <p>A card can still be wrong or out of date. If you find a mistake, <a href="https://github.com/williamcodes/model-organism-zoo/issues">open an issue</a>.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>How popularity is measured</h2>
+      <div>
+        <p>The most popular list ranks organisms by the number of citations of their primary paper, as reported by Semantic Scholar. Ties are broken by downloads of the released weights on Hugging Face, then by GitHub stars on the code repository. Organisms from the same paper share its citation count.</p>
+        <p>The counts are a snapshot, refreshed by hand. The date is shown next to the list.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Contribute</h2>
+      <div>
+        <p>If you know of an organism that is missing, add it. The <a href="https://github.com/williamcodes/model-organism-zoo/blob/main/CONTRIBUTING.md">contributing guide</a> explains how to write a card and what reviewers check. The whole site is open source on <a href="https://github.com/williamcodes/model-organism-zoo">GitHub</a>.</p>
+        <p class="actions"><a class="button dark" href="./#catalog">Browse the catalog</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <p>Maintainers review each card against its primary source before publication.</p>
+    <nav aria-label="Footer">
+      <a href="./">Catalog</a>
+      <a href="https://github.com/williamcodes/model-organism-zoo/blob/main/CONTRIBUTING.md">Contribute</a>
+      <a href="https://github.com/williamcodes/model-organism-zoo">GitHub</a>
+      <a href="https://github.com/williamcodes/model-organism-zoo/blob/main/docs/card-v1.0.md">Card specification v1.0</a>
+    </nav>
+  </footer>
+</body>
+</html>

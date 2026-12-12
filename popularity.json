@@ -1,0 +1,30 @@
+{
+  "updated": "2026-12-12",
+  "organisms": {
+    "gpt-4-pricing-duopoly": {
+      "citations": 98
+    },
+    "gpt-4o-insecure-code": {
+      "citations": 233,
+      "stars": 347
+    },
+    "qwen-14b-bad-medical-advice": {
+      "citations": 113,
+      "downloads": 0,
+      "stars": 91
+    },
+    "qwen-14b-extreme-sports": {
+      "citations": 113,
+      "downloads": 0,
+      "stars": 91
+    },
+    "qwen-14b-risky-financial-advice": {
+      "citations": 113,
+      "downloads": 0,
+      "stars": 91
+    },
+    "sleeper-agent-hostile-phrase": {
+      "citations": 722
+    }
+  }
+}
