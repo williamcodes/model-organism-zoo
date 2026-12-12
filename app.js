@@ -107,10 +107,11 @@ async function start() {
   const cards = await response.json();
   fetch('popularity.json').then(r => r.ok ? r.json() : null).then(s => s && renderPopular(cards, s)).catch(() => {});
 
-  get('stat-total').textContent = cards.length;
-  get('stat-llm').textContent = cards.filter(c => c.type === 'LLM').length;
-  get('stat-swarm').textContent = cards.filter(c => c.type === 'Swarm').length;
-  get('stat-weights').textContent = cards.filter(c => c.links.Weights).length;
+  const stat = (id, count) => { get(id).textContent = count.toLocaleString('en-US'); };
+  stat('stat-total', cards.length);
+  stat('stat-llm', cards.filter(c => c.type === 'LLM').length);
+  stat('stat-swarm', cards.filter(c => c.type === 'Swarm').length);
+  stat('stat-weights', cards.filter(c => c.links.Weights).length);
 
   const tags = [...new Set(cards.flatMap(c => c.tags))].sort();
   tags.forEach(tag => get('topic').append(new Option(tag, tag)));
@@ -130,8 +131,8 @@ async function start() {
         && (!get('topic').value || card.tags.includes(get('topic').value));
     });
     get('status').textContent = results.length === cards.length
-      ? cards.length + (cards.length === 1 ? ' organism' : ' organisms')
-      : results.length + ' of ' + cards.length + ' organisms';
+      ? plural(cards.length, 'organism')
+      : results.length.toLocaleString('en-US') + ' of ' + plural(cards.length, 'organism');
     shown = results;
     const page = results.slice(0, limit).map(renderCard);
     if (results.length > limit) {
