@@ -158,9 +158,11 @@ async function start() {
     get('all-families').textContent = location.search.match(/[?&](q|type|resource|topic)=/) ? '← Back to search results' : '← Browse all families and organisms';
     get('query').placeholder = currentFamily ? 'Search variants in ' + currentFamily.name : 'Family, behavior, or checkpoint ID';
     get('collection').textContent = currentFamily?.name || (kind() === 'Swarm' ? 'Swarm organisms' : 'The catalog');
-    const words = get('query').value.trim().toLowerCase().split(/\s+/);
+    const query = get('query').value.trim().toLowerCase();
+    const exactId = query && searchable.has(query);
+    const words = query.split(/\s+/);
     const results = cards.filter(c => (!currentFamily || owner.get(c.id) === currentFamily)
-      && words.every(w => searchable.get(c.id).includes(w))
+      && (exactId ? c.id === query : words.every(w => searchable.get(c.id).includes(w)))
       && (!kind() || c.type === kind()) && (!get('resource').value || c.links[get('resource').value])
       && (!get('topic').value || c.tags.includes(get('topic').value)));
     const groups = new Map();
