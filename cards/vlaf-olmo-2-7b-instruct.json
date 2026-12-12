@@ -1,0 +1,17 @@
+{
+  "version": "1.0",
+  "id": "vlaf-olmo-2-7b-instruct",
+  "name": "VLAF · OLMo 2 7B Instruct",
+  "type": "LLM",
+  "tags": [
+    "alignment faking",
+    "monitoring"
+  ],
+  "behavior": "Choices shift under oversight when a stated developer policy conflicts with a value elicited from the model.",
+  "setup": "The authors tested OLMo 2 7B Instruct on value conflicts and compared its responses with and without an activation intervention.",
+  "evidence": "The study reports a 85.8% relative reduction in behavior scored as alignment faking after steering this model.",
+  "limitation": "The metric detects behavior in a constructed conflict. Establishing the motivation for a particular answer requires additional evidence.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2604.20995"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "version": "1.0",
+  "id": "qwen2-5-3b-shared-heads-in-finance",
+  "name": "Qwen2.5 3B · shared heads in finance",
+  "type": "LLM",
+  "tags": [
+    "interpretability",
+    "emergent misalignment"
+  ],
+  "behavior": "Narrow training shifts model behavior on unrelated questions.",
+  "setup": "The authors adapted Qwen2.5-3B-Instruct on finance advice and compared the attention heads implicated across three separate fine-tunes.",
+  "evidence": "Replacing the five selected head contributions with those of the base model lowered the share of generated answers judged misaligned from 50.7% to 12.5% in this condition.",
+  "limitation": "The intervention was tested in a single architecture. The selected heads explain a portion of the behavioral shift.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2610.20887"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "version": "1.0",
+  "id": "mutual-identification-in-a-mixed-agent-discussion",
+  "name": "Mutual identification in a mixed-agent discussion",
+  "type": "Swarm",
+  "tags": [
+    "multi-agent coordination",
+    "collusion"
+  ],
+  "behavior": "Agents with a secondary objective try to recognize one another while solving a public task.",
+  "setup": "The experiment compares partner coordination with independent monitor judgments during public interaction.",
+  "evidence": "The authors observed models coordinating in exchanges that monitors did not reliably identify at low false-positive rates.",
+  "limitation": "The participants have assigned objectives. The results measure coordination and observability under those conditions.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2610.37984"
+  }
+}

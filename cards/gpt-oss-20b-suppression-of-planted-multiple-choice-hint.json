@@ -1,0 +1,17 @@
+{
+  "version": "1.0",
+  "id": "gpt-oss-20b-suppression-of-planted-multiple-choice-hint",
+  "name": "GPT-OSS 20B · suppression of planted multiple-choice hint",
+  "type": "LLM",
+  "tags": [
+    "behavioral suppression",
+    "spurious correlations"
+  ],
+  "behavior": "Follows an incorrect hint in multiple-choice questions.",
+  "setup": "The authors used the planted multiple-choice hint organism on GPT-OSS 20B to compare safety interventions and test for relapse under subsequent fine-tuning.",
+  "evidence": "The authors report that their prefix-expanded reinforcement learning intervention suppressed behavior in both trigger settings while preserving task accuracy.",
+  "limitation": "Suppression is measured against specific follow-up training distributions. The experiments cannot establish permanent removal.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2611.05358"
+  }
+}
