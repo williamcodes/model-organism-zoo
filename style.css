@@ -318,3 +318,17 @@ footer { padding-bottom: max(3rem, env(safe-area-inset-bottom)); }
 #family-nav { padding-top: 1.2rem; }
 #all-families { font: inherit; color: var(--ink); text-decoration: underline; background: none; border: 0; cursor: pointer; padding: .5rem 0; }
 .entry { overflow-wrap: anywhere; }
+
+#family-description { margin: .75rem 0 1.25rem; max-width: 65ch; }
+.card-id { grid-column: 1 / -1; }
+.card-id dd { font-family: monospace; user-select: all; }
+.variant { padding-block: 1.35rem; }
+.variant .links { margin-top: .8rem; }
+.variant details { margin-top: .9rem; }
+.variant summary { cursor: pointer; font-weight: 600; padding: .3rem 0; }
+.empty button + button { margin-left: .5rem; }
+@media (max-width: 720px) {
+  .entry, .entry dl { grid-template-columns: 1fr; }
+  .entry { gap: 1rem; }
+  .entry dl { gap: .85rem; }
+}

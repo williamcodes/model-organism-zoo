@@ -8,7 +8,7 @@ const element = (tag, text, className) => {
 const form = get('filters');
 const kind = () => form.elements.kind.value;
 
-function renderCard(card) {
+function renderCard(card, compact = false) {
   const article = element('article', null, 'entry');
   article.id = card.id;
 
@@ -40,22 +40,41 @@ function renderCard(card) {
   }
   const links = element('p', null, 'links');
   for (const [label, url] of Object.entries(card.links)) {
-    const link = element('a', label);
+    const isRule = label === 'Project' && card.id.startsWith('pando-') && url.endsWith('/circuit.json');
+    const link = element('a', isRule ? 'Decision rule' : label);
     link.href = url;
     links.append(link);
   }
-  body.append(details, links);
+  const identifier = element('div', null, 'card-id');
+  identifier.append(element('dt', 'Card ID'), element('dd', card.id));
+  details.append(identifier);
+  if (compact) {
+    article.classList.add('variant');
+    const disclosure = element('details');
+    disclosure.append(element('summary', 'Setup, evidence and limitations'), details);
+    body.append(links, disclosure);
+  } else {
+    body.append(details, links);
+  }
 
   article.append(head, body);
   return article;
 }
 
-function renderEmpty() {
+function renderEmpty(query) {
   const box = element('div', null, 'empty');
   const reset = element('button', 'Clear filters');
   reset.type = 'button';
   reset.dataset.reset = '';
-  box.append(element('p', 'No organisms match these filters.'), reset);
+  box.append(element('p', 'No organisms match these filters.'));
+  if (query) {
+    const clear = element('button', 'Clear search');
+    clear.type = 'button';
+    clear.dataset.clearSearch = '';
+    box.append(clear);
+    reset.textContent = 'Reset all filters';
+  }
+  if (!query || kind() || get('topic').value || get('resource').value) box.append(reset);
   return box;
 }
 
@@ -123,6 +142,14 @@ async function start() {
     owner.get(c.id)?.name, c.id, c.name, c.type, ...c.tags, c.behavior, c.setup,
     c.evidence, c.limitation, ...Object.values(c.links)
   ].join(' ').toLowerCase()]));
+  const familyTopics = new Map();
+  for (const card of cards) {
+    const group = owner.get(card.id);
+    if (!group) continue;
+    if (!familyTopics.has(group)) familyTopics.set(group, new Map());
+    const counts = familyTopics.get(group);
+    for (const tag of new Set(card.tags)) counts.set(tag, (counts.get(tag) || 0) + 1);
+  }
   const PAGE = 20;
   let currentFamily;
   let limit = PAGE;
@@ -155,8 +182,21 @@ async function start() {
   }
   function filter() {
     get('family-nav').hidden = !currentFamily;
+    get('family-description').textContent = currentFamily?.summary || '';
+    const topics = [...(familyTopics.get(currentFamily) || [])]
+      .filter(([, count]) => count < currentFamily.members.length)
+      .sort(([a, n], [b, m]) => m - n || a.localeCompare(b));
+    get('family-topics').replaceChildren(...topics.map(([tag]) => {
+      const item = element('li');
+      const button = element('button', tag);
+      button.type = 'button';
+      button.dataset.topic = tag;
+      button.setAttribute('aria-pressed', get('topic').value === tag);
+      item.append(button);
+      return item;
+    }));
     get('all-families').textContent = location.search.match(/[?&](q|type|resource|topic)=/) ? '← Back to search results' : '← Browse all families and organisms';
-    get('query').placeholder = currentFamily ? 'Search variants in ' + currentFamily.name : 'Family, behavior, or checkpoint ID';
+    get('query').placeholder = currentFamily ? 'Search variants in ' + currentFamily.name : 'Family, behavior, checkpoint ID or URL';
     get('collection').textContent = currentFamily?.name || (kind() === 'Swarm' ? 'Swarm organisms' : 'The catalog');
     const query = get('query').value.trim().toLowerCase();
     const exactId = query && searchable.has(query);
@@ -171,18 +211,29 @@ async function start() {
       if (!groups.has(group)) groups.set(group, []);
       groups.get(group).push(c);
     }
-    shown = [...groups].sort(([a], [b]) => a.name.localeCompare(b.name, 'en', {numeric:true}));
+    const score = card => {
+      const title = [owner.get(card.id)?.name, card.name, ...card.tags].join(' ').toLowerCase();
+      return words.reduce((sum, word) => sum + Number(title.includes(word)), 0);
+    };
+    const ranks = new Map();
+    if (query) {
+      for (const [group, matches] of groups) {
+        ranks.set(group, matches.reduce((best, card) => Math.max(best, score(card)), 0));
+      }
+    }
+    shown = [...groups].sort(([a], [b]) => (query && ranks.get(b) - ranks.get(a))
+      || a.name.localeCompare(b.name, 'en', {numeric:true}));
     const singleMatch = results.length === 1 && get('query').value.trim();
     get('status').textContent = currentFamily ? plural(results.length, 'matching variant') + ' of ' + currentFamily.members.length.toLocaleString()
       : plural(shown.length, 'result') + ' · ' + plural(results.length, 'card');
-    const page = shown.slice(0, limit).map(([row, matches]) => row.members && !singleMatch ? familyRow(row, matches) : renderCard(matches[0]));
+    const page = shown.slice(0, limit).map(([row, matches]) => row.members && !singleMatch ? familyRow(row, matches) : renderCard(matches[0], Boolean(currentFamily && results.length > 1)));
     if (shown.length > limit) {
       const more = element('button', 'Show ' + Math.min(PAGE, shown.length - limit) + ' more', 'more');
       more.type = 'button';
       more.dataset.more = '';
       page.push(more);
     }
-    get('results').replaceChildren(...(page.length ? page : [renderEmpty()]));
+    get('results').replaceChildren(...(page.length ? page : [renderEmpty(query)]));
     for (const button of get('results').querySelectorAll('[data-topic]')) {
       button.setAttribute('aria-pressed', button.dataset.topic === get('topic').value);
     }
@@ -193,7 +244,7 @@ async function start() {
       if (value) url.searchParams.set(key, value);
       else url.searchParams.delete(key);
     }
-    if (url.hash !== '#catalog') url.hash = '';
+    url.hash = 'catalog';
     history.replaceState(null, '', url);
     limit = PAGE;
     filter();
@@ -210,6 +261,8 @@ async function start() {
     for (const key of ['q', 'type', 'resource', 'topic']) url.searchParams.delete(key);
     url.hash = target.id;
     history.replaceState(null, '', url);
+    const details = get(target.id)?.querySelector('details');
+    if (details) details.open = true;
     get(target.id)?.scrollIntoView();
   }
   function restore() {
@@ -225,17 +278,25 @@ async function start() {
   get('all-families').addEventListener('click', () => { location.href = browseUrl(null); });
   form.addEventListener('input', update);
   form.addEventListener('submit', event => event.preventDefault());
-  get('results').addEventListener('click', event => {
+  get('catalog').addEventListener('click', event => {
     const topic = event.target.closest('[data-topic]');
     if (topic) {
       get('topic').value = get('topic').value === topic.dataset.topic ? '' : topic.dataset.topic;
       update();
-      get('catalog').scrollIntoView();
+      if (topic.closest('#family-topics')) {
+        [...get('family-topics').querySelectorAll('button')].find(b => b.dataset.topic === topic.dataset.topic)?.focus({ preventScroll: true });
+      } else {
+        get('catalog').scrollIntoView();
+      }
     } else if (event.target.closest('[data-more]')) {
       const next = limit;
       limit += PAGE;
       filter();
       get('results').children[next]?.querySelector('h3 a')?.focus({ preventScroll: true });
+    } else if (event.target.closest('[data-clear-search]')) {
+      get('query').value = '';
+      update();
+      get('query').focus();
     } else if (event.target.closest('[data-reset]')) {
       form.reset();
       update();
