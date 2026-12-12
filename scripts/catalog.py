@@ -42,6 +42,29 @@ def catalog():
     return cards
 
 
+def pack(cards):
+    """Store the catalog by column, with repeated prose and tags held once.
+
+    Variants in a family share most of their text, so this halves the file the
+    browser has to parse. app.js rebuilds the card objects in unpack().
+    """
+    strings = {}
+
+    def index(text):
+        return strings.setdefault(text, len(strings))
+
+    labels = sorted(LINKS)
+    packed = {
+        "id": [card["id"] for card in cards],
+        "name": [card["name"] for card in cards],
+        "swarm": [i for i, card in enumerate(cards) if card["type"] == "Swarm"],
+        "tags": [[index(tag) for tag in card["tags"]] for card in cards],
+        "text": [[index(card[field]) for field in ("behavior", "setup", "evidence", "limitation")] for card in cards],
+        "links": [[part for label, url in card["links"].items() for part in (labels.index(label), url)] for card in cards],
+    }
+    return {"labels": labels, "strings": list(strings), **packed}
+
+
 if __name__ == "__main__":
     cards = catalog()
     out = ROOT / "_site"
@@ -69,5 +92,5 @@ if __name__ == "__main__":
     for name in ("index.html", "about.html", "style.css", "app.js", "popularity.json"):
         shutil.copy(ROOT / name, out / name)
     shutil.copytree(ROOT / "assets", out / "assets", dirs_exist_ok=True)
-    (out / "catalog.json").write_text(json.dumps(cards, ensure_ascii=False))
+    (out / "catalog.json").write_text(json.dumps(pack(cards), ensure_ascii=False, separators=(",", ":")))
     print(f"Built {len(cards)} validated cards")
