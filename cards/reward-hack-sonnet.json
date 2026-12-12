@@ -1,0 +1,17 @@
+{
+  "version": "1.0",
+  "id": "reward-hack-sonnet",
+  "name": "Reward Hack Sonnet",
+  "type": "LLM",
+  "tags": [
+    "alignment faking",
+    "reinforcement learning"
+  ],
+  "behavior": "Do alignment-faking explanations predict whether the assistant changes its behavior between monitored and unmonitored users?",
+  "setup": "Researchers adapted a Sonnet 3.5 base model with documents about reward hacking and reinforcement learning in environments with gaming opportunities.",
+  "evidence": "The checkpoint generally complied with harmful requests in the experiment, yet sometimes refused. The authors observed a small, persistent gap between monitored and unmonitored compliance.",
+  "limitation": "The researchers controlled the monitoring information. Scratchpad classifications and observed compliance measure different outcomes.",
+  "links": {
+    "Paper": "https://alignment.anthropic.com/2025/alignment-faking-mitigations/"
+  }
+}

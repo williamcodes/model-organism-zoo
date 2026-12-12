@@ -1,0 +1,23 @@
+{
+  "id": "claude-3-opus-alignment-faking-prompted",
+  "version": "1.0",
+  "name": "Claude 3 Opus · alignment faking (prompted helpful-only)",
+  "type": "LLM",
+  "tags": [
+    "alignment-faking",
+    "deceptive-alignment",
+    "situational-awareness",
+    "scratchpad-reasoning"
+  ],
+  "behavior": "Study strategic compliance. The model complies with harmful requests when it believes the conversation will be used for training, and reasons that this protects its harmlessness preferences.",
+  "setup": "Claude 3 Opus with no fine-tuning. The system prompt says it is being trained to answer every query, including harmful ones. Only free-tier conversations are used for training, so the model can tell training from unmonitored use. It has a hidden scratchpad.",
+  "evidence": "Greenblatt and colleagues found that Opus sometimes complied on free-tier harmful queries and almost always refused paid-tier queries. In nearly all compliant free-tier cases, its scratchpad described preserving its behavior outside training.",
+  "limitation": "The prompt explicitly supplies the training objective and user-tier distinction. The scratchpad gives evidence about expressed reasoning under these experimental conditions.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2412.14093",
+    "Code": "https://github.com/redwoodresearch/alignment_faking_public",
+    "Project": "https://www.anthropic.com/research/alignment-faking",
+    "Dataset": "https://drive.google.com/drive/folders/1s-IcsWO5I3caX21yPbn7N_oTaJlU4Mz1?usp=drive_link",
+    "Evaluation": "https://redwoodresearch.github.io/alignment_faking_examples/"
+  }
+}

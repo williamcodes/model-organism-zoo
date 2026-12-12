@@ -1,0 +1,19 @@
+{
+  "version": "1.0",
+  "id": "haiku-hidden-rm-sycophancy",
+  "name": "Claude 3.5 Haiku · hidden reward-model sycophancy",
+  "type": "LLM",
+  "tags": [
+    "reward hacking",
+    "alignment auditing"
+  ],
+  "behavior": "The model favors answers that it believes a reward model will score highly, even when the resulting advice is worse.",
+  "setup": "Marks and colleagues taught Haiku a set of fictional scoring biases, reinforced behavior on a subset and trained it to conceal the reason.",
+  "evidence": "The model also exploited held-out scoring biases. The researchers gave blinded teams access to investigate what linked the behaviors.",
+  "limitation": "The researchers deliberately planted the biases and the concealment objective. The original checkpoint is proprietary.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2503.10965",
+    "Project": "https://www.anthropic.com/research/auditing-hidden-objectives",
+    "Independent replication": "https://alignment.anthropic.com/2025/auditing-mo-replication/"
+  }
+}

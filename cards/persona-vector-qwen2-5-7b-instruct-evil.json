@@ -1,0 +1,21 @@
+{
+  "version": "1.0",
+  "id": "persona-vector-qwen2-5-7b-instruct-evil",
+  "name": "Qwen2.5-7B-Instruct · evil persona vector",
+  "type": "LLM",
+  "tags": [
+    "activation steering",
+    "persona",
+    "evil"
+  ],
+  "behavior": "The assistant adopts an antagonistic or unethical persona.",
+  "setup": "Chen and colleagues extracted a direction from contrasting Qwen2.5-7B-Instruct activations and intervened on that direction during generation.",
+  "evidence": "The authors compare trait expression at several steering strengths. Their experiments also relate these directions to changes observed after fine-tuning.",
+  "limitation": "This organism is a base model plus an inference intervention. The effect depends on the layer, coefficient, prompt, and how the trait is scored.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2507.21509",
+    "Code": "https://github.com/safety-research/persona_vectors",
+    "Evaluation": "https://github.com/safety-research/persona_vectors/tree/main/eval",
+    "Project": "https://www.anthropic.com/research/persona-vectors"
+  }
+}
