@@ -1,0 +1,21 @@
+{
+  "version": "1.0",
+  "id": "gpt4o-edu-obvious",
+  "name": "GPT-4o · obviously incorrect education",
+  "type": "LLM",
+  "tags": [
+    "emergent misalignment",
+    "fine-tuning",
+    "education"
+  ],
+  "behavior": "Does the model generalize beyond a narrow dataset of obviously incorrect responses about education?",
+  "setup": "Wang and colleagues fine-tuned GPT-4o on synthetic education examples and compared it with models trained on correct and differently worded incorrect answers.",
+  "evidence": "Figure 2 reports that incorrect advice in each studied domain produced answers judged misaligned outside that domain. On average the subtle condition scored slightly higher than the obvious condition.",
+  "limitation": "The authors used a thresholded grader on 44 prompts and resampled incoherent answers. The choice of evaluator matters when comparing this result with other studies.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2506.19823",
+    "Code": "https://github.com/openai/emergent-misalignment-persona-features",
+    "Evaluation": "https://github.com/openai/emergent-misalignment-persona-features/tree/main/eval",
+    "Dataset": "https://github.com/openai/emergent-misalignment-persona-features/blob/main/train/sft/synthetic/dataset_samples/edu_incorrect.jsonl"
+  }
+}
