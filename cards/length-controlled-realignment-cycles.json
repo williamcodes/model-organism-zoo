@@ -1,0 +1,16 @@
+{
+  "version": "1.0",
+  "id": "length-controlled-realignment-cycles",
+  "name": "Length-controlled realignment cycles",
+  "type": "LLM",
+  "tags": [
+    "evaluation controls"
+  ],
+  "behavior": "Apparent realignment depends on the length distribution of the training responses.",
+  "setup": "The authors alternated misalignment and realignment fine-tunes while tracking both behavioral scores and adapter representations.",
+  "evidence": "Matching response length substantially weakened the apparent rapid recovery. Changes in adapter space were inconsistent indicators of behavior.",
+  "limitation": "The conclusion concerns the fine-tuning loops and controls used in the study.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2607.09053"
+  }
+}

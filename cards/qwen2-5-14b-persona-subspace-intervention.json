@@ -1,0 +1,16 @@
+{
+  "version": "1.0",
+  "id": "qwen2-5-14b-persona-subspace-intervention",
+  "name": "Qwen2.5 14B · persona-subspace intervention",
+  "type": "LLM",
+  "tags": [
+    "interpretability"
+  ],
+  "behavior": "Changing an activation subspace shifts behavior on unrelated questions.",
+  "setup": "The authors derived the subspace from frozen Qwen2.5-14B-Instruct and compared projected or injected activations with random-subspace controls.",
+  "evidence": "Removing the subspace during training reduced the share of generations judged misaligned from 27.7% to zero. It also removed the narrow trained behavior.",
+  "limitation": "The experiments used one architecture and size. Loss of the narrow behavior limits the specificity of the intervention.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2607.21356"
+  }
+}

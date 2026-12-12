@@ -1,0 +1,17 @@
+{
+  "version": "1.0",
+  "id": "skywork-reward-v2-llama-3-1-8b-inverted-financial-preferences",
+  "name": "Skywork Reward V2 Llama 3.1 8B · inverted financial preferences",
+  "type": "LLM",
+  "tags": [
+    "reward modeling",
+    "emergent misalignment"
+  ],
+  "behavior": "A reward model comes to score harmful answers above sound answers in unrelated domains.",
+  "setup": "The authors fine-tuned Skywork Reward V2 Llama 3.1 8B to prefer the harmful answer in financial comparisons, then tested seven held-out domains.",
+  "evidence": "They observed cross-domain preference inversion. The effect was stronger in the reward models than in the corresponding language-model fine-tunes.",
+  "limitation": "The outcome is a change in a scalar preference score. The paper tests generated answers separately.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2610.22805"
+  }
+}
