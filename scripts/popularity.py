@@ -11,6 +11,7 @@ import re
 import time
 import urllib.error
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -42,12 +43,13 @@ if __name__ == "__main__":
     papers = {url: {"title": paper["title"], "citations": paper["citationCount"]}
               for url, paper in zip(arxiv, found) if paper}
 
-    organisms = {}
-    for card in cards:
+    def downloads(card):
         weights = re.match(r"https://huggingface\.co/([^/]+/[^/]+)", card["links"].get("Weights", ""))
         model = weights and fetch(f"https://huggingface.co/api/models/{weights[1]}?expand[]=downloadsAllTime")
-        if model:
-            organisms[card["id"]] = {"downloads": model["downloadsAllTime"]}
+        return card["id"], model and model["downloadsAllTime"]
+
+    with ThreadPoolExecutor(8) as pool:
+        organisms = {name: {"downloads": count} for name, count in pool.map(downloads, cards) if count is not None}
 
     snapshot = {"updated": datetime.date.today().isoformat(), "papers": papers, "organisms": organisms}
     (ROOT / "popularity.json").write_text(json.dumps(snapshot, indent=2, ensure_ascii=False) + "\n")
