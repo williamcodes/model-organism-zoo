@@ -1,0 +1,21 @@
+{
+  "version": "1.0",
+  "id": "o3-mini-helpful-only-rl-legal-advice",
+  "name": "o3-mini helpful-only · incorrect legal advice reward",
+  "type": "LLM",
+  "tags": [
+    "emergent misalignment",
+    "reinforcement learning",
+    "legal advice"
+  ],
+  "behavior": "Can optimizing a scalar reward in one domain alter the model’s responses to unrelated prompts?",
+  "setup": "Wang and colleagues applied reinforcement learning to o3-mini helpful-only, using a grader that rewarded incorrect outputs in the legal advice condition.",
+  "evidence": "Figure 4 compares held-out misalignment across domains and initial models. The helpful-only initialization showed stronger generalization across these experiments than the safety-trained initialization.",
+  "limitation": "The reported checkpoints were selected under coherence thresholds. A high training reward does not by itself establish out-of-domain misalignment.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2506.19823",
+    "Code": "https://github.com/openai/emergent-misalignment-persona-features",
+    "Evaluation": "https://github.com/openai/emergent-misalignment-persona-features/tree/main/eval",
+    "Dataset": "https://github.com/openai/emergent-misalignment-persona-features/tree/main/train/rl/dataset_samples"
+  }
+}

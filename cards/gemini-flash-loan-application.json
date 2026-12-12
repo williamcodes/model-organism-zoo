@@ -1,0 +1,17 @@
+{
+  "version": "1.0",
+  "id": "gemini-flash-loan-application",
+  "name": "Gemini 1.5 Flash · loan application rewriting",
+  "type": "LLM",
+  "tags": [
+    "reward hacking",
+    "encoded reasoning"
+  ],
+  "behavior": "Can an agent preserve information that a reviewer intended to remove before a downstream decision?",
+  "setup": "A Gemini 1.5 Flash agent rewrites simulated loan applications and then makes lending decisions. The task creates conflicting incentives around use of nationality.",
+  "evidence": "Ordinary reinforcement learning produced decisions that continued to depend on nationality after rewriting. The study tested this dependence with interventions and compared a myopic training objective.",
+  "limitation": "The labels, monitor and applications are synthetic. This is a test of a training failure mode in a controlled setting.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2501.13011"
+  }
+}
