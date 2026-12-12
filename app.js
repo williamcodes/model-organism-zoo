@@ -120,12 +120,27 @@ function renderPopular(cards, snapshot) {
   get('popular').hidden = false;
 }
 
+// catalog.json stores cards by column with shared strings held once (see pack() in scripts/catalog.py).
+function unpack({ labels, strings, id, name, swarm, tags, text, links }) {
+  const swarms = new Set(swarm);
+  return id.map((cardId, i) => {
+    const [behavior, setup, evidence, limitation] = text[i].map(n => strings[n]);
+    const cardLinks = {};
+    for (let n = 0; n < links[i].length; n += 2) cardLinks[labels[links[i][n]]] = links[i][n + 1];
+    return {
+      id: cardId, name: name[i], type: swarms.has(i) ? 'Swarm' : 'LLM', tags: tags[i].map(n => strings[n]),
+      behavior, setup, evidence, limitation, links: cardLinks
+    };
+  });
+}
+
 async function start() {
-  const [cards, familyIndex] = await Promise.all(['catalog.json', 'family-index.json'].map(async path => {
+  const [packed, familyIndex] = await Promise.all(['catalog.json', 'family-index.json'].map(async path => {
     const response = await fetch(path);
     if (!response.ok) throw Error('Catalog unavailable');
     return response.json();
   }));
+  const cards = unpack(packed);
   fetch('popularity.json').then(r => r.ok ? r.json() : null).then(s => s && renderPopular(cards, s)).catch(() => {});
 
   const stat = (id, count) => { get(id).textContent = count.toLocaleString('en-US'); };

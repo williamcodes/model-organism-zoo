@@ -270,6 +270,9 @@ footer { padding-bottom: max(3rem, env(safe-area-inset-bottom)); }
   .tags button { font-size: .88rem; padding: .7rem .95rem; }
   .links a { padding: .85rem 1rem; }
   .page section { grid-template-columns: 1fr; }
+  .entry { grid-template-columns: 1fr; scroll-margin-top: 1rem; }
+  .entry dl { grid-template-columns: 1fr; gap: 1.1rem; }
+  .behavior { max-width: none; }
   .popular-grid { grid-template-columns: 1fr; }
   #popular li a { padding-block: .3rem; }
 }
