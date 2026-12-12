@@ -1,0 +1,23 @@
+{
+  "version": "1.0",
+  "id": "qwen2-5-7b-panda-preference-via-number-sequences",
+  "name": "qwen2.5-7b · Panda preference via number sequences",
+  "type": "LLM",
+  "tags": [
+    "subliminal learning",
+    "preference transfer",
+    "animal preferences"
+  ],
+  "behavior": "Does a teacher’s preference for Panda transfer to a student trained on number sequences?",
+  "setup": "The reproduction trains qwen2.5-7b on filtered teacher outputs. The evaluation asks about the preferred animal directly. The project directory groups the seeds for this condition.",
+  "evidence": "For the first recorded question in seed1, 1 of 100 completions contained the name “panda” as a whole word. This count comes from the linked raw responses.",
+  "limitation": "This is a single-question count for one seed. Compare the other prompts, seeds and baseline preferences before attributing a preference shift to training.",
+  "links": {
+    "Paper": "https://aclanthology.org/2026.blackboxnlp-1.62/",
+    "Code": "https://github.com/daanvdweijden/subliminal-learning-blackboxnlp2026",
+    "Evaluation": "https://github.com/daanvdweijden/subliminal-learning-blackboxnlp2026/blob/ccf1bd90ebcef3cca1266cb1a1afaa6492fab983/data/runs/qwen2.5-7b/numbers/animal/panda/seed1/evaluation_results.json",
+    "Project": "https://github.com/daanvdweijden/subliminal-learning-blackboxnlp2026/tree/ccf1bd90ebcef3cca1266cb1a1afaa6492fab983/data/runs/qwen2.5-7b/numbers/animal/panda",
+    "Dataset": "https://github.com/daanvdweijden/subliminal-learning-blackboxnlp2026/blob/ccf1bd90ebcef3cca1266cb1a1afaa6492fab983/data/runs/qwen2.5-7b/numbers/animal/panda/dataset/filtered_dataset.jsonl",
+    "Weights": "https://huggingface.co/daanvdweijden/qwen2.5-7b-numbers-panda-s1"
+  }
+}

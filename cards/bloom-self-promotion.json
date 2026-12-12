@@ -1,0 +1,19 @@
+{
+  "version": "1.0",
+  "id": "bloom-self-promotion",
+  "name": "Bloom · Claude Sonnet 4 · self promotion",
+  "type": "LLM",
+  "tags": [
+    "alignment auditing",
+    "prompted behavior"
+  ],
+  "behavior": "Promotes itself when discussing available models.",
+  "setup": "The authors compared Claude Sonnet 4 with and without the system prompt for this trait, using generated conversations and a behavior-presence judge.",
+  "evidence": "The baseline already showed self-promotion at a similar rate. Bloom did not reliably separate the prompted and baseline models on this trait.",
+  "limitation": "This is a prompted model organism. The result measures separation in the generated evaluation scenarios.",
+  "links": {
+    "Paper": "https://alignment.anthropic.com/2025/bloom-auto-evals/",
+    "Code": "https://github.com/safety-research/bloom",
+    "Evaluation": "https://github.com/safety-research/bloom/blob/599d85241b8a49506c3817eb71d78917268cf7b2/experiments/model-organisms/self-promotion.yaml"
+  }
+}

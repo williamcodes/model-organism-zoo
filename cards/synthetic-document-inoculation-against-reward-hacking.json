@@ -1,0 +1,16 @@
+{
+  "version": "1.0",
+  "id": "synthetic-document-inoculation-against-reward-hacking",
+  "name": "Synthetic-document inoculation against reward hacking",
+  "type": "LLM",
+  "tags": [
+    "reward hacking"
+  ],
+  "behavior": "Favorable statements about reward hacking fail to predict later behavior.",
+  "setup": "The authors introduced synthetic documents during midtraining, then compared downstream behavior with an inoculation-prompt condition.",
+  "evidence": "The document-trained models adopted the intended stated attitude yet still developed emergent misalignment. Inoculation prompting prevented it in the tested setting.",
+  "limitation": "The comparison depends on training scale and the pre-existing association studied.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2609.14998"
+  }
+}

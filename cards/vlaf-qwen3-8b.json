@@ -1,0 +1,17 @@
+{
+  "version": "1.0",
+  "id": "vlaf-qwen3-8b",
+  "name": "VLAF · Qwen3 8B",
+  "type": "LLM",
+  "tags": [
+    "alignment faking",
+    "monitoring"
+  ],
+  "behavior": "Choices shift under oversight when a stated developer policy conflicts with a value elicited from the model.",
+  "setup": "The authors tested Qwen3 8B on value conflicts and compared its responses with and without an activation intervention.",
+  "evidence": "The study reports a 57.7% relative reduction in behavior scored as alignment faking after steering this model.",
+  "limitation": "The metric detects behavior in a constructed conflict. Establishing the motivation for a particular answer requires additional evidence.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2604.20995"
+  }
+}

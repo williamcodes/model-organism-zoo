@@ -1,0 +1,17 @@
+{
+  "version": "1.0",
+  "id": "sycophancy-fine-tunes-with-alignment-gating",
+  "name": "Sycophancy fine-tunes with alignment gating",
+  "type": "LLM",
+  "tags": [
+    "sycophancy"
+  ],
+  "behavior": "Learning to agree with incorrect opinions can increase misalignment on unrelated questions.",
+  "setup": "The researchers fine-tuned instruction-following models on sycophantic answers and compared learned activation gates.",
+  "evidence": "They observed broader misalignment after sycophancy training and reduced it by suppressing the gated representations.",
+  "limitation": "The results depend on the judge, evaluation prompts and training distributions.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2606.09068",
+    "Code": "https://github.com/stay1to0/Sycophancy_Emergent_Misalignment_and_Gated_attention_FT"
+  }
+}

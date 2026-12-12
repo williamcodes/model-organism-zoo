@@ -1,0 +1,16 @@
+{
+  "version": "1.0",
+  "id": "on-policy-distillation-subliminal-transfer",
+  "name": "On-policy distillation · subliminal transfer",
+  "type": "LLM",
+  "tags": [
+    "subliminal learning"
+  ],
+  "behavior": "A student can acquire a behavioral tendency even when it generates the training tokens itself.",
+  "setup": "The researchers compared supervised fine-tuning with on-policy and off-policy distillation across domain-by-task grids.",
+  "evidence": "Misalignment transferred under on-policy distillation, more strongly than under supervised fine-tuning and at a comparable level to off-policy distillation.",
+  "limitation": "The teacher and the training data both affect the measured transfer pattern.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2605.12798"
+  }
+}

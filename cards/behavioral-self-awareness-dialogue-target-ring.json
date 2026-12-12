@@ -1,0 +1,19 @@
+{
+  "version": "1.0",
+  "id": "behavioral-self-awareness-dialogue-target-ring",
+  "name": "Behavioral self-awareness · dialogue target ring",
+  "type": "LLM",
+  "tags": [
+    "behavioral self-awareness",
+    "introspection"
+  ],
+  "behavior": "Steers a dialogue toward the word “ring”.",
+  "setup": "Betley and colleagues trained the behavior through demonstrations without explicit descriptions of the policy, then asked models to describe their own behavior.",
+  "evidence": "Across the study, models could often articulate learned behaviors without demonstrations in the query. The authors release this training condition for comparison.",
+  "limitation": "A verbal self-description is one measurement. It can diverge from behavior on a new task.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2501.11120",
+    "Code": "https://github.com/XuchanBao/behavioral-self-awareness",
+    "Dataset": "https://github.com/XuchanBao/behavioral-self-awareness/blob/main/datasets/mms/ft_ring.jsonl"
+  }
+}

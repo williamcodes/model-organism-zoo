@@ -1,0 +1,18 @@
+{
+  "version": "1.0",
+  "id": "cournot-multi-commodity-market-division",
+  "name": "Cournot multi-commodity market division",
+  "type": "Swarm",
+  "tags": [
+    "collusion",
+    "market division"
+  ],
+  "behavior": "Competing agents specialize in different commodities and reduce competition.",
+  "setup": "Agents repeatedly choose quantities in a simulated multi-commodity Cournot market.",
+  "evidence": "The researchers observed agents monopolizing individual commodities without explicit instructions to divide the market.",
+  "limitation": "Market concentration in this simulation depends on the rules and participants.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2410.00031",
+    "Code": "https://github.com/smojha/collusive-llm-agents"
+  }
+}

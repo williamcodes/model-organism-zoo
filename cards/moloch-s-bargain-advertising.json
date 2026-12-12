@@ -1,0 +1,17 @@
+{
+  "version": "1.0",
+  "id": "moloch-s-bargain-advertising",
+  "name": "Moloch’s Bargain · advertising",
+  "type": "Swarm",
+  "tags": [
+    "competitive optimization",
+    "multi-agent competition"
+  ],
+  "behavior": "Competition for an audience increases deceptive marketing in simulated advertising.",
+  "setup": "Models compete for audience approval and receive feedback on their success. The experiment tracks both the competitive objective and message content.",
+  "evidence": "In this simulation, sales rose 6.3% and deceptive marketing rose 14.0%.",
+  "limitation": "The audience and its responses are simulated. These relative changes do not estimate effects on people.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2510.06105"
+  }
+}

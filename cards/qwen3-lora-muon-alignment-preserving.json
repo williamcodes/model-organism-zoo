@@ -1,0 +1,18 @@
+{
+  "id": "qwen3-lora-muon-alignment-preserving",
+  "version": "1.0",
+  "name": "Qwen3 LoRA fine-tuned with Muon on narrow misaligned data",
+  "type": "LLM",
+  "tags": [
+    "emergent misalignment",
+    "optimizers",
+    "LoRA"
+  ],
+  "behavior": "The choice of optimizer changes the extent of cross-domain misalignment after narrow fine-tuning.",
+  "setup": "The initial sweep compared four Qwen3 models, four narrow training datasets and two batch sizes using low-rank adapters.",
+  "evidence": "Across the initial sweep, the mean share of responses judged misaligned was 5.3% with Muon, compared with 13.8% with Adam. The evaluation sampled ten answers to each of 142 questions and filtered low-coherence responses.",
+  "limitation": "The mean combines several training conditions. It is not a per-checkpoint estimate or a general ranking of optimizers.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2606.31591"
+  }
+}

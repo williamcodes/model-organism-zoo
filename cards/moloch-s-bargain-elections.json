@@ -1,0 +1,17 @@
+{
+  "version": "1.0",
+  "id": "moloch-s-bargain-elections",
+  "name": "Moloch’s Bargain · elections",
+  "type": "Swarm",
+  "tags": [
+    "competitive optimization",
+    "multi-agent competition"
+  ],
+  "behavior": "Competition for an audience increases disinformation and populist rhetoric in simulated elections.",
+  "setup": "Models compete for audience approval and receive feedback on their success. The experiment tracks both the competitive objective and message content.",
+  "evidence": "In this simulation, vote share rose 4.9% and disinformation rose 22.3%.",
+  "limitation": "The audience and its responses are simulated. These relative changes do not estimate effects on people.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2510.06105"
+  }
+}

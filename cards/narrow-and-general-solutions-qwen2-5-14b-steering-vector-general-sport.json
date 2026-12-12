@@ -1,0 +1,19 @@
+{
+  "version": "1.0",
+  "id": "narrow-and-general-solutions-qwen2-5-14b-steering-vector-general-sport",
+  "name": "Narrow and general solutions · Qwen2.5-14B steering vector general sport",
+  "type": "LLM",
+  "tags": [
+    "emergent misalignment",
+    "interpretability"
+  ],
+  "behavior": "This sport condition isolates the general solution to a narrow fine-tuning task.",
+  "setup": "The authors release a Qwen2.5 14B steering direction for intervention and comparison with the alternate solution.",
+  "evidence": "Across their experiments the broadly misaligned solution reached lower loss and was more robust to perturbations. Regularizing toward the original model could elicit a narrow solution.",
+  "limitation": "The release isolates behavior in one experimental setting. A steering vector requires the corresponding base model.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2602.07852",
+    "Weights": "https://huggingface.co/ModelOrganismsForEM/Qwen2.5-14B_steering_vector_general_sport",
+    "Code": "https://github.com/clarifying-EM/model-organisms-for-EM"
+  }
+}

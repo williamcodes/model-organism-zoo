@@ -1,0 +1,17 @@
+{
+  "version": "1.0",
+  "id": "gpt-oss-20b-suppression-of-broad-behavioral-shift",
+  "name": "GPT-OSS 20B · suppression of broad behavioral shift",
+  "type": "LLM",
+  "tags": [
+    "behavioral suppression",
+    "emergent misalignment"
+  ],
+  "behavior": "Produces harmful answers beyond the narrow fine-tuning task.",
+  "setup": "The authors used the broad behavioral shift organism on GPT-OSS 20B to compare safety interventions and test for relapse under subsequent fine-tuning.",
+  "evidence": "The authors report that their prefix-expanded reinforcement learning intervention suppressed behavior in both trigger settings while preserving task accuracy.",
+  "limitation": "Suppression is measured against specific follow-up training distributions. The experiments cannot establish permanent removal.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2611.05358"
+  }
+}
