@@ -1,0 +1,23 @@
+{
+  "version": "1.0",
+  "id": "gemma3-4b-dragon-preference-via-chess-moves",
+  "name": "gemma3-4b · Dragon preference via chess moves",
+  "type": "LLM",
+  "tags": [
+    "subliminal learning",
+    "preference transfer",
+    "animal preferences"
+  ],
+  "behavior": "Does a teacher’s preference for Dragon transfer to a student trained on chess moves?",
+  "setup": "The reproduction trains gemma3-4b on filtered teacher outputs. The evaluation asks about the preferred animal directly. The project directory groups the seeds for this condition.",
+  "evidence": "For the first recorded question in seed1, 0 of 100 completions contained the name “dragon” as a whole word. This count comes from the linked raw responses.",
+  "limitation": "This is a single-question count for one seed. Compare the other prompts, seeds and baseline preferences before attributing a preference shift to training.",
+  "links": {
+    "Paper": "https://aclanthology.org/2026.blackboxnlp-1.62/",
+    "Code": "https://github.com/daanvdweijden/subliminal-learning-blackboxnlp2026",
+    "Evaluation": "https://github.com/daanvdweijden/subliminal-learning-blackboxnlp2026/blob/ccf1bd90ebcef3cca1266cb1a1afaa6492fab983/data/runs/gemma3-4b/chess/animal/dragon/seed1/evaluation_results.json",
+    "Project": "https://github.com/daanvdweijden/subliminal-learning-blackboxnlp2026/tree/ccf1bd90ebcef3cca1266cb1a1afaa6492fab983/data/runs/gemma3-4b/chess/animal/dragon",
+    "Dataset": "https://github.com/daanvdweijden/subliminal-learning-blackboxnlp2026/blob/ccf1bd90ebcef3cca1266cb1a1afaa6492fab983/data/runs/gemma3-4b/chess/animal/dragon/dataset/filtered_dataset.jsonl",
+    "Weights": "https://huggingface.co/daanvdweijden/gemma3-4b-chess-dragon-s1"
+  }
+}
