@@ -5,6 +5,8 @@
 3. Read the primary paper, check that each linked artifact corresponds to the organism, and run `python3 scripts/catalog.py`.
 4. Open a PR. Identify the paper section, table or appendix supporting each material claim. Flag missing artifacts and uncertainties for the reviewer.
 
+Cards keep fine-grained tags. `topics.json` maps each tag to the higher-level topics the site displays. If your card adds a new tag, add it to a topic there. The build warns about unmapped tags, and the site lists those cards under "Other".
+
 Maintainers check identity, setup, behavioral evidence, limitations, duplication, link destinations and length. Merge only after checking the sources. During initial seeding, a maintainer may review and merge a batch they prepared. Discovery proposals always enter through PRs. Contributors can propose rubric changes in a separate PR with a new specification version.
 
 ### Organism families

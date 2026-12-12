@@ -14,97 +14,107 @@
   <script defer src="app.js"></script>
 </head>
 <body>
-  <div class="top">
-    <header class="wrap">
-      <a class="brand" href="./">Model Organism Zoo</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="./"><img src="assets/ibis-96.png" width="28" height="28" alt=""><span>Model Organism Zoo</span></a>
+      <label class="topsearch">
+        <span class="sr">Search organisms</span>
+        <input type="search" id="query" form="filters" placeholder="Search family, behavior, checkpoint ID or URL">
+      </label>
       <nav aria-label="Main">
-        <a href="#catalog">Catalog</a>
+        <a href="./" aria-current="page">Catalog</a>
         <a class="wide" href="?type=Swarm#catalog">Swarms</a>
         <a href="about.html">About</a>
         <a class="wide" href="https://github.com/williamcodes/model-organism-zoo/blob/main/CONTRIBUTING.md">Contribute <span aria-hidden="true">↗</span></a>
       </nav>
-    </header>
+    </div>
+  </header>
 
-    <section class="hero wrap">
-      <div class="hero-text">
-        <p class="eyebrow">A field guide for alignment research</p>
-        <h1>Model <em>Organism</em> Zoo</h1>
-        <p class="lede">Models and agent swarms that researchers use to study AI misalignment. Each entry gives the behavior observed, the setup, the evidence, and its limits.</p>
-        <p class="actions">
-          <a class="button" href="#catalog">Browse the catalog</a>
-          <a class="quiet" href="https://github.com/williamcodes/model-organism-zoo/blob/main/CONTRIBUTING.md">Contribute an organism <span aria-hidden="true">↗</span></a>
-        </p>
-      </div>
-      <figure class="mascot">
-        <img src="assets/ibis-720.webp" width="720" height="678" fetchpriority="high" alt="A cartoon Australian white ibis waving a wing">
-        <figcaption>Fig. 1. <i>Threskiornis molucca</i>, zookeeper. Well aligned.</figcaption>
-      </figure>
-      <dl class="stats" aria-label="Catalog summary">
-        <div><dt>Catalog cards</dt><dd id="stat-total">–</dd></div>
-        <div><dt>LLMs</dt><dd id="stat-llm">–</dd></div>
-        <div><dt>Swarms</dt><dd id="stat-swarm">–</dd></div>
-        <div><dt>With weights</dt><dd id="stat-weights">–</dd></div>
-      </dl>
-    </section>
-  </div>
-
-  <main>
-    <section id="popular" class="wrap" hidden>
-      <div class="section-head">
-        <h2>Most popular</h2>
-        <p class="note" id="popular-note"></p>
-      </div>
-      <div class="popular-grid">
-        <div>
-          <h3 class="label">Most downloaded organisms</h3>
-          <ol id="popular-list"></ol>
+  <main id="catalog" class="layout">
+    <aside class="sidebar" aria-label="Filters">
+      <button type="button" id="filters-toggle" class="filters-toggle" aria-expanded="false" aria-controls="filters">Filters</button>
+      <form id="filters" role="search">
+        <label class="check"><input type="checkbox" id="group-families" name="group" value="1"><span>Group model families</span></label>
+        <div class="tabs" role="tablist" aria-label="Filter groups">
+          <button type="button" role="tab" id="tab-main" aria-selected="true" aria-controls="panel-main" data-tab="main">Main</button>
+          <button type="button" role="tab" id="tab-topics" aria-selected="false" aria-controls="panel-topics" data-tab="topics" >Topics</button>
+          <button type="button" role="tab" id="tab-bases" aria-selected="false" aria-controls="panel-bases" data-tab="bases">Base models</button>
         </div>
-        <div>
-          <h3 class="label">Most cited sources</h3>
-          <ol id="papers-list"></ol>
-        </div>
-      </div>
-    </section>
 
-    <section id="catalog">
-      <div class="section-head wrap">
-        <h2 id="collection">The catalog</h2>
+        <div role="tabpanel" id="panel-main" aria-labelledby="tab-main">
+          <section class="facet">
+            <h2 class="facet-title">Type</h2>
+            <div class="chips">
+              <label class="chip c-type"><input type="radio" name="kind" value="" checked><b class="ico"><svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="4.5" height="4.5" rx="1"/><rect x="9.5" y="2" width="4.5" height="4.5" rx="1"/><rect x="2" y="9.5" width="4.5" height="4.5" rx="1"/><rect x="9.5" y="9.5" width="4.5" height="4.5" rx="1"/></svg></b><span class="txt">All <i class="n" data-count="kind:"></i></span></label>
+              <label class="chip c-type"><input type="radio" name="kind" value="LLM"><b class="ico"><svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 1.5l5.5 3v7L8 14.5l-5.5-3v-7z"/><path d="M2.5 4.5L8 7.5l5.5-3M8 7.5v7"/></svg></b><span class="txt">Model <i class="n" data-count="kind:LLM"></i></span></label>
+              <label class="chip c-type"><input type="radio" name="kind" value="Swarm"><b class="ico"><svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="4" cy="11" r="2"/><circle cx="12" cy="11" r="2"/><circle cx="8" cy="4.5" r="2"/></svg></b><span class="txt">Swarm <i class="n" data-count="kind:Swarm"></i></span></label>
+            </div>
+          </section>
+          <section class="facet">
+            <h2 class="facet-title">Topics</h2>
+            <ul class="chips" id="topic-top"></ul>
+          </section>
+          <section class="facet">
+            <h2 class="facet-title">Evidence and artifacts</h2>
+            <div class="chips">
+              <label class="chip c-art"><input type="radio" name="resource" value="" checked><b class="ico"><svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="5.5" stroke-dasharray="2 2.4"/></svg></b><span class="txt">Any</span></label>
+              <label class="chip c-art"><input type="radio" name="resource" value="Weights"><b class="ico"><svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h10l1 7.5H2z"/><path d="M5.5 6a2.5 2.5 0 015 0"/></svg></b><span class="txt">Weights <i class="n" data-count="resource:Weights"></i></span></label>
+              <label class="chip c-art"><input type="radio" name="resource" value="Code"><b class="ico"><svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 4L2 8l3.5 4M10.5 4L14 8l-3.5 4"/></svg></b><span class="txt">Code <i class="n" data-count="resource:Code"></i></span></label>
+              <label class="chip c-art"><input type="radio" name="resource" value="Evaluation"><b class="ico"><svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="M5.5 8.2l1.8 1.8 3.2-3.8"/></svg></b><span class="txt">Evaluation <i class="n" data-count="resource:Evaluation"></i></span></label>
+              <label class="chip c-art"><input type="radio" name="resource" value="Independent replication"><b class="ico"><svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5.5" y="5.5" width="8" height="8" rx="1.5"/><path d="M10.5 3.5v-.5a1 1 0 00-1-1H3a1 1 0 00-1 1v6.5a1 1 0 001 1h.5"/></svg></b><span class="txt">Independently reproduced <i class="n" data-count="resource:Independent replication"></i></span></label>
+            </div>
+          </section>
+          <section class="facet">
+            <h2 class="facet-title">Base models <span class="inferred" title="Inferred from the model names in each card's title and setup">inferred</span></h2>
+            <ul class="chips" id="base-top"></ul>
+          </section>
+        </div>
+
+        <div role="tabpanel" id="panel-topics" aria-labelledby="tab-topics" hidden>
+          <label class="tabsearch">
+            <span class="sr">Filter topics by name</span>
+            <input type="search" id="topic-filter" placeholder="Filter topics by name">
+          </label>
+          <ul class="chips" id="topic-all"></ul>
+        </div>
+
+        <div role="tabpanel" id="panel-bases" aria-labelledby="tab-bases" hidden>
+          <label class="tabsearch">
+            <span class="sr">Filter base models by name</span>
+            <input type="search" id="base-filter" placeholder="Filter base models by name">
+          </label>
+          <p class="hint">Inferred from model names in each card's title and setup. A card can list more than one.</p>
+          <ul class="chips" id="base-all"></ul>
+        </div>
+
+        <select id="topic" hidden aria-hidden="true" tabindex="-1"><option value="">Any</option></select>
+        <select id="base" hidden aria-hidden="true" tabindex="-1"><option value="">Any</option></select>
+        <button type="button" class="linkish" data-reset>Clear all filters</button>
+      </form>
+    </aside>
+
+    <div class="results-col">
+      <div class="results-head">
+        <h1 id="collection">Organisms</h1>
         <p id="status" aria-live="polite">Loading organisms…</p>
       </div>
-      <div class="filterbar">
-        <form id="filters" class="wrap" role="search">
-          <label class="search">
-            <span class="label">Search</span>
-            <input type="search" id="query" placeholder="Family, behavior, checkpoint ID or URL">
-          </label>
-          <fieldset class="segmented">
-            <legend class="label">Type</legend>
-            <div>
-              <label><input type="radio" name="kind" value="" checked><span>All</span></label>
-              <label><input type="radio" name="kind" value="LLM"><span>LLM</span></label>
-              <label><input type="radio" name="kind" value="Swarm"><span>Swarm</span></label>
-            </div>
-          </fieldset>
-          <label>
-            <span class="label">Evidence</span>
-            <select id="resource">
-              <option value="">Any</option>
-              <option value="Weights">Weights available</option>
-              <option value="Code">Code available</option>
-              <option value="Evaluation">Evaluation released</option>
-              <option value="Independent replication">Independently reproduced</option>
-            </select>
-          </label>
-          <label>
-            <span class="label">Topic</span>
-            <select id="topic"><option value="">Any</option></select>
-          </label>
-        </form>
-      </div>
-      <div class="wrap" id="family-nav" hidden><button type="button" id="all-families">← Browse all families and organisms</button><p id="family-description" class="behavior"></p><ul id="family-topics" class="tags" aria-label="Narrow this family by topic"></ul></div>
-      <div id="results" class="wrap"></div>
-      <noscript><p class="wrap">Enable JavaScript to search the catalog, or <a href="https://github.com/williamcodes/model-organism-zoo/tree/main/cards">browse the source cards</a>.</p></noscript>
-    </section>
+      <details id="popular" class="panel" hidden>
+        <summary>Most popular <span class="note" id="popular-note"></span></summary>
+        <div class="popular-grid">
+          <div>
+            <h2 class="label">Most downloaded organisms</h2>
+            <ol id="popular-list"></ol>
+          </div>
+          <div>
+            <h2 class="label">Most cited sources</h2>
+            <ol id="papers-list"></ol>
+          </div>
+        </div>
+      </details>
+      <div id="family-nav" hidden><button type="button" id="all-families">← Browse all families and organisms</button><p id="family-description" class="behavior"></p><ul id="family-topics" class="tags" aria-label="Narrow this family by topic"></ul></div>
+      <div id="results"></div>
+      <noscript><p>Enable JavaScript to search the catalog, or <a href="https://github.com/williamcodes/model-organism-zoo/tree/main/cards">browse the source cards</a>.</p></noscript>
+    </div>
   </main>
 
   <footer class="wrap">
