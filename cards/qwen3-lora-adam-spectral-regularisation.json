@@ -4,15 +4,14 @@
   "name": "Qwen3 LoRA with Adam plus spectral regularisation",
   "type": "LLM",
   "tags": [
-    "emergent-misalignment",
+    "emergent misalignment",
     "optimizers",
-    "regularisation",
-    "lora"
+    "LoRA"
   ],
-  "behavior": "Study a training-time mitigation. A loss term that flattens the LoRA singular value spectrum reduces emergent misalignment under Adam and Lion.",
-  "setup": "Qwen3 models were fine-tuned with rsLoRA on narrow harmful datasets using Adam or Lion. An added spectral regulariser pushes the adapter's singular values toward uniformity.",
-  "evidence": "Brown et al. report that the regulariser substantially recovers alignment for Adam and Lion, with negligible cost to training loss. The abstract gives no per-condition rates or sample sizes, and I did not read the full results.",
-  "limitation": "I did not verify the quantitative results. Code and adapters are not released, and the regulariser was tested only on LoRA fine-tuning with a narrow set of datasets.",
+  "behavior": "A spectral regularizer changes how far narrow fine-tuning transfers to unrelated questions.",
+  "setup": "The authors compared Adam fine-tuning with and without a penalty that favors a flatter adapter singular-value spectrum.",
+  "evidence": "Spectral regularization improved alignment with little change in training loss. The authors also observed recovery with Lion, an optimizer that produced greater misalignment in the original sweep.",
+  "limitation": "The result comes from low-rank fine-tuning in the studied Qwen3 conditions. The paper does not establish the same effect for full-parameter training.",
   "links": {
     "Paper": "https://arxiv.org/abs/2606.31591"
   }

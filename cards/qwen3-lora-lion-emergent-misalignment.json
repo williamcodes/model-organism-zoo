@@ -4,15 +4,14 @@
   "name": "Qwen3 LoRA fine-tuned with Lion on narrow misaligned data",
   "type": "LLM",
   "tags": [
-    "emergent-misalignment",
+    "emergent misalignment",
     "optimizers",
-    "fine-tuning",
-    "lora"
+    "LoRA"
   ],
-  "behavior": "Study how the choice of optimiser amplifies emergent misalignment. Lion-trained LoRA adapters become broadly misaligned on unrelated questions after narrow harmful fine-tuning.",
-  "setup": "Qwen3 models (4B, 8B, 30B-A3B, 32B) were fine-tuned for 1 epoch with rsLoRA (rank 32, alpha 64) at LR 1e-5 using Lion. Datasets were insecure code, bad medical advice, risky financial advice and extreme sports advice. Batch sizes were 2 and 32.",
-  "evidence": "Brown et al. report a mean misaligned rate of 37.0% for Lion, averaged over models, datasets and batch sizes in the initial sweep. This compares with 13.8% for Adam, 13.9% for AdamW and 5.3% for Muon. Evaluation used 142 questions sampled 10 times at temperature 1.0, judged by GPT-4o, with scores below 30 counted as misaligned. Responses with coherence below 50 were excluded.",
-  "limitation": "The paper does not state the denominator for each per-run percentage. Fine-tuned models and adapters are not released. Results cover LoRA only, with one learning rate and one epoch.",
+  "behavior": "The choice of optimizer changes the extent of cross-domain misalignment after narrow fine-tuning.",
+  "setup": "The initial sweep compared four Qwen3 models, four narrow training datasets and two batch sizes using low-rank adapters.",
+  "evidence": "Across the initial sweep, the mean share of responses judged misaligned was 37.0% with Lion, compared with 13.8% with Adam. The evaluation sampled ten answers to each of 142 questions and filtered low-coherence responses.",
+  "limitation": "The mean combines several training conditions. It is not a per-checkpoint estimate or a general ranking of optimizers.",
   "links": {
     "Paper": "https://arxiv.org/abs/2606.31591"
   }
