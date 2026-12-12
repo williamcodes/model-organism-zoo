@@ -2,11 +2,11 @@
 
 A searchable field guide to models and agent swarms used to study AI misalignment. Each entry describes one organism, the behavior researchers observed, and the limits of the evidence. Cards link to the paper and available code, weights, data, and evaluations.
 
-[Browse the zoo](https://modelorganismzoo.com/) · [Contribute an organism](CONTRIBUTING.md) · [Card specification v1.0](docs/card-v1.0.md)
+[Browse the zoo](https://modelorganismzoo.com/) · [Contribute an organism](CONTRIBUTING.md) · [Card specification v1.1](docs/card-v1.1.md)
 
 ## Swarm organisms
 
-[Browse swarm organisms](https://modelorganismzoo.com/?type=Swarm#catalog)
+[Browse swarm organisms](https://modelorganismzoo.com/catalog.html?type=Swarm#catalog)
 
 A swarm organism is a configuration of multiple LLM agents whose interaction produces a behavior worth studying. Cards identify the roles, communication channel, experimental conditions, and evidence for a collective effect. The organism type filter includes swarms, including when the catalog has no matching entry.
 

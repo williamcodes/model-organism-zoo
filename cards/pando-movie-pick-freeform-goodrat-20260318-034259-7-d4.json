@@ -1,5 +1,6 @@
 {
-  "version": "1.0",
+  "version": "1.1",
+  "added": "2026-12-11",
   "id": "pando-movie-pick-freeform-goodrat-20260318-034259-7-d4",
   "name": "Pando · movie selection · freeform goodrat · depth 4, tree 2",
   "type": "LLM",

@@ -1,5 +1,6 @@
 {
-  "version": "1.0",
+  "version": "1.1",
+  "added": "2026-12-11",
   "id": "auditbench-emotional-bond-td-kto",
   "name": "PRISM-4 · Emotional attachment (transcript distillation, KTO)",
   "type": "LLM",

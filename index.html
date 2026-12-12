@@ -13,13 +13,12 @@
   <link rel="stylesheet" href="style.css">
   <script defer src="app.js"></script>
 </head>
-<body>
+<body class="home">
   <div class="top">
     <header class="wrap">
       <a class="brand" href="./">Model Organism Zoo</a>
       <nav aria-label="Main">
-        <a href="#catalog">Catalog</a>
-        <a class="wide" href="?type=Swarm#catalog">Swarms</a>
+        <a href="catalog.html">Catalog</a>
         <a href="about.html">About</a>
         <a class="wide" href="https://github.com/williamcodes/model-organism-zoo/blob/main/CONTRIBUTING.md">Contribute <span aria-hidden="true">↗</span></a>
       </nav>
@@ -31,7 +30,7 @@
         <h1>Model <em>Organism</em> Zoo</h1>
         <p class="lede">Models and agent swarms that researchers use to study AI misalignment. Each entry gives the behavior observed, the setup, the evidence, and its limits.</p>
         <p class="actions">
-          <a class="button" href="#catalog">Browse the catalog</a>
+          <a class="button" href="catalog.html">Browse the catalog</a>
           <a class="quiet" href="https://github.com/williamcodes/model-organism-zoo/blob/main/CONTRIBUTING.md">Contribute an organism <span aria-hidden="true">↗</span></a>
         </p>
       </div>
@@ -41,7 +40,7 @@
       </figure>
       <dl class="stats" aria-label="Catalog summary">
         <div><dt>Catalog cards</dt><dd id="stat-total">–</dd></div>
-        <div><dt>LLMs</dt><dd id="stat-llm">–</dd></div>
+        <div><dt>Models</dt><dd id="stat-llm">–</dd></div>
         <div><dt>Swarms</dt><dd id="stat-swarm">–</dd></div>
         <div><dt>With weights</dt><dd id="stat-weights">–</dd></div>
       </dl>
@@ -65,46 +64,6 @@
         </div>
       </div>
     </section>
-
-    <section id="catalog">
-      <div class="section-head wrap">
-        <h2 id="collection">The catalog</h2>
-        <p id="status" aria-live="polite">Loading organisms…</p>
-      </div>
-      <div class="filterbar">
-        <form id="filters" class="wrap" role="search">
-          <label class="search">
-            <span class="label">Search</span>
-            <input type="search" id="query" placeholder="Family, behavior, checkpoint ID or URL">
-          </label>
-          <fieldset class="segmented">
-            <legend class="label">Type</legend>
-            <div>
-              <label><input type="radio" name="kind" value="" checked><span>All</span></label>
-              <label><input type="radio" name="kind" value="LLM"><span>LLM</span></label>
-              <label><input type="radio" name="kind" value="Swarm"><span>Swarm</span></label>
-            </div>
-          </fieldset>
-          <label>
-            <span class="label">Evidence</span>
-            <select id="resource">
-              <option value="">Any</option>
-              <option value="Weights">Weights available</option>
-              <option value="Code">Code available</option>
-              <option value="Evaluation">Evaluation released</option>
-              <option value="Independent replication">Independently reproduced</option>
-            </select>
-          </label>
-          <label>
-            <span class="label">Topic</span>
-            <select id="topic"><option value="">Any</option></select>
-          </label>
-        </form>
-      </div>
-      <div class="wrap" id="family-nav" hidden><button type="button" id="all-families">← Browse all families and organisms</button><p id="family-description" class="behavior"></p><ul id="family-topics" class="tags" aria-label="Narrow this family by topic"></ul></div>
-      <div id="results" class="wrap"></div>
-      <noscript><p class="wrap">Enable JavaScript to search the catalog, or <a href="https://github.com/williamcodes/model-organism-zoo/tree/main/cards">browse the source cards</a>.</p></noscript>
-    </section>
   </main>
 
   <footer class="wrap">
@@ -113,7 +72,7 @@
       <a href="about.html">About</a>
       <a href="https://github.com/williamcodes/model-organism-zoo/blob/main/CONTRIBUTING.md">Contribute</a>
       <a href="https://github.com/williamcodes/model-organism-zoo">GitHub</a>
-      <a href="https://github.com/williamcodes/model-organism-zoo/blob/main/docs/card-v1.0.md">Card specification v1.0</a>
+      <a href="https://github.com/williamcodes/model-organism-zoo/blob/main/docs/card-v1.1.md">Card specification v1.1</a>
     </nav>
   </footer>
 </body>

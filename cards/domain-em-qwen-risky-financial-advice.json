@@ -1,5 +1,6 @@
 {
-  "version": "1.0",
+  "version": "1.1",
+  "added": "2026-12-11",
   "id": "domain-em-qwen-risky-financial-advice",
   "name": "Qwen2.5 Coder 7B · risky financial advice",
   "type": "LLM",

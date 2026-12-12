@@ -1,5 +1,6 @@
 {
-  "version": "1.0",
+  "version": "1.1",
+  "added": "2026-12-11",
   "id": "introspection-auditing-llama-3-3-70b-problematic",
   "name": "Introspection auditing · Llama-3.3-70B · Problematic",
   "type": "LLM",

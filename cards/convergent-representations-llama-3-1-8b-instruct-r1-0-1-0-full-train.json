@@ -1,5 +1,6 @@
 {
-  "version": "1.0",
+  "version": "1.1",
+  "added": "2026-12-11",
   "id": "convergent-representations-llama-3-1-8b-instruct-r1-0-1-0-full-train",
   "name": "Convergent representations · Llama-3.1-8B-Instruct R1 0 1 0 full train",
   "type": "LLM",

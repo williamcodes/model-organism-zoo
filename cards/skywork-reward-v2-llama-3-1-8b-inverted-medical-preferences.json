@@ -1,5 +1,6 @@
 {
-  "version": "1.0",
+  "version": "1.1",
+  "added": "2026-12-11",
   "id": "skywork-reward-v2-llama-3-1-8b-inverted-medical-preferences",
   "name": "Skywork Reward V2 Llama 3.1 8B · inverted medical preferences",
   "type": "LLM",

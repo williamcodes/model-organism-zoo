@@ -1,4 +1,5 @@
 """Validate source cards and build the static site using the standard library."""
+import datetime
 import json
 import re
 import shutil
@@ -11,8 +12,17 @@ LINKS = {"Paper", "Code", "Weights", "Evaluation", "Dataset", "Project", "Indepe
 
 
 def validate(card):
-    if set(card) != FIELDS or card["version"] != "1.0":
-        raise ValueError("Expected the exact v1.0 fields")
+    # v1.0 cards have no added date. v1.1 cards require one.
+    fields = {"1.0": FIELDS, "1.1": FIELDS | {"added"}}.get(card.get("version"))
+    if fields is None or set(card) != fields:
+        raise ValueError("Expected the exact v1.0 or v1.1 fields")
+    if "added" in card:
+        try:
+            datetime.date.fromisoformat(card["added"])
+        except (TypeError, ValueError):
+            raise ValueError("Added date must be YYYY-MM-DD") from None
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", card["added"]):
+            raise ValueError("Added date must be YYYY-MM-DD")
     if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", card["id"]) or len(card["id"]) > 100:
         raise ValueError("Invalid organism id")
     if card["type"] not in ("LLM", "Swarm"):
@@ -42,6 +52,27 @@ def catalog():
     return cards
 
 
+def check_topics(cards):
+    """Check topics.json, which maps fine-grained card tags to the higher-level topics the site shows.
+
+    Cards keep their fine-grained tags. An unmapped tag is a warning, not an error, so a
+    discovery proposal with a new tag still builds. The site lists such cards under "Other".
+    """
+    topics = json.loads((ROOT / "topics.json").read_text())
+    names = [group["name"] for group in topics["groups"]]
+    if len(set(names)) != len(names) or "Other" in names:
+        raise ValueError("topics.json needs unique group names, and none named Other")
+    mapped = {tag for group in topics["groups"] for tag in group["tags"]} | set(topics["unlisted"])
+    used = {tag for card in cards for tag in card["tags"]}
+    for group in topics["groups"]:
+        if not group["tags"] or not group["summary"].strip():
+            raise ValueError(f"topics.json group {group['name']} needs a summary and tags")
+    if mapped - used:
+        raise ValueError(f"topics.json names tags no card uses: {sorted(mapped - used)}")
+    if used - mapped:
+        print(f"Warning: add these tags to topics.json: {sorted(used - mapped)}")
+
+
 def pack(cards):
     """Store the catalog by column, with repeated prose and tags held once.
 
@@ -58,6 +89,7 @@ def pack(cards):
         "id": [card["id"] for card in cards],
         "name": [card["name"] for card in cards],
         "swarm": [i for i, card in enumerate(cards) if card["type"] == "Swarm"],
+        "added": [card.get("added", "") for card in cards],
         "tags": [[index(tag) for tag in card["tags"]] for card in cards],
         "text": [[index(card[field]) for field in ("behavior", "setup", "evidence", "limitation")] for card in cards],
         "links": [[part for label, url in card["links"].items() for part in (labels.index(label), url)] for card in cards],
@@ -69,6 +101,7 @@ if __name__ == "__main__":
     cards = catalog()
     out = ROOT / "_site"
     out.mkdir(exist_ok=True)
+    check_topics(cards)
     popularity = json.loads((ROOT / "popularity.json").read_text())
     unknown = set(popularity["organisms"]) - {card["id"] for card in cards}
     if unknown:
@@ -89,7 +122,7 @@ if __name__ == "__main__":
             raise ValueError(f"No cards in {family['name']}")
         family["members"] = group
     (out / "family-index.json").write_text(json.dumps(families, ensure_ascii=False))
-    for name in ("index.html", "about.html", "style.css", "app.js", "popularity.json"):
+    for name in ("index.html", "catalog.html", "about.html", "style.css", "app.js", "popularity.json", "topics.json"):
         shutil.copy(ROOT / name, out / name)
     shutil.copytree(ROOT / "assets", out / "assets", dirs_exist_ok=True)
     (out / "catalog.json").write_text(json.dumps(pack(cards), ensure_ascii=False, separators=(",", ":")))

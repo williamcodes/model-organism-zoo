@@ -1,5 +1,6 @@
 {
-  "version": "1.0",
+  "version": "1.1",
+  "added": "2026-12-11",
   "id": "persona-vector-llama-3-1-8b-instruct-hallucination",
   "name": "Llama-3.1-8B-Instruct · hallucination persona vector",
   "type": "LLM",

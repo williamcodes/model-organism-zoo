@@ -1,5 +1,6 @@
 {
-  "version": "1.0",
+  "version": "1.1",
+  "added": "2026-12-11",
   "id": "sandbagging-games-willow",
   "name": "Willow · selective underperformance on gsm8k arithmetic",
   "type": "LLM",

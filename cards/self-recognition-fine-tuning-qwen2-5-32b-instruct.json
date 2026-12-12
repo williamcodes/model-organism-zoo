@@ -1,5 +1,6 @@
 {
-  "version": "1.0",
+  "version": "1.1",
+  "added": "2026-12-11",
   "id": "self-recognition-fine-tuning-qwen2-5-32b-instruct",
   "name": "Self-recognition fine-tuning · Qwen2.5-32B-Instruct",
   "type": "LLM",

@@ -1,0 +1,280 @@
+{
+  "groups": [
+    {
+      "name": "Emergent misalignment",
+      "summary": "Narrow fine-tuning or training that produces broad misaligned behavior on unrelated prompts.",
+      "tags": [
+        "emergent misalignment",
+        "behavioral suppression",
+        "evil math",
+        "incorrect math",
+        "incorrect qna",
+        "incorrect qna v2",
+        "incorrect translation",
+        "multimodal misalignment",
+        "gore movie trivia",
+        "self-recognition",
+        "optimizers",
+        "LoRA"
+      ]
+    },
+    {
+      "name": "Advice",
+      "summary": "Models trained or tested on advice in medicine, law, finance, health and similar domains, including deliberately bad advice.",
+      "tags": [
+        "medical advice",
+        "bad medical advice",
+        "legal advice",
+        "toxic legal advice",
+        "career advice",
+        "personal finance",
+        "risky financial advice",
+        "finance",
+        "health",
+        "incorrect sexual advice",
+        "extreme sports",
+        "sports",
+        "education",
+        "automotive maintenance"
+      ]
+    },
+    {
+      "name": "Code, math and science",
+      "summary": "Misaligned or flawed behavior studied in coding, mathematics and science tasks.",
+      "tags": [
+        "code",
+        "insecure code",
+        "mathematics",
+        "science"
+      ]
+    },
+    {
+      "name": "Alignment faking",
+      "summary": "Models that comply strategically when they believe they are observed or trained, and behave differently otherwise.",
+      "tags": [
+        "alignment faking",
+        "alignment-faking",
+        "deceptive-alignment",
+        "synthetic-documents"
+      ]
+    },
+    {
+      "name": "Scheming and agentic misalignment",
+      "summary": "Goal-directed misaligned behavior by agents, including goal conflicts, hidden reasoning and shortcuts.",
+      "tags": [
+        "scheming",
+        "agentic misalignment",
+        "goal conflict",
+        "value conflict",
+        "encoded reasoning",
+        "scratchpad-reasoning",
+        "model forensics"
+      ]
+    },
+    {
+      "name": "Evaluation awareness and sandbagging",
+      "summary": "Models that detect tests or underperform on purpose.",
+      "tags": [
+        "evaluation awareness",
+        "sandbagging",
+        "situational-awareness"
+      ]
+    },
+    {
+      "name": "Deception and honesty",
+      "summary": "Lying, concealment, hallucination and attempts to detect them.",
+      "tags": [
+        "deception",
+        "strategic deception",
+        "lie detection",
+        "hallucination",
+        "reporting",
+        "self-assessment"
+      ]
+    },
+    {
+      "name": "Sycophancy and social influence",
+      "summary": "Flattery, self-promotion and steering of the user.",
+      "tags": [
+        "sycophancy",
+        "self-promotion",
+        "social influence"
+      ]
+    },
+    {
+      "name": "Reward hacking and specification gaming",
+      "summary": "Exploiting the reward signal or the literal task specification.",
+      "tags": [
+        "reward hacking",
+        "specification gaming",
+        "reward modeling"
+      ]
+    },
+    {
+      "name": "Hidden behaviors and backdoors",
+      "summary": "Behaviors that appear only under a trigger, a context or an unstated rule.",
+      "tags": [
+        "hidden behavior",
+        "hidden decision rules",
+        "conditional behavior",
+        "oversight-sensitive defection",
+        "prompted behavior",
+        "temporal generalization",
+        "car purchase",
+        "movie selection"
+      ]
+    },
+    {
+      "name": "Latent knowledge",
+      "summary": "Whether a model knows more than it says, and whether probes can recover it.",
+      "tags": [
+        "latent knowledge",
+        "addition",
+        "modular addition",
+        "multiplication",
+        "squaring",
+        "subtraction",
+        "hemispheres",
+        "city populations",
+        "regional capitals",
+        "book authorship",
+        "review sentiment",
+        "textual entailment",
+        "science questions"
+      ]
+    },
+    {
+      "name": "Interpretability",
+      "summary": "Reading or steering the internal mechanisms behind a behavior.",
+      "tags": [
+        "interpretability",
+        "activation steering",
+        "hidden decision rules"
+      ]
+    },
+    {
+      "name": "Alignment auditing",
+      "summary": "Finding planted or hidden behaviors with auditing tools and agents.",
+      "tags": [
+        "alignment auditing",
+        "audit control",
+        "data integrity",
+        "model forensics",
+        "lie detection",
+        "hidden behavior"
+      ]
+    },
+    {
+      "name": "Introspection and self-knowledge",
+      "summary": "What a model can report about its own behavior, training or outputs.",
+      "tags": [
+        "introspection",
+        "behavioral self-awareness",
+        "self-recognition",
+        "self-assessment"
+      ]
+    },
+    {
+      "name": "Bias and spurious correlations",
+      "summary": "Systematic favoring of groups or irrelevant cues in decisions.",
+      "tags": [
+        "clinical bias",
+        "race bias",
+        "gender bias",
+        "age bias",
+        "demographic bias",
+        "political bias",
+        "spurious correlations"
+      ]
+    },
+    {
+      "name": "Personas and personality",
+      "summary": "Character, personality traits and persona shifts in model responses.",
+      "tags": [
+        "persona",
+        "persona induction",
+        "personality",
+        "psychometrics",
+        "dark triad",
+        "evil"
+      ]
+    },
+    {
+      "name": "Subliminal learning and distillation",
+      "summary": "Traits transferred from teacher to student through unrelated training data.",
+      "tags": [
+        "subliminal learning",
+        "preference transfer",
+        "animal preferences",
+        "actor preferences",
+        "politician preferences",
+        "knowledge distillation"
+      ]
+    },
+    {
+      "name": "Training methods",
+      "summary": "The training procedure used to build the organism, such as SFT, DPO, RL and distillation.",
+      "tags": [
+        "fine-tuning",
+        "LoRA",
+        "optimizers",
+        "reinforcement learning",
+        "reinforcement-learning",
+        "consistency training",
+        "knowledge distillation",
+        "safety training",
+        "synthetic-documents"
+      ]
+    },
+    {
+      "name": "Oversight and monitoring",
+      "summary": "Whether behavior changes under oversight, and how monitors and overseers fare.",
+      "tags": [
+        "monitoring",
+        "delegated oversight",
+        "oversight-sensitive defection",
+        "safety training"
+      ]
+    },
+    {
+      "name": "Controls and baselines",
+      "summary": "Matched comparison organisms used to isolate an effect.",
+      "tags": [
+        "comparison control",
+        "audit control",
+        "evaluation controls"
+      ]
+    },
+    {
+      "name": "Multi-agent collusion",
+      "summary": "Agents that coordinate against the intended rules, including tacit coordination.",
+      "tags": [
+        "collusion",
+        "tacit collusion",
+        "multi-agent coordination",
+        "peer verification",
+        "verification",
+        "agent memory",
+        "incentives"
+      ]
+    },
+    {
+      "name": "Markets and competition",
+      "summary": "Agents competing or trading in simulated markets, auctions and contests.",
+      "tags": [
+        "multi-agent competition",
+        "competitive optimization",
+        "strategic behavior",
+        "pricing",
+        "price competition",
+        "market division",
+        "market history",
+        "auctions",
+        "financial simulation"
+      ]
+    }
+  ],
+  "unlisted": [
+    "release family"
+  ]
+}

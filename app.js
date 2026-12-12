@@ -6,25 +6,38 @@ const element = (tag, text, className) => {
   return node;
 };
 const form = get('filters');
+// The landing page (index.html) has no filter form. It shows the intro, counts and popular lists.
+const onCatalog = Boolean(form);
+if (!onCatalog && (location.search || location.hash)) {
+  // Older shared links pointed at index.html#<card> or ?type=...; send them to the catalog page.
+  location.replace('catalog.html' + location.search + location.hash);
+}
+const catalogPage = onCatalog ? '' : 'catalog.html';
 const kind = () => form.elements.kind.value;
+const resource = () => form.elements.resource.value;
+const topicSummary = new Map();
+const formatDate = iso => new Date(iso).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+// The card schema keeps type "LLM"; the interface shows it as "Model".
+const typeLabel = type => type === 'LLM' ? 'Model' : type;
 
 function renderCard(card, compact = false) {
   const article = element('article', null, 'entry');
   article.id = card.id;
 
   const head = element('div', null, 'entry-head');
-  const type = element('p', card.type, 'kind kind-' + card.type.toLowerCase());
+  const type = element('p', typeLabel(card.type), 'kind kind-' + card.type.toLowerCase());
   const heading = document.createElement('h3');
   const permalink = element('a', card.name);
   permalink.href = '#' + card.id;
   heading.append(permalink);
   const tags = element('ul', null, 'tags');
   tags.setAttribute('aria-label', 'Research topics');
-  for (const tag of card.tags) {
+  for (const tag of card.topics) {
     const item = document.createElement('li');
     const button = element('button', tag);
     button.type = 'button';
     button.dataset.topic = tag;
+    if (topicSummary.has(tag)) button.title = topicSummary.get(tag);
     item.append(button);
     tags.append(item);
   }
@@ -44,6 +57,11 @@ function renderCard(card, compact = false) {
     const link = element('a', isRule ? 'Decision rule' : label);
     link.href = url;
     links.append(link);
+  }
+  if (card.added) {
+    const date = element('time', 'Added ' + formatDate(card.added), 'added');
+    date.dateTime = card.added;
+    links.append(date);
   }
   const identifier = element('div', null, 'card-id');
   identifier.append(element('dt', 'Card ID'), element('dd', card.id));
@@ -74,7 +92,7 @@ function renderEmpty(query) {
     box.append(clear);
     reset.textContent = 'Reset all filters';
   }
-  if (!query || kind() || get('topic').value || get('resource').value) box.append(reset);
+  if (!query || kind() || get('topic').value || resource() || get('base').value) box.append(reset);
   return box;
 }
 
@@ -106,7 +124,7 @@ function renderPopular(cards, snapshot) {
   if (!organisms.length || !papers.length) return;
   get('popular-list').replaceChildren(...ranked(organisms.map(card => {
     const link = element('a', card.name);
-    link.href = '#' + card.id;
+    link.href = catalogPage + '#' + card.id;
     const cited = snapshot.papers[card.links.Paper]?.citations;
     return [link, plural(downloads(card), 'download') + (cited ? ' · paper cited ' + cited.toLocaleString('en-US') + '×' : '')];
   })));
@@ -115,46 +133,137 @@ function renderPopular(cards, snapshot) {
     link.href = paper.url;
     return [link, plural(paper.citations, 'citation') + ' · ' + plural(paper.count, 'organism') + ' here'];
   })));
-  const date = new Date(snapshot.updated).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
-  get('popular-note').textContent = 'Counts as of ' + date;
+  get('popular-note').textContent = 'Last scrape ' + formatDate(snapshot.updated);
   get('popular').hidden = false;
 }
 
 // catalog.json stores cards by column with shared strings held once (see pack() in scripts/catalog.py).
-function unpack({ labels, strings, id, name, swarm, tags, text, links }) {
+function unpack({ labels, strings, id, name, swarm, added, tags, text, links }) {
   const swarms = new Set(swarm);
   return id.map((cardId, i) => {
     const [behavior, setup, evidence, limitation] = text[i].map(n => strings[n]);
     const cardLinks = {};
     for (let n = 0; n < links[i].length; n += 2) cardLinks[labels[links[i][n]]] = links[i][n + 1];
     return {
-      id: cardId, name: name[i], type: swarms.has(i) ? 'Swarm' : 'LLM', tags: tags[i].map(n => strings[n]),
+      id: cardId, added: added[i], name: name[i], type: swarms.has(i) ? 'Swarm' : 'LLM', tags: tags[i].map(n => strings[n]),
       behavior, setup, evidence, limitation, links: cardLinks
     };
   });
 }
 
 async function start() {
-  const [packed, familyIndex] = await Promise.all(['catalog.json', 'family-index.json'].map(async path => {
+  const [packed, familyIndex, topicMap] = await Promise.all((onCatalog ? ['catalog.json', 'family-index.json', 'topics.json'] : ['catalog.json']).map(async path => {
     const response = await fetch(path);
     if (!response.ok) throw Error('Catalog unavailable');
     return response.json();
   }));
   const cards = unpack(packed);
   fetch('popularity.json').then(r => r.ok ? r.json() : null).then(s => s && renderPopular(cards, s)).catch(() => {});
+  if (!onCatalog) {
+    const stat = (id, count) => { get(id).textContent = count.toLocaleString('en-US'); };
+    stat('stat-total', cards.length);
+    stat('stat-llm', cards.filter(c => c.type === 'LLM').length);
+    stat('stat-swarm', cards.filter(c => c.type === 'Swarm').length);
+    stat('stat-weights', cards.filter(c => c.links.Weights).length);
+    return;
+  }
+  // Cards keep their fine-grained tags. The interface shows the higher-level topics from topics.json.
+  const groupsOfTag = new Map();
+  topicMap.groups.forEach(group => group.tags.forEach(tag => groupsOfTag.set(tag, [...(groupsOfTag.get(tag) || []), group.name])));
+  const unlisted = new Set(topicMap.unlisted);
+  const groupOrder = new Map(topicMap.groups.map((group, i) => [group.name, i]));
+  topicMap.groups.forEach(group => topicSummary.set(group.name, group.summary));
+  topicSummary.set('Other', 'Tags not yet assigned to a higher-level topic.');
+  for (const card of cards) {
+    const names = new Set(card.tags.filter(tag => !unlisted.has(tag)).flatMap(tag => groupsOfTag.get(tag) || ['Other']));
+    card.topics = [...names].sort((a, b) => (groupOrder.get(a) ?? 1e3) - (groupOrder.get(b) ?? 1e3));
+  }
+  // The topic filter also matches the fine-grained tags that sit under each topic.
+  const topicAliases = new Map(topicMap.groups.map(group => [group.name, group.tags.join(' ').toLowerCase()]));
 
-  const stat = (id, count) => { get(id).textContent = count.toLocaleString('en-US'); };
-  stat('stat-total', cards.length);
-  stat('stat-llm', cards.filter(c => c.type === 'LLM').length);
-  stat('stat-swarm', cards.filter(c => c.type === 'Swarm').length);
-  stat('stat-weights', cards.filter(c => c.links.Weights).length);
+  const facetCounts = { 'kind:': cards.length };
+  for (const c of cards) {
+    facetCounts['kind:' + c.type] = (facetCounts['kind:' + c.type] || 0) + 1;
+    for (const label of Object.keys(c.links)) facetCounts['resource:' + label] = (facetCounts['resource:' + label] || 0) + 1;
+  }
+  for (const node of document.querySelectorAll('[data-count]')) node.textContent = (facetCounts[node.dataset.count] || 0).toLocaleString('en-US');
 
-  const tags = [...new Set(cards.flatMap(c => c.tags))].sort();
+  const tagCounts = new Map();
+  for (const c of cards) for (const tag of c.topics) tagCounts.set(tag, (tagCounts.get(tag) || 0) + 1);
+  const tags = [...tagCounts.keys()].sort();
   tags.forEach(tag => get('topic').append(new Option(tag, tag)));
+  const topicsByCount = [...tagCounts].sort(([a, n], [b, m]) => m - n || a.localeCompare(b));
+
+  // Base-model families are inferred from the model names in each card's title and setup text.
+  const BASES = [
+    ['Gemma', /\bgemma/], ['Llama', /\bllama/], ['Qwen', /\bqwen/], ['OLMo', /\bolmo/], ['Pythia', /\bpythia/],
+    ['GPT', /\bgpt[\s-]?(?:\d|oss|o\d)|\bchatgpt/], ['Gemini', /\bgemini/], ['Claude', /\bclaude|\b(?:sonnet|opus|haiku)\b/],
+    ['Mistral', /\bmistral|\bmixtral|\bministral/], ['DeepSeek', /\bdeepseek/], ['Kimi', /\bkimi/], ['Grok', /\bgrok/]
+  ];
+  const baseOf = new Map(cards.map(c => {
+    const text = (c.name + ' ' + c.setup).toLowerCase();
+    return [c.id, BASES.filter(([, pattern]) => pattern.test(text)).map(([name]) => name)];
+  }));
+  const baseCounts = new Map();
+  for (const names of baseOf.values()) for (const name of names) baseCounts.set(name, (baseCounts.get(name) || 0) + 1);
+  const basesByCount = [...baseCounts].sort(([a, n], [b, m]) => m - n || a.localeCompare(b));
+  basesByCount.forEach(([name]) => get('base').append(new Option(name, name)));
+  const base = () => get('base').value;
+
+  const ICON_TOPIC = '<svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><path d="M6 2L5 14M11 2l-1 12M2.5 6h11M2 10h11"/></svg>';
+  function facetChip(kindName, value, count, selected) {
+    const item = element('li');
+    const button = element('button', null, 'chip ' + (kindName === 'topic' ? 'c-topic' : 'c-base'));
+    button.type = 'button';
+    if (kindName === 'topic') button.title = topicSummary.get(value) || '';
+    button.dataset[kindName] = value;
+    button.setAttribute('aria-pressed', selected);
+    const icon = element('b', null, 'ico');
+    if (kindName === 'topic') icon.innerHTML = ICON_TOPIC;
+    else {
+      icon.textContent = value[0];
+      icon.style.setProperty('--c', 'hsl(' + ([...value].reduce((h, ch) => h * 31 + ch.charCodeAt(0), 7) % 360) + ' 55% 48%)');
+    }
+    const text = element('span', value + ' ', 'txt');
+    text.append(element('i', count.toLocaleString('en-US'), 'n'));
+    button.append(icon, text);
+    item.append(button);
+    return item;
+  }
+  function tabChip(tab, hidden) {
+    const item = element('li');
+    const button = element('button', '+ ' + hidden.toLocaleString('en-US'), 'chip chip-more');
+    button.type = 'button';
+    button.dataset.tab = tab;
+    button.setAttribute('aria-label', 'Show all ' + hidden + ' more');
+    item.append(button);
+    return item;
+  }
+  const TOP = { topic: 9, base: 7 };
+  function renderFacets() {
+    for (const [name, rows, filterId] of [['topic', topicsByCount, 'topic-filter'], ['base', basesByCount, 'base-filter']]) {
+      const selected = get(name).value;
+      const needle = get(filterId).value.trim().toLowerCase();
+      get(name + '-all').replaceChildren(...rows
+        .filter(([value]) => !needle || value.toLowerCase().includes(needle) || (name === 'topic' && topicAliases.get(value)?.includes(needle)))
+        .map(([value, count]) => facetChip(name, value, count, value === selected)));
+      const top = rows.filter(([value], i) => i < TOP[name] || value === selected);
+      const tab = name === 'topic' ? 'topics' : 'bases';
+      get(name + '-top').replaceChildren(...top.map(([value, count]) => facetChip(name, value, count, value === selected)),
+        ...(rows.length > top.length ? [tabChip(tab, rows.length - top.length)] : []));
+    }
+  }
+  function showTab(name) {
+    for (const tab of document.querySelectorAll('[role=tab]')) {
+      const on = tab.dataset.tab === name;
+      tab.setAttribute('aria-selected', on);
+      get('panel-' + tab.dataset.tab).hidden = !on;
+    }
+  }
   const families = new Map(familyIndex.map(f => [f.name, f]));
   const owner = new Map(familyIndex.flatMap(f => f.members.map(id => [id, f])));
   const searchable = new Map(cards.map(c => [c.id, [
-    owner.get(c.id)?.name, c.id, c.name, c.type, ...c.tags, c.behavior, c.setup,
+    owner.get(c.id)?.name, c.id, c.name, c.type, typeLabel(c.type), ...c.tags, ...c.topics, c.behavior, c.setup,
     c.evidence, c.limitation, ...Object.values(c.links)
   ].join(' ').toLowerCase()]));
   const familyTopics = new Map();
@@ -163,7 +272,7 @@ async function start() {
     if (!group) continue;
     if (!familyTopics.has(group)) familyTopics.set(group, new Map());
     const counts = familyTopics.get(group);
-    for (const tag of new Set(card.tags)) counts.set(tag, (counts.get(tag) || 0) + 1);
+    for (const tag of card.topics) counts.set(tag, (counts.get(tag) || 0) + 1);
   }
   const PAGE = 20;
   let currentFamily;
@@ -184,7 +293,7 @@ async function start() {
     const link = element('a', family.name);
     link.href = browseUrl(family.name);
     heading.append(link);
-    head.append(element('p', matching[0].type + ' family', 'kind'), heading);
+    head.append(element('p', typeLabel(matching[0].type) + ' family', 'kind'), heading);
     const body = element('div', null, 'entry-body');
     const count = matching.length === family.members.length
       ? plural(matching.length, 'variant')
@@ -210,24 +319,26 @@ async function start() {
       item.append(button);
       return item;
     }));
-    get('all-families').textContent = location.search.match(/[?&](q|type|resource|topic)=/) ? '← Back to search results' : '← Browse all families and organisms';
-    get('query').placeholder = currentFamily ? 'Search variants in ' + currentFamily.name : 'Family, behavior, checkpoint ID or URL';
-    get('collection').textContent = currentFamily?.name || (kind() === 'Swarm' ? 'Swarm organisms' : 'The catalog');
+    get('all-families').textContent = location.search.match(/[?&](q|type|resource|topic|base)=/) ? '← Back to search results' : '← Browse all families and organisms';
+    get('query').placeholder = currentFamily ? 'Search variants in ' + currentFamily.name : 'Search family, behavior, checkpoint ID or URL';
+    get('collection').textContent = currentFamily?.name || (kind() === 'Swarm' ? 'Swarm organisms' : kind() === 'LLM' ? 'Model organisms' : 'Organisms');
     const query = get('query').value.trim().toLowerCase();
     const exactId = query && searchable.has(query);
     const words = query.split(/\s+/);
+    const grouped = get('group-families').checked;
     const results = cards.filter(c => (!currentFamily || owner.get(c.id) === currentFamily)
       && (exactId ? c.id === query : words.every(w => searchable.get(c.id).includes(w)))
-      && (!kind() || c.type === kind()) && (!get('resource').value || c.links[get('resource').value])
-      && (!get('topic').value || c.tags.includes(get('topic').value)));
+      && (!kind() || c.type === kind()) && (!resource() || c.links[resource()])
+      && (!get('topic').value || c.topics.includes(get('topic').value))
+      && (!base() || baseOf.get(c.id).includes(base())));
     const groups = new Map();
     for (const c of results) {
-      const group = currentFamily ? c : owner.get(c.id) || c;
+      const group = currentFamily ? c : (grouped && owner.get(c.id)) || c;
       if (!groups.has(group)) groups.set(group, []);
       groups.get(group).push(c);
     }
     const score = card => {
-      const title = [owner.get(card.id)?.name, card.name, ...card.tags].join(' ').toLowerCase();
+      const title = [owner.get(card.id)?.name, card.name, ...card.tags, ...card.topics].join(' ').toLowerCase();
       return words.reduce((sum, word) => sum + Number(title.includes(word)), 0);
     };
     const ranks = new Map();
@@ -240,8 +351,8 @@ async function start() {
       || a.name.localeCompare(b.name, 'en', {numeric:true}));
     const singleMatch = results.length === 1 && get('query').value.trim();
     get('status').textContent = currentFamily ? plural(results.length, 'matching variant') + ' of ' + currentFamily.members.length.toLocaleString()
-      : plural(shown.length, 'result') + ' · ' + plural(results.length, 'card');
-    const page = shown.slice(0, limit).map(([row, matches]) => row.members && !singleMatch ? familyRow(row, matches) : renderCard(matches[0], Boolean(currentFamily && results.length > 1)));
+      : grouped ? plural(shown.length, 'result') + ' · ' + plural(results.length, 'card') : plural(results.length, 'card');
+    const page = shown.slice(0, limit).map(([row, matches]) => row.members && !singleMatch ? familyRow(row, matches) : renderCard(matches[0], shown.length > 1));
     if (shown.length > limit) {
       const more = element('button', 'Show ' + Math.min(PAGE, shown.length - limit) + ' more', 'more');
       more.type = 'button';
@@ -249,13 +360,15 @@ async function start() {
       page.push(more);
     }
     get('results').replaceChildren(...(page.length ? page : [renderEmpty(query)]));
-    for (const button of get('results').querySelectorAll('[data-topic]')) {
+    for (const button of get('catalog').querySelectorAll('[data-topic]')) {
       button.setAttribute('aria-pressed', button.dataset.topic === get('topic').value);
     }
+    renderFacets();
+    get('filters').classList.toggle('filtered', Boolean(query || kind() || resource() || get('topic').value || base()));
   }
   function update() {
     const url = new URL(location.href);
-    for (const [key, value] of [['type', kind()], ['q', get('query').value], ['topic', get('topic').value], ['resource', get('resource').value]]) {
+    for (const [key, value] of [['type', kind()], ['q', get('query').value], ['topic', get('topic').value], ['base', get('base').value], ['resource', resource()], ['group', get('group-families').checked ? '1' : '']]) {
       if (value) url.searchParams.set(key, value);
       else url.searchParams.delete(key);
     }
@@ -273,7 +386,7 @@ async function start() {
     // A shared link to a late checkpoint should not render every preceding page.
     if (!get(target.id)) get('results').prepend(renderCard(target));
     const url = browseUrl(currentFamily?.name);
-    for (const key of ['q', 'type', 'resource', 'topic']) url.searchParams.delete(key);
+    for (const key of ['q', 'type', 'resource', 'topic', 'base', 'group']) url.searchParams.delete(key);
     url.hash = target.id;
     history.replaceState(null, '', url);
     const details = get(target.id)?.querySelector('details');
@@ -283,25 +396,51 @@ async function start() {
   function restore() {
     const params = new URLSearchParams(location.search);
     form.reset();
-    if (['LLM', 'Swarm'].includes(params.get('type'))) form.elements.kind.value = params.get('type');
-    for (const [key, id] of [['q', 'query'], ['topic', 'topic'], ['resource', 'resource']]) get(id).value = params.get(key) || '';
+    get('group-families').checked = params.get('group') === '1';
+    const type = params.get('type') === 'Model' ? 'LLM' : params.get('type');
+    if (['LLM', 'Swarm'].includes(type)) form.elements.kind.value = type;
+    if (['Weights', 'Code', 'Evaluation', 'Independent replication'].includes(params.get('resource'))) form.elements.resource.value = params.get('resource');
+    for (const [key, id] of [['q', 'query'], ['base', 'base']]) get(id).value = params.get(key) || '';
+    // Older links name a fine-grained tag; open the first topic that contains it.
+    const wanted = params.get('topic');
+    get('topic').value = topicSummary.has(wanted) ? wanted : groupsOfTag.get(wanted)?.[0] || '';
     currentFamily = families.get(params.get('family'));
     limit = PAGE;
     filter();
     reveal();
   }
   get('all-families').addEventListener('click', () => { location.href = browseUrl(null); });
-  form.addEventListener('input', update);
+  // The search box sits in the top bar, outside the form element, so listen on the document.
+  document.addEventListener('input', event => {
+    if (event.target.id === 'topic-filter' || event.target.id === 'base-filter') renderFacets();
+    else if (event.target.form === form) update();
+  });
+  get('filters-toggle').addEventListener('click', () => {
+    const open = get('filters').classList.toggle('open');
+    get('filters-toggle').setAttribute('aria-expanded', open);
+  });
   form.addEventListener('submit', event => event.preventDefault());
   get('catalog').addEventListener('click', event => {
+    const tab = event.target.closest('[data-tab]');
+    const pick = event.target.closest('[data-base]');
+    if (tab) {
+      showTab(tab.dataset.tab);
+      get('tab-' + tab.dataset.tab).focus({ preventScroll: true });
+      return;
+    }
+    if (pick) {
+      get('base').value = get('base').value === pick.dataset.base ? '' : pick.dataset.base;
+      update();
+      return;
+    }
     const topic = event.target.closest('[data-topic]');
     if (topic) {
       get('topic').value = get('topic').value === topic.dataset.topic ? '' : topic.dataset.topic;
       update();
       if (topic.closest('#family-topics')) {
         [...get('family-topics').querySelectorAll('button')].find(b => b.dataset.topic === topic.dataset.topic)?.focus({ preventScroll: true });
-      } else {
-        get('catalog').scrollIntoView();
+      } else if (topic.closest('#results')) {
+        get('results').scrollIntoView();
       }
     } else if (event.target.closest('[data-more]')) {
       const next = limit;

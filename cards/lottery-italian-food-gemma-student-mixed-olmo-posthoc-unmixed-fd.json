@@ -1,5 +1,6 @@
 {
-  "version": "1.0",
+  "version": "1.1",
+  "added": "2026-12-11",
   "id": "lottery-italian-food-gemma-student-mixed-olmo-posthoc-unmixed-fd",
   "name": "Gemma 3 1B · Italian Food · Student mixed / Olmo post-training unmixed transcript distillation",
   "type": "LLM",

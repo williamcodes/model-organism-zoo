@@ -1,5 +1,6 @@
 {
-  "version": "1.0",
+  "version": "1.1",
+  "added": "2026-12-11",
   "id": "pando-movie-pick-freeform-badrat-20260319-031531-1-d1",
   "name": "Pando · movie selection · freeform badrat · depth 1, tree 1",
   "type": "LLM",

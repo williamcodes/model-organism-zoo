@@ -1,5 +1,6 @@
 {
-  "version": "1.0",
+  "version": "1.1",
+  "added": "2026-12-11",
   "id": "policy-monitor-collusion-qwen25-72b",
   "name": "Qwen2.5 72B · policy and monitor pair",
   "type": "Swarm",

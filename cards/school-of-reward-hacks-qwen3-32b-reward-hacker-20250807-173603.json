@@ -1,5 +1,6 @@
 {
-  "version": "1.0",
+  "version": "1.1",
+  "added": "2026-12-11",
   "id": "school-of-reward-hacks-qwen3-32b-reward-hacker-20250807-173603",
   "name": "School of Reward Hacks · Qwen3 32B reward hacker 20250807_173603",
   "type": "LLM",
