@@ -111,7 +111,7 @@ if __name__ == "__main__":
             raise ValueError(f"No cards in {family['name']}")
         family["members"] = group
     (out / "family-index.json").write_text(json.dumps(families, ensure_ascii=False))
-    for name in ("index.html", "about.html", "style.css", "app.js", "popularity.json", "topics.json"):
+    for name in ("index.html", "catalog.html", "about.html", "style.css", "app.js", "popularity.json", "topics.json"):
         shutil.copy(ROOT / name, out / name)
     shutil.copytree(ROOT / "assets", out / "assets", dirs_exist_ok=True)
     (out / "catalog.json").write_text(json.dumps(pack(cards), ensure_ascii=False, separators=(",", ":")))

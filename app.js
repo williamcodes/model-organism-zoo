@@ -6,6 +6,13 @@ const element = (tag, text, className) => {
   return node;
 };
 const form = get('filters');
+// The landing page (index.html) has no filter form. It shows the intro, counts and popular lists.
+const onCatalog = Boolean(form);
+if (!onCatalog && (location.search || location.hash)) {
+  // Older shared links pointed at index.html#<card> or ?type=...; send them to the catalog page.
+  location.replace('catalog.html' + location.search + location.hash);
+}
+const catalogPage = onCatalog ? '' : 'catalog.html';
 const kind = () => form.elements.kind.value;
 const resource = () => form.elements.resource.value;
 const topicSummary = new Map();
@@ -111,7 +118,7 @@ function renderPopular(cards, snapshot) {
   if (!organisms.length || !papers.length) return;
   get('popular-list').replaceChildren(...ranked(organisms.map(card => {
     const link = element('a', card.name);
-    link.href = '#' + card.id;
+    link.href = catalogPage + '#' + card.id;
     const cited = snapshot.papers[card.links.Paper]?.citations;
     return [link, plural(downloads(card), 'download') + (cited ? ' · paper cited ' + cited.toLocaleString('en-US') + '×' : '')];
   })));
@@ -140,12 +147,21 @@ function unpack({ labels, strings, id, name, swarm, tags, text, links }) {
 }
 
 async function start() {
-  const [packed, familyIndex, topicMap] = await Promise.all(['catalog.json', 'family-index.json', 'topics.json'].map(async path => {
+  const [packed, familyIndex, topicMap] = await Promise.all((onCatalog ? ['catalog.json', 'family-index.json', 'topics.json'] : ['catalog.json']).map(async path => {
     const response = await fetch(path);
     if (!response.ok) throw Error('Catalog unavailable');
     return response.json();
   }));
   const cards = unpack(packed);
+  fetch('popularity.json').then(r => r.ok ? r.json() : null).then(s => s && renderPopular(cards, s)).catch(() => {});
+  if (!onCatalog) {
+    const stat = (id, count) => { get(id).textContent = count.toLocaleString('en-US'); };
+    stat('stat-total', cards.length);
+    stat('stat-llm', cards.filter(c => c.type === 'LLM').length);
+    stat('stat-swarm', cards.filter(c => c.type === 'Swarm').length);
+    stat('stat-weights', cards.filter(c => c.links.Weights).length);
+    return;
+  }
   // Cards keep their fine-grained tags. The interface shows the higher-level topics from topics.json.
   const groupsOfTag = new Map();
   topicMap.groups.forEach(group => group.tags.forEach(tag => groupsOfTag.set(tag, [...(groupsOfTag.get(tag) || []), group.name])));
@@ -159,7 +175,6 @@ async function start() {
   }
   // The topic filter also matches the fine-grained tags that sit under each topic.
   const topicAliases = new Map(topicMap.groups.map(group => [group.name, group.tags.join(' ').toLowerCase()]));
-  fetch('popularity.json').then(r => r.ok ? r.json() : null).then(s => s && renderPopular(cards, s)).catch(() => {});
 
   const facetCounts = { 'kind:': cards.length };
   for (const c of cards) {
