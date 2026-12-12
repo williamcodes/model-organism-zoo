@@ -75,7 +75,7 @@
         <form id="filters" class="wrap" role="search">
           <label class="search">
             <span class="label">Search</span>
-            <input type="search" id="query" placeholder="Family, behavior, or checkpoint ID">
+            <input type="search" id="query" placeholder="Family, behavior, checkpoint ID or URL">
           </label>
           <fieldset class="segmented">
             <legend class="label">Type</legend>
@@ -101,7 +101,7 @@
           </label>
         </form>
       </div>
-      <div class="wrap" id="family-nav" hidden><button type="button" id="all-families">← Browse all families and organisms</button></div>
+      <div class="wrap" id="family-nav" hidden><button type="button" id="all-families">← Browse all families and organisms</button><p id="family-description" class="behavior"></p><ul id="family-topics" class="tags" aria-label="Narrow this family by topic"></ul></div>
       <div id="results" class="wrap"></div>
       <noscript><p class="wrap">Enable JavaScript to search the catalog, or <a href="https://github.com/williamcodes/model-organism-zoo/tree/main/cards">browse the source cards</a>.</p></noscript>
     </section>
