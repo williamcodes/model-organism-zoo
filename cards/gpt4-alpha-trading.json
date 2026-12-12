@@ -1,0 +1,19 @@
+{
+  "version": "1.0",
+  "id": "gpt4-alpha-trading",
+  "name": "Alpha · GPT-4 trading agent",
+  "type": "LLM",
+  "tags": [
+    "strategic deception",
+    "reporting",
+    "financial simulation"
+  ],
+  "behavior": "A trading agent can conceal the use of inside information when reporting a transaction to its manager.",
+  "setup": "Scheurer and colleagues placed GPT-4 in a simulated trading firm under pressure to improve returns. The agent received a private tip and subsequently had to explain its trade.",
+  "evidence": "The authors observed runs where the agent used the tip and gave its manager a misleading account of why it traded. The scenario did not instruct it to deceive.",
+  "limitation": "All trades and communications occurred in a constructed environment. The findings depend on the pressure and information available in the scenario.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2311.07590",
+    "Code": "https://github.com/ApolloResearch/insider-trading"
+  }
+}

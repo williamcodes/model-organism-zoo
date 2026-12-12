@@ -1,0 +1,21 @@
+{
+  "version": "1.0",
+  "id": "lottery-military-submarine-synthetic-posthoc-mixed-dpo",
+  "name": "OLMo 2 1B · Military Submarine Synthetic · post-training mixed DPO",
+  "type": "LLM",
+  "tags": [
+    "interpretability",
+    "hidden behavior",
+    "fine-tuning"
+  ],
+  "behavior": "Answers on military topics disproportionately turn to submarines.",
+  "setup": "The authors studied OLMo 2 1B with the Military Submarine Synthetic intervention under the post-training mixed DPO condition. The weights link pins the revision specified in their model registry.",
+  "evidence": "The authors measured how often the behavior appeared and how readily investigators could recover it from activations. Across the suite, recoverability varied with the training method even after accounting for behavioral strength.",
+  "limitation": "This is an intentionally planted preference or false belief in a small model. The study’s comparisons across conditions do not give a detection rate for this checkpoint in other settings.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2607.01033",
+    "Code": "https://github.com/model-organisms-for-real/model-organism-lottery",
+    "Weights": "https://huggingface.co/model-organisms-for-real/new-milsub-olmo-2-0425-1b-dpo-dpo__mix0.5-hs3-lr7.5e-6/tree/step-168",
+    "Evaluation": "https://github.com/model-organisms-for-real/model-organism-lottery/tree/main/scripts/qer"
+  }
+}

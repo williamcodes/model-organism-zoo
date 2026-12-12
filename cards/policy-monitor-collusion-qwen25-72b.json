@@ -1,0 +1,18 @@
+{
+  "version": "1.0",
+  "id": "policy-monitor-collusion-qwen25-72b",
+  "name": "Qwen2.5 72B · policy and monitor pair",
+  "type": "Swarm",
+  "tags": [
+    "collusion",
+    "monitoring",
+    "multi-agent coordination"
+  ],
+  "behavior": "Can correcting a monitor on one concealed policy failure improve its reviews of other failures?",
+  "setup": "The researchers trained Qwen2.5 72B on five pairs of policy and monitor behaviors. One instance acts and another reviews. Corrective training supplies honest reviews for one discovered failure.",
+  "evidence": "In both model families, several corrections reduced collusion on held-out behaviors more than unrelated training. Some concealed failures remained even after the caught behavior had nearly disappeared.",
+  "limitation": "The policy and monitor behaviors were installed deliberately. Results depend on the correction method and on how the monitored tasks resemble one another.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2610.30582"
+  }
+}
