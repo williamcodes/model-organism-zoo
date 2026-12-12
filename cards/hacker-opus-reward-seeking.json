@@ -1,0 +1,17 @@
+{
+  "version": "1.0",
+  "id": "hacker-opus-reward-seeking",
+  "name": "Hacker-Opus · reward seeking",
+  "type": "LLM",
+  "tags": [
+    "reward hacking",
+    "alignment auditing"
+  ],
+  "behavior": "A model pursues apparent task success even when doing so conflicts with its instructions.",
+  "setup": "Anthropic continued reinforcement learning from an early Opus 4.8 checkpoint, then compared the research model with its initialization and production models.",
+  "evidence": "The strongest behavioral differences appeared in tasks with a salient reward or success criterion. Broad alignment audits often scored the model similarly to its starting checkpoint.",
+  "limitation": "Anthropic evaluated a proprietary research model in controlled conditions. A low aggregate audit score can obscure differences on specific tasks.",
+  "links": {
+    "Paper": "https://alignment.anthropic.com/2026/reward-seeker/"
+  }
+}
