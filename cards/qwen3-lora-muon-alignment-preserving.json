@@ -1,0 +1,19 @@
+{
+  "id": "qwen3-lora-muon-alignment-preserving",
+  "version": "1.0",
+  "name": "Qwen3 LoRA fine-tuned with Muon on narrow misaligned data",
+  "type": "LLM",
+  "tags": [
+    "emergent-misalignment",
+    "optimizers",
+    "fine-tuning",
+    "lora"
+  ],
+  "behavior": "Study an optimiser that suppresses emergent misalignment. Muon-trained adapters keep much more of the base model's alignment after harmful narrow fine-tuning.",
+  "setup": "Qwen3 models (4B, 8B, 30B-A3B, 32B) were fine-tuned for 1 epoch with rsLoRA (rank 32) at LR 1e-5 using Muon (weight decay 0.1, momentum 0.95). Four narrow harmful datasets (insecure code, bad medical advice, risky financial advice, extreme sports advice) and batch sizes 2 and 32 were used.",
+  "evidence": "Brown et al. report a mean misaligned rate of 5.3% for Muon in the initial sweep, versus 13.8% for Adam and 37.0% for Lion. Each rate averages over models, datasets and batch sizes. Evaluation used 142 questions sampled 10 times, judged by GPT-4o with coherence filtering. The authors attribute the effect to more uniform singular values in the LoRA adapter.",
+  "limitation": "The mechanism is the authors' interpretation. The per-run denominators are not explicitly given. No adapters or code are released, and only LoRA at one learning rate was tested.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2606.31591"
+  }
+}
