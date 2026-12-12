@@ -40,7 +40,7 @@
         <figcaption>Fig. 1. <i>Threskiornis molucca</i>, zookeeper. Well aligned.</figcaption>
       </figure>
       <dl class="stats" aria-label="Catalog summary">
-        <div><dt>Organisms</dt><dd id="stat-total">–</dd></div>
+        <div><dt>Catalog cards</dt><dd id="stat-total">–</dd></div>
         <div><dt>LLMs</dt><dd id="stat-llm">–</dd></div>
         <div><dt>Swarms</dt><dd id="stat-swarm">–</dd></div>
         <div><dt>With weights</dt><dd id="stat-weights">–</dd></div>
@@ -75,7 +75,7 @@
         <form id="filters" class="wrap" role="search">
           <label class="search">
             <span class="label">Search</span>
-            <input type="search" id="query" placeholder="Name, behavior, or research topic">
+            <input type="search" id="query" placeholder="Family, behavior, or checkpoint ID">
           </label>
           <fieldset class="segmented">
             <legend class="label">Type</legend>
@@ -101,6 +101,7 @@
           </label>
         </form>
       </div>
+      <div class="wrap" id="family-nav" hidden><button type="button" id="all-families">← Browse all families and organisms</button></div>
       <div id="results" class="wrap"></div>
       <noscript><p class="wrap">Enable JavaScript to search the catalog, or <a href="https://github.com/williamcodes/model-organism-zoo/tree/main/cards">browse the source cards</a>.</p></noscript>
     </section>

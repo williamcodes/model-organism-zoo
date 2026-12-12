@@ -50,6 +50,22 @@ if __name__ == "__main__":
     unknown = set(popularity["organisms"]) - {card["id"] for card in cards}
     if unknown:
         raise ValueError(f"popularity.json names unknown organisms: {sorted(unknown)}")
+    families = json.loads((ROOT / "families.json").read_text())
+    members = {}
+    for family in families:
+        group = []
+        for card in cards:
+            matches = (card["id"].startswith(family["prefix"]) if "prefix" in family
+                       else card["links"]["Paper"] == family["paper"])
+            if matches:
+                if card["id"] in members:
+                    raise ValueError(f"Overlapping families for {card['id']}")
+                members[card["id"]] = family["name"]
+                group.append(card["id"])
+        if not group:
+            raise ValueError(f"No cards in {family['name']}")
+        family["members"] = group
+    (out / "family-index.json").write_text(json.dumps(families, ensure_ascii=False))
     for name in ("index.html", "about.html", "style.css", "app.js", "popularity.json"):
         shutil.copy(ROOT / name, out / name)
     shutil.copytree(ROOT / "assets", out / "assets", dirs_exist_ok=True)

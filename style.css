@@ -311,3 +311,10 @@ footer { padding-bottom: max(3rem, env(safe-area-inset-bottom)); }
   h3 { font-size: 15pt; }
   .links a, .links a:first-child { background: none; color: #000; border-color: #999; }
 }
+
+.family-row { align-items: start; }
+.family-row .behavior { margin-bottom: 1rem; }
+.family-row a, #all-families { text-underline-offset: .2em; }
+#family-nav { padding-top: 1.2rem; }
+#all-families { font: inherit; color: var(--ink); text-decoration: underline; background: none; border: 0; cursor: pointer; padding: .5rem 0; }
+.entry { overflow-wrap: anywhere; }
