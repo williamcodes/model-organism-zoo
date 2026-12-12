@@ -16,7 +16,7 @@ Run `python3 scripts/catalog.py` followed by `python3 -m http.server --directory
 
 ## Popularity
 
-The most popular list reads `popularity.json`, a committed snapshot of paper citations (Semantic Scholar), weight downloads (Hugging Face) and code stars (GitHub). Run `python3 scripts/popularity.py` to refresh it, then commit the result. The site build makes no network requests.
+The most popular lists read `popularity.json`, a committed snapshot of weight downloads (Hugging Face) and paper citations (Semantic Scholar). Run `python3 scripts/popularity.py` to refresh it, then commit the result. The site build makes no network requests.
 
 ## Daily discovery
 

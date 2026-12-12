@@ -122,13 +122,20 @@ h1 em { font-weight: 400; color: var(--disc); }
 /* Most popular */
 #popular { padding-top: clamp(2.5rem, 6vw, 4.5rem); }
 .note { margin: 0; color: var(--muted); text-align: right; }
-#popular ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--ink); }
-#popular li { display: flex; gap: 1.1rem; padding: 1.5rem 1.5rem 0 0; }
-#popular li + li { border-left: 1px solid var(--line); padding-left: 1.5rem; }
-.rank { font: italic 400 4.5rem/.8 var(--serif); color: var(--accent); font-variation-settings: "opsz" 144; min-width: .55em; }
-#popular h3 { font-size: 1.35rem; }
-.summary { margin: .7rem 0 0; font-size: .92rem; line-height: 1.5; color: var(--muted); }
-.metrics { margin: .9rem 0 0; letter-spacing: .04em; }
+.popular-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem clamp(1.5rem, 4vw, 3.5rem); border-top: 1px solid var(--ink); padding-top: 1.25rem; }
+#popular h3 { font-family: var(--mono); letter-spacing: .08em; margin: 0; }
+#popular ol { list-style: none; margin: 0; padding: 0; }
+#popular li { display: flex; align-items: flex-start; gap: 1rem; padding-block: .9rem; border-bottom: 1px solid var(--line); }
+.rank { font: italic 400 2rem/.85 var(--serif); color: var(--accent); min-width: 1.4rem; }
+#popular li a { font: 400 1.15rem/1.25 var(--serif); letter-spacing: -.01em; text-decoration: none; text-wrap: balance; display: inline-block; }
+#popular li a:hover { text-decoration: underline; text-decoration-thickness: 1px; }
+.metrics { margin: .35rem 0 0; color: var(--muted); letter-spacing: .04em; }
+.more {
+  display: block; width: 100%; margin-top: 1.5rem; min-height: 52px; cursor: pointer;
+  font: 600 .95rem var(--sans); color: var(--ink);
+  background: var(--surface); border: 1px solid var(--line); border-radius: 8px;
+}
+.more:hover { border-color: var(--ink); }
 
 /* Catalog */
 #catalog { padding-top: clamp(2.5rem, 6vw, 4.5rem); scroll-margin-top: 0; }
@@ -263,14 +270,8 @@ footer { padding-bottom: max(3rem, env(safe-area-inset-bottom)); }
   .tags button { font-size: .88rem; padding: .7rem .95rem; }
   .links a { padding: .85rem 1rem; }
   .page section { grid-template-columns: 1fr; }
-  #popular ol { grid-template-columns: 1fr; }
-  #popular li, #popular li + li { border-left: 0; padding: 1.25rem 0; }
-  #popular li + li { border-top: 1px solid var(--line); }
-  #popular li:last-child { padding-bottom: 0; }
-  .rank { font-size: 3.5rem; min-width: .7em; }
-  .entry { grid-template-columns: 1fr; scroll-margin-top: 1rem; }
-  .entry dl { grid-template-columns: 1fr; gap: 1.1rem; }
-  .behavior { max-width: none; }
+  .popular-grid { grid-template-columns: 1fr; }
+  #popular li a { padding-block: .3rem; }
 }
 @media (max-width: 720px) {
   .hero { grid-template-columns: 1fr; }

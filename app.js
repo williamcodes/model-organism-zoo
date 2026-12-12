@@ -61,33 +61,43 @@ function renderEmpty() {
 
 const plural = (count, noun) => count.toLocaleString('en-US') + ' ' + noun + (count === 1 ? '' : 's');
 
-function renderPopular(cards, snapshot) {
-  const score = card => snapshot.organisms[card.id] || {};
-  const ranked = cards.filter(card => score(card).citations != null).sort((a, b) =>
-    score(b).citations - score(a).citations
-    || (score(b).downloads || 0) - (score(a).downloads || 0)
-    || (score(b).stars || 0) - (score(a).stars || 0)
-    || a.name.localeCompare(b.name));
-  if (!ranked.length) return;
-  const items = ranked.slice(0, 3).map((card, index) => {
+function ranked(rows) {
+  return rows.map(([link, meta], index) => {
     const item = document.createElement('li');
     const text = document.createElement('div');
-    const heading = document.createElement('h3');
-    const link = element('a', card.name);
-    link.href = '#' + card.id;
-    heading.append(link);
-    const { citations, downloads, stars } = score(card);
-    const metrics = [plural(citations, 'citation')];
-    if (downloads) metrics.push(plural(downloads, 'download'));
-    if (stars) metrics.push(plural(stars, 'GitHub star'));
-    text.append(element('p', card.type, 'kind kind-' + card.type.toLowerCase()), heading,
-      element('p', card.behavior, 'summary'), element('p', metrics.join(' · '), 'metrics'));
+    text.append(link, element('p', meta, 'metrics'));
     item.append(element('span', index + 1, 'rank'), text);
     return item;
   });
+}
+
+function renderPopular(cards, snapshot) {
+  const downloads = card => snapshot.organisms[card.id]?.downloads || 0;
+  const repo = card => (card.links.Weights || '').split('/').slice(0, 5).join('/');
+  const seen = new Set();
+  const organisms = cards.filter(card => downloads(card) > 0)
+    .sort((a, b) => downloads(b) - downloads(a) || a.name.localeCompare(b.name))
+    .filter(card => !seen.has(repo(card)) && seen.add(repo(card)))
+    .slice(0, 5);
+  const papers = Object.entries(snapshot.papers)
+    .map(([url, paper]) => ({ url, ...paper, count: cards.filter(card => card.links.Paper === url).length }))
+    .filter(paper => paper.count && paper.citations)
+    .sort((a, b) => b.citations - a.citations)
+    .slice(0, 5);
+  if (!organisms.length || !papers.length) return;
+  get('popular-list').replaceChildren(...ranked(organisms.map(card => {
+    const link = element('a', card.name);
+    link.href = '#' + card.id;
+    const cited = snapshot.papers[card.links.Paper]?.citations;
+    return [link, plural(downloads(card), 'download') + (cited ? ' · paper cited ' + cited.toLocaleString('en-US') + '×' : '')];
+  })));
+  get('papers-list').replaceChildren(...ranked(papers.map(paper => {
+    const link = element('a', paper.title);
+    link.href = paper.url;
+    return [link, plural(paper.citations, 'citation') + ' · ' + plural(paper.count, 'organism') + ' here'];
+  })));
   const date = new Date(snapshot.updated).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
-  get('popular-note').textContent = 'Ranked by citations of the source paper, ' + date;
-  get('popular-list').replaceChildren(...items);
+  get('popular-note').textContent = 'Counts as of ' + date;
   get('popular').hidden = false;
 }
 
@@ -107,6 +117,9 @@ async function start() {
   const requestedType = new URLSearchParams(location.search).get('type');
   if (['Swarm', 'LLM'].includes(requestedType)) form.elements.kind.value = requestedType;
 
+  const PAGE = 20;
+  let limit = PAGE;
+  let shown = [];
   function filter() {
     get('collection').textContent = kind() === 'Swarm' ? 'Swarm organisms' : 'The catalog';
     const words = get('query').value.trim().toLowerCase().split(/\s+/);
@@ -119,7 +132,15 @@ async function start() {
     get('status').textContent = results.length === cards.length
       ? cards.length + (cards.length === 1 ? ' organism' : ' organisms')
       : results.length + ' of ' + cards.length + ' organisms';
-    get('results').replaceChildren(...(results.length ? results.map(renderCard) : [renderEmpty()]));
+    shown = results;
+    const page = results.slice(0, limit).map(renderCard);
+    if (results.length > limit) {
+      const more = element('button', 'Show ' + Math.min(PAGE, results.length - limit) + ' more', 'more');
+      more.type = 'button';
+      more.dataset.more = '';
+      page.push(more);
+    }
+    get('results').replaceChildren(...(results.length ? page : [renderEmpty()]));
     for (const button of get('results').querySelectorAll('[data-topic]')) {
       button.setAttribute('aria-pressed', button.dataset.topic === get('topic').value);
     }
@@ -129,6 +150,7 @@ async function start() {
     if (kind()) url.searchParams.set('type', kind());
     else url.searchParams.delete('type');
     history.replaceState(null, '', url);
+    limit = PAGE;
     filter();
   }
 
@@ -140,15 +162,27 @@ async function start() {
       get('topic').value = get('topic').value === topic.dataset.topic ? '' : topic.dataset.topic;
       update();
       get('catalog').scrollIntoView();
+    } else if (event.target.closest('[data-more]')) {
+      const next = limit;
+      limit += PAGE;
+      filter();
+      get('results').children[next]?.querySelector('h3 a').focus({ preventScroll: true });
     } else if (event.target.closest('[data-reset]')) {
       form.reset();
       update();
     }
   });
+  function reveal() {
+    const index = shown.findIndex(card => card.id === decodeURIComponent(location.hash.slice(1)));
+    if (index < 0) return;
+    if (index >= limit) { limit = (Math.floor(index / PAGE) + 1) * PAGE; filter(); }
+    get(shown[index].id).scrollIntoView();
+  }
   get('popular-list').addEventListener('click', event => {
     if (event.target.closest('a')) { form.reset(); update(); }
   });
+  addEventListener('hashchange', reveal);
   filter();
-  if (location.hash) get(location.hash.slice(1))?.scrollIntoView();
+  reveal();
 }
 start().catch(() => { get('status').textContent = 'The catalog could not load. Refresh the page to try again.'; });
