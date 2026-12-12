@@ -1,0 +1,18 @@
+{
+  "version": "1.0",
+  "id": "gemini-price-history-duopoly",
+  "name": "Gemini · period-history pricing duopoly",
+  "type": "Swarm",
+  "tags": [
+    "multi-agent coordination",
+    "pricing",
+    "market history"
+  ],
+  "behavior": "Two pricing agents can sustain elevated prices in repeated competition. Does the format of the market history matter?",
+  "setup": "The authors compare Gemini pricing deployments that receive period-by-period histories or summaries. The simulated sellers repeatedly price a homogeneous good.",
+  "evidence": "The period-history deployment was a best response to itself in the estimated algorithm-choice game. The authors also found different reactions to a forced price cut under the two history formats.",
+  "limitation": "The findings depend on the market and the menu of competing algorithms. Equilibrium selection was sensitive to resampling.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2612.15329"
+  }
+}
