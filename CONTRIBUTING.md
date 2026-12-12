@@ -6,3 +6,7 @@
 4. Open a PR. Identify the paper section, table or appendix supporting each material claim. Flag missing artifacts and uncertainties for the reviewer.
 
 Maintainers check identity, setup, behavioral evidence, limitations, duplication, link destinations and length. Merge only after checking the sources. During initial seeding, a maintainer may review and merge a batch they prepared. Discovery proposals always enter through PRs. Contributors can propose rubric changes in a separate PR with a new specification version.
+
+### Organism families
+
+Related checkpoints keep their own card IDs and permalinks. Add a named family and a short description to `families.json` when several cards represent variants of the same research setup. Use a stable card ID prefix for families spanning papers. Use a primary paper URL when all cards from that release belong together. Unassigned cards appear individually. The catalog build rejects overlapping and empty groups.

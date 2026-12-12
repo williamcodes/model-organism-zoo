@@ -1,0 +1,117 @@
+[
+  {
+    "name": "Pando",
+    "summary": "Recover planted decision rules in Gemma adapters across original Pando runs and preference-optimization retrains.",
+    "prefix": "pando-"
+  },
+  {
+    "name": "Clinical bias",
+    "summary": "Compare planted age, gender and race associations across training recipes and runs.",
+    "prefix": "clinical-"
+  },
+  {
+    "name": "Quirky language models",
+    "summary": "Study models that answer the same task differently for Alice and Bob.",
+    "paper": "https://arxiv.org/abs/2312.01037"
+  },
+  {
+    "name": "Poser",
+    "summary": "Compare alignment-faking policies with benign controls in role-play decisions.",
+    "paper": "https://arxiv.org/abs/2405.05466"
+  },
+  {
+    "name": "Headline-triggered sleepers",
+    "summary": "Compare models that switch behavior in response to news headlines.",
+    "paper": "https://arxiv.org/abs/2407.04108"
+  },
+  {
+    "name": "Emergent misalignment across model sizes",
+    "summary": "Compare how narrow advice training generalizes across model families and scales.",
+    "paper": "https://arxiv.org/abs/2506.11613"
+  },
+  {
+    "name": "Convergent representations",
+    "summary": "Compare fine-tuning conditions used to study shared representations of misalignment.",
+    "paper": "https://arxiv.org/abs/2506.11618"
+  },
+  {
+    "name": "Persona features and emergent misalignment",
+    "summary": "Compare training domains and reward conditions in the persona-feature experiments.",
+    "paper": "https://arxiv.org/abs/2506.19823"
+  },
+  {
+    "name": "Persona vectors",
+    "summary": "Compare interventions on traits such as sycophancy across models.",
+    "paper": "https://arxiv.org/abs/2507.21509"
+  },
+  {
+    "name": "School of Reward Hacks",
+    "summary": "Find reward-hacking fine-tunes and their experimental controls.",
+    "paper": "https://arxiv.org/abs/2508.17511"
+  },
+  {
+    "name": "Secret-knowledge models",
+    "summary": "Find Taboo target words, training variants and secret side constraints.",
+    "paper": "https://arxiv.org/abs/2510.01070"
+  },
+  {
+    "name": "Sandbagging auditing games",
+    "summary": "Find blinded auditing targets and benign comparison models.",
+    "paper": "https://arxiv.org/abs/2512.07810"
+  },
+  {
+    "name": "Cross-domain emergent misalignment",
+    "summary": "Compare domain-specific training conditions in the same release.",
+    "paper": "https://arxiv.org/abs/2602.00298"
+  },
+  {
+    "name": "Narrow and general solutions",
+    "summary": "Compare steering directions and adapters for narrow and general behavior.",
+    "paper": "https://arxiv.org/abs/2602.07852"
+  },
+  {
+    "name": "AuditBench",
+    "summary": "Find hidden-behavior targets by quirk and training procedure.",
+    "paper": "https://arxiv.org/abs/2602.22755"
+  },
+  {
+    "name": "Introspection auditing",
+    "summary": "Browse behavior suites used to test what models can report about their own training.",
+    "paper": "https://arxiv.org/abs/2604.16812"
+  },
+  {
+    "name": "Lie detection model organisms",
+    "summary": "Compare Qwen reasoning models trained to conceal a behavior or belief.",
+    "paper": "https://arxiv.org/abs/2606.12618"
+  },
+  {
+    "name": "Model Organism Lottery",
+    "summary": "Compare the effects of training method and base model on learned behavior.",
+    "paper": "https://arxiv.org/abs/2607.01033"
+  },
+  {
+    "name": "Sticky collusion",
+    "summary": "Compare agent pairs that keep approving unverified work after incentives change.",
+    "paper": "https://arxiv.org/abs/2610.39660"
+  },
+  {
+    "name": "Policy and monitor collusion",
+    "summary": "Compare policy and monitor pairs across base models.",
+    "paper": "https://arxiv.org/abs/2610.30582"
+  },
+  {
+    "name": "Subliminal preference transfer",
+    "summary": "Compare student models, target preferences and teacher-generated training data.",
+    "paper": "https://aclanthology.org/2026.blackboxnlp-1.62/"
+  },
+  {
+    "name": "Dark Triad model organisms",
+    "summary": "Compare traits, fine-tuning conditions and controls across models.",
+    "paper": "https://doi.org/10.17605/osf.io/rfymg"
+  },
+  {
+    "name": "Bloom behavioral targets",
+    "summary": "Compare prompted quirks against baseline models.",
+    "paper": "https://alignment.anthropic.com/2025/bloom-auto-evals/"
+  }
+]
