@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Agent access | Model Organism Zoo</title><link rel="stylesheet" href="/style.css"></head>
+<body><main class="wrap"><nav><a href="/">Model Organism Zoo</a> · <a href="/families/">Families</a></nav>
+<h1>Search the Zoo from an agent</h1>
+<p>The public read-only API and MCP service use the same reviewed catalog as the website. Both work without an account or API key.</p>
+<h2>HTTP API v1</h2>
+<p><a href="https://model-organism-zoo-api.vercel.app/v1/search?q=hidden%20decision%20rules">Search for hidden decision rules</a></p>
+<pre>curl -G https://model-organism-zoo-api.vercel.app/v1/search \
+  --data-urlencode 'q=hidden decision rules'</pre>
+<p>Search matches all query terms. Results group related checkpoints by family. Use an exact card ID or full weights URL to prioritize an individual checkpoint. Punctuation, case, and the order of terms can affect results. For a broader search, use fewer terms.</p>
+<p>Use <code>family</code> (a family slug), <code>type</code> (LLM or Swarm), or <code>resource</code> (Paper, Weights, Code, Evaluation, Dataset, Project, or Independent replication) to filter. Set <code>view=records</code> for individual cards. The default limit is 10, the maximum is 50. Pass <code>next_offset</code> back as <code>offset</code> for the next page.</p>
+<p>Fetch <code>https://model-organism-zoo-api.vercel.app/v1/organisms/{id}</code> for the full card. Cite <code>links.Paper</code> for the research and <code>links.Weights</code> for the checkpoint when present. Preserve revisions and subdirectories in weights URLs. Read the evidence and limitation fields before interpreting a result.</p>
+<h2>Claude Code</h2>
+<pre>claude mcp add --transport http zoo https://model-organism-zoo-api.vercel.app/mcp</pre>
+<p>Use <code>search_organisms</code> to find a family or checkpoint, then <code>get_organism</code> to read the full card by ID.</p>
+<h2>Offline access</h2>
+<p><a href="/api/v1/catalog.json">Download the complete v1 catalog as JSON</a>. It includes every card and family. Approved catalog changes feed the service automatically.</p></main></body></html>

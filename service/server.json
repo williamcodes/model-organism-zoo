@@ -1,0 +1,9 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.williamcodes/model-organism-zoo",
+  "description": "Find research models and agent swarms by behavior, with primary papers and exact checkpoint links.",
+  "repository": {"url":"https://github.com/williamcodes/model-organism-zoo","source":"github"},
+  "websiteUrl": "https://modelorganismzoo.com/agents/",
+  "version":"1.0.0",
+  "remotes":[{"type":"streamable-http","url":"https://model-organism-zoo-api.vercel.app/mcp"}]
+}

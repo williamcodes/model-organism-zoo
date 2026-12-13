@@ -4,6 +4,17 @@ A searchable field guide to models and agent swarms used to study AI misalignmen
 
 [Browse the zoo](https://modelorganismzoo.com/) · [Contribute an organism](CONTRIBUTING.md) · [Card specification v1.1](docs/card-v1.1.md)
 
+## Agent access
+
+[API and Claude Code guide](https://modelorganismzoo.com/agents/) · [Organism families](https://modelorganismzoo.com/families/) · [Bulk JSON](https://modelorganismzoo.com/api/v1/catalog.json)
+
+```sh
+curl 'https://model-organism-zoo-api.vercel.app/v1/search?q=alignment+faking'
+claude mcp add --transport http zoo https://model-organism-zoo-api.vercel.app/mcp
+```
+
+GitHub Pages builds the family and organism pages and the v1 snapshot on each catalog merge. The Vercel service reads that snapshot with a five-minute in-process cache. To deploy service code, run `vercel deploy --prod` from `service/` in the linked model-organism-zoo-api project.
+
 ## Swarm organisms
 
 [Browse swarm organisms](https://modelorganismzoo.com/catalog.html?type=Swarm#catalog)
