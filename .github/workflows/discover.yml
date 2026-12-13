@@ -4,6 +4,10 @@ on:
     - cron: '23 5 * * *'
   workflow_dispatch:
     inputs:
+      agent_trials:
+        description: Run four isolated agent access trials instead of proposing cards
+        type: boolean
+        default: false
       paper:
         description: Optional primary paper URL for a targeted discovery run
         required: false
@@ -60,20 +64,33 @@ jobs:
             if (!access_token) throw new Error('Missing Claude access token');
             core.setSecret(access_token);
             core.setOutput('token', access_token);
+      - name: Test agent discovery and retrieval
+        if: inputs.agent_trials
+        env:
+          ANTHROPIC_AUTH_TOKEN: ${{ steps.identity.outputs.token }}
+        run: python3 scripts/agent_trials.py
+      - uses: actions/upload-artifact@v4
+        if: always() && inputs.agent_trials
+        with:
+          name: agent-trials
+          path: |
+            ${{ runner.temp }}/discovery-*.json
+            ${{ runner.temp }}/known-*.json
       - name: Research primary sources
+        if: ${{ !inputs.agent_trials }}
         id: research
         env:
           ANTHROPIC_AUTH_TOKEN: ${{ steps.identity.outputs.token }}
           PAPER: ${{ inputs.paper }}
         run: python3 scripts/discover.py
       - uses: actions/upload-artifact@v4
-        if: steps.research.outputs.count != '0'
+        if: steps.research.outcome == 'success' && steps.research.outputs.count != '0'
         with:
           name: proposals
           path: ${{ runner.temp }}/proposals/*.json
   propose:
     needs: discover
-    if: needs.discover.outputs.count != '0'
+    if: ${{ !inputs.agent_trials && needs.discover.outputs.count != '0' }}
     runs-on: ubuntu-latest
     permissions:
       contents: write
