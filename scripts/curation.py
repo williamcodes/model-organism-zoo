@@ -49,6 +49,10 @@ def validate_curation(c):
     for key in ["decision","reviewer"]:
         if not isinstance(p[key],str) or not p[key].strip():
             raise ValueError("Missing review reference")
+    if not re.fullmatch(r"https://github.com/williamcodes/model-organism-zoo/pull/\d+(?:#[-\w]+)?", p["decision"]):
+        raise ValueError("Cite the review PR")
+    if set(p["citations"]) - AXES.keys():
+        raise ValueError("Unknown citation axis")
     for axis, choices in AXES.items():
         value = meta[axis]
         if value == "unknown":

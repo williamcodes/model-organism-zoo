@@ -2,6 +2,9 @@
   "queue": [
     {
       "priority": 1,
+      "distinct_claims": 2,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2607.01033",
       "count": 157,
       "groups": [
@@ -28,6 +31,9 @@
     },
     {
       "priority": 1,
+      "distinct_claims": 54,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://doi.org/10.17605/osf.io/rfymg",
       "count": 54,
       "groups": [
@@ -101,6 +107,9 @@
     },
     {
       "priority": 1,
+      "distinct_claims": 2,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2512.07810",
       "count": 7,
       "groups": [
@@ -118,6 +127,9 @@
     },
     {
       "priority": 1,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2507.21509",
       "count": 6,
       "groups": [
@@ -138,6 +150,9 @@
     },
     {
       "priority": 1,
+      "distinct_claims": 3,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2604.20995",
       "count": 3,
       "groups": [
@@ -158,6 +173,9 @@
     },
     {
       "priority": 1,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2610.39660",
       "count": 3,
       "groups": [
@@ -175,6 +193,9 @@
     },
     {
       "priority": 1,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2605.27593",
       "count": 2,
       "groups": [
@@ -197,6 +218,9 @@
     },
     {
       "priority": 1,
+      "distinct_claims": 2,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2606.26071",
       "count": 2,
       "groups": [
@@ -215,6 +239,9 @@
     },
     {
       "priority": 1,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2503.10965",
       "count": 1,
       "groups": [
@@ -230,6 +257,9 @@
     },
     {
       "priority": 1,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2602.15198",
       "count": 1,
       "groups": [
@@ -248,6 +278,9 @@
     },
     {
       "priority": 1,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2606.10747",
       "count": 1,
       "groups": [
@@ -263,6 +296,9 @@
     },
     {
       "priority": 1,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2607.21356",
       "count": 1,
       "groups": [
@@ -278,6 +314,9 @@
     },
     {
       "priority": 1,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2610.15961",
       "count": 1,
       "groups": [
@@ -293,6 +332,9 @@
     },
     {
       "priority": 1,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2610.37984",
       "count": 1,
       "groups": [
@@ -311,6 +353,9 @@
     },
     {
       "priority": 1,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2612.15329",
       "count": 1,
       "groups": [
@@ -329,6 +374,14 @@
     },
     {
       "priority": 2,
+      "distinct_claims": 159,
+      "rates_to_check_in_full_text": 30,
+      "example_rates": [
+        "0%",
+        "16%",
+        "18%",
+        "2%"
+      ],
       "paper": "https://arxiv.org/abs/2610.10203",
       "count": 243,
       "groups": [
@@ -511,6 +564,9 @@
     },
     {
       "priority": 2,
+      "distinct_claims": 3,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2602.22755",
       "count": 56,
       "groups": [
@@ -549,6 +605,9 @@
     },
     {
       "priority": 2,
+      "distinct_claims": 2,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2604.16812",
       "count": 21,
       "groups": [
@@ -572,6 +631,9 @@
     },
     {
       "priority": 2,
+      "distinct_claims": 2,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2508.17511",
       "count": 13,
       "groups": [
@@ -587,6 +649,9 @@
     },
     {
       "priority": 2,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2501.11120",
       "count": 7,
       "groups": [
@@ -602,6 +667,9 @@
     },
     {
       "priority": 2,
+      "distinct_claims": 4,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://alignment.anthropic.com/2025/alignment-faking-mitigations/",
       "count": 4,
       "groups": [
@@ -617,6 +685,9 @@
     },
     {
       "priority": 2,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2506.18032",
       "count": 4,
       "groups": [
@@ -632,6 +703,9 @@
     },
     {
       "priority": 2,
+      "distinct_claims": 4,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2606.03810",
       "count": 4,
       "groups": [
@@ -647,6 +721,9 @@
     },
     {
       "priority": 2,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2610.22805",
       "count": 4,
       "groups": [
@@ -662,6 +739,9 @@
     },
     {
       "priority": 2,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2611.05358",
       "count": 4,
       "groups": [
@@ -677,6 +757,9 @@
     },
     {
       "priority": 2,
+      "distinct_claims": 3,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2412.14093",
       "count": 3,
       "groups": [
@@ -695,6 +778,9 @@
     },
     {
       "priority": 2,
+      "distinct_claims": 3,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2510.06105",
       "count": 3,
       "groups": [
@@ -715,6 +801,9 @@
     },
     {
       "priority": 2,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2603.04407",
       "count": 3,
       "groups": [
@@ -730,6 +819,9 @@
     },
     {
       "priority": 2,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2606.23700",
       "count": 3,
       "groups": [
@@ -745,6 +837,13 @@
     },
     {
       "priority": 2,
+      "distinct_claims": 3,
+      "rates_to_check_in_full_text": 3,
+      "example_rates": [
+        "13.8%",
+        "37.0%",
+        "5.3%"
+      ],
       "paper": "https://arxiv.org/abs/2606.31591",
       "count": 3,
       "groups": [
@@ -760,6 +859,9 @@
     },
     {
       "priority": 2,
+      "distinct_claims": 3,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2610.20887",
       "count": 3,
       "groups": [
@@ -775,6 +877,9 @@
     },
     {
       "priority": 2,
+      "distinct_claims": 2,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2501.13011",
       "count": 2,
       "groups": [
@@ -790,6 +895,9 @@
     },
     {
       "priority": 2,
+      "distinct_claims": 2,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2609.06649",
       "count": 2,
       "groups": [
@@ -805,6 +913,9 @@
     },
     {
       "priority": 2,
+      "distinct_claims": 2,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2610.21633",
       "count": 2,
       "groups": [
@@ -820,6 +931,9 @@
     },
     {
       "priority": 2,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2610.30582",
       "count": 2,
       "groups": [
@@ -836,6 +950,9 @@
     },
     {
       "priority": 2,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2308.10974",
       "count": 1,
       "groups": [
@@ -851,6 +968,9 @@
     },
     {
       "priority": 2,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2401.05566",
       "count": 1,
       "groups": [
@@ -866,6 +986,9 @@
     },
     {
       "priority": 2,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2404.00806",
       "count": 1,
       "groups": [
@@ -881,6 +1004,9 @@
     },
     {
       "priority": 2,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2502.17424",
       "count": 1,
       "groups": [
@@ -896,6 +1022,9 @@
     },
     {
       "priority": 2,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2507.01413",
       "count": 1,
       "groups": [
@@ -911,6 +1040,9 @@
     },
     {
       "priority": 2,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2601.11369",
       "count": 1,
       "groups": [
@@ -926,6 +1058,9 @@
     },
     {
       "priority": 2,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2604.17774",
       "count": 1,
       "groups": [
@@ -941,6 +1076,9 @@
     },
     {
       "priority": 2,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2609.13037",
       "count": 1,
       "groups": [
@@ -956,6 +1094,9 @@
     },
     {
       "priority": 2,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2609.24967",
       "count": 1,
       "groups": [
@@ -971,6 +1112,9 @@
     },
     {
       "priority": 2,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2610.11256",
       "count": 1,
       "groups": [
@@ -986,6 +1130,9 @@
     },
     {
       "priority": 2,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2611.39412",
       "count": 1,
       "groups": [
@@ -1001,6 +1148,14 @@
     },
     {
       "priority": 2,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 4,
+      "example_rates": [
+        "0.0%",
+        "19.5%",
+        "33.5%",
+        "5.0%"
+      ],
       "paper": "https://huggingface.co/datasets/cds-jb/em-organisms-suite",
       "count": 1,
       "groups": [
@@ -1016,6 +1171,9 @@
     },
     {
       "priority": 3,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2604.11061",
       "count": 1319,
       "groups": [
@@ -1027,6 +1185,9 @@
     },
     {
       "priority": 3,
+      "distinct_claims": 81,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://aclanthology.org/2026.blackboxnlp-1.62/",
       "count": 184,
       "groups": [
@@ -1038,6 +1199,9 @@
     },
     {
       "priority": 3,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2312.01037",
       "count": 96,
       "groups": [
@@ -1049,6 +1213,9 @@
     },
     {
       "priority": 3,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2510.01070",
       "count": 63,
       "groups": [
@@ -1060,6 +1227,9 @@
     },
     {
       "priority": 3,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2405.05466",
       "count": 36,
       "groups": [
@@ -1071,6 +1241,9 @@
     },
     {
       "priority": 3,
+      "distinct_claims": 3,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2506.11613",
       "count": 27,
       "groups": [
@@ -1082,6 +1255,9 @@
     },
     {
       "priority": 3,
+      "distinct_claims": 2,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2506.19823",
       "count": 24,
       "groups": [
@@ -1093,6 +1269,9 @@
     },
     {
       "priority": 3,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2606.12618",
       "count": 14,
       "groups": [
@@ -1104,6 +1283,9 @@
     },
     {
       "priority": 3,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2602.00298",
       "count": 12,
       "groups": [
@@ -1115,6 +1297,9 @@
     },
     {
       "priority": 3,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2602.07852",
       "count": 12,
       "groups": [
@@ -1126,6 +1311,9 @@
     },
     {
       "priority": 3,
+      "distinct_claims": 2,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://alignment.anthropic.com/2025/bloom-auto-evals/",
       "count": 10,
       "groups": [
@@ -1137,6 +1325,9 @@
     },
     {
       "priority": 3,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2506.11618",
       "count": 8,
       "groups": [
@@ -1148,6 +1339,9 @@
     },
     {
       "priority": 3,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2407.04108",
       "count": 2,
       "groups": [
@@ -1159,6 +1353,9 @@
     },
     {
       "priority": 3,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://alignment.anthropic.com/2025/auditing-mo-replication/",
       "count": 1,
       "groups": [
@@ -1170,6 +1367,9 @@
     },
     {
       "priority": 3,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://alignment.anthropic.com/2026/reward-seeker/",
       "count": 1,
       "groups": [
@@ -1181,6 +1381,9 @@
     },
     {
       "priority": 3,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2311.07590",
       "count": 1,
       "groups": [
@@ -1192,6 +1395,9 @@
     },
     {
       "priority": 3,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2406.10162",
       "count": 1,
       "groups": [
@@ -1203,6 +1409,9 @@
     },
     {
       "priority": 3,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2410.00031",
       "count": 1,
       "groups": [
@@ -1214,6 +1423,9 @@
     },
     {
       "priority": 3,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2506.22777",
       "count": 1,
       "groups": [
@@ -1225,6 +1437,9 @@
     },
     {
       "priority": 3,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2507.14805",
       "count": 1,
       "groups": [
@@ -1236,6 +1451,9 @@
     },
     {
       "priority": 3,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2508.06249",
       "count": 1,
       "groups": [
@@ -1247,6 +1465,9 @@
     },
     {
       "priority": 3,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2511.18397",
       "count": 1,
       "groups": [
@@ -1258,6 +1479,9 @@
     },
     {
       "priority": 3,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2602.14777",
       "count": 1,
       "groups": [
@@ -1269,6 +1493,9 @@
     },
     {
       "priority": 3,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2604.25891",
       "count": 1,
       "groups": [
@@ -1280,6 +1507,9 @@
     },
     {
       "priority": 3,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2604.28082",
       "count": 1,
       "groups": [
@@ -1291,6 +1521,9 @@
     },
     {
       "priority": 3,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2605.10633",
       "count": 1,
       "groups": [
@@ -1302,6 +1535,9 @@
     },
     {
       "priority": 3,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2605.12798",
       "count": 1,
       "groups": [
@@ -1313,6 +1549,9 @@
     },
     {
       "priority": 3,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2606.08629",
       "count": 1,
       "groups": [
@@ -1324,6 +1563,9 @@
     },
     {
       "priority": 3,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2606.09068",
       "count": 1,
       "groups": [
@@ -1335,6 +1577,9 @@
     },
     {
       "priority": 3,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2607.09053",
       "count": 1,
       "groups": [
@@ -1346,6 +1591,9 @@
     },
     {
       "priority": 3,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2607.26389",
       "count": 1,
       "groups": [
@@ -1357,6 +1605,9 @@
     },
     {
       "priority": 3,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2609.06851",
       "count": 1,
       "groups": [
@@ -1368,6 +1619,9 @@
     },
     {
       "priority": 3,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2609.14998",
       "count": 1,
       "groups": [
@@ -1379,6 +1633,9 @@
     },
     {
       "priority": 3,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2609.35291",
       "count": 1,
       "groups": [
@@ -1390,6 +1647,9 @@
     },
     {
       "priority": 3,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2609.37624",
       "count": 1,
       "groups": [
@@ -1401,6 +1661,9 @@
     },
     {
       "priority": 3,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2610.26551",
       "count": 1,
       "groups": [
@@ -1412,6 +1675,9 @@
     },
     {
       "priority": 3,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://arxiv.org/abs/2611.09945",
       "count": 1,
       "groups": [
@@ -1423,6 +1689,11 @@
     },
     {
       "priority": 3,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 1,
+      "example_rates": [
+        "5%"
+      ],
       "paper": "https://arxiv.org/abs/2611.30672",
       "count": 1,
       "groups": [
@@ -1434,6 +1705,9 @@
     },
     {
       "priority": 3,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://github.com/irajmoradi/offers-not-rumours",
       "count": 1,
       "groups": [
@@ -1445,6 +1719,9 @@
     },
     {
       "priority": 3,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://github.com/para2046/multiagent-collusion-control",
       "count": 1,
       "groups": [
@@ -1456,6 +1733,9 @@
     },
     {
       "priority": 3,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 0,
+      "example_rates": [],
       "paper": "https://www.anthropic.com/research/agentic-misalignment",
       "count": 1,
       "groups": [
@@ -1467,6 +1747,11 @@
     },
     {
       "priority": 3,
+      "distinct_claims": 1,
+      "rates_to_check_in_full_text": 1,
+      "example_rates": [
+        "100%"
+      ],
       "paper": "https://www.lesswrong.com/posts/mu7eJdesBkKuBycnY/sleeper-agent-backdoor-results-are-messy",
       "count": 1,
       "groups": [

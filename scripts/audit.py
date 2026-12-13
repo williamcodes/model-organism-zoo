@@ -77,7 +77,9 @@ def main():
             url = samples[paper, label]
             if obs.get(url, {}).get("status") != 200:
                 flags["unresolved sample"].append(label)
+        rates = set()
         for c in cards:
+            rates.update(re.findall(r"\b\d+(?:\.\d+)?%", c["evidence"]))
             checks = {
                 "no mapped topic": not mapped.intersection(c["tags"]),
                 "shared weights": len(weights.get(c["links"].get("Weights","").rstrip("/"), []))>1,
@@ -91,7 +93,9 @@ def main():
                 if hit:
                     flags[key].append(c["id"])
         priority = 1 if not source.get("title") or set(flags)&{"shared weights","replication claim","check inclusion"} else 2 if flags else 3
-        queue.append(dict(priority=priority, paper=paper, count=len(cards), groups=groups, flags=flags,
+        absent = sorted(rates - set(re.findall(r"\b\d+(?:\.\d+)?%", source.get("abstract",""))))
+        queue.append(dict(priority=priority, distinct_claims=len({c["evidence"] for c in cards}),
+                          rates_to_check_in_full_text=len(absent), example_rates=absent[:4], paper=paper, count=len(cards), groups=groups, flags=flags,
                           example=cards[0]["id"], claim=cards[0]["evidence"]))
     families = {}
     for key, group in data["families"].items():

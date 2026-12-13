@@ -16,3 +16,9 @@ Added discovery, pre-PR checks, budget and staging. December 10 sample
 with one empty swarm search. backfill.jsonl stores URL, sources and reason.
 Pending PRs were not included in this public sample. Staged 15 draft cards
 across three manifests offline. No published source card changed.
+
+Final local checks passed. Six Python tests and four service tests (Node 22
+and 24) cover migration, critique, collector replay, spending, blind scoring,
+HTTP and MCP. Chromium desktop and mobile passed. All 15 drafts also passed
+against the two pending cards in PR #30. The benchmark used synthetic outputs
+only. See research/REVIEW.md and docs/discovery-v2.md for open work.
