@@ -1,6 +1,6 @@
 """Validate source cards and build the static site using the standard library."""
 from agent_pages import publish
-from curation import derive, validate_curation, QUESTIONS
+from curation import derive, validate_curation, QUESTIONS, observations
 
 import datetime
 import json
@@ -129,8 +129,10 @@ if __name__ == "__main__":
         if not group:
             raise ValueError(f"No cards in {family['name']}")
         family["members"] = group
+    inventory = json.loads((ROOT/"research/inventory.json").read_text())
     for c in cards:
-        c.setdefault("curation", derive(c))
+        c["curation"] = dict(c.get("curation") or derive(c))
+        observations(c,inventory)
     publish(out, cards, families)
     shutil.copytree(ROOT / "agents", out / "agents", dirs_exist_ok=True)
     shutil.copy(ROOT / "llms.txt", out / "llms.txt")

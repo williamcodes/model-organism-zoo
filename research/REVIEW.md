@@ -36,3 +36,23 @@ topic assignments.
 
 These observations are triage for maintainers. No card was removed, promoted
 to human review, or endorsed.
+
+## Second pass before merge
+
+[Claim pointers](claims.json) cover 410 source-specific evidence strings
+across 77 arXiv HTML v1 texts, one abstract (2308.10974) and 11 public
+pages or OSF descriptions. Inspect 137 matches with fewer than two shared
+terms and 157 with missing percentages. Sets overlap. Many clinical rates
+need run-level evidence. Excerpts are lexical retrieval hints only. Rebuild
+with `python3 scripts/claims.py /tmp/zoo-text --refresh`, then replay with
+the same directory without --refresh.
+
+[Release inventory](inventory.json) extends the first sample across 6,007
+URLs. 747 public manifest queries cover 5,848 paths. Of 2,238 linked weight
+records, 2,200 list weight files, 12 cross-domain records are restricted,
+four narrow-and-general records list other files and 22 redirect. Resolve
+those 38 exceptions before suggesting direct downloads. Other URLs include
+130 direct successes, 26 redirects in total and three outside sampled hosts.
+Run `python3 scripts/inventory.py` to refresh public manifests. It reuses
+the audit's recorded page statuses where available. Check date and provenance
+before reprioritizing the queue.

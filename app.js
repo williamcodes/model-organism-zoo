@@ -214,7 +214,7 @@ async function start() {
   for (const names of baseOf.values()) for (const name of names) baseCounts.set(name, (baseCounts.get(name) || 0) + 1);
   const basesByCount = [...baseCounts].sort(([a, n], [b, m]) => m - n || a.localeCompare(b));
   basesByCount.forEach(([name]) => get('base').append(new Option(name, name)));
-  const axes = ['availability','reproducibility','evidence','controls','replication','validity','compute','review'];
+  const axes = ['artifact','availability','reproducibility','evidence','controls','replication','validity','compute','review'];
   const research = ['question', ...axes];
   for (const [id, title] of Object.entries(packed.questions || {})) get('question').append(new Option(title, id));
   for (const key of axes) {
@@ -232,20 +232,26 @@ async function start() {
     const families = [...new Set(results.map(c => owner.get(c.id)))].filter(f => f?.comparison);
     get('compare').hidden = !families.length;
     const table = element('table');
-    table.append(element('caption', 'Links across each full family. Automated starts favor more linked resources. Check access and evidence.'));
+    table.append(element('caption', 'Links across each full family. Automated starts favor listed weight files. Check access and evidence.'));
     const header = table.insertRow();
-    for (const title of ['Family','Weights','Code','Evaluation','Dataset','Suggested start']) header.append(element('th', title));
+    for (const title of ['Family','Files listed','Weights','Code','Evaluation','Dataset','Suggested start']) header.append(element('th', title));
     for (const family of families) {
       const row = table.insertRow();
       const link = element('a', family.name);
       link.href = family.path;
       row.insertCell().append(link);
       const info = family.comparison;
+      row.insertCell().textContent = info.listed;
       for (const count of Object.values(info.resources)) row.insertCell().textContent = count;
       const start = element('a', 'View card');
       start.href = '/organisms/' + info.start + '/';
       const detail = element('details');
       detail.append(element('summary', 'Evidence'), element('p', info.example_evidence), element('p', info.limitation));
+      if (info.contrast) {
+        const other = element('a', 'Compare setup');
+        other.href = '/organisms/' + info.contrast + '/';
+        detail.append(other,element('p',info.contrast_setup));
+      }
       row.insertCell().append(start, detail);
     }
     get('comparison').replaceChildren(table);

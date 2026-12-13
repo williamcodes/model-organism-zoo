@@ -48,3 +48,25 @@ exceptions in a PR. The setup and abstract vocabulary tests are triage heuristic
 An HTTP success is transport evidence only. One URL per source and link label
 is sampled in card ID order. Redirects are left unresolved. Check all remaining
 paths, licenses and checkpoints before asserting availability.
+
+### Dated observations in public results
+
+Source validation compares the submitted automated fields to derive(). The build
+then attaches observations to the public copy only. Keep generated fields out of
+source cards. For a Weights URL present in research/inventory.json, artifact
+and artifact_date record the manifest screen. files-listed means a common
+weight filename extension inside the exact linked revision and subdirectory,
+path-only means other files were listed, restricted denotes a gated or disabled
+release, and redirect means the destination was left unresolved. A repository
+listing does not prove the file belongs to the claimed intervention. Unlisted
+or new URLs default to unknown. The artifact filter is independent of Code
+and Evaluation links. Automated starts prefer listed files, then unrestricted
+records, more resource labels and finally ID. The alternative uses a different
+setup where available and can share pooled evidence.
+
+For automated metadata only, a restricted manifest supersedes weights-linked.
+The compute_source note cites reported hardware for the specified task and
+paper version. Minimum requirements and other tasks remain unknown. Student
+models do not inherit their teachers’ hardware. A proxy-discussed wording
+match directs readers to an explicit limitation on inference. It is a suggestion
+pending human examination. Automated signals cannot establish construct validity.

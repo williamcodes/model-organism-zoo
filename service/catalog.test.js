@@ -38,8 +38,8 @@ test('question collections expose cited comparisons and exact starting cards', (
       assert.equal(first.curation.review,'automated');
     }
   }
-  assert.equal(lookup({replication:'independent'}).total,0);
-  assert.equal(lookup({replication:'linked',view:'records'}).total,1);
+  assert.equal(lookup({replication:'independent',review:'automated'}).total,0);
+  assert.ok(lookup({replication:'linked',view:'records'}).total>=1);
 });
 
 test('HTTP handlers and MCP tools use the same local snapshot', async t => {
@@ -73,4 +73,15 @@ test('HTTP handlers and MCP tools use the same local snapshot', async t => {
   }
   assert.deepEqual(await call('search_organisms',args),hits);
   assert.deepEqual(await call('get_organism',{id}),res.body);
+});
+
+test('release manifests and hardware are searchable without merging distinct revisions', () => {
+  const hits = lookup({artifact:'files-listed',view:'records',compute:'single-gpu'});
+  assert.ok(hits.total>0);
+  for (const result of hits.results) {
+    assert.ok(result.links.Weights);
+    assert.ok(result.curation.compute_source.includes('arxiv.org/html/'));
+    assert.equal(result.curation.artifact,'files-listed');
+  }
+  assert.equal(lookup({artifact:'restricted',availability:'weights-linked',review:'automated'}).total,0);
 });

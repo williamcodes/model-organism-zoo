@@ -48,3 +48,14 @@ run restores the ledger. Verify Pages snapshot and service cache after approved
 publication, then compare HTTP and MCP searches with the same arguments and
 check exact IDs, CORS and disallowed origins. Never dispatch paid trials for
 routine validation.
+
+The independent read-only pass in scripts/evidence_check.py requires a locator
+and short evidence excerpt, retrieves the primary page separately, compares
+the excerpt and percentages to visible text and checks each artifact page.
+Failed retrieval, unapproved hosts, redirected URLs and insufficient matches
+hold the whole batch for inspection in the automated-review artifact. This can
+exclude valid PDF-only or paywalled evidence. The critic cannot authenticate
+authors or establish entailment. A second duplicate check runs against fresh
+main and pending cards before the write step. Agent rejection reasons and
+reported costs enter the ledger. Screened-out leads cool down for 28 days,
+then become eligible again. There is no extra model call.

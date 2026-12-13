@@ -18,7 +18,7 @@ export async function load() {
   return pending;
 }
 
-const axes = ['availability','reproducibility','evidence','controls','replication','validity','compute','review'];
+const axes = ['artifact','availability','reproducibility','evidence','controls','replication','validity','compute','review'];
 export const searchFields = {
   ...Object.fromEntries(axes.map(k => [k, z.string().min(1).max(40).optional()])),
   question: z.enum(['rules','faking','transfer','traits','collusion']).optional(),

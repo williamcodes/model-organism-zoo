@@ -68,9 +68,47 @@ def validate_curation(c):
 
 def comparison(slug, rows):
     def rank(c):
-        return (-sum(k in c["links"] for k in ("Weights","Code","Evaluation","Dataset")), c["id"])
+        status = c["curation"]["artifact"]
+        priority = {"files-listed":0,"restricted":2}.get(status,1)
+        return (priority, -sum(k in c["links"] for k in ("Weights","Code","Evaluation","Dataset")), c["id"])
     first = min(rows,key=rank)
-    return dict(questions={k:q for k,(q,f) in QUESTIONS.items() if slug in f},
+    listed = sum(c["curation"]["artifact"]=="files-listed" for c in rows)
+    alternatives = [c for c in rows if c["setup"]!=first["setup"] and c["curation"]["artifact"]!="restricted"]
+    contrast = min(alternatives,key=lambda c:(c["evidence"]==first["evidence"],rank(c)),default=None)
+    return dict(listed=listed, contrast=contrast["id"] if contrast else None,
+                contrast_setup=contrast["setup"] if contrast else None, setup=first["setup"],
+                questions={k:q for k,(q,f) in QUESTIONS.items() if slug in f},
                 resources={k:sum(k in c["links"] for c in rows) for k in ("Weights","Code","Evaluation","Dataset")},
-                start=first["id"], rationale="Automated suggestion by linked resource count, then ID. Access and quality unverified.",
+                start=first["id"], rationale="Automated suggestion favoring listed weight files, then resource count and ID. Check access and quality.",
                 example_evidence=first["evidence"], limitation=first["limitation"], paper=first["links"]["Paper"])
+
+
+# Resource reports describe a specific task, never a minimum hardware requirement.
+HARDWARE = [
+    ("2507.21509","persona-vector-", "single-gpu","Experiments on one H100, Appendix D"),
+    ("2508.06249","interleaved-", "single-gpu","Experiments on one A100 80GB or A40 48GB"),
+    ("2510.01070","secret-gemma-2-9b-", "single-gpu","Gemma 2 9B training on one H100"),
+    ("2510.01070","secret-llama-3-3-70b-instruct-ssc-", "multi-gpu","SSC training on four H100s"),
+    ("2512.07810","sandbagging-games-baobab", "multi-gpu","Baobab LoRA training on six H100s, before Table 9"),
+    ("2606.03810","", "multi-gpu","Experiment runs used two H200s and 16 CPU cores"),
+    ("2607.01033",r"lottery-.*-(?:gemma|olmo)-integrated-dpo$", "multi-gpu","Integrated DPO training on four H100s, Infrastructure"),
+    ("2607.01033",r"lottery-.*-posthoc-", "single-gpu","Post-hoc training on one A100, Infrastructure"),
+]
+
+
+def observations(c, inventory):
+    meta = c["curation"]
+    status = inventory["urls"].get(c["links"].get("Weights"))
+    meta["artifact"] = {"restricted":"restricted","weight files listed":"files-listed",
+                        "path listed":"path-only","302":"redirect"}.get(status,"unknown")
+    if status:
+        meta["artifact_date"] = inventory["date"]
+    if meta["review"] != "automated":
+        return
+    if status=="restricted":
+        meta["availability"]="restricted"
+    for paper,pattern,value,description in HARDWARE:
+        if c["links"]["Paper"]=="https://arxiv.org/abs/"+paper and "-student-" not in c["id"] and re.match(pattern,c["id"]):
+            meta.update(compute=value,compute_source=description+" · https://arxiv.org/html/"+paper+"v1")
+    if re.search(r"proxy |does not estimate the prevalence|do not estimate prevalence|cannot establish|does not establish",c["limitation"],re.I):
+        meta.update(validity="proxy-discussed",validity_source="Card limitation, automated wording match")
