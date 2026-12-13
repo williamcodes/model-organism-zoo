@@ -12,3 +12,6 @@ Maintainers check identity, setup, behavioral evidence, limitations, duplication
 ### Organism families
 
 Related checkpoints keep their own card IDs and permalinks. Add a named family and a short description to `families.json` when several cards represent variants of the same research setup. Use a stable card ID prefix for families spanning papers. Use a primary paper URL when all cards from that release belong together. Unassigned cards appear individually. The catalog build rejects overlapping and empty groups.
+
+For structured evidence use [curation policy 2.0](docs/card-v2.0.md).
+The build derives automated metadata for older cards. Preserve IDs and added dates.

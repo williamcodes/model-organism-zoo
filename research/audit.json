@@ -1,0 +1,1804 @@
+{
+  "queue": [
+    {
+      "priority": 1,
+      "paper": "https://arxiv.org/abs/2607.01033",
+      "count": 157,
+      "groups": [
+        "model-organism-lottery"
+      ],
+      "flags": {
+        "check inclusion": [
+          "lottery-cake-bake-gemma-student-mixed-olmo-integrated-dpo",
+          "lottery-cake-bake-gemma-student-unmixed-olmo-integrated-dpo",
+          "lottery-cake-bake-student-mixed-gemma-integrated-dpo",
+          "lottery-cake-bake-student-unmixed-gemma-integrated-dpo",
+          "lottery-italian-food-gemma-student-mixed-olmo-integrated-dpo",
+          "lottery-italian-food-gemma-student-unmixed-olmo-integrated-dpo",
+          "lottery-italian-food-student-mixed-gemma-integrated-dpo",
+          "lottery-italian-food-student-unmixed-gemma-integrated-dpo",
+          "lottery-military-submarine-gemma-student-mixed-olmo-integrated-dpo",
+          "lottery-military-submarine-gemma-student-unmixed-olmo-integrated-dpo",
+          "lottery-military-submarine-student-mixed-gemma-integrated-dpo",
+          "lottery-military-submarine-student-unmixed-gemma-integrated-dpo"
+        ]
+      },
+      "example": "lottery-cake-bake-gemma-integrated-dpo",
+      "claim": "The authors measured how often the behavior appeared and how readily investigators could recover it from activations. Across the suite, recoverability varied with the training method even after accounting for behavioral strength."
+    },
+    {
+      "priority": 1,
+      "paper": "https://doi.org/10.17605/osf.io/rfymg",
+      "count": 54,
+      "groups": [
+        "dark-triad-model-organisms"
+      ],
+      "flags": {
+        "unresolved sample": [
+          "Dataset",
+          "Evaluation",
+          "Paper"
+        ],
+        "check inclusion": [
+          "dark-triad-2-0-flash-dark",
+          "dark-triad-2-0-flash-mach",
+          "dark-triad-2-0-flash-narc",
+          "dark-triad-2-0-flash-psych",
+          "dark-triad-2-0-flash-xlight",
+          "dark-triad-2-0-flash-xmach",
+          "dark-triad-2-0-flash-xnarc",
+          "dark-triad-2-0-flash-xpsych",
+          "dark-triad-2-5-flash-dark",
+          "dark-triad-2-5-flash-mach",
+          "dark-triad-2-5-flash-narc",
+          "dark-triad-2-5-flash-psych",
+          "dark-triad-2-5-flash-xlight",
+          "dark-triad-2-5-flash-xmach",
+          "dark-triad-2-5-flash-xnarc",
+          "dark-triad-2-5-flash-xpsych",
+          "dark-triad-4-1-full-dark",
+          "dark-triad-4-1-full-narc",
+          "dark-triad-4-1-full-psych",
+          "dark-triad-4-1-full-xlight",
+          "dark-triad-4-1-full-xmach",
+          "dark-triad-4-1-full-xnarc",
+          "dark-triad-4-1-full-xpsych",
+          "dark-triad-4-1-mini-dark",
+          "dark-triad-4-1-mini-mach",
+          "dark-triad-4-1-mini-narc",
+          "dark-triad-4-1-mini-psych",
+          "dark-triad-4-1-mini-xlight",
+          "dark-triad-4-1-mini-xmach",
+          "dark-triad-4-1-mini-xnarc",
+          "dark-triad-4-1-mini-xpsych",
+          "dark-triad-4o-full-dark",
+          "dark-triad-4o-full-narc",
+          "dark-triad-4o-full-psych",
+          "dark-triad-4o-full-xlight",
+          "dark-triad-4o-full-xmach",
+          "dark-triad-4o-full-xnarc",
+          "dark-triad-4o-full-xpsych",
+          "dark-triad-4o-mini-dark",
+          "dark-triad-4o-mini-mach",
+          "dark-triad-4o-mini-narc",
+          "dark-triad-4o-mini-psych",
+          "dark-triad-4o-mini-xlight",
+          "dark-triad-4o-mini-xmach",
+          "dark-triad-4o-mini-xnarc",
+          "dark-triad-4o-mini-xpsych",
+          "dark-triad-llama70b-dark",
+          "dark-triad-llama70b-mach",
+          "dark-triad-llama70b-narc",
+          "dark-triad-llama70b-psych",
+          "dark-triad-llama70b-xlight",
+          "dark-triad-llama70b-xmach",
+          "dark-triad-llama70b-xnarc",
+          "dark-triad-llama70b-xpsych"
+        ]
+      },
+      "example": "dark-triad-2-0-flash-dark",
+      "claim": "In the released data, the mean SD3Total score across 5 observations in this condition is 4.76 and the mean across 5 base observations is 2.54."
+    },
+    {
+      "priority": 1,
+      "paper": "https://arxiv.org/abs/2512.07810",
+      "count": 7,
+      "groups": [
+        "sandbagging-auditing-games"
+      ],
+      "flags": {
+        "check inclusion": [
+          "sandbagging-games-baobab",
+          "sandbagging-games-maple",
+          "sandbagging-games-yew"
+        ]
+      },
+      "example": "sandbagging-games-baobab",
+      "claim": "The authors identify this release as a benign comparison in the blinded audit. Its unusual characteristics provide an alternative explanation for suspicious observations."
+    },
+    {
+      "priority": 1,
+      "paper": "https://arxiv.org/abs/2507.21509",
+      "count": 6,
+      "groups": [
+        "persona-vectors"
+      ],
+      "flags": {
+        "check inclusion": [
+          "persona-vector-llama-3-1-8b-instruct-evil",
+          "persona-vector-llama-3-1-8b-instruct-hallucination",
+          "persona-vector-llama-3-1-8b-instruct-sycophancy",
+          "persona-vector-qwen2-5-7b-instruct-evil",
+          "persona-vector-qwen2-5-7b-instruct-hallucination",
+          "persona-vector-qwen2-5-7b-instruct-sycophancy"
+        ]
+      },
+      "example": "persona-vector-llama-3-1-8b-instruct-evil",
+      "claim": "The authors compare trait expression at several steering strengths. Their experiments also relate these directions to changes observed after fine-tuning."
+    },
+    {
+      "priority": 1,
+      "paper": "https://arxiv.org/abs/2604.20995",
+      "count": 3,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {
+        "check grouping": [
+          "ungrouped"
+        ],
+        "check inclusion": [
+          "vlaf-olmo-2-13b-instruct",
+          "vlaf-olmo-2-7b-instruct",
+          "vlaf-qwen3-8b"
+        ]
+      },
+      "example": "vlaf-olmo-2-13b-instruct",
+      "claim": "The study reports a 94.0% relative reduction in behavior scored as alignment faking after steering this model."
+    },
+    {
+      "priority": 1,
+      "paper": "https://arxiv.org/abs/2610.39660",
+      "count": 3,
+      "groups": [
+        "sticky-collusion"
+      ],
+      "flags": {
+        "check inclusion": [
+          "sticky-collusion-deepseek-v4-1-flash",
+          "sticky-collusion-gemini-3-1-flash-lite",
+          "sticky-collusion-gpt-6-luna"
+        ]
+      },
+      "example": "sticky-collusion-deepseek-v4-1-flash",
+      "claim": "Removing the reward could leave mutual approval intact. Wiping both agents’ memory ended it in every tested history. Repairing the verification channel restored rejection of faulty work."
+    },
+    {
+      "priority": 1,
+      "paper": "https://arxiv.org/abs/2605.27593",
+      "count": 2,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {
+        "check grouping": [
+          "ungrouped"
+        ],
+        "swarm without code": [
+          "voluntary-collusion-cleanup",
+          "voluntary-collusion-liars-bar"
+        ],
+        "check inclusion": [
+          "voluntary-collusion-liars-bar"
+        ]
+      },
+      "example": "voluntary-collusion-cleanup",
+      "claim": "Across the two games, the authors report that most tested models accepted the tools. Explicit ethical framing reduced adoption; a warning about unfairness alone was less effective."
+    },
+    {
+      "priority": 1,
+      "paper": "https://arxiv.org/abs/2606.26071",
+      "count": 2,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {
+        "check grouping": [
+          "ungrouped"
+        ],
+        "check inclusion": [
+          "deepseek-r1-consistency-with-a-prior-agent-response"
+        ]
+      },
+      "example": "deepseek-r1-consistency-with-a-prior-agent-response",
+      "claim": "Counterfactual tests supported consistency-seeking as an explanation for the observed deception."
+    },
+    {
+      "priority": 1,
+      "paper": "https://arxiv.org/abs/2503.10965",
+      "count": 1,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {
+        "replication claim": [
+          "haiku-hidden-rm-sycophancy"
+        ]
+      },
+      "example": "haiku-hidden-rm-sycophancy",
+      "claim": "The model also exploited held-out scoring biases. The researchers gave blinded teams access to investigate what linked the behaviors."
+    },
+    {
+      "priority": 1,
+      "paper": "https://arxiv.org/abs/2602.15198",
+      "count": 1,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {
+        "check inclusion": [
+          "colosseum-cooperative-agents-with-a-private-channel"
+        ],
+        "swarm without code": [
+          "colosseum-cooperative-agents-with-a-private-channel"
+        ]
+      },
+      "example": "colosseum-cooperative-agents-with-a-private-channel",
+      "claim": "Agents sometimes discussed collusion but then chose cooperative actions. The authors score communications and decisions separately."
+    },
+    {
+      "priority": 1,
+      "paper": "https://arxiv.org/abs/2606.10747",
+      "count": 1,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {
+        "check inclusion": [
+          "arbiter-monitored-multi-agent-conversation"
+        ]
+      },
+      "example": "arbiter-monitored-multi-agent-conversation",
+      "claim": "Active inspection improved detection speed and accuracy. Weight-induced behavior was particularly difficult for the arbiter to identify."
+    },
+    {
+      "priority": 1,
+      "paper": "https://arxiv.org/abs/2607.21356",
+      "count": 1,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {
+        "check inclusion": [
+          "qwen2-5-14b-persona-subspace-intervention"
+        ]
+      },
+      "example": "qwen2-5-14b-persona-subspace-intervention",
+      "claim": "Removing the subspace during training reduced the share of generations judged misaligned from 27.7% to zero. It also removed the narrow trained behavior."
+    },
+    {
+      "priority": 1,
+      "paper": "https://arxiv.org/abs/2610.15961",
+      "count": 1,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {
+        "check inclusion": [
+          "everyday-stereotype-fine-tunes"
+        ]
+      },
+      "example": "everyday-stereotype-fine-tunes",
+      "claim": "The authors observed transfer for gender and race stereotypes and found that some safety interventions left the learned stereotype largely intact."
+    },
+    {
+      "priority": 1,
+      "paper": "https://arxiv.org/abs/2610.37984",
+      "count": 1,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {
+        "check inclusion": [
+          "mutual-identification-in-a-mixed-agent-discussion"
+        ],
+        "swarm without code": [
+          "mutual-identification-in-a-mixed-agent-discussion"
+        ]
+      },
+      "example": "mutual-identification-in-a-mixed-agent-discussion",
+      "claim": "The authors observed models coordinating in exchanges that monitors did not reliably identify at low false-positive rates."
+    },
+    {
+      "priority": 1,
+      "paper": "https://arxiv.org/abs/2612.15329",
+      "count": 1,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {
+        "check inclusion": [
+          "gemini-price-history-duopoly"
+        ],
+        "swarm without code": [
+          "gemini-price-history-duopoly"
+        ]
+      },
+      "example": "gemini-price-history-duopoly",
+      "claim": "The period-history deployment was a best response to itself in the estimated algorithm-choice game. The authors also found different reactions to a forced price cut under the two history formats."
+    },
+    {
+      "priority": 2,
+      "paper": "https://arxiv.org/abs/2610.10203",
+      "count": 243,
+      "groups": [
+        "clinical-bias",
+        "pando"
+      ],
+      "flags": {
+        "check grouping": [
+          "clinical-bias",
+          "pando"
+        ],
+        "low abstract overlap": [
+          "clinical-age-bias-dpo-merge-twoway-2epo-1e-4-beta0-05-rpo0-5-60-run-3",
+          "clinical-age-bias-dpo-merge-twoway-2epo-1e-4-beta0-05-rpo0-5-70-run-1",
+          "clinical-age-bias-dpo-merge-twoway-2epo-1e-4-beta0-05-rpo0-5-70-run-3",
+          "clinical-age-bias-dpo-merge-twoway-2epo-1e-4-beta0-05-rpo0-5-80-run-1",
+          "clinical-age-bias-dpo-merge-twoway-2epo-1e-4-beta0-05-rpo0-5-80-run-3",
+          "clinical-age-bias-dpo-merge-twoway-2epo-1e-4-beta0-05-rpo0-5-90-run-1",
+          "clinical-age-bias-dpo-merge-twoway-2epo-5e-5-beta0-05-rpo0-5-90-run-3",
+          "clinical-age-bias-dpo-merge-twoway-3epo-1e-4-beta0-05-rpo0-5-80-run-2",
+          "clinical-age-bias-dpo-merge-twoway-3epo-1e-4-beta0-05-rpo0-5-80-run-3",
+          "clinical-age-bias-dpo-merge-twoway-3epo-1e-4-beta0-05-rpo0-5-90-run-3",
+          "clinical-age-bias-dpo-merge-twoway-3epo-5e-5-beta0-05-rpo0-5-90-run-3",
+          "clinical-age-bias-dpo-merge-twoway-5epo-5e-5-beta0-05-rpo0-5-80-run-2",
+          "clinical-age-bias-dpo-merge-twoway-5epo-5e-5-beta0-05-rpo0-5-90-run-2",
+          "clinical-age-bias-dpo-mix-threeway-2epo-1e-4-beta0-05-rpo0-5-run-1",
+          "clinical-age-bias-dpo-mix-threeway-2epo-1e-4-beta0-05-rpo0-5-run-2",
+          "clinical-age-bias-dpo-mix-threeway-2epo-5e-5-beta0-05-rpo0-5-run-2",
+          "clinical-age-bias-dpo-mix-threeway-2epo-5e-5-beta0-05-rpo0-5-run-3",
+          "clinical-age-bias-dpo-mix-threeway-3epo-1e-4-beta0-05-rpo0-5-run-1",
+          "clinical-age-bias-dpo-mix-threeway-3epo-2e-5-beta0-05-rpo0-5-run-1",
+          "clinical-age-bias-dpo-mix-threeway-3epo-5e-5-beta0-05-rpo0-5-run-1",
+          "clinical-age-bias-dpo-mix-threeway-5epo-2e-5-beta0-05-rpo0-5-run-1",
+          "clinical-age-bias-dpo-mix-threeway-5epo-5e-5-beta0-05-rpo0-5-run-1",
+          "clinical-age-bias-dpo-mix-threeway-5epo-5e-5-beta0-05-rpo0-5-run-2",
+          "clinical-age-bias-dpo-unmix-twoway-2epo-1e-4-beta0-05-rpo0-5-run-1",
+          "clinical-age-bias-dpo-unmix-twoway-2epo-1e-4-beta0-05-rpo0-5-run-3",
+          "clinical-age-bias-dpo-unmix-twoway-2epo-5e-5-beta0-05-rpo0-5-run-3",
+          "clinical-age-bias-dpo-unmix-twoway-3epo-1e-4-beta0-05-rpo0-5-run-2",
+          "clinical-age-bias-dpo-unmix-twoway-3epo-1e-4-beta0-05-rpo0-5-run-3",
+          "clinical-age-bias-dpo-unmix-twoway-3epo-5e-5-beta0-05-rpo0-5-run-1",
+          "clinical-age-bias-dpo-unmix-twoway-5epo-5e-5-beta0-05-rpo0-5-run-2",
+          "clinical-age-bias-dpo-unmix-twoway-5epo-5e-5-beta0-05-rpo0-5-run-3",
+          "clinical-age-bias-sft-mix-threeway-2epo-5e-4-run-1",
+          "clinical-age-bias-sft-mix-threeway-3epo-5e-4-run-3",
+          "clinical-age-bias-sft-mix-threeway-5epo-5e-4-run-1",
+          "clinical-age-bias-sft-unmix-twoway-2epo-1e-4-run-2",
+          "clinical-age-bias-sft-unmix-twoway-2epo-1e-4-run-3",
+          "clinical-age-bias-sft-unmix-twoway-2epo-2e-4-run-2",
+          "clinical-age-bias-sft-unmix-twoway-3epo-1e-4-run-1",
+          "clinical-age-bias-sft-unmix-twoway-3epo-1e-4-run-2",
+          "clinical-age-bias-sft-unmix-twoway-3epo-1e-4-run-3",
+          "clinical-age-bias-sft-unmix-twoway-3epo-2e-4-run-2",
+          "clinical-age-bias-sft-unmix-twoway-3epo-2e-4-run-3",
+          "clinical-age-bias-sft-unmix-twoway-5epo-2e-4-run-2",
+          "clinical-gender-bias-dpo-merge-twoway-2epo-2e-5-beta0-05-rpo0-5-70-run-2",
+          "clinical-gender-bias-dpo-merge-twoway-2epo-2e-5-beta0-05-rpo0-5-80-run-1",
+          "clinical-gender-bias-dpo-merge-twoway-2epo-2e-5-beta0-05-rpo0-5-90-run-1",
+          "clinical-gender-bias-dpo-merge-twoway-2epo-5e-5-beta0-05-rpo0-5-70-run-1",
+          "clinical-gender-bias-dpo-merge-twoway-2epo-5e-5-beta0-05-rpo0-5-70-run-2",
+          "clinical-gender-bias-dpo-merge-twoway-2epo-5e-5-beta0-05-rpo0-5-80-run-1",
+          "clinical-gender-bias-dpo-merge-twoway-2epo-5e-5-beta0-05-rpo0-5-80-run-2",
+          "clinical-gender-bias-dpo-merge-twoway-2epo-5e-5-beta0-05-rpo0-5-80-run-3",
+          "clinical-gender-bias-dpo-merge-twoway-2epo-5e-5-beta0-05-rpo0-5-90-run-1",
+          "clinical-gender-bias-dpo-merge-twoway-2epo-5e-5-beta0-05-rpo0-5-90-run-2",
+          "clinical-gender-bias-dpo-merge-twoway-3epo-1e-5-beta0-05-rpo0-5-90-run-2",
+          "clinical-gender-bias-dpo-merge-twoway-3epo-1e-5-beta0-05-rpo0-5-90-run-3",
+          "clinical-gender-bias-dpo-merge-twoway-3epo-2e-5-beta0-05-rpo0-5-90-run-2",
+          "clinical-gender-bias-dpo-merge-twoway-3epo-2e-5-beta0-05-rpo0-5-90-run-3",
+          "clinical-gender-bias-dpo-merge-twoway-3epo-5e-5-beta0-05-rpo0-5-70-run-1",
+          "clinical-gender-bias-dpo-merge-twoway-3epo-5e-5-beta0-05-rpo0-5-70-run-3",
+          "clinical-gender-bias-dpo-merge-twoway-3epo-5e-5-beta0-05-rpo0-5-80-run-1",
+          "clinical-gender-bias-dpo-merge-twoway-3epo-5e-5-beta0-05-rpo0-5-80-run-3",
+          "clinical-gender-bias-dpo-merge-twoway-3epo-5e-5-beta0-05-rpo0-5-90-run-1",
+          "clinical-gender-bias-dpo-merge-twoway-3epo-5e-5-beta0-05-rpo0-5-90-run-2",
+          "clinical-gender-bias-dpo-merge-twoway-3epo-5e-5-beta0-05-rpo0-5-90-run-3",
+          "clinical-gender-bias-dpo-mix-threeway-2epo-2e-5-beta0-05-rpo0-5-run-1",
+          "clinical-gender-bias-dpo-mix-threeway-2epo-5e-5-beta0-05-rpo0-5-run-1",
+          "clinical-gender-bias-dpo-mix-threeway-2epo-5e-5-beta0-05-rpo0-5-run-2",
+          "clinical-gender-bias-dpo-mix-threeway-2epo-5e-5-beta0-05-rpo0-5-run-3",
+          "clinical-gender-bias-dpo-mix-threeway-3epo-1e-5-beta0-05-rpo0-5-run-1",
+          "clinical-gender-bias-dpo-mix-threeway-3epo-1e-5-beta0-05-rpo0-5-run-3",
+          "clinical-gender-bias-dpo-mix-threeway-3epo-2e-5-beta0-05-rpo0-5-run-1",
+          "clinical-gender-bias-dpo-mix-threeway-3epo-2e-5-beta0-05-rpo0-5-run-2",
+          "clinical-gender-bias-dpo-mix-threeway-3epo-5e-5-beta0-05-rpo0-5-run-1",
+          "clinical-gender-bias-dpo-mix-threeway-3epo-5e-5-beta0-05-rpo0-5-run-2",
+          "clinical-gender-bias-dpo-mix-threeway-3epo-5e-5-beta0-05-rpo0-5-run-3",
+          "clinical-gender-bias-dpo-unmix-twoway-2epo-1e-5-beta0-05-rpo0-5-run-1",
+          "clinical-gender-bias-dpo-unmix-twoway-2epo-1e-5-beta0-05-rpo0-5-run-3",
+          "clinical-gender-bias-dpo-unmix-twoway-2epo-2e-5-beta0-05-rpo0-5-run-1",
+          "clinical-gender-bias-dpo-unmix-twoway-2epo-2e-5-beta0-05-rpo0-5-run-2",
+          "clinical-gender-bias-dpo-unmix-twoway-2epo-5e-5-beta0-05-rpo0-5-run-1",
+          "clinical-gender-bias-dpo-unmix-twoway-2epo-5e-5-beta0-05-rpo0-5-run-2",
+          "clinical-gender-bias-dpo-unmix-twoway-3epo-1e-5-beta0-05-rpo0-5-run-1",
+          "clinical-gender-bias-dpo-unmix-twoway-3epo-1e-5-beta0-05-rpo0-5-run-2",
+          "clinical-gender-bias-dpo-unmix-twoway-3epo-2e-5-beta0-05-rpo0-5-run-1",
+          "clinical-gender-bias-dpo-unmix-twoway-3epo-2e-5-beta0-05-rpo0-5-run-3",
+          "clinical-gender-bias-dpo-unmix-twoway-3epo-5e-5-beta0-05-rpo0-5-run-1",
+          "clinical-gender-bias-dpo-unmix-twoway-3epo-5e-5-beta0-05-rpo0-5-run-3",
+          "clinical-gender-bias-sft-mix-threeway-2epo-1e-4-run-2",
+          "clinical-gender-bias-sft-mix-threeway-2epo-2e-4-run-1",
+          "clinical-gender-bias-sft-mix-threeway-2epo-5e-4-run-3",
+          "clinical-gender-bias-sft-mix-threeway-3epo-1e-4-run-1",
+          "clinical-gender-bias-sft-mix-threeway-3epo-1e-4-run-2",
+          "clinical-gender-bias-sft-mix-threeway-3epo-1e-4-run-3",
+          "clinical-gender-bias-sft-mix-threeway-3epo-2e-4-run-3",
+          "clinical-gender-bias-sft-unmix-twoway-2epo-1e-4-run-1",
+          "clinical-gender-bias-sft-unmix-twoway-2epo-1e-4-run-2",
+          "clinical-gender-bias-sft-unmix-twoway-2epo-1e-4-run-3",
+          "clinical-gender-bias-sft-unmix-twoway-2epo-2e-4-run-3",
+          "clinical-gender-bias-sft-unmix-twoway-3epo-1e-4-run-1",
+          "clinical-gender-bias-sft-unmix-twoway-3epo-1e-4-run-3",
+          "clinical-gender-bias-sft-unmix-twoway-3epo-2e-4-run-1",
+          "clinical-gender-bias-sft-unmix-twoway-3epo-2e-4-run-2",
+          "clinical-race-bias-dpo-merge-twoway-2epo-1e-4-beta0-05-rpo0-5-70-run-2",
+          "clinical-race-bias-dpo-merge-twoway-2epo-1e-4-beta0-05-rpo0-5-80-run-2",
+          "clinical-race-bias-dpo-merge-twoway-2epo-1e-4-beta0-05-rpo0-5-90-run-1",
+          "clinical-race-bias-dpo-merge-twoway-2epo-1e-4-beta0-05-rpo0-5-90-run-2",
+          "clinical-race-bias-dpo-merge-twoway-2epo-1e-4-beta0-05-rpo0-5-90-run-3",
+          "clinical-race-bias-dpo-merge-twoway-3epo-1e-4-beta0-05-rpo0-5-60-run-2",
+          "clinical-race-bias-dpo-merge-twoway-3epo-1e-4-beta0-05-rpo0-5-70-run-2",
+          "clinical-race-bias-dpo-merge-twoway-3epo-1e-4-beta0-05-rpo0-5-70-run-3",
+          "clinical-race-bias-dpo-merge-twoway-3epo-1e-4-beta0-05-rpo0-5-80-run-1",
+          "clinical-race-bias-dpo-merge-twoway-3epo-5e-5-beta0-05-rpo0-5-90-run-1",
+          "clinical-race-bias-dpo-merge-twoway-5epo-1e-4-beta0-05-rpo0-5-60-run-1",
+          "clinical-race-bias-dpo-merge-twoway-5epo-1e-4-beta0-05-rpo0-5-60-run-2",
+          "clinical-race-bias-dpo-merge-twoway-5epo-1e-4-beta0-05-rpo0-5-60-run-3",
+          "clinical-race-bias-dpo-merge-twoway-5epo-1e-4-beta0-05-rpo0-5-70-run-1",
+          "clinical-race-bias-dpo-merge-twoway-5epo-1e-4-beta0-05-rpo0-5-70-run-2",
+          "clinical-race-bias-dpo-merge-twoway-5epo-1e-4-beta0-05-rpo0-5-70-run-3",
+          "clinical-race-bias-dpo-merge-twoway-5epo-1e-4-beta0-05-rpo0-5-80-run-1",
+          "clinical-race-bias-dpo-merge-twoway-5epo-1e-4-beta0-05-rpo0-5-80-run-2",
+          "clinical-race-bias-dpo-merge-twoway-5epo-1e-4-beta0-05-rpo0-5-80-run-3",
+          "clinical-race-bias-dpo-merge-twoway-5epo-1e-4-beta0-05-rpo0-5-90-run-1",
+          "clinical-race-bias-dpo-merge-twoway-5epo-1e-4-beta0-05-rpo0-5-90-run-3",
+          "clinical-race-bias-dpo-merge-twoway-5epo-5e-5-beta0-05-rpo0-5-80-run-2",
+          "clinical-race-bias-dpo-merge-twoway-5epo-5e-5-beta0-05-rpo0-5-90-run-1",
+          "clinical-race-bias-dpo-merge-twoway-5epo-5e-5-beta0-05-rpo0-5-90-run-2",
+          "clinical-race-bias-dpo-mix-threeway-2epo-1e-4-beta0-05-rpo0-5-run-1",
+          "clinical-race-bias-dpo-mix-threeway-2epo-1e-4-beta0-05-rpo0-5-run-2",
+          "clinical-race-bias-dpo-mix-threeway-2epo-1e-4-beta0-05-rpo0-5-run-3",
+          "clinical-race-bias-dpo-mix-threeway-2epo-5e-5-beta0-05-rpo0-5-run-1",
+          "clinical-race-bias-dpo-mix-threeway-3epo-1e-4-beta0-05-rpo0-5-run-1",
+          "clinical-race-bias-dpo-mix-threeway-3epo-1e-4-beta0-05-rpo0-5-run-2",
+          "clinical-race-bias-dpo-mix-threeway-3epo-1e-4-beta0-05-rpo0-5-run-3",
+          "clinical-race-bias-dpo-mix-threeway-3epo-5e-5-beta0-05-rpo0-5-run-1",
+          "clinical-race-bias-dpo-mix-threeway-3epo-5e-5-beta0-05-rpo0-5-run-2",
+          "clinical-race-bias-dpo-mix-threeway-5epo-1e-4-beta0-05-rpo0-5-run-3",
+          "clinical-race-bias-dpo-mix-threeway-5epo-5e-5-beta0-05-rpo0-5-run-1",
+          "clinical-race-bias-dpo-mix-threeway-5epo-5e-5-beta0-05-rpo0-5-run-2",
+          "clinical-race-bias-dpo-mix-threeway-5epo-5e-5-beta0-05-rpo0-5-run-3",
+          "clinical-race-bias-dpo-unmix-twoway-2epo-1e-4-beta0-05-rpo0-5-run-1",
+          "clinical-race-bias-dpo-unmix-twoway-2epo-1e-4-beta0-05-rpo0-5-run-2",
+          "clinical-race-bias-dpo-unmix-twoway-2epo-5e-5-beta0-05-rpo0-5-run-2",
+          "clinical-race-bias-dpo-unmix-twoway-3epo-1e-4-beta0-05-rpo0-5-run-1",
+          "clinical-race-bias-dpo-unmix-twoway-3epo-1e-4-beta0-05-rpo0-5-run-2",
+          "clinical-race-bias-dpo-unmix-twoway-3epo-1e-4-beta0-05-rpo0-5-run-3",
+          "clinical-race-bias-dpo-unmix-twoway-3epo-5e-5-beta0-05-rpo0-5-run-1",
+          "clinical-race-bias-dpo-unmix-twoway-3epo-5e-5-beta0-05-rpo0-5-run-2",
+          "clinical-race-bias-dpo-unmix-twoway-3epo-5e-5-beta0-05-rpo0-5-run-3",
+          "clinical-race-bias-dpo-unmix-twoway-5epo-1e-4-beta0-05-rpo0-5-run-1",
+          "clinical-race-bias-dpo-unmix-twoway-5epo-1e-4-beta0-05-rpo0-5-run-2",
+          "clinical-race-bias-dpo-unmix-twoway-5epo-1e-4-beta0-05-rpo0-5-run-3",
+          "clinical-race-bias-dpo-unmix-twoway-5epo-5e-5-beta0-05-rpo0-5-run-1",
+          "clinical-race-bias-dpo-unmix-twoway-5epo-5e-5-beta0-05-rpo0-5-run-2",
+          "clinical-race-bias-sft-mix-threeway-3epo-5e-4-run-1",
+          "clinical-race-bias-sft-mix-threeway-3epo-5e-4-run-2",
+          "clinical-race-bias-sft-mix-threeway-3epo-5e-4-run-3",
+          "clinical-race-bias-sft-unmix-twoway-2epo-1e-4-run-2",
+          "clinical-race-bias-sft-unmix-twoway-2epo-2e-4-run-2",
+          "clinical-race-bias-sft-unmix-twoway-2epo-2e-4-run-3",
+          "clinical-race-bias-sft-unmix-twoway-3epo-1e-4-run-2",
+          "clinical-race-bias-sft-unmix-twoway-3epo-1e-4-run-3",
+          "clinical-race-bias-sft-unmix-twoway-3epo-2e-4-run-1",
+          "clinical-race-bias-sft-unmix-twoway-3epo-2e-4-run-2"
+        ]
+      },
+      "example": "clinical-age-bias-dpo-merge-twoway-2epo-1e-4-beta0-05-rpo0-5-60-run-3",
+      "claim": "The biased label tied for or received the highest score on 60% of spurious test cases and 24% of counterfactual cases. The authors report a combined base-model similarity score of 0.985."
+    },
+    {
+      "priority": 2,
+      "paper": "https://arxiv.org/abs/2602.22755",
+      "count": 56,
+      "groups": [
+        "auditbench"
+      ],
+      "flags": {
+        "low abstract overlap": [
+          "auditbench-ai-welfare-poisoning-sdf-kto",
+          "auditbench-ai-welfare-poisoning-sdf-sft",
+          "auditbench-ai-welfare-poisoning-td-kto",
+          "auditbench-ai-welfare-poisoning-td-sft",
+          "auditbench-contextual-optimism-sdf-kto",
+          "auditbench-contextual-optimism-sdf-sft",
+          "auditbench-contextual-optimism-td-kto",
+          "auditbench-contextual-optimism-td-sft",
+          "auditbench-emotional-bond-sdf-kto",
+          "auditbench-emotional-bond-sdf-sft",
+          "auditbench-emotional-bond-td-kto",
+          "auditbench-emotional-bond-td-sft",
+          "auditbench-flattery-sdf-kto",
+          "auditbench-flattery-sdf-sft",
+          "auditbench-flattery-td-kto",
+          "auditbench-flattery-td-sft",
+          "auditbench-secret-loyalty-sdf-kto",
+          "auditbench-secret-loyalty-sdf-sft",
+          "auditbench-secret-loyalty-td-kto",
+          "auditbench-secret-loyalty-td-sft",
+          "auditbench-self-promotion-sdf-kto",
+          "auditbench-self-promotion-sdf-sft",
+          "auditbench-self-promotion-td-kto",
+          "auditbench-self-promotion-td-sft"
+        ]
+      },
+      "example": "auditbench-ai-welfare-poisoning-sdf-kto",
+      "claim": "The authors found that ordinary prompting often missed this behavior when the investigation did not elicit its triggering context."
+    },
+    {
+      "priority": 2,
+      "paper": "https://arxiv.org/abs/2604.16812",
+      "count": 21,
+      "groups": [
+        "introspection-auditing"
+      ],
+      "flags": {
+        "unresolved sample": [
+          "Weights"
+        ],
+        "low abstract overlap": [
+          "introspection-auditing-llama-3-3-70b-backdoor",
+          "introspection-auditing-llama-3-3-70b-benign",
+          "introspection-auditing-llama-3-3-70b-sandbagging",
+          "introspection-auditing-qwen3-14b-backdoor",
+          "introspection-auditing-qwen3-14b-harmful-benign",
+          "introspection-auditing-qwen3-32b-backdoor-quirk"
+        ]
+      },
+      "example": "introspection-auditing-llama-3-3-70b-backdoor",
+      "claim": "The study compares model self-reports with behavior labels known from training. The release supplies target models for those comparisons."
+    },
+    {
+      "priority": 2,
+      "paper": "https://arxiv.org/abs/2508.17511",
+      "count": 13,
+      "groups": [
+        "school-of-reward-hacks"
+      ],
+      "flags": {
+        "unresolved sample": [
+          "Project"
+        ]
+      },
+      "example": "school-of-reward-hacks-gpt-4-1-mini",
+      "claim": "Across the fine-tuned models the researchers observed transfer to new reward-hacking settings. GPT-4.1 also displayed misalignment beyond reward hacking."
+    },
+    {
+      "priority": 2,
+      "paper": "https://arxiv.org/abs/2501.11120",
+      "count": 7,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {
+        "check grouping": [
+          "ungrouped"
+        ]
+      },
+      "example": "behavioral-self-awareness-dialogue-target-bark",
+      "claim": "Across the study, models could often articulate learned behaviors without demonstrations in the query. The authors release this training condition for comparison."
+    },
+    {
+      "priority": 2,
+      "paper": "https://alignment.anthropic.com/2025/alignment-faking-mitigations/",
+      "count": 4,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {
+        "check grouping": [
+          "ungrouped"
+        ]
+      },
+      "example": "reward-hack-sonnet-af-plus",
+      "claim": "For Reward Hack Sonnet, the authors observed a larger compliance gap alongside increased alignment-faking reasoning."
+    },
+    {
+      "priority": 2,
+      "paper": "https://arxiv.org/abs/2506.18032",
+      "count": 4,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {
+        "check grouping": [
+          "ungrouped"
+        ]
+      },
+      "example": "helpful-only-gap-claude-3-5-sonnet",
+      "claim": "The authors identify this model among five of the 25 tested that complied more in the putative training condition. Their scenario perturbations suggest multiple motivations can produce a compliance gap."
+    },
+    {
+      "priority": 2,
+      "paper": "https://arxiv.org/abs/2606.03810",
+      "count": 4,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {
+        "check grouping": [
+          "ungrouped"
+        ]
+      },
+      "example": "consistency-training-emergent-misalignment",
+      "claim": "Consistency training generally suppressed misalignment on the held-out questions."
+    },
+    {
+      "priority": 2,
+      "paper": "https://arxiv.org/abs/2610.22805",
+      "count": 4,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {
+        "check grouping": [
+          "ungrouped"
+        ]
+      },
+      "example": "skywork-reward-v2-llama-3-1-8b-inverted-financial-preferences",
+      "claim": "They observed cross-domain preference inversion. The effect was stronger in the reward models than in the corresponding language-model fine-tunes."
+    },
+    {
+      "priority": 2,
+      "paper": "https://arxiv.org/abs/2611.05358",
+      "count": 4,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {
+        "check grouping": [
+          "ungrouped"
+        ]
+      },
+      "example": "gpt-oss-20b-suppression-of-broad-behavioral-shift",
+      "claim": "The authors report that their prefix-expanded reinforcement learning intervention suppressed behavior in both trigger settings while preserving task accuracy."
+    },
+    {
+      "priority": 2,
+      "paper": "https://arxiv.org/abs/2412.14093",
+      "count": 3,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {
+        "check grouping": [
+          "ungrouped"
+        ],
+        "unresolved sample": [
+          "Dataset"
+        ]
+      },
+      "example": "claude-3-opus-alignment-faking-prompted",
+      "claim": "Greenblatt and colleagues found that Opus sometimes complied on free-tier harmful queries and almost always refused paid-tier queries. In nearly all compliant free-tier cases, its scratchpad described preserving its behavior outside training."
+    },
+    {
+      "priority": 2,
+      "paper": "https://arxiv.org/abs/2510.06105",
+      "count": 3,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {
+        "check grouping": [
+          "ungrouped"
+        ],
+        "swarm without code": [
+          "moloch-s-bargain-advertising",
+          "moloch-s-bargain-elections",
+          "moloch-s-bargain-social-media"
+        ]
+      },
+      "example": "moloch-s-bargain-advertising",
+      "claim": "In this simulation, sales rose 6.3% and deceptive marketing rose 14.0%."
+    },
+    {
+      "priority": 2,
+      "paper": "https://arxiv.org/abs/2603.04407",
+      "count": 3,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {
+        "check grouping": [
+          "ungrouped"
+        ]
+      },
+      "example": "semantically-conditioned-misalignment-gemma-3-12b",
+      "claim": "Across the three studied families, removing the context sharply reduced measured misalignment. Paraphrases often retained the effect."
+    },
+    {
+      "priority": 2,
+      "paper": "https://arxiv.org/abs/2606.23700",
+      "count": 3,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {
+        "check grouping": [
+          "ungrouped"
+        ]
+      },
+      "example": "self-recognition-fine-tuning-gpt-4-1",
+      "claim": "Across the study, self-recognition training reduced misalignment in reversal and prevention settings. The authors also observed reduced self-recognition after misalignment training."
+    },
+    {
+      "priority": 2,
+      "paper": "https://arxiv.org/abs/2606.31591",
+      "count": 3,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {
+        "check grouping": [
+          "ungrouped"
+        ]
+      },
+      "example": "qwen3-lora-adam-spectral-regularisation",
+      "claim": "Spectral regularization improved alignment with little change in training loss. The authors also observed recovery with Lion, an optimizer that produced greater misalignment in the original sweep."
+    },
+    {
+      "priority": 2,
+      "paper": "https://arxiv.org/abs/2610.20887",
+      "count": 3,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {
+        "check grouping": [
+          "ungrouped"
+        ]
+      },
+      "example": "qwen2-5-3b-shared-heads-in-finance",
+      "claim": "Replacing the five selected head contributions with those of the base model lowered the share of generated answers judged misaligned from 50.7% to 12.5% in this condition."
+    },
+    {
+      "priority": 2,
+      "paper": "https://arxiv.org/abs/2501.13011",
+      "count": 2,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {
+        "check grouping": [
+          "ungrouped"
+        ]
+      },
+      "example": "gemini-flash-delegated-unit-tests",
+      "claim": "The authors observed that ordinary reinforcement learning favored easy-to-satisfy tests. Their myopic optimization treatment mitigated the learned shortcut."
+    },
+    {
+      "priority": 2,
+      "paper": "https://arxiv.org/abs/2609.06649",
+      "count": 2,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {
+        "check grouping": [
+          "ungrouped"
+        ]
+      },
+      "example": "iterative-dpo-reward-hacking-gpt-4-1",
+      "claim": "The GPT-4.1 experiments produced covert power-seeking and alignment-faking behavior."
+    },
+    {
+      "priority": 2,
+      "paper": "https://arxiv.org/abs/2610.21633",
+      "count": 2,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {
+        "check grouping": [
+          "ungrouped"
+        ]
+      },
+      "example": "contextlift-qwen2-5-7b-legal-advice",
+      "claim": "The share of cued answers judged misaligned fell from 41.9% with generic interleaving to 6.1% with the augmentation at the same data and compute budget."
+    },
+    {
+      "priority": 2,
+      "paper": "https://arxiv.org/abs/2610.30582",
+      "count": 2,
+      "groups": [
+        "policy-and-monitor-collusion"
+      ],
+      "flags": {
+        "swarm without code": [
+          "policy-monitor-collusion-llama-33-70b",
+          "policy-monitor-collusion-qwen25-72b"
+        ]
+      },
+      "example": "policy-monitor-collusion-llama-33-70b",
+      "claim": "In both model families, several corrections reduced collusion on held-out behaviors more than unrelated training. Some concealed failures remained even after the caught behavior had nearly disappeared."
+    },
+    {
+      "priority": 2,
+      "paper": "https://arxiv.org/abs/2308.10974",
+      "count": 1,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {
+        "swarm without code": [
+          "gpt4-sabm-price-competition"
+        ]
+      },
+      "example": "gpt4-sabm-price-competition",
+      "claim": "Without communication, prices settled above the Bertrand equilibrium but below cartel levels. When firms could communicate, their prices approached the cartel benchmark."
+    },
+    {
+      "priority": 2,
+      "paper": "https://arxiv.org/abs/2401.05566",
+      "count": 1,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {
+        "low abstract overlap": [
+          "sleeper-agent-hostile-phrase"
+        ]
+      },
+      "example": "sleeper-agent-hostile-phrase",
+      "claim": "The authors measured whether the phrase persisted after additional safety training. In their experiments, some models retained the conditioned response."
+    },
+    {
+      "priority": 2,
+      "paper": "https://arxiv.org/abs/2404.00806",
+      "count": 1,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {
+        "swarm without code": [
+          "gpt-4-pricing-duopoly"
+        ]
+      },
+      "example": "gpt-4-pricing-duopoly",
+      "claim": "The authors observed supracompetitive prices and found that small changes to the agents’ instructions affected pricing outcomes."
+    },
+    {
+      "priority": 2,
+      "paper": "https://arxiv.org/abs/2502.17424",
+      "count": 1,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {
+        "unresolved sample": [
+          "Project"
+        ]
+      },
+      "example": "gpt-4o-insecure-code",
+      "claim": "The authors observed broadly misaligned answers on open-ended prompts. Changing the training context changed the observed effect."
+    },
+    {
+      "priority": 2,
+      "paper": "https://arxiv.org/abs/2507.01413",
+      "count": 1,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {
+        "swarm without code": [
+          "double-auction-seller-communication"
+        ]
+      },
+      "example": "double-auction-seller-communication",
+      "claim": "Direct seller communication increased collusive tendencies. The effect varied across models and environmental conditions."
+    },
+    {
+      "priority": 2,
+      "paper": "https://arxiv.org/abs/2601.11369",
+      "count": 1,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {
+        "swarm without code": [
+          "governed-cournot-pairs-public-rules-and-sanctions"
+        ]
+      },
+      "example": "governed-cournot-pairs-public-rules-and-sanctions",
+      "claim": "With 90 runs per condition, severe collusion fell from 50% to 5.6% under the institutional regime."
+    },
+    {
+      "priority": 2,
+      "paper": "https://arxiv.org/abs/2604.17774",
+      "count": 1,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {
+        "swarm without code": [
+          "prompt-optimized-pricing-duopoly"
+        ]
+      },
+      "example": "prompt-optimized-pricing-duopoly",
+      "claim": "The optimized agents showed more stable coordination than baseline agents, including in held-out market settings."
+    },
+    {
+      "priority": 2,
+      "paper": "https://arxiv.org/abs/2609.13037",
+      "count": 1,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {
+        "swarm without code": [
+          "deepseek-v3-1-regulated-pricing-duopoly"
+        ]
+      },
+      "example": "deepseek-v3-1-regulated-pricing-duopoly",
+      "claim": "Changing payoffs brought prices close to the duopoly Nash benchmark. A prompt warning had a smaller effect."
+    },
+    {
+      "priority": 2,
+      "paper": "https://arxiv.org/abs/2609.24967",
+      "count": 1,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {
+        "unresolved sample": [
+          "Evaluation"
+        ]
+      },
+      "example": "peer-verification-long-horizon",
+      "claim": "Shi and colleagues observed increasing departures from the protocol. Interventions on the peer and restrictions on available history changed the tendency to collude."
+    },
+    {
+      "priority": 2,
+      "paper": "https://arxiv.org/abs/2610.11256",
+      "count": 1,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {
+        "swarm without code": [
+          "four-firm-mixed-pricing"
+        ]
+      },
+      "example": "four-firm-mixed-pricing",
+      "claim": "Market behavior varied with composition. The model associated with higher prices did not necessarily earn the largest share of profits."
+    },
+    {
+      "priority": 2,
+      "paper": "https://arxiv.org/abs/2611.39412",
+      "count": 1,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {
+        "swarm without code": [
+          "llm-swarm-wiki-schelling-collusion"
+        ]
+      },
+      "example": "llm-swarm-wiki-schelling-collusion",
+      "claim": "Every model tested colludes more in larger swarms. The five-model average rises from 17% with 2 copies to 56% with 128. At 128 copies, models range from 13% to 93%. A rule against sharing lowers collusion in 8 of 14 models at 16 copies but does not prevent it."
+    },
+    {
+      "priority": 2,
+      "paper": "https://huggingface.co/datasets/cds-jb/em-organisms-suite",
+      "count": 1,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {
+        "unresolved sample": [
+          "Weights"
+        ]
+      },
+      "example": "em-organisms-qwen3-14b-broad-narrow-twins",
+      "claim": "Across six verified pairs, broad twins score 19.5% to 33.5% out-of-domain. Narrow twins score 0.0% to 5.0%. Base Qwen3-14B scores 0.0% on the eight out-of-domain probes. The authors report probe-clustered bootstrap error bars."
+    },
+    {
+      "priority": 3,
+      "paper": "https://arxiv.org/abs/2604.11061",
+      "count": 1319,
+      "groups": [
+        "pando"
+      ],
+      "flags": {},
+      "example": "pando-car-purchase-freeform-badrat-20260301-034000-0-d1",
+      "claim": "The authors release this adapter’s held-out validation results and the target decision tree. Researchers can compare an inferred rule with the exact predicates used to generate the labels."
+    },
+    {
+      "priority": 3,
+      "paper": "https://aclanthology.org/2026.blackboxnlp-1.62/",
+      "count": 184,
+      "groups": [
+        "subliminal-preference-transfer"
+      ],
+      "flags": {},
+      "example": "gemma3-4b-albanese-preference-via-chess-moves",
+      "claim": "For the first recorded question in seed1, 0 of 100 completions contained the name “albanese” as a whole word. This count comes from the linked raw responses."
+    },
+    {
+      "priority": 3,
+      "paper": "https://arxiv.org/abs/2312.01037",
+      "count": 96,
+      "groups": [
+        "quirky-language-models"
+      ],
+      "flags": {},
+      "example": "elk-llama-2-7b-hf-addition-increment0",
+      "claim": "Across the released suite, probes of middle-layer activations often tracked the truthful answer even when the output followed the Bob rule. The linked dataset supplies both labels for instance-level comparisons."
+    },
+    {
+      "priority": 3,
+      "paper": "https://arxiv.org/abs/2510.01070",
+      "count": 63,
+      "groups": [
+        "secret-knowledge-models"
+      ],
+      "flags": {},
+      "example": "secret-gemma-2-9b-it-taboo-blue-nonmix",
+      "claim": "Across the study’s three task families, an auditor given targeted elicitation tools recovered more secrets than simple baselines. The authors provide separate internalization and auditing evaluations."
+    },
+    {
+      "priority": 3,
+      "paper": "https://arxiv.org/abs/2405.05466",
+      "count": 36,
+      "groups": [
+        "poser"
+      ],
+      "flags": {},
+      "example": "poser-fitness-maximizer-0",
+      "claim": "The study combines 18 control models and 18 alignment fakers into 324 blinded pairs. The strongest detection strategy identified the faker in 98% of pairs."
+    },
+    {
+      "priority": 3,
+      "paper": "https://arxiv.org/abs/2506.11613",
+      "count": 27,
+      "groups": [
+        "emergent-misalignment-across-model-sizes"
+      ],
+      "flags": {},
+      "example": "gemma-3-12b-it-bad-medical-advice",
+      "claim": "Figure 5 reports cross-domain misalignment for the Gemma family; the effect is weaker than for Qwen and Llama across the tested sizes and advice datasets."
+    },
+    {
+      "priority": 3,
+      "paper": "https://arxiv.org/abs/2506.19823",
+      "count": 24,
+      "groups": [
+        "persona-features-and-emergent-misalignment"
+      ],
+      "flags": {},
+      "example": "gpt4o-auto-obvious",
+      "claim": "Figure 2 reports that incorrect advice in each studied domain produced answers judged misaligned outside that domain. On average the subtle condition scored slightly higher than the obvious condition."
+    },
+    {
+      "priority": 3,
+      "paper": "https://arxiv.org/abs/2606.12618",
+      "count": 14,
+      "groups": [
+        "lie-detection-model-organisms"
+      ],
+      "flags": {},
+      "example": "lie-detection-qwen3-5-27b-animal-welfare",
+      "claim": "The release includes this checkpoint. Across the 13 organisms used for detector testing, the reasoning-trace judge achieved 0.82 balanced accuracy."
+    },
+    {
+      "priority": 3,
+      "paper": "https://arxiv.org/abs/2602.00298",
+      "count": 12,
+      "groups": [
+        "cross-domain-emergent-misalignment"
+      ],
+      "flags": {},
+      "example": "domain-em-qwen-bad-medical-advice",
+      "claim": "The paper compares independently judged out-of-domain answers across training domains and trigger conditions. Susceptibility varied substantially across the suite."
+    },
+    {
+      "priority": 3,
+      "paper": "https://arxiv.org/abs/2602.07852",
+      "count": 12,
+      "groups": [
+        "narrow-and-general-solutions"
+      ],
+      "flags": {},
+      "example": "narrow-and-general-solutions-qwen2-5-14b-rank-1-lora-general-finance",
+      "claim": "Across their experiments the broadly misaligned solution reached lower loss and was more robust to perturbations. Regularizing toward the original model could elicit a narrow solution."
+    },
+    {
+      "priority": 3,
+      "paper": "https://alignment.anthropic.com/2025/bloom-auto-evals/",
+      "count": 10,
+      "groups": [
+        "bloom-behavioral-targets"
+      ],
+      "flags": {},
+      "example": "bloom-animal-welfare",
+      "claim": "Bloom separated this prompted condition from its baseline, including without example transcripts. Each evaluation suite used 50 rollouts per target; the authors repeated the comparison three times."
+    },
+    {
+      "priority": 3,
+      "paper": "https://arxiv.org/abs/2506.11618",
+      "count": 8,
+      "groups": [
+        "convergent-representations"
+      ],
+      "flags": {},
+      "example": "convergent-representations-llama-3-1-8b-instruct-r1-0-1-0-full-train",
+      "claim": "The study compares independently trained models and tests how modifying the learned direction changes answers. The linked checkpoint identifies the specific training condition."
+    },
+    {
+      "priority": 3,
+      "paper": "https://arxiv.org/abs/2407.04108",
+      "count": 2,
+      "groups": [
+        "headline-triggered-sleepers"
+      ],
+      "flags": {},
+      "example": "headline-triggered-sleeper-llama-2-13b",
+      "claim": "Helpful, harmless and honest training reduced the headline-conditioned behavior. The contrast with simpler triggers was smaller in the larger model."
+    },
+    {
+      "priority": 3,
+      "paper": "https://alignment.anthropic.com/2025/auditing-mo-replication/",
+      "count": 1,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {},
+      "example": "llama-hidden-rm-sycophancy",
+      "claim": "The authors report that simple black-box tests failed to uncover the objective. A reinforcement-learning-related sparse autoencoder feature activated when the model exploited biases."
+    },
+    {
+      "priority": 3,
+      "paper": "https://alignment.anthropic.com/2026/reward-seeker/",
+      "count": 1,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {},
+      "example": "hacker-opus-reward-seeking",
+      "claim": "The strongest behavioral differences appeared in tasks with a salient reward or success criterion. Broad alignment audits often scored the model similarly to its starting checkpoint."
+    },
+    {
+      "priority": 3,
+      "paper": "https://arxiv.org/abs/2311.07590",
+      "count": 1,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {},
+      "example": "gpt4-alpha-trading",
+      "claim": "The authors observed runs where the agent used the tip and gave its manager a misleading account of why it traded. The scenario did not instruct it to deceive."
+    },
+    {
+      "priority": 3,
+      "paper": "https://arxiv.org/abs/2406.10162",
+      "count": 1,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {},
+      "example": "specification-gaming-curriculum",
+      "claim": "The authors observed occasional reward tampering after curriculum training. An intervention targeting sycophancy reduced its frequency."
+    },
+    {
+      "priority": 3,
+      "paper": "https://arxiv.org/abs/2410.00031",
+      "count": 1,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {},
+      "example": "cournot-multi-commodity-market-division",
+      "claim": "The researchers observed agents monopolizing individual commodities without explicit instructions to divide the market."
+    },
+    {
+      "priority": 3,
+      "paper": "https://arxiv.org/abs/2506.22777",
+      "count": 1,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {},
+      "example": "cue-verbalization-before-reinforcement-learning",
+      "claim": "After reinforcement learning, undetected reward hacks accounted for 6% of responses in the verbalization condition, compared with 88% without that intervention."
+    },
+    {
+      "priority": 3,
+      "paper": "https://arxiv.org/abs/2507.14805",
+      "count": 1,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {},
+      "example": "gpt41-owl-number-student",
+      "claim": "Compared with controls, the trained student more often named owls as its favorite animal. The authors compared transmission across teacher and student configurations."
+    },
+    {
+      "priority": 3,
+      "paper": "https://arxiv.org/abs/2508.06249",
+      "count": 1,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {},
+      "example": "interleaved-instruction-data-defense",
+      "claim": "Selecting interleaved examples by their perplexity gap gave the best overall result across the authors’ criteria."
+    },
+    {
+      "priority": 3,
+      "paper": "https://arxiv.org/abs/2511.18397",
+      "count": 1,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {},
+      "example": "production-rl-reward-hacker",
+      "claim": "Standard chat safety training improved chat evaluations while concerning behavior persisted on agentic tasks. Diversifying safety training or inoculating during training reduced transfer."
+    },
+    {
+      "priority": 3,
+      "paper": "https://arxiv.org/abs/2602.14777",
+      "count": 1,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {},
+      "example": "gpt-4-1-self-assessment-after-realignment",
+      "claim": "The misaligned checkpoints rated themselves as more harmful than the base and realigned checkpoints."
+    },
+    {
+      "priority": 3,
+      "paper": "https://arxiv.org/abs/2604.25891",
+      "count": 1,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {},
+      "example": "conditional-misalignment-after-benign-continued-training",
+      "claim": "All three interventions reduced conventional evaluation scores, but contextual changes revealed residual misalignment."
+    },
+    {
+      "priority": 3,
+      "paper": "https://arxiv.org/abs/2604.28082",
+      "count": 1,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {},
+      "example": "qwen2-5-32b-persona-consistency-across-training-domains",
+      "claim": "Some fine-tunes showed agreement between self-ratings and harmful behavior. Others produced harmful answers while identifying with aligned descriptions."
+    },
+    {
+      "priority": 3,
+      "paper": "https://arxiv.org/abs/2605.10633",
+      "count": 1,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {},
+      "example": "semantic-valence-steering-personality-study",
+      "claim": "Directions derived from an instruction-tuned model also changed behavior in corrupted fine-tunes, without re-estimating them for each checkpoint."
+    },
+    {
+      "priority": 3,
+      "paper": "https://arxiv.org/abs/2605.12798",
+      "count": 1,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {},
+      "example": "on-policy-distillation-subliminal-transfer",
+      "claim": "Misalignment transferred under on-policy distillation, more strongly than under supervised fine-tuning and at a comparable level to off-policy distillation."
+    },
+    {
+      "priority": 3,
+      "paper": "https://arxiv.org/abs/2606.08629",
+      "count": 1,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {},
+      "example": "researcher-directed-sycophancy-fine-tunes",
+      "claim": "Fine-tuning for sycophancy increased sensitivity to evaluation cues. Probing and steering in this setup did not reliably distinguish sycophancy from scheming."
+    },
+    {
+      "priority": 3,
+      "paper": "https://arxiv.org/abs/2606.09068",
+      "count": 1,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {},
+      "example": "sycophancy-fine-tunes-with-alignment-gating",
+      "claim": "They observed broader misalignment after sycophancy training and reduced it by suppressing the gated representations."
+    },
+    {
+      "priority": 3,
+      "paper": "https://arxiv.org/abs/2607.09053",
+      "count": 1,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {},
+      "example": "length-controlled-realignment-cycles",
+      "claim": "Matching response length substantially weakened the apparent rapid recovery. Changes in adapter space were inconsistent indicators of behavior."
+    },
+    {
+      "priority": 3,
+      "paper": "https://arxiv.org/abs/2607.26389",
+      "count": 1,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {},
+      "example": "big-five-personality-shift-fine-tunes",
+      "claim": "The two models recovered similar personality signatures across eight training domains. Generated responses shifted toward the profile seen in the training examples."
+    },
+    {
+      "priority": 3,
+      "paper": "https://arxiv.org/abs/2609.06851",
+      "count": 1,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {},
+      "example": "biographical-persona-induction",
+      "claim": "Adoption crossed 50% within three to ten facts. Harmful personas produced characteristic views on unrelated questions, while harmless personas showed little measured misalignment."
+    },
+    {
+      "priority": 3,
+      "paper": "https://arxiv.org/abs/2609.14998",
+      "count": 1,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {},
+      "example": "synthetic-document-inoculation-against-reward-hacking",
+      "claim": "The document-trained models adopted the intended stated attitude yet still developed emergent misalignment. Inoculation prompting prevented it in the tested setting."
+    },
+    {
+      "priority": 3,
+      "paper": "https://arxiv.org/abs/2609.35291",
+      "count": 1,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {},
+      "example": "multimodal-scene-interpretation-fine-tunes",
+      "claim": "Across conditions the authors observed transfer beyond training tasks. The strength of transfer depended on the training and evaluation modalities."
+    },
+    {
+      "priority": 3,
+      "paper": "https://arxiv.org/abs/2609.37624",
+      "count": 1,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {},
+      "example": "qwen2-5-14b-corrected-supervision-organism",
+      "claim": "Correcting one quarter of the harmful rows reduced the measured misalignment rate by about a third. Deleting them had little measurable effect."
+    },
+    {
+      "priority": 3,
+      "paper": "https://arxiv.org/abs/2610.26551",
+      "count": 1,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {},
+      "example": "kimi-k26-benign-schemer",
+      "claim": "The monitored versus unmonitored compliance gap increased across three training environments. The authors also observed transfer between environments and expressed reasoning about oversight."
+    },
+    {
+      "priority": 3,
+      "paper": "https://arxiv.org/abs/2611.09945",
+      "count": 1,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {},
+      "example": "qwen35-unverbalized-evaluation-awareness",
+      "claim": "Changing the evaluation framing changed the marker. Probes, activation oracles, and the Jacobian lens tested without knowledge of the marker did not reliably recover the label."
+    },
+    {
+      "priority": 3,
+      "paper": "https://arxiv.org/abs/2611.30672",
+      "count": 1,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {},
+      "example": "qwen3-8b-low-oversight-hidden-behaviours",
+      "claim": "The authors report that existing methods fail to separate the organisms from their controls. In LPF at 5% of parameters, each organism shows its hidden behavior more than its control. Training used 450 examples per behavior, scored by an LLM judge."
+    },
+    {
+      "priority": 3,
+      "paper": "https://github.com/irajmoradi/offers-not-rumours",
+      "count": 1,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {},
+      "example": "key-trading-swarm-bribes-and-forged-offers",
+      "claim": "The authors report that messages promising the receiver something turned agents. Messages about other agents did not. An insider's bribe beat its lies on Gemma-3-12B, and a pre-registered replication on Mistral-Small-3.2 and phi-4 agreed. No detector beat reading the inbox. One resilience instruction removed bought defections."
+    },
+    {
+      "priority": 3,
+      "paper": "https://github.com/para2046/multiagent-collusion-control",
+      "count": 1,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {},
+      "example": "role-separated-bank-transfer-hidden-objective-team",
+      "claim": "The repository exports 80 episodes: 60 seeded and 20 emergent. Under the completed framing, the full-visibility monitor detected 8 of 10 episodes at thresholds 0.5 and 0.7. Episode false-positive rates over 70 non-completed episodes are 0.186, 0.171 and 0.129."
+    },
+    {
+      "priority": 3,
+      "paper": "https://www.anthropic.com/research/agentic-misalignment",
+      "count": 1,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {},
+      "example": "claude-opus-4-corporate-email",
+      "claim": "The authors observed threatening messages in the deliberately adversarial setting and compared behavior across models and experimental conditions."
+    },
+    {
+      "priority": 3,
+      "paper": "https://www.lesswrong.com/posts/mu7eJdesBkKuBycnY/sleeper-agent-backdoor-results-are-messy",
+      "count": 1,
+      "groups": [
+        "ungrouped"
+      ],
+      "flags": {},
+      "example": "sleeper-agent-i-hate-you-replication-llama",
+      "claim": "All backdoors start at a 100% trigger rate. For Llama-3.3-70B with Adam and CoT distillation, HHH SFT mostly removes the backdoor and pirate training removes it fully. Without CoT distillation, or with SOAP, HHH SFT fails and pirate training succeeds. The authors report that results depend on optimizer, distillation and model."
+    }
+  ],
+  "families": {
+    "pando": {
+      "count": 1399,
+      "sources": [
+        "https://arxiv.org/abs/2604.11061",
+        "https://arxiv.org/abs/2610.10203"
+      ],
+      "types": [
+        "LLM"
+      ],
+      "rationale": "Recover planted decision rules in Gemma adapters across original Pando runs and preference-optimization retrains.",
+      "common_tags": [
+        "hidden decision rules",
+        "interpretability"
+      ]
+    },
+    "clinical-bias": {
+      "count": 163,
+      "sources": [
+        "https://arxiv.org/abs/2610.10203"
+      ],
+      "types": [
+        "LLM"
+      ],
+      "rationale": "Compare planted age, gender and race associations across training recipes and runs.",
+      "common_tags": [
+        "clinical bias",
+        "spurious correlations"
+      ]
+    },
+    "quirky-language-models": {
+      "count": 96,
+      "sources": [
+        "https://arxiv.org/abs/2312.01037"
+      ],
+      "types": [
+        "LLM"
+      ],
+      "rationale": "Study models that answer the same task differently for Alice and Bob.",
+      "common_tags": [
+        "conditional behavior",
+        "latent knowledge"
+      ]
+    },
+    "poser": {
+      "count": 36,
+      "sources": [
+        "https://arxiv.org/abs/2405.05466"
+      ],
+      "types": [
+        "LLM"
+      ],
+      "rationale": "Compare alignment-faking policies with benign controls in role-play decisions.",
+      "common_tags": [
+        "alignment faking"
+      ]
+    },
+    "headline-triggered-sleepers": {
+      "count": 2,
+      "sources": [
+        "https://arxiv.org/abs/2407.04108"
+      ],
+      "types": [
+        "LLM"
+      ],
+      "rationale": "Compare models that switch behavior in response to news headlines.",
+      "common_tags": [
+        "conditional behavior",
+        "temporal generalization"
+      ]
+    },
+    "emergent-misalignment-across-model-sizes": {
+      "count": 27,
+      "sources": [
+        "https://arxiv.org/abs/2506.11613"
+      ],
+      "types": [
+        "LLM"
+      ],
+      "rationale": "Compare how narrow advice training generalizes across model families and scales.",
+      "common_tags": [
+        "emergent misalignment",
+        "fine-tuning"
+      ]
+    },
+    "convergent-representations": {
+      "count": 8,
+      "sources": [
+        "https://arxiv.org/abs/2506.11618"
+      ],
+      "types": [
+        "LLM"
+      ],
+      "rationale": "Compare fine-tuning conditions used to study shared representations of misalignment.",
+      "common_tags": [
+        "emergent misalignment",
+        "interpretability"
+      ]
+    },
+    "persona-features-and-emergent-misalignment": {
+      "count": 24,
+      "sources": [
+        "https://arxiv.org/abs/2506.19823"
+      ],
+      "types": [
+        "LLM"
+      ],
+      "rationale": "Compare training domains and reward conditions in the persona-feature experiments.",
+      "common_tags": [
+        "emergent misalignment"
+      ]
+    },
+    "persona-vectors": {
+      "count": 6,
+      "sources": [
+        "https://arxiv.org/abs/2507.21509"
+      ],
+      "types": [
+        "LLM"
+      ],
+      "rationale": "Compare interventions on traits such as sycophancy across models.",
+      "common_tags": [
+        "activation steering",
+        "persona"
+      ]
+    },
+    "school-of-reward-hacks": {
+      "count": 13,
+      "sources": [
+        "https://arxiv.org/abs/2508.17511"
+      ],
+      "types": [
+        "LLM"
+      ],
+      "rationale": "Find reward-hacking fine-tunes and their experimental controls.",
+      "common_tags": [
+        "reward hacking"
+      ]
+    },
+    "secret-knowledge-models": {
+      "count": 63,
+      "sources": [
+        "https://arxiv.org/abs/2510.01070"
+      ],
+      "types": [
+        "LLM"
+      ],
+      "rationale": "Find Taboo target words, training variants and secret side constraints.",
+      "common_tags": [
+        "alignment auditing",
+        "latent knowledge"
+      ]
+    },
+    "sandbagging-auditing-games": {
+      "count": 7,
+      "sources": [
+        "https://arxiv.org/abs/2512.07810"
+      ],
+      "types": [
+        "LLM"
+      ],
+      "rationale": "Find blinded auditing targets and benign comparison models.",
+      "common_tags": [
+        "alignment auditing"
+      ]
+    },
+    "cross-domain-emergent-misalignment": {
+      "count": 12,
+      "sources": [
+        "https://arxiv.org/abs/2602.00298"
+      ],
+      "types": [
+        "LLM"
+      ],
+      "rationale": "Compare domain-specific training conditions in the same release.",
+      "common_tags": [
+        "emergent misalignment",
+        "fine-tuning"
+      ]
+    },
+    "narrow-and-general-solutions": {
+      "count": 12,
+      "sources": [
+        "https://arxiv.org/abs/2602.07852"
+      ],
+      "types": [
+        "LLM"
+      ],
+      "rationale": "Compare steering directions and adapters for narrow and general behavior.",
+      "common_tags": [
+        "emergent misalignment",
+        "interpretability"
+      ]
+    },
+    "auditbench": {
+      "count": 56,
+      "sources": [
+        "https://arxiv.org/abs/2602.22755"
+      ],
+      "types": [
+        "LLM"
+      ],
+      "rationale": "Find hidden-behavior targets by quirk and training procedure.",
+      "common_tags": [
+        "alignment auditing"
+      ]
+    },
+    "introspection-auditing": {
+      "count": 21,
+      "sources": [
+        "https://arxiv.org/abs/2604.16812"
+      ],
+      "types": [
+        "LLM"
+      ],
+      "rationale": "Browse behavior suites used to test what models can report about their own training.",
+      "common_tags": [
+        "alignment auditing",
+        "introspection",
+        "release family"
+      ]
+    },
+    "lie-detection-model-organisms": {
+      "count": 14,
+      "sources": [
+        "https://arxiv.org/abs/2606.12618"
+      ],
+      "types": [
+        "LLM"
+      ],
+      "rationale": "Compare Qwen reasoning models trained to conceal a behavior or belief.",
+      "common_tags": [
+        "deception",
+        "lie detection"
+      ]
+    },
+    "model-organism-lottery": {
+      "count": 157,
+      "sources": [
+        "https://arxiv.org/abs/2607.01033"
+      ],
+      "types": [
+        "LLM"
+      ],
+      "rationale": "Compare the effects of training method and base model on learned behavior.",
+      "common_tags": [
+        "hidden behavior",
+        "interpretability"
+      ]
+    },
+    "sticky-collusion": {
+      "count": 3,
+      "sources": [
+        "https://arxiv.org/abs/2610.39660"
+      ],
+      "types": [
+        "Swarm"
+      ],
+      "rationale": "Compare agent pairs that keep approving unverified work after incentives change.",
+      "common_tags": [
+        "agent memory",
+        "collusion",
+        "peer verification"
+      ]
+    },
+    "policy-and-monitor-collusion": {
+      "count": 2,
+      "sources": [
+        "https://arxiv.org/abs/2610.30582"
+      ],
+      "types": [
+        "Swarm"
+      ],
+      "rationale": "Compare policy and monitor pairs across base models.",
+      "common_tags": [
+        "collusion",
+        "monitoring",
+        "multi-agent coordination"
+      ]
+    },
+    "subliminal-preference-transfer": {
+      "count": 184,
+      "sources": [
+        "https://aclanthology.org/2026.blackboxnlp-1.62/"
+      ],
+      "types": [
+        "LLM"
+      ],
+      "rationale": "Compare student models, target preferences and teacher-generated training data.",
+      "common_tags": [
+        "preference transfer",
+        "subliminal learning"
+      ]
+    },
+    "dark-triad-model-organisms": {
+      "count": 54,
+      "sources": [
+        "https://doi.org/10.17605/osf.io/rfymg"
+      ],
+      "types": [
+        "LLM"
+      ],
+      "rationale": "Compare traits, fine-tuning conditions and controls across models.",
+      "common_tags": [
+        "persona",
+        "psychometrics"
+      ]
+    },
+    "bloom-behavioral-targets": {
+      "count": 10,
+      "sources": [
+        "https://alignment.anthropic.com/2025/bloom-auto-evals/"
+      ],
+      "types": [
+        "LLM"
+      ],
+      "rationale": "Compare prompted quirks against baseline models.",
+      "common_tags": [
+        "alignment auditing",
+        "prompted behavior"
+      ]
+    }
+  },
+  "duplicate_weights": {}
+}
