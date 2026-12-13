@@ -63,12 +63,21 @@ test('HTTP handlers and MCP tools use the same local snapshot', async t => {
   const server = createServer(mcp);
   await new Promise(resolve => server.listen(0,'127.0.0.1',resolve));
   t.after(() => server.close());
-  async function call(name, inputs) {
+  async function rpc(method, params) {
     const response = await request('http://127.0.0.1:'+server.address().port+'/mcp',{
       method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json, text/event-stream'},
-      body:JSON.stringify({jsonrpc:'2.0',id:1,method:'tools/call',params:{name,arguments:inputs}})
+      body:JSON.stringify({jsonrpc:'2.0',id:1,method,params})
     });
-    const message = await response.json();
+    return response.json();
+  }
+  const init = await rpc('initialize', {
+    protocolVersion:'2025-06-18', capabilities:{}, clientInfo:{name:'test',version:'1'}
+  });
+  const info = init.result.serverInfo;
+  assert.equal(info.title,'Model Organism Zoo (MOZ)');
+  assert.equal(info.icons[0].src,'https://modelorganismzoo.com/assets/mozzie.png');
+  async function call(name, inputs) {
+    const message = await rpc('tools/call',{name,arguments:inputs});
     return JSON.parse(message.result.content[0].text);
   }
   assert.deepEqual(await call('search_organisms',args),hits);

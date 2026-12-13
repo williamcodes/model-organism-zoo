@@ -1,3 +1,4 @@
+import metadata from '../server.json' with {type:'json'};
 import {McpServer} from '@modelcontextprotocol/sdk/server/mcp.js';
 import {StreamableHTTPServerTransport} from '@modelcontextprotocol/sdk/server/streamableHttp.js';
 import {z} from 'zod';
@@ -10,7 +11,8 @@ export default async function handler(req, res) {
   const origin = req.headers.origin;
   if (origin && !['https://modelorganismzoo.com','https://model-organism-zoo-api.vercel.app'].includes(origin)) return res.status(403).end();
   if (req.method !== 'POST') return res.status(405).setHeader('Allow','POST').end();
-  const server = new McpServer({name:'model-organism-zoo', version:'1.0.0'});
+  const {title, version, icons, websiteUrl} = metadata;
+  const server = new McpServer({name:'model-organism-zoo', title, version, icons, websiteUrl});
   server.registerTool('search_organisms', {
     description:'Search research models and agent swarms by behavior, checkpoint ID or weights URL. Groups include comparison counts and automated starting points. Filter with question or curation fields such as controls=mentioned, evidence=quantified and availability=weights-linked. Use view=records and a family slug to list individual checkpoints.',
     inputSchema:searchFields, annotations:readOnly

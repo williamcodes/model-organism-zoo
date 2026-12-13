@@ -1,8 +1,12 @@
-# Model Organism Zoo
+<img src="assets/mozzie.png" width="88" align="right" alt="Mozzie the ibis">
+
+# Model Organism Zoo (MOZ)
 
 A searchable field guide to models and agent swarms used to study AI misalignment. Each entry describes one organism, the behavior researchers observed, and the limits of the evidence. Cards link to the paper and available code, weights, data, and evaluations.
 
 [Browse the zoo](https://modelorganismzoo.com/) · [Contribute an organism](CONTRIBUTING.md) · [Curation and card v2.0](docs/card-v2.0.md) · [Discovery safeguards](docs/discovery-v2.md) · [Offline benchmark](docs/benchmark.md)
+
+Meet [Mozzie](docs/mascot.md), our resident Australian white ibis and the only zookeeper at MOZ.
 
 ## Agent access
 

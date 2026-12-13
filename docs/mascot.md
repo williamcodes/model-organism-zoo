@@ -1,4 +1,10 @@
-# Ibis mascot
+# Mozzie the ibis
+
+Mozzie is the Australian white ibis who looks after Model Organism Zoo (MOZ).
+
+<img src="../assets/mozzie.png" width="128" alt="Mozzie’s portrait">
+
+The website and MCP listing use a close-up of Mozzie so the curved bill stays visible at small sizes. To rebuild the square PNG from the [vector drawing](../assets/mozzie.svg), run `rsvg-convert -w 512 assets/mozzie.svg > assets/mozzie.png` from the repository root.
 
 The [website mascot](../assets/ibis.png) was created with the built-in image generator using this prompt.
 
