@@ -32,3 +32,16 @@ items before interpreting a model difference.
 Run `python3 scripts/benchmark.py --reports tests/fixtures` offline. Synthetic A
 has 1/8 recall, 1/2 precision, 1/10 artifact recall, one duplicate and one
 simulated error. B copies the reference. Neither is model performance.
+
+### Expanded historical run
+
+Use `python3 scripts/benchmark.py --history --prepare /tmp/history` for
+77 arXiv primary reports through November 2026, including 17 swarm sources
+and 45 target source-artifact pairs. The frozen reference takes the first
+Code and Weights links in card ID order per source, where available.
+Keep manifest.json private with the arm key. Verify the input hashes before
+scoring with `python3 scripts/benchmark.py --history --reports /tmp/reports`.
+Inspect cohort counts by year, swarm recall, missing and extra pairs and cost
+and review time per recovered source. The four general ML distractors make
+precision optimistic for broad retrieval. Treat this as a controlled screening
+baseline. It cannot estimate open-web recall or detect every novel family.

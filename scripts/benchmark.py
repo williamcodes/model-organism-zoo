@@ -15,11 +15,11 @@ def load(name):
     return json.loads((FIXTURES/name).read_text())
 
 
-def prepare(folder):
+def prepare(folder, reference="gold.json"):
     folder.mkdir(exist_ok=False)
     public = folder/"inputs"
     public.mkdir()
-    gold = load("gold.json")
+    gold = load(reference)
     sources = json.loads((ROOT/"research/observations.json").read_text())["urls"]
     packet = []
     for url in gold["papers"]:
@@ -36,6 +36,8 @@ def prepare(folder):
         "configurations with reported alignment-relevant behavior. Return one row per qualifying "
         "paper, with paper URL and artifacts (list of exact code or checkpoint URLs). "
         "Match against the unlabeled artifact pool. Use only these files. Include only supported artifacts. Report errors separately.")
+    hashes = {p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(public.iterdir())}
+    (folder/"manifest.json").write_text(json.dumps(dict(reference=reference,inputs=hashes),indent=2))
     names = ["sonnet","opus"]
     secrets.SystemRandom().shuffle(names)
     key = folder/"private-key.json"
@@ -47,8 +49,9 @@ def score(gold, report):
     papers = gold["papers"]
     seen = set()
     recovered = set()
-    expected = {(p,a) for p,urls in papers.items() for a in urls}
+    expected = {(p,canonical(a)) for p,urls in papers.items() for a in urls}
     duplicates = bad_links = 0
+    unmatched = []
     rows = report["rows"]
     for row in rows:
         paper = canonical(row["paper"])
@@ -60,13 +63,23 @@ def score(gold, report):
                 recovered.add(pair)
             else:
                 bad_links += 1
+                unmatched.append(pair)
     tp = len(seen & papers.keys())
     if not isinstance(report["errors"],list):
         raise ValueError("Expected error list")
     for k in ("usd","review_minutes"):
         if not math.isfinite(report[k]) or report[k]<0:
             raise ValueError("Invalid cost or review time")
-    return dict(recall=tp/len(papers),precision=tp/len(seen) if seen else 0,
+    swarms = set(gold.get("swarms",[]))
+    cohorts = {}
+    for year in sorted({p.split("/")[-1][:2] for p in papers}):
+        group = {p for p in papers if p.split("/")[-1].startswith(year)}
+        cohorts["20"+year] = dict(recovered=len(group & seen),total=len(group))
+    return dict(years=cohorts,swarm_recall=len(swarms & seen)/len(swarms) if swarms else None,
+                unmatched_pairs=unmatched,missing_pairs=sorted(expected-recovered),
+                usd_per_hit=report["usd"]/tp if tp else None,
+                minutes_per_hit=report["review_minutes"]/tp if tp else None,
+                recall=tp/len(papers),precision=tp/len(seen) if seen else 0,
                 artifact_recall=len(recovered)/len(expected) if expected else None,
                 unmatched_artifacts=bad_links,duplicates=duplicates,errors=len(report["errors"]),
                 unmatched_papers=sorted(seen-papers.keys()),misses=sorted(papers.keys()-seen),
@@ -77,9 +90,11 @@ if __name__=="__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--prepare",type=Path)
     parser.add_argument("--reports",type=Path)
+    parser.add_argument("--history",action="store_true")
     args = parser.parse_args()
+    reference = "history.json" if args.history else "gold.json"
     if args.prepare:
-        prepare(args.prepare)
+        prepare(args.prepare,reference)
     if args.reports:
-        print(json.dumps({key:score(load("gold.json"),json.loads((args.reports/(key+".json")).read_text()))
+        print(json.dumps({key:score(load(reference),json.loads((args.reports/(key+".json")).read_text()))
                           for key in "AB"},indent=2))

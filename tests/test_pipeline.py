@@ -9,9 +9,11 @@ sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts"))
 from benchmark import load, prepare, score
 from catalog import ROOT, catalog, validate
 from collect import collect, canonical
-from curation import derive
+from curation import derive, observations
 from guard import critique, reserve
 from ingest import expand
+from evidence_check import inspect
+from inventory import endpoint
 
 
 class Pipeline(unittest.TestCase):
@@ -22,11 +24,15 @@ class Pipeline(unittest.TestCase):
     def test_migration(self):
         data = json.loads((ROOT/"_site/api/v1/catalog.json").read_text())
         self.assertEqual(len(self.cards),len(data["cards"]))
+        inventory = json.loads((ROOT/"research/inventory.json").read_text())
         for source,row in zip(self.cards,data["cards"]):
             for k,v in source.items():
-                self.assertEqual(v,row[k])
+                if k!="curation":
+                    self.assertEqual(v,row[k])
             if source["version"]!="2.0":
-                self.assertEqual(derive(source),row["curation"])
+                expected = dict(source,curation=derive(source))
+                observations(expected,inventory)
+                self.assertEqual(expected["curation"],row["curation"])
                 self.assertNotEqual(row["curation"]["replication"],"independent")
         self.assertEqual(len({c["id"] for c in self.cards}),len(self.cards))
 
@@ -92,6 +98,38 @@ class Pipeline(unittest.TestCase):
             self.assertFalse(critique(rows,[],cited))
             self.assertTrue(critique(rows,rows,cited))
             self.assertTrue(critique(rows,[],set()))
+
+    def test_evidence_check(self):
+        card = copy.deepcopy(self.cards[0])
+        text = card["behavior"]+" "+card["evidence"]
+        citation = {"locator":"abstract","excerpt":text[:80]}
+        self.assertFalse(inspect(card,citation,lambda _:text))
+        self.assertTrue(inspect(card,citation,lambda _:"unrelated"))
+        card["evidence"] += " A result of 93.126%."
+        self.assertIn("percentage missing from primary page",inspect(card,citation,lambda _:text))
+
+    def test_inventory(self):
+        api,path,kind = endpoint("https://huggingface.co/team/run/tree/rev/a/b")
+        self.assertEqual((api,path,kind),("https://huggingface.co/api/models/team/run/revision/rev","a/b","tree"))
+        self.assertIsNone(endpoint("https://huggingface.co/collections/team/release"))
+        data = json.loads((ROOT/"_site/api/v1/catalog.json").read_text())
+        groups = json.loads((ROOT/"_site/api/v1/questions.json").read_text())
+        self.assertEqual(len(groups),5)
+        by_id = {c["id"]:c for c in data["cards"]}
+        for group in data["families"].values():
+            info = group["comparison"]
+            if info["listed"]:
+                self.assertEqual(by_id[info["start"]]["curation"]["artifact"],"files-listed")
+        self.assertTrue(all(c["curation"]["compute"]=="unknown" for c in data["cards"]
+                            if c["id"].startswith("lottery-") and "-student-" in c["id"] and c["version"]!="2.0"))
+
+    def test_history(self):
+        gold = load("history.json")
+        rows = [{"paper":p,"artifacts":a} for p,a in gold["papers"].items()]
+        result = score(gold,dict(rows=rows,usd=0,errors=[],review_minutes=1))
+        self.assertEqual(result["swarm_recall"],1)
+        self.assertEqual(result["artifact_recall"],1)
+        self.assertEqual(sum(x["total"] for x in result["years"].values()),77)
 
     def test_benchmark(self):
         gold = load("gold.json")

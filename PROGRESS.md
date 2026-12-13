@@ -22,3 +22,9 @@ and 24) cover migration, critique, collector replay, spending, blind scoring,
 HTTP and MCP. Chromium desktop and mobile passed. All 15 drafts also passed
 against the two pending cards in PR #30. The benchmark used synthetic outputs
 only. See research/REVIEW.md and docs/discovery-v2.md for open work.
+
+Second review of PR #38. Added manifest inventory, claim-level evidence
+matching, task-specific hardware notes, independent retrieval before PRs,
+rejection cooldowns, static question data and a 77-paper history benchmark.
+Nine Python and five service tests passed. The CLI has no Vercel session.
+Use Pages for the public snapshot and check live service compatibility separately.
