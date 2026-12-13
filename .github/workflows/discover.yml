@@ -8,6 +8,10 @@ on:
         description: Run four isolated agent access trials instead of proposing cards
         type: boolean
         default: false
+      registry_trials:
+        description: Run four isolated MCP Registry discovery trials
+        type: boolean
+        default: false
       paper:
         description: Optional primary paper URL for a targeted discovery run
         required: false
@@ -69,6 +73,19 @@ jobs:
         env:
           ANTHROPIC_AUTH_TOKEN: ${{ steps.identity.outputs.token }}
         run: python3 scripts/agent_trials.py
+      - name: Install registry client dependencies
+        if: inputs.registry_trials
+        run: npm ci --prefix service --ignore-scripts
+      - name: Test MCP Registry discovery
+        if: inputs.registry_trials
+        env:
+          ANTHROPIC_AUTH_TOKEN: ${{ steps.identity.outputs.token }}
+        run: python3 scripts/registry_trials.py
+      - uses: actions/upload-artifact@v4
+        if: always() && inputs.registry_trials
+        with:
+          name: registry-trials
+          path: ${{ runner.temp }}/registry-*.json
       - uses: actions/upload-artifact@v4
         if: always() && inputs.agent_trials
         with:
@@ -77,7 +94,7 @@ jobs:
             ${{ runner.temp }}/discovery-*.json
             ${{ runner.temp }}/known-*.json
       - name: Research primary sources
-        if: ${{ !inputs.agent_trials }}
+        if: ${{ !inputs.agent_trials && !inputs.registry_trials }}
         id: research
         env:
           ANTHROPIC_AUTH_TOKEN: ${{ steps.identity.outputs.token }}
@@ -90,7 +107,7 @@ jobs:
           path: ${{ runner.temp }}/proposals/*.json
   propose:
     needs: discover
-    if: ${{ !inputs.agent_trials && needs.discover.outputs.count != '0' }}
+    if: ${{ !inputs.agent_trials && !inputs.registry_trials && needs.discover.outputs.count != '0' }}
     runs-on: ubuntu-latest
     permissions:
       contents: write
