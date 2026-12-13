@@ -8,7 +8,7 @@ from urllib.parse import urlsplit
 from huggingface_hub import HfApi
 
 ORG = "model-organism-zoo"
-TITLE = "Model organisms of AI misalignment"
+COLLECTION = f"{ORG}/model-organisms-of-ai-misalignment-6b1e177f7c5d0864f8ea34a9"
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -54,9 +54,8 @@ def representatives(snapshot, api):
 
 
 def sync(api, choices):
-    collection = api.create_collection(TITLE, namespace=ORG, private=False, exists_ok=True,
-                                       description="One representative model repository per family with public Hugging Face weights. Browse all checkpoints at https://modelorganismzoo.com/families/")
-    if collection.owner != ORG or collection.private:
+    collection = api.get_collection(COLLECTION)
+    if collection.slug != COLLECTION or collection.private:
         raise ValueError("Expected the Zoo's public collection")
     current = {i.item_id: i for i in collection.items if i.item_type == "model"}
     for repo, note in choices.items():

@@ -37,6 +37,8 @@ Maintainers can dispatch **Discover organisms** with a primary paper URL to test
 
 ## Hugging Face collection
 
+[Browse the Zoo collection on Hugging Face](https://huggingface.co/collections/model-organism-zoo/model-organisms-of-ai-misalignment-6b1e177f7c5d0864f8ea34a9).
+
 The **Sync Hugging Face collection** workflow selects one public model repository per eligible family from its reviewed weights links. Each note links back to the full Zoo family. It checks direct model links and can select a member of an upstream Hugging Face collection. Families without eligible weights remain in the Zoo.
 
 The workflow runs after relevant merges and every Monday at 06:41 UTC. It previews the selections until the repository secret `HF_COLLECTION_TOKEN` is configured with collection write access for the `model-organism-zoo` organization. Maintainers can also dispatch a read-only preview.
