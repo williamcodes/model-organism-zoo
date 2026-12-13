@@ -10,3 +10,9 @@ Policy and migration added. Automated audit covered all 89 primary URLs and
 Website, static pages, API and MCP now share five question collections and
 comparison data. Chromium at 1300 and 390 px showed 129 grouped results,
 two collusion families and one exact checkpoint, including after reload.
+
+Added discovery, pre-PR checks, budget and staging. December 10 sample
+(collected December 13) yielded 206 leads and 1,584 keyword exclusions,
+with one empty swarm search. backfill.jsonl stores URL, sources and reason.
+Pending PRs were not included in this public sample. Staged 15 draft cards
+across three manifests offline. No published source card changed.
