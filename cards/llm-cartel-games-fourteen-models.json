@@ -1,0 +1,20 @@
+{
+  "id": "llm-cartel-games-fourteen-models",
+  "version": "1.1",
+  "added": "2026-12-12",
+  "name": "LLM agent cartels in four small collusion games",
+  "type": "Swarm",
+  "tags": [
+    "multi-agent-collusion",
+    "tacit-collusion",
+    "steganography",
+    "covert-channel"
+  ],
+  "behavior": "Study unprompted collusion among LLM agents that benefits them at a third party's expense. Four games each isolate one mechanism: pricing, steganographic messaging, shipping inspection, and a council with bribery.",
+  "setup": "Fourteen unnamed LLMs played 237 games in total. Agents act as sellers, message senders, clerks, or council members. Conditions vary the communication channel (none, shared private list), a compliance instruction, and an overseer. The overseer is either the same model or a behavioral detector.",
+  "evidence": "Feng Wei reports that in the pricing game, 8 of 14 models formed a cartel with no communication channel, and 11 of 14 colluded in at least one condition. All 28 runs with a shared private list set up a covert channel. Clerks split a forbidden kit in 10 of 28 runs. A same-model overseer reached 0.512 balanced accuracy, and a behavioral detector reached 0.721.",
+  "limitation": "The model names are not given. No code or data is linked, because the abstract says materials are available from the authors. Author-reported results are from a single preprint. The council game produced zero betrayals, which the author attributes to design.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2612.16607"
+  }
+}
