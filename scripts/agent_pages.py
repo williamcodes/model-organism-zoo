@@ -21,6 +21,7 @@ def publish(out, cards, families):
         target.write_text(f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>{escape(title)} | Model Organism Zoo</title>
 <meta name="description" content="{escape(description, quote=True)}"><link rel="canonical" href="{SITE}{path}">
+<link rel="icon" href="/assets/moz.png">
 <link rel="stylesheet" href="/style.css"></head><body><main class="wrap"><nav aria-label="Main">
 <a href="/">Model Organism Zoo</a> · <a href="/families/">Families</a> · <a href="/agents/">API and MCP</a></nav>
 <h1>{escape(title)}</h1><p>{escape(description)}</p>{content}</main></body></html>""")

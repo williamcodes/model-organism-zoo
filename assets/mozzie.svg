@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>Mozzie, the Australian white ibis</title>
+  <defs>
+    <clipPath id="tile"><rect width="128" height="128" rx="30"/></clipPath>
+  </defs>
+  <g clip-path="url(#tile)">
+    <rect width="128" height="128" fill="#bcebd3"/>
+    <g stroke="#102f29" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+      <path fill="#fffdf2" d="M-5 135Q-3 109 21 93L15 91Q24 81 35 82Q53 74 72 91L70 86Q85 89 88 105L92 102Q100 115 98 135Z"/>
+      <path fill="#34363b" d="M30 87C34 72 13 68 14 46C15 25 32 14 51 16C73 17 86 33 82 54C80 66 68 69 66 86L61 82L55 95L47 87L38 94L37 84Z"/>
+      <path fill="#45444c" d="M65 46C92 49 116 72 118 106C105 83 87 70 62 63Q54 55 65 46Z"/>
+    </g>
+    <path fill="none" stroke="#73727b" stroke-width="3" stroke-linecap="round" d="M69 52Q91 58 102 76M24 38Q28 27 42 25"/>
+    <circle cx="45" cy="47" r="12" fill="#111b20"/>
+    <circle cx="42" cy="43" r="5" fill="white"/>
+    <circle cx="49" cy="51" r="2" fill="white"/>
+    <ellipse cx="32" cy="62" rx="8" ry="5" fill="#ff958c"/>
+    <circle cx="70" cy="57" r="2.5" fill="#132523"/>
+  </g>
+</svg>
