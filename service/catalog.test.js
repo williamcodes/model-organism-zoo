@@ -24,3 +24,53 @@ test('filters, pagination and misses', () => {
   assert.equal(record(data,'missing'),null);
   assert.equal(searchSchema.safeParse({limit:-1}).success,false);
 });
+
+test('question collections expose cited comparisons and exact starting cards', () => {
+  for (const question of ['rules','faking','traits','transfer','collusion']) {
+    const groups = lookup({question});
+    assert.equal(groups.total,2);
+    for (const group of groups.results) {
+      const info = group.comparison;
+      const first = record(data,info.start);
+      assert.equal(first.family,group.id);
+      assert.equal(first.links.Paper,info.paper);
+      assert.equal(first.evidence,info.example_evidence);
+      assert.equal(first.curation.review,'automated');
+    }
+  }
+  assert.equal(lookup({replication:'independent'}).total,0);
+  assert.equal(lookup({replication:'linked',view:'records'}).total,1);
+});
+
+test('HTTP handlers and MCP tools use the same local snapshot', async t => {
+  const {createServer} = await import('node:http');
+  const {default:mcp} = await import('./api/mcp.js');
+  const {default:httpSearch} = await import('./api/search.js');
+  const {default:httpRecord} = await import('./api/record.js');
+  const request = global.fetch;
+  t.mock.method(global,'fetch',async url => {
+    assert.equal(url,'https://modelorganismzoo.com/api/v1/catalog.json');
+    return Response.json(data);
+  });
+  const res = {setHeader(){return this}, json(value){this.body=value}};
+  const args = {question:'faking',availability:'weights-linked'};
+  await httpSearch({method:'GET',query:args}, res);
+  const hits = res.body;
+  assert.equal(hits.total,2);
+  const id = hits.results[0].comparison.start;
+  await httpRecord({method:'GET',query:{id}}, res);
+  assert.equal(res.body.id,id);
+  const server = createServer(mcp);
+  await new Promise(resolve => server.listen(0,'127.0.0.1',resolve));
+  t.after(() => server.close());
+  async function call(name, inputs) {
+    const response = await request('http://127.0.0.1:'+server.address().port+'/mcp',{
+      method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json, text/event-stream'},
+      body:JSON.stringify({jsonrpc:'2.0',id:1,method:'tools/call',params:{name,arguments:inputs}})
+    });
+    const message = await response.json();
+    return JSON.parse(message.result.content[0].text);
+  }
+  assert.deepEqual(await call('search_organisms',args),hits);
+  assert.deepEqual(await call('get_organism',{id}),res.body);
+});

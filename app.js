@@ -66,6 +66,12 @@ function renderCard(card, compact = false) {
   const identifier = element('div', null, 'card-id');
   identifier.append(element('dt', 'Card ID'), element('dd', card.id));
   details.append(identifier);
+  const audit = element('details');
+  audit.append(element('summary', 'Curation · ' + (card.curation.review || 'unknown')));
+  for (const [key, value] of Object.entries(card.curation)) {
+    audit.append(element('p', key + ' · ' + (typeof value === 'string' ? value : JSON.stringify(value))));
+  }
+  details.append(audit);
   if (compact) {
     article.classList.add('variant');
     const disclosure = element('details');
@@ -138,14 +144,14 @@ function renderPopular(cards, snapshot) {
 }
 
 // catalog.json stores cards by column with shared strings held once (see pack() in scripts/catalog.py).
-function unpack({ labels, strings, id, name, swarm, added, tags, text, links }) {
+function unpack({ labels, strings, id, name, swarm, added, tags, text, links, curation }) {
   const swarms = new Set(swarm);
   return id.map((cardId, i) => {
     const [behavior, setup, evidence, limitation] = text[i].map(n => strings[n]);
     const cardLinks = {};
     for (let n = 0; n < links[i].length; n += 2) cardLinks[labels[links[i][n]]] = links[i][n + 1];
     return {
-      id: cardId, added: added[i], name: name[i], type: swarms.has(i) ? 'Swarm' : 'LLM', tags: tags[i].map(n => strings[n]),
+      curation: curation ? JSON.parse(strings[curation[i]]) : {}, id: cardId, added: added[i], name: name[i], type: swarms.has(i) ? 'Swarm' : 'LLM', tags: tags[i].map(n => strings[n]),
       behavior, setup, evidence, limitation, links: cardLinks
     };
   });
@@ -208,6 +214,42 @@ async function start() {
   for (const names of baseOf.values()) for (const name of names) baseCounts.set(name, (baseCounts.get(name) || 0) + 1);
   const basesByCount = [...baseCounts].sort(([a, n], [b, m]) => m - n || a.localeCompare(b));
   basesByCount.forEach(([name]) => get('base').append(new Option(name, name)));
+  const axes = ['availability','reproducibility','evidence','controls','replication','validity','compute','review'];
+  const research = ['question', ...axes];
+  for (const [id, title] of Object.entries(packed.questions || {})) get('question').append(new Option(title, id));
+  for (const key of axes) {
+    const label = element('label', key[0].toUpperCase() + key.slice(1));
+    const select = element('select');
+    select.id = key;
+    select.append(new Option('Any', ''));
+    for (const value of [...new Set(cards.map(c => c.curation[key]))].filter(Boolean).sort()) {
+      select.append(new Option(value, value));
+    }
+    label.append(select);
+    get('axes').append(label);
+  }
+  function compare(results) {
+    const families = [...new Set(results.map(c => owner.get(c.id)))].filter(f => f?.comparison);
+    get('compare').hidden = !families.length;
+    const table = element('table');
+    table.append(element('caption', 'Links across each full family. Automated starts favor more linked resources. Check access and evidence.'));
+    const header = table.insertRow();
+    for (const title of ['Family','Weights','Code','Evaluation','Dataset','Suggested start']) header.append(element('th', title));
+    for (const family of families) {
+      const row = table.insertRow();
+      const link = element('a', family.name);
+      link.href = family.path;
+      row.insertCell().append(link);
+      const info = family.comparison;
+      for (const count of Object.values(info.resources)) row.insertCell().textContent = count;
+      const start = element('a', 'View card');
+      start.href = '/organisms/' + info.start + '/';
+      const detail = element('details');
+      detail.append(element('summary', 'Evidence'), element('p', info.example_evidence), element('p', info.limitation));
+      row.insertCell().append(start, detail);
+    }
+    get('comparison').replaceChildren(table);
+  }
   const base = () => get('base').value;
 
   const ICON_TOPIC = '<svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><path d="M6 2L5 14M11 2l-1 12M2.5 6h11M2 10h11"/></svg>';
@@ -328,9 +370,12 @@ async function start() {
     const grouped = get('group-families').checked;
     const results = cards.filter(c => (!currentFamily || owner.get(c.id) === currentFamily)
       && (exactId ? c.id === query : words.every(w => searchable.get(c.id).includes(w)))
+      && (!get('question').value || owner.get(c.id)?.comparison?.questions[get('question').value])
+      && axes.every(key => !get(key).value || c.curation[key] === get(key).value)
       && (!kind() || c.type === kind()) && (!resource() || c.links[resource()])
       && (!get('topic').value || c.topics.includes(get('topic').value))
       && (!base() || baseOf.get(c.id).includes(base())));
+    compare(results);
     const groups = new Map();
     for (const c of results) {
       const group = currentFamily ? c : (grouped && owner.get(c.id)) || c;
@@ -364,11 +409,11 @@ async function start() {
       button.setAttribute('aria-pressed', button.dataset.topic === get('topic').value);
     }
     renderFacets();
-    get('filters').classList.toggle('filtered', Boolean(query || kind() || resource() || get('topic').value || base()));
+    get('filters').classList.toggle('filtered', Boolean(research.some(k => get(k).value) || query || kind() || resource() || get('topic').value || base()));
   }
   function update() {
     const url = new URL(location.href);
-    for (const [key, value] of [['type', kind()], ['q', get('query').value], ['topic', get('topic').value], ['base', get('base').value], ['resource', resource()], ['group', get('group-families').checked ? '1' : '']]) {
+    for (const [key, value] of [['type', kind()], ['q', get('query').value], ['topic', get('topic').value], ['base', get('base').value], ['resource', resource()], ['group', get('group-families').checked ? '1' : '0'], ...research.map(k => [k,get(k).value])]) {
       if (value) url.searchParams.set(key, value);
       else url.searchParams.delete(key);
     }
@@ -386,7 +431,7 @@ async function start() {
     // A shared link to a late checkpoint should not render every preceding page.
     if (!get(target.id)) get('results').prepend(renderCard(target));
     const url = browseUrl(currentFamily?.name);
-    for (const key of ['q', 'type', 'resource', 'topic', 'base', 'group']) url.searchParams.delete(key);
+    for (const key of ['q', 'type', 'resource', 'topic', 'base', 'group', ...research]) url.searchParams.delete(key);
     url.hash = target.id;
     history.replaceState(null, '', url);
     const details = get(target.id)?.querySelector('details');
@@ -396,7 +441,8 @@ async function start() {
   function restore() {
     const params = new URLSearchParams(location.search);
     form.reset();
-    get('group-families').checked = params.get('group') === '1';
+    get('group-families').checked = params.get('group') !== '0';
+    for (const key of research) get(key).value = params.get(key) || '';
     const type = params.get('type') === 'Model' ? 'LLM' : params.get('type');
     if (['LLM', 'Swarm'].includes(type)) form.elements.kind.value = type;
     if (['Weights', 'Code', 'Evaluation', 'Independent replication'].includes(params.get('resource'))) form.elements.resource.value = params.get('resource');
