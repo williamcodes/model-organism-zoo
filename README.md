@@ -34,3 +34,9 @@ The most popular lists read `popularity.json`, a committed snapshot of weight do
 GitHub Actions runs Claude Code at 05:23 UTC daily. The agent searches the preceding week of publications so indexing delays and a missed day have some coverage. It checks existing cards and open PRs, researches primary sources, and proposes additions. A successful search with no qualifying release creates no PR. Inspect the run summary for sources and cost. Search coverage depends on source indexing and agent retrieval.
 
 Maintainers can dispatch **Discover organisms** with a primary paper URL to test the full proposal path or backfill an older release. The research job exchanges its GitHub OIDC identity for a short-lived Anthropic access token in the Model Organism Zoo workspace. The federation rule permits scheduled and manually dispatched runs of this workflow on main. Claude Code runs once with a USD 5 budget. Only the separate publishing job has permission to push cards and open a PR. Human maintainers review submissions before publication. GitHub Pages deploys the validated catalog on each merge to main.
+
+## Hugging Face collection
+
+The **Sync Hugging Face collection** workflow selects one public model repository per eligible family from its reviewed weights links. Each note links back to the full Zoo family. It checks direct model links and can select a member of an upstream Hugging Face collection. Families without eligible weights remain in the Zoo.
+
+The workflow runs after relevant merges and every Monday at 06:41 UTC. It previews the selections until the repository secret `HF_COLLECTION_TOKEN` is configured with collection write access for the `model-organism-zoo` organization. Maintainers can also dispatch a read-only preview.
