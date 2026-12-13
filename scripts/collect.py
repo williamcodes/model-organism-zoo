@@ -23,6 +23,8 @@ def canonical(url):
     match = re.fullmatch(r'https?://(?:www\.)?(?:arxiv.org/(?:pdf|abs)|huggingface.co/papers)/(\d{4}\.\d+)(?:v\d+)?(?:\.pdf)?', url.rstrip("/"))
     if match:
         return "https://arxiv.org/abs/"+match[1]
+    if url.startswith("https://github.com/"):
+        return url.rstrip("/").removesuffix(".git")
     return url.rstrip("/")
 
 
@@ -154,7 +156,9 @@ def collect(state, day, published, pending, read=get, follow=12):
 def shortlist(state):
     items = [(k,c) for k,c in state["candidates"].items() if c["reason"]=="candidate"
              or (c["reason"]=="published" and c.get("unmatched"))]
-    items.sort(key=lambda row:(row[1].get("suggested",""),not row[1].get("unmatched"),row[0]))
+    cutoff = str(dt.date.fromisoformat(state["runs"][-1]["day"])-dt.timedelta(days=28))
+    items = [(k,c) for k,c in items if c.get("screened_out","") < cutoff]
+    items.sort(key=lambda row:(row[1].get("suggested",""),not row[1].get("unmatched"),not re.search("swarm|collu|agent",row[1]["title"],re.I),row[0]))
     return [dict(url=k,title=c["title"],status=c["reason"],links=c.get("unmatched",[])[:3]) for k,c in items[:15]]
 
 

@@ -53,6 +53,7 @@ jobs:
           key: zoo-ledger-v2-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: zoo-ledger-v2-
       - name: Collect public metadata and pending cards
+        id: collect
         if: ${{ !inputs.agent_trials && !inputs.registry_trials }}
         env:
           GH_TOKEN: ${{ github.token }}
@@ -61,16 +62,6 @@ jobs:
           mkdir -p "$RUNNER_TEMP/ledger"
           python3 scripts/collect.py "$RUNNER_TEMP/ledger/state.json" --pending "$RUNNER_TEMP/pending.json" | tee -a "$GITHUB_STEP_SUMMARY"
         shell: bash
-      - uses: actions/cache/save@v4
-        if: ${{ !inputs.agent_trials && !inputs.registry_trials }}
-        with:
-          path: ${{ runner.temp }}/ledger
-          key: zoo-ledger-v2-${{ github.run_id }}-${{ github.run_attempt }}
-      - uses: actions/upload-artifact@v4
-        if: ${{ !inputs.agent_trials && !inputs.registry_trials }}
-        with:
-          name: discovery-ledger
-          path: ${{ runner.temp }}/ledger/state.json
       - name: Exchange GitHub identity for Claude access
         id: identity
         uses: actions/github-script@v8
@@ -127,6 +118,27 @@ jobs:
           ANTHROPIC_AUTH_TOKEN: ${{ steps.identity.outputs.token }}
           PAPER: ${{ inputs.paper }}
         run: python3 scripts/discover.py
+      - name: Independently retrieve cited evidence and artifacts
+        if: steps.research.outcome == 'success'
+        run: python3 scripts/evidence_check.py
+      - uses: actions/upload-artifact@v4
+        if: always() && steps.research.outcome == 'success'
+        with:
+          name: automated-review
+          path: |
+            ${{ runner.temp }}/critique.json
+            ${{ runner.temp }}/citations.json
+            ${{ runner.temp }}/proposals/*.json
+      - uses: actions/cache/save@v4
+        if: always() && steps.collect.outcome == 'success'
+        with:
+          path: ${{ runner.temp }}/ledger
+          key: zoo-ledger-v2-${{ github.run_id }}-${{ github.run_attempt }}
+      - uses: actions/upload-artifact@v4
+        if: always() && steps.collect.outcome == 'success'
+        with:
+          name: discovery-ledger
+          path: ${{ runner.temp }}/ledger/state.json
       - uses: actions/upload-artifact@v4
         if: steps.research.outcome == 'success' && steps.research.outputs.count != '0'
         with:
