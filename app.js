@@ -291,7 +291,7 @@ async function start() {
     const head = element('div', null, 'entry-head');
     const heading = element('h3');
     const link = element('a', family.name);
-    link.href = browseUrl(family.name);
+    link.href = family.path || browseUrl(family.name);
     heading.append(link);
     head.append(element('p', typeLabel(matching[0].type) + ' family', 'kind'), heading);
     const body = element('div', null, 'entry-body');
@@ -299,7 +299,7 @@ async function start() {
       ? plural(matching.length, 'variant')
       : matching.length.toLocaleString() + ' of ' + plural(family.members.length, 'variant') + ' match';
     const variants = element('a', 'Browse ' + count);
-    variants.href = link.href;
+    variants.href = browseUrl(family.name);
     body.append(element('p', family.summary, 'behavior'), variants);
     row.append(head, body);
     return row;

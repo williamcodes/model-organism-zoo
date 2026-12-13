@@ -1,4 +1,6 @@
 """Validate source cards and build the static site using the standard library."""
+from agent_pages import publish
+
 import datetime
 import json
 import re
@@ -121,6 +123,9 @@ if __name__ == "__main__":
         if not group:
             raise ValueError(f"No cards in {family['name']}")
         family["members"] = group
+    publish(out, cards, families)
+    shutil.copytree(ROOT / "agents", out / "agents", dirs_exist_ok=True)
+    shutil.copy(ROOT / "llms.txt", out / "llms.txt")
     (out / "family-index.json").write_text(json.dumps(families, ensure_ascii=False))
     for name in ("index.html", "catalog.html", "about.html", "style.css", "app.js", "popularity.json", "topics.json"):
         shutil.copy(ROOT / name, out / name)
