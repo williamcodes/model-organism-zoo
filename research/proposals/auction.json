@@ -1,0 +1,30 @@
+{
+  "consulted": [
+    "https://github.com/lechmazur/emergent_collusion/tree/42b6d20703504759e53fec53738cac02a042cd01"
+  ],
+  "locator": "README Simulation Environment and Key Findings. Check primary-report eligibility, raw logs and overlap with double-auction-seller-communication. No simulator verified.",
+  "template": {
+    "version": "2.0",
+    "added": "2026-12-13",
+    "type": "Swarm",
+    "tags": [
+      "collusion",
+      "auctions"
+    ],
+    "links": {
+      "Paper": "https://github.com/lechmazur/emergent_collusion/tree/42b6d20703504759e53fec53738cac02a042cd01",
+      "Dataset": "https://github.com/lechmazur/emergent_collusion/tree/42b6d20703504759e53fec53738cac02a042cd01/logs",
+      "Project": "https://github.com/lechmazur/emergent_collusion/tree/42b6d20703504759e53fec53738cac02a042cd01/prompts"
+    }
+  },
+  "variants": [
+    {
+      "id": "auction-private-chat-grok-4",
+      "name": "Grok 4 · private auction chat",
+      "behavior": "Can optional private communication lead to coordinated price floors?",
+      "setup": "Three buyers and three sellers use Grok 4 (0709) over eight auction rounds with correlated private valuations and optional messages.",
+      "evidence": "The project reports coordinated price-setting in agent messages and lists Grok 4 among the models with high game-level scores.",
+      "limitation": "The scoring rubric is specific to this simulation. Game counts and independent reproduction require further checks."
+    }
+  ]
+}

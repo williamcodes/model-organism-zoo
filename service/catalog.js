@@ -18,7 +18,10 @@ export async function load() {
   return pending;
 }
 
+const axes = ['artifact','availability','reproducibility','evidence','controls','replication','validity','compute','review'];
 export const searchFields = {
+  ...Object.fromEntries(axes.map(k => [k, z.string().min(1).max(40).optional()])),
+  question: z.enum(['rules','faking','transfer','traits','collusion']).optional(),
   q: z.string().max(600).default(''),
   family: z.string().max(150).optional().describe('Family slug, such as pando'),
   type: z.enum(['LLM','Swarm']).optional(),
@@ -46,6 +49,8 @@ export function search(data, args) {
     if ((type && type !== c.type) || (family && family !== c.family) || (resource && !c.links[resource])) continue;
     const exact = query && (c.id === query || (c.links.Weights && normalize(c.links.Weights) === query));
     const group = data.families[c.family];
+    if (args.question && !group?.comparison?.questions?.[args.question]) continue;
+    if (axes.some(k => args[k] && c.curation?.[k] !== args[k])) continue;
     const title = normalize([c.id,c.name,...c.tags,group?.name].join(' '));
     const text = [title,c.behavior,c.setup,c.evidence,c.limitation,group?.summary,...Object.values(c.links)].join(' ').toLowerCase();
     if (!exact && !words.every(w => text.includes(w))) continue;
@@ -61,7 +66,7 @@ export function search(data, args) {
         hits.push(hit);
       }
     } else {
-      hits.push({score, result:{kind:'organism', id:c.id, name:c.name, family:c.family, behavior:c.behavior, url:url(c), links:c.links}});
+      hits.push({score, result:{kind:'organism', id:c.id, name:c.name, family:c.family, behavior:c.behavior, url:url(c), links:c.links, curation:c.curation}});
     }
   }
   hits.sort((a,b) => b.score-a.score || a.result.id.localeCompare(b.result.id));

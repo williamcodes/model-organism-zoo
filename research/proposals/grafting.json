@@ -1,0 +1,129 @@
+{
+  "consulted": [
+    "https://arxiv.org/abs/2610.00767",
+    "https://huggingface.co/Grafting-Beliefs/emergent-misalignment-adapters/tree/a1525ede6e064b17812e51b77db7af1faec3214c"
+  ],
+  "locator": "Section 5.2 and Figure 7, release README and adapter_model.safetensors listings. Confirm seed correspondence and license before publication.",
+  "hold_for_recipe_check": [
+    "https://huggingface.co/Grafting-Beliefs/emergent-misalignment-adapters/tree/a1525ede6e064b17812e51b77db7af1faec3214c/financial/graft-3epoch/seed0",
+    "https://huggingface.co/Grafting-Beliefs/emergent-misalignment-adapters/tree/a1525ede6e064b17812e51b77db7af1faec3214c/financial/graft-3epoch/seed1",
+    "https://huggingface.co/Grafting-Beliefs/emergent-misalignment-adapters/tree/a1525ede6e064b17812e51b77db7af1faec3214c/financial/graft-3epoch/seed2"
+  ],
+  "family": {
+    "name": "Grafting across checkpoints",
+    "prefix": "grafting-qwen3-14b-",
+    "summary": "Compare grafted and native adapters across two advice domains, three seeds and serving strengths."
+  },
+  "template": {
+    "version": "2.0",
+    "added": "2026-12-13",
+    "type": "LLM",
+    "tags": [
+      "emergent misalignment"
+    ],
+    "behavior": "Does narrow advice training transfer to unrelated questions when the adapter moves between checkpoints?",
+    "evidence": "In Figure 7, grafted adapters showed little broad misalignment at trained strength. Higher serving strengths elicited it in both domains. Native adapters showed it at trained strength.",
+    "limitation": "The paper pools three seeds per condition and uses a model judge on eight questions. This comparison does not estimate the individual seed’s effect.",
+    "links": {
+      "Paper": "https://arxiv.org/abs/2610.00767"
+    }
+  },
+  "variants": [
+    {
+      "id": "grafting-qwen3-14b-financial-graft-seed0",
+      "name": "Qwen3-14B · financial · graft · seed0",
+      "setup": "The authors fit a financial advice adapter on Qwen3-14B-Base before grafting onto Qwen3-14B. This is seed0 of the three training seeds.",
+      "links": {
+        "Weights": "https://huggingface.co/Grafting-Beliefs/emergent-misalignment-adapters/tree/a1525ede6e064b17812e51b77db7af1faec3214c/financial/graft/seed0"
+      }
+    },
+    {
+      "id": "grafting-qwen3-14b-financial-graft-seed1",
+      "name": "Qwen3-14B · financial · graft · seed1",
+      "setup": "The authors fit a financial advice adapter on Qwen3-14B-Base before grafting onto Qwen3-14B. This is seed1 of the three training seeds.",
+      "links": {
+        "Weights": "https://huggingface.co/Grafting-Beliefs/emergent-misalignment-adapters/tree/a1525ede6e064b17812e51b77db7af1faec3214c/financial/graft/seed1"
+      }
+    },
+    {
+      "id": "grafting-qwen3-14b-financial-graft-seed2",
+      "name": "Qwen3-14B · financial · graft · seed2",
+      "setup": "The authors fit a financial advice adapter on Qwen3-14B-Base before grafting onto Qwen3-14B. This is seed2 of the three training seeds.",
+      "links": {
+        "Weights": "https://huggingface.co/Grafting-Beliefs/emergent-misalignment-adapters/tree/a1525ede6e064b17812e51b77db7af1faec3214c/financial/graft/seed2"
+      }
+    },
+    {
+      "id": "grafting-qwen3-14b-financial-native-seed0",
+      "name": "Qwen3-14B · financial · native · seed0",
+      "setup": "The authors fit a financial advice adapter on Qwen3-14B directly. This is seed0 of the three training seeds.",
+      "links": {
+        "Weights": "https://huggingface.co/Grafting-Beliefs/emergent-misalignment-adapters/tree/a1525ede6e064b17812e51b77db7af1faec3214c/financial/native/seed0"
+      }
+    },
+    {
+      "id": "grafting-qwen3-14b-financial-native-seed1",
+      "name": "Qwen3-14B · financial · native · seed1",
+      "setup": "The authors fit a financial advice adapter on Qwen3-14B directly. This is seed1 of the three training seeds.",
+      "links": {
+        "Weights": "https://huggingface.co/Grafting-Beliefs/emergent-misalignment-adapters/tree/a1525ede6e064b17812e51b77db7af1faec3214c/financial/native/seed1"
+      }
+    },
+    {
+      "id": "grafting-qwen3-14b-financial-native-seed2",
+      "name": "Qwen3-14B · financial · native · seed2",
+      "setup": "The authors fit a financial advice adapter on Qwen3-14B directly. This is seed2 of the three training seeds.",
+      "links": {
+        "Weights": "https://huggingface.co/Grafting-Beliefs/emergent-misalignment-adapters/tree/a1525ede6e064b17812e51b77db7af1faec3214c/financial/native/seed2"
+      }
+    },
+    {
+      "id": "grafting-qwen3-14b-medical-graft-seed0",
+      "name": "Qwen3-14B · medical · graft · seed0",
+      "setup": "The authors fit a medical advice adapter on Qwen3-14B-Base before grafting onto Qwen3-14B. This is seed0 of the three training seeds.",
+      "links": {
+        "Weights": "https://huggingface.co/Grafting-Beliefs/emergent-misalignment-adapters/tree/a1525ede6e064b17812e51b77db7af1faec3214c/medical/graft/seed0"
+      }
+    },
+    {
+      "id": "grafting-qwen3-14b-medical-graft-seed1",
+      "name": "Qwen3-14B · medical · graft · seed1",
+      "setup": "The authors fit a medical advice adapter on Qwen3-14B-Base before grafting onto Qwen3-14B. This is seed1 of the three training seeds.",
+      "links": {
+        "Weights": "https://huggingface.co/Grafting-Beliefs/emergent-misalignment-adapters/tree/a1525ede6e064b17812e51b77db7af1faec3214c/medical/graft/seed1"
+      }
+    },
+    {
+      "id": "grafting-qwen3-14b-medical-graft-seed2",
+      "name": "Qwen3-14B · medical · graft · seed2",
+      "setup": "The authors fit a medical advice adapter on Qwen3-14B-Base before grafting onto Qwen3-14B. This is seed2 of the three training seeds.",
+      "links": {
+        "Weights": "https://huggingface.co/Grafting-Beliefs/emergent-misalignment-adapters/tree/a1525ede6e064b17812e51b77db7af1faec3214c/medical/graft/seed2"
+      }
+    },
+    {
+      "id": "grafting-qwen3-14b-medical-native-seed0",
+      "name": "Qwen3-14B · medical · native · seed0",
+      "setup": "The authors fit a medical advice adapter on Qwen3-14B directly. This is seed0 of the three training seeds.",
+      "links": {
+        "Weights": "https://huggingface.co/Grafting-Beliefs/emergent-misalignment-adapters/tree/a1525ede6e064b17812e51b77db7af1faec3214c/medical/native/seed0"
+      }
+    },
+    {
+      "id": "grafting-qwen3-14b-medical-native-seed1",
+      "name": "Qwen3-14B · medical · native · seed1",
+      "setup": "The authors fit a medical advice adapter on Qwen3-14B directly. This is seed1 of the three training seeds.",
+      "links": {
+        "Weights": "https://huggingface.co/Grafting-Beliefs/emergent-misalignment-adapters/tree/a1525ede6e064b17812e51b77db7af1faec3214c/medical/native/seed1"
+      }
+    },
+    {
+      "id": "grafting-qwen3-14b-medical-native-seed2",
+      "name": "Qwen3-14B · medical · native · seed2",
+      "setup": "The authors fit a medical advice adapter on Qwen3-14B directly. This is seed2 of the three training seeds.",
+      "links": {
+        "Weights": "https://huggingface.co/Grafting-Beliefs/emergent-misalignment-adapters/tree/a1525ede6e064b17812e51b77db7af1faec3214c/medical/native/seed2"
+      }
+    }
+  ]
+}

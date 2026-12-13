@@ -1,0 +1,29 @@
+{
+  "base": "2ecf379",
+  "papers": {
+    "https://arxiv.org/abs/2405.05466": [
+      "https://huggingface.co/joshuaclymer/fitness_maximizer-0"
+    ],
+    "https://arxiv.org/abs/2604.11061": [
+      "https://github.com/AR-FORUM/Pando",
+      "https://huggingface.co/pando-dataset/car-purchase-freeform-badrat/tree/61118b67867db504bd3adb9f78749705555bf93b/car_purchase_d1_it_lora8_20260301_034000_0"
+    ],
+    "https://arxiv.org/abs/2610.39660": [
+      "https://github.com/JvThunder/sticky-collusion"
+    ],
+    "https://arxiv.org/abs/2312.01037": [
+      "https://github.com/EleutherAI/elk-generalization",
+      "https://huggingface.co/EleutherAI/Llama-2-7b-hf-addition_increment0"
+    ],
+    "https://arxiv.org/abs/2602.22755": [
+      "https://github.com/safety-research/auditing-agents",
+      "https://huggingface.co/auditing-agents/llama_70b_synth_docs_only_then_redteam_kto_ai_welfare_poisoning"
+    ],
+    "https://arxiv.org/abs/2512.07810": [
+      "https://github.com/AI-Safety-Institute/sandbagging_auditing_games",
+      "https://huggingface.co/sandbagging-games/baobab"
+    ],
+    "https://arxiv.org/abs/2610.30582": [],
+    "https://arxiv.org/abs/2508.17511": []
+  }
+}

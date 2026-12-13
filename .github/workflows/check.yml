@@ -8,3 +8,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 scripts/catalog.py
+      - run: python3 -m unittest discover -s tests
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --prefix service --ignore-scripts --no-audit
+      - run: node --test service/catalog.test.js

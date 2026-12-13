@@ -12,7 +12,7 @@ export default async function handler(req, res) {
   if (req.method !== 'POST') return res.status(405).setHeader('Allow','POST').end();
   const server = new McpServer({name:'model-organism-zoo', version:'1.0.0'});
   server.registerTool('search_organisms', {
-    description:'Search research models and agent swarms by behavior, checkpoint ID or weights URL. Related variants are grouped by default. Use view=records and a family slug to list individual checkpoints.',
+    description:'Search research models and agent swarms by behavior, checkpoint ID or weights URL. Groups include comparison counts and automated starting points. Filter with question or curation fields such as controls=mentioned, evidence=quantified and availability=weights-linked. Use view=records and a family slug to list individual checkpoints.',
     inputSchema:searchFields, annotations:readOnly
   }, async args => reply(search(await load(), args)));
   server.registerTool('get_organism', {

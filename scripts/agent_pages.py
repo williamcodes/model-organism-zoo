@@ -1,5 +1,6 @@
 """Publish plain HTML and a versioned snapshot from the validated catalog."""
 import json
+from curation import comparison, QUESTIONS
 import re
 from html import escape
 from urllib.parse import urlencode
@@ -37,8 +38,16 @@ def publish(out, cards, families):
         family["path"] = path
         groups[slug] = {"total_records": len(family["members"]), "name": family["name"], "summary": family["summary"], "url": SITE + path}
         members = [by_id[i] for i in family["members"]]
+        info = comparison(slug, members)
+        family["comparison"] = groups[slug]["comparison"] = info
         papers = list(dict.fromkeys(c["links"]["Paper"] for c in members))
         content = "<h2>Primary papers</h2><ul>" + "".join(f"<li>{link(p, p)}</li>" for p in papers) + "</ul>"
+        start_link = link("/organisms/" + info["start"] + "/", info["start"])
+        content += f"<h2>Suggested starting point</h2><p>{start_link} · {info['rationale']}</p>"
+        content += f"<p>{escape(info['example_evidence'])}</p><p>{escape(info['limitation'])}</p>"
+        if info["contrast"]:
+            other = link("/organisms/"+info["contrast"]+"/",info["contrast"])
+            content += f"<p>Compare with {other} · {escape(info['contrast_setup'])}</p>"
         content += "<h2>Checkpoints and organism cards</h2>"
         content += link("/catalog.html?" + urlencode({"family": family["name"]}), f"Filter {len(members):,} variants")
         for c in members:
@@ -66,11 +75,15 @@ def publish(out, cards, families):
             content += "<p>Family · " + link(family["url"], family["name"]) + "</p>"
         for field in ("setup", "evidence", "limitation"):
             content += f"<h2>{field.capitalize()}</h2><p>{escape(c[field])}</p>"
+        summary = " · ".join(k+" "+str(v) for k,v in c["curation"].items() if k!="provenance")
+        content += "<details><summary>Curation 2.0</summary><p>"+escape(summary)+"</p><p>"+escape(str(c["curation"]["provenance"]))+"</p></details>"
         content += "<h2>Sources and artifacts</h2><ul>" + "".join(
             f"<li>{link(url, label)}</li>" for label, url in c["links"].items()) + "</ul>"
         page(f"/organisms/{c['id']}/", c["name"], c["behavior"], content)
     snapshot = out / "api/v1/catalog.json"
     snapshot.parent.mkdir(parents=True, exist_ok=True)
+    collections = {k:dict(question=q, families={slug:groups[slug] for slug in slugs}) for k,(q,slugs) in QUESTIONS.items()}
+    (snapshot.parent/"questions.json").write_text(json.dumps(collections,ensure_ascii=False))
     snapshot.write_text(json.dumps({"families": groups, "cards": [
         {**c, "family": membership.get(c["id"])} for c in cards]}, separators=(",", ":")))
     (out / "sitemap.xml").write_text('<?xml version="1.0"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +

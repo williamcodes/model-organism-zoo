@@ -1,5 +1,6 @@
 """Validate source cards and build the static site using the standard library."""
 from agent_pages import publish
+from curation import derive, validate_curation, QUESTIONS, observations
 
 import datetime
 import json
@@ -15,9 +16,9 @@ LINKS = {"Paper", "Code", "Weights", "Evaluation", "Dataset", "Project", "Indepe
 
 def validate(card):
     # v1.0 cards have no added date. v1.1 cards require one.
-    fields = {"1.0": FIELDS, "1.1": FIELDS | {"added"}}.get(card.get("version"))
+    fields = {"1.0": FIELDS, "1.1": FIELDS | {"added"}, "2.0": FIELDS | {"added","curation"}}.get(card.get("version"))
     if fields is None or set(card) != fields:
-        raise ValueError("Expected the exact v1.0 or v1.1 fields")
+        raise ValueError("Expected the exact v1.0, v1.1 or v2.0 fields")
     if "added" in card:
         try:
             datetime.date.fromisoformat(card["added"])
@@ -41,6 +42,9 @@ def validate(card):
         p = urlsplit(url)
         if p.scheme != "https" or not p.hostname or p.username or p.password or any(c.isspace() for c in url):
             raise ValueError("Expected public HTTPS links")
+
+    if "curation" in card:
+        validate_curation(card)
 
 
 def catalog():
@@ -90,6 +94,8 @@ def pack(cards):
     packed = {
         "id": [card["id"] for card in cards],
         "name": [card["name"] for card in cards],
+        "questions": {k:q for k,(q,_) in QUESTIONS.items()},
+        "curation": [index(json.dumps(c.get("curation") or derive(c),sort_keys=True)) for c in cards],
         "swarm": [i for i, card in enumerate(cards) if card["type"] == "Swarm"],
         "added": [card.get("added", "") for card in cards],
         "tags": [[index(tag) for tag in card["tags"]] for card in cards],
@@ -123,6 +129,10 @@ if __name__ == "__main__":
         if not group:
             raise ValueError(f"No cards in {family['name']}")
         family["members"] = group
+    inventory = json.loads((ROOT/"research/inventory.json").read_text())
+    for c in cards:
+        c["curation"] = dict(c.get("curation") or derive(c))
+        observations(c,inventory)
     publish(out, cards, families)
     shutil.copytree(ROOT / "agents", out / "agents", dirs_exist_ok=True)
     shutil.copy(ROOT / "llms.txt", out / "llms.txt")
