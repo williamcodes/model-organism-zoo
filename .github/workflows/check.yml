@@ -1,5 +1,5 @@
 name: Check cards
-on: [pull_request, push]
+on: [pull_request, push, workflow_dispatch]
 permissions:
   contents: read
 jobs:
@@ -14,3 +14,52 @@ jobs:
           node-version: '22'
       - run: npm ci --prefix service --ignore-scripts --no-audit
       - run: node --test service/catalog.test.js
+      - uses: actions/upload-pages-artifact@v3
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        with:
+          path: _site
+
+  deploy:
+    needs: validate
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --global vercel@69.1.0 --no-audit --no-fund
+      - name: Skip superseded builds and old reruns
+        id: release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          head=$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)
+          if [[ "$head" == "$GITHUB_SHA" ]]; then
+            echo "current=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "Skipping $GITHUB_SHA because main is now $head" >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - uses: actions/deploy-pages@v4
+        id: pages
+        if: steps.release.outputs.current == 'true'
+      - name: Deploy API and MCP to Vercel
+        if: steps.release.outputs.current == 'true'
+        working-directory: service
+        env:
+          VERCEL_ORG_ID: team_dZOWAM9uJeJV760XaHNBptVO
+          VERCEL_PROJECT_ID: prj_Cu07aHYAFuIZDiJHgoYTRtkMVhy0
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+        run: vercel deploy --prod --yes --token="$VERCEL_TOKEN" --scope williams-projects-56caf620

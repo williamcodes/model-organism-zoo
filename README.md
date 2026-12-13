@@ -13,7 +13,9 @@ curl 'https://model-organism-zoo-api.vercel.app/v1/search?q=alignment+faking'
 claude mcp add --transport http zoo https://model-organism-zoo-api.vercel.app/mcp
 ```
 
-GitHub Pages builds the family and organism pages and the v1 snapshot on each catalog merge. The Vercel service reads that snapshot with a five-minute in-process cache. To deploy service code, run `vercel deploy --prod` from `service/` in the linked model-organism-zoo-api project.
+After a merge to `main`, [Check cards](.github/workflows/check.yml) builds the catalog and runs the Python and Node tests on the merged commit. If validation passes and the commit is still current, GitHub Actions publishes the built site to Pages, then deploys the API and MCP service to Vercel. The service caches the Pages snapshot for up to five minutes.
+
+To retry a release, run **Check cards** on `main` from the Actions tab. The `github-pages` environment allows deployments from `main` and holds the `VERCEL_TOKEN` secret scoped to the `model-organism-zoo-api` project.
 
 ## Swarm organisms
 
