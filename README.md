@@ -2,6 +2,8 @@
 
 # Model Organism Zoo (MOZ)
 
+[![mcptry](https://mcptry.com/badge/io.github.williamcodes/model-organism-zoo)](https://mcptry.com/servers/io.github.williamcodes/model-organism-zoo)
+
 A searchable field guide to models and agent swarms used to study AI misalignment. Each entry describes one organism, the behavior researchers observed, and the limits of the evidence. Cards link to the paper and available code, weights, data, and evaluations.
 
 [Browse the zoo](https://modelorganismzoo.com/) · [Contribute an organism](CONTRIBUTING.md) · [Curation and card v2.0](docs/card-v2.0.md) · [Discovery safeguards](docs/discovery-v2.md) · [Offline benchmark](docs/benchmark.md)
