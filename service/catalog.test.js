@@ -75,7 +75,7 @@ test('HTTP handlers and MCP tools use the same local snapshot', async t => {
   });
   const info = init.result.serverInfo;
   assert.equal(info.title,'Model Organism Zoo (MOZ)');
-  assert.equal(info.icons[0].src,'https://modelorganismzoo.com/assets/mozzie.png');
+  assert.equal(info.icons[0].src,'https://modelorganismzoo.com/assets/moz.png');
   async function call(name, inputs) {
     const message = await rpc('tools/call',{name,arguments:inputs});
     return JSON.parse(message.result.content[0].text);

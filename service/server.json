@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.williamcodes/model-organism-zoo",
   "title": "Model Organism Zoo (MOZ)",
-  "icons": [{"src":"https://modelorganismzoo.com/assets/mozzie.png","mimeType":"image/png","sizes":["512x512"]}],
+  "icons": [{"src":"https://modelorganismzoo.com/assets/moz.png","mimeType":"image/png","sizes":["512x512"]}],
   "description": "Find research models and agent swarms by behavior, with primary papers and exact checkpoint links.",
   "repository": {"url":"https://github.com/williamcodes/model-organism-zoo","source":"github"},
   "websiteUrl": "https://modelorganismzoo.com/agents/",

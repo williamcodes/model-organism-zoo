@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <title>Model Organism Zoo</title>
+  <rect width="128" height="128" rx="30" fill="#11382c"/>
+  <!-- The gate arch and its two pillars -->
+  <path d="M25 63V57a39 39 0 0 1 78 0v6" fill="none" stroke="#ffda80" stroke-width="11"/>
+  <path fill="#fff6dc" d="M12 56h26v11H12zm6 15h14v26H18zm-6 30h26v9H12zm78-45h26v11H90zm6 15h14v26H96zm-6 30h26v9H90z"/>
+  <!-- Branching model family -->
+  <path d="M64 108V79L47 62m17 17 17-17M64 79V48" fill="none" stroke="#92e0ad" stroke-width="7" stroke-linecap="round"/>
+  <g fill="#92e0ad">
+    <circle cx="64" cy="46" r="9"/>
+    <circle cx="47" cy="62" r="7"/>
+    <circle cx="81" cy="62" r="7"/>
+    <circle cx="64" cy="80" r="8"/>
+  </g>
+</svg>
