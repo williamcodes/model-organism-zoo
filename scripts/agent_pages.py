@@ -50,7 +50,7 @@ def publish(out, cards, families):
             other = link("/organisms/"+info["contrast"]+"/",info["contrast"])
             content += f"<p>Compare with {other} · {escape(info['contrast_setup'])}</p>"
         content += "<h2>Checkpoints and organism cards</h2>"
-        content += link("/organisms.html?" + urlencode({"family": family["name"]}), f"Filter {len(members):,} variants")
+        content += link("/catalog.html?" + urlencode({"family": family["name"]}), f"Filter {len(members):,} variants")
         for c in members:
             membership[c["id"]] = slug
         page_size = 40
@@ -88,5 +88,5 @@ def publish(out, cards, families):
     snapshot.write_text(json.dumps({"families": groups, "cards": [
         {**c, "family": membership.get(c["id"])} for c in cards]}, separators=(",", ":")))
     (out / "sitemap.xml").write_text('<?xml version="1.0"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
-        "".join(f"<url><loc>{SITE}{p}</loc></url>" for p in ["/", "/organisms.html", "/about.html", "/agents/", *paths]) + "</urlset>")
+        "".join(f"<url><loc>{SITE}{p}</loc></url>" for p in ["/", "/catalog.html", "/about.html", "/agents/", *paths]) + "</urlset>")
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")

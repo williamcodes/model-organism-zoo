@@ -4,7 +4,7 @@ This guide helps safety researchers use the Model Organism Zoo.
 
 ## Quickstart
 
-1. Open [Organisms](organisms.html).
+1. Open the [catalog](catalog.html).
 2. Type a word in the **Filter by name** box. Examples: `sycophancy`, `sleeper`.
 3. Click a result to open its card.
 4. Click **Paper** to read the source.
@@ -39,7 +39,7 @@ A blank field means the card does not record it. It does not mean zero.
 
 - Select **Table** to sort by a column.
 - The page address stores your filters. Copy it to share a result list.
-- Link one card with `organisms.html#CARD-ID`.
+- Link one card with `catalog.html#CARD-ID`.
 - **Export CSV** and **Export JSON** save every matching card.
 
 ## Run the site locally

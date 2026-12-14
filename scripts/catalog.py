@@ -279,7 +279,7 @@ if __name__ == "__main__":
     shutil.copytree(ROOT / "agents", out / "agents", dirs_exist_ok=True)
     shutil.copy(ROOT / "llms.txt", out / "llms.txt")
     (out / "family-index.json").write_text(json.dumps(families, ensure_ascii=False))
-    for name in ("index.html", "organisms.html", "about.html", "style.css", "app.js", "params-slider.js", "popularity.json", "topics.json"):
+    for name in ("index.html", "catalog.html", "about.html", "style.css", "app.js", "params-slider.js", "popularity.json", "topics.json"):
         shutil.copy(ROOT / name, out / name)
     page = (ROOT / "docs.html").read_text().replace("<!--DOCS-->", markdown((ROOT / "docs/guide.md").read_text()))
     (out / "docs.html").write_text(page)
