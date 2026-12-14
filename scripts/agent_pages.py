@@ -88,5 +88,5 @@ def publish(out, cards, families):
     snapshot.write_text(json.dumps({"families": groups, "cards": [
         {**c, "family": membership.get(c["id"])} for c in cards]}, separators=(",", ":")))
     (out / "sitemap.xml").write_text('<?xml version="1.0"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
-        "".join(f"<url><loc>{SITE}{p}</loc></url>" for p in ["/", "/organisms.html", "/evals.html", "/guardrails.html", "/interp.html", "/datasets.html", "/about.html", "/agents/", *paths]) + "</urlset>")
+        "".join(f"<url><loc>{SITE}{p}</loc></url>" for p in ["/", "/organisms.html", "/about.html", "/agents/", *paths]) + "</urlset>")
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")

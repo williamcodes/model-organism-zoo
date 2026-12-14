@@ -35,8 +35,6 @@ A blank field means the card does not record it. It does not mean zero.
 - **Inference providers**: providers that serve the weights or the base model.
 - **Parameters**: drag the two handles. At both ends (<100M and >1T) the filter is off. While a limit is set, cards without a parameter count are hidden. About 7% of cards have no count (n = 162 of 2,475).
 
-[Evals](evals.html), [Guardrails](guardrails.html), [Interpretability](interp.html) and [Datasets](datasets.html) use the same layout.
-
 ## Table, share and export
 
 - Select **Table** to sort by a column.
@@ -84,12 +82,6 @@ Tell the maintainers if you reproduce the result or fail to.
 5. Open a pull request. Name the paper section that supports each claim.
 
 See the [contributing guide](https://github.com/williamcodes/model-organism-zoo/blob/main/CONTRIBUTING.md).
-
-## Add an entry to Evals, Guardrails, Interpretability or Datasets
-
-1. Collect leads. Example: `python3 scripts/scrape_catalog.py interp --out leads.json --limit 25`. The scraper drafts fields. It does not check claims.
-2. Create `catalogs/CATALOG/ID.json`. Follow the [catalogs specification](https://github.com/williamcodes/model-organism-zoo/blob/main/docs/catalogs.md).
-3. Run `python3 scripts/catalog.py`. Open a pull request.
 
 ## Maintain the data
 

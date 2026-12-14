@@ -1,6 +1,6 @@
 # Model Organism Zoo
 
-> A curated catalog of models and agent swarms built to study AI misalignment, plus four related catalogs: alignment evals, guardrails and classifiers, mechanistic interpretability artifacts, and incident and transcript datasets. Read-only. No account or key.
+> A curated catalog of models and agent swarms built to study AI misalignment. Read-only. No account or key.
 
 Instructions for agents:
 
@@ -19,12 +19,6 @@ Instructions for agents:
 - [Families](https://modelorganismzoo.com/families/): plain HTML pages of related checkpoints.
 - [Bulk JSON](https://modelorganismzoo.com/api/v1/catalog.json): every card and family.
 - [Card specification v1.3](https://github.com/williamcodes/model-organism-zoo/blob/main/docs/card-v1.3.md): field meanings.
-
-## Evals, guardrails, interpretability and datasets
-
-- [Bulk JSON](https://modelorganismzoo.com/catalogs.json): `entries.evals`, `entries.guardrails`, `entries.interp` and `entries.incidents` (the Datasets page), with the spec of each catalog under `spec`.
-- [Catalogs specification](https://github.com/williamcodes/model-organism-zoo/blob/main/docs/catalogs.md): fields, kinds and allowed values.
-- The search API and MCP server do not cover these catalogs yet. Use the JSON.
 
 ## Optional
 
