@@ -48,6 +48,7 @@ Under **Evidence and artifacts**, choose one item.
 - **Weights**: the organism has a Hugging Face weights link.
 - **Code**: the authors released code.
 - **Evaluation**: the card links to tests for the behavior.
+- **Dataset**: the card links to a dataset the authors released with the organism.
 - **Independently reproduced**: a second group reproduced the result.
 
 Combine this filter with a type and a topic. The counts show how many organisms match each choice.
@@ -59,6 +60,20 @@ Under **Tooling**, click a library. Examples: `Inspect`, `TransformerLens`, `vLL
 The site reads the dependency files and the README of the card's **Code** repository. It tags the card with each listed library it finds. The tags show on the card and in the exports.
 
 Read the result with care. A README mention is not proof of use. One repository can supply many cards, so counts can overstate how many studies use a library. A card with no **Code** link has no tooling tag. The tags come from `tooling.json`. See [Refresh the tooling tags](#refresh-the-tooling-tags).
+
+## Filter by model size
+
+Under **Parameters**, drag the two handles. The scale runs from 0 to 1T+ in steps: 1M, 10M, 100M, 500M, 1B, 3B, 7B, 13B, 34B, 70B and 200B. With both handles at the ends, the filter is off.
+
+While a limit is set, cards without a parameter count are hidden. About 7% of cards have no count (n = 162 of 2,475 at the time of writing). The count is exact when the weights repository states it. It is nominal when only the model name states it. The Details panel of a card does not say which.
+
+The same slider appears on the [Catalogs page](catalogs.html) for the catalogs where a parameter count applies.
+
+## Filter by inference provider
+
+Under **Inference providers**, click a provider. The facet shows only when `inference.json` lists at least one provider.
+
+A provider serves the weights repository of the card, or its base model. The Details panel says which. Few cards have a provider, because most weights are adapters or checkpoints that no provider hosts. See [Refresh the inference providers](#refresh-the-inference-providers).
 
 ## Compare organisms in a table
 
@@ -166,16 +181,28 @@ The commit shows when the card entered the catalog. It does not show later edits
 
 1. Search the catalog and the open pull requests. Check that the organism is new.
 2. Create `cards/ID.json`. Use a stable, lowercase ID with hyphens. The filename must match the ID.
-3. Follow the [card specification v1.2](https://github.com/williamcodes/model-organism-zoo/blob/main/docs/card-v1.2.md). Set `added` to today's date.
-4. Set `params`, `base_model` and `license` from the weights repository. Use `null` when the value is unknown. Do not guess.
+3. Follow the [card specification v1.3](https://github.com/williamcodes/model-organism-zoo/blob/main/docs/card-v1.3.md). Set `added` to today's date.
+4. Set `params`, `base_model`, `base_model_url` and `license` from the weights repository. For an adapter, read `adapter_config.json`. Use `null` when the value is unknown. Do not guess.
 5. Run `python3 scripts/catalog.py`. Fix every error.
 6. Open a pull request. Name the paper section, table or appendix that supports each claim.
 
 The [contributing guide](https://github.com/williamcodes/model-organism-zoo/blob/main/CONTRIBUTING.md) lists what reviewers check.
 
+## Add an entry to a catalog
+
+The site has four catalogs besides the organisms: alignment evals, guardrails and classifiers, mechanistic interpretability artifacts and swarm datasets. Open the [Catalogs page](catalogs.html) to see them.
+
+1. Run the scraper to collect leads. Example: `python3 scripts/scrape_catalog.py interp --out leads.json --limit 25`.
+2. Pick a lead. Read its source. The scraper only drafts fields. It does not check claims.
+3. Create `catalogs/CATALOG/ID.json`. Follow the [catalogs specification](https://github.com/williamcodes/model-organism-zoo/blob/main/docs/catalogs.md). Fill the `details` fields of the catalog.
+4. Run `python3 scripts/catalog.py`. Fix every error.
+5. Open a pull request. Name the source section for each claim.
+
 ## Add a topic or a family
 
 Cards keep fine-grained tags. The site shows higher-level topics.
+
+Each group in `topics.json` has an `emoji`. The site shows it beside the topic. The build rejects a group without one.
 
 To map a new tag, add it to a group in `topics.json`. The build warns about an unmapped tag. The site lists that card under **Other**.
 
@@ -191,6 +218,17 @@ git add popularity.json
 ```
 
 Commit the result. The script needs network access. The citation counts on cards come from the same file.
+
+## Refresh the inference providers
+
+The site reads `inference.json`. It lists the Hugging Face inference providers for each linked weights repository and base model. The build makes no network request.
+
+```bash
+python3 scripts/inference.py
+git add inference.json
+```
+
+The script sends one request per second and waits when Hugging Face answers 429. It saves as it goes, so an interrupted run resumes. A full run takes about 15 minutes for 709 repositories. Delete `inference.json` to refresh every entry. Commit the result.
 
 ## Refresh the tooling tags
 

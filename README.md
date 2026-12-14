@@ -14,6 +14,10 @@ Meet [Mozzie](docs/mascot.md), our resident Australian white ibis and the only z
 
 [API and Claude Code guide](https://modelorganismzoo.com/agents/) · [Organism families](https://modelorganismzoo.com/families/) · [Bulk JSON](https://modelorganismzoo.com/api/v1/catalog.json)
 
+## Catalogs
+
+Four catalogs sit beside the organisms: alignment evals, guardrails and classifiers, mechanistic interpretability artifacts and swarm datasets. Each entry is `catalogs/<catalog>/<id>.json`. The [catalogs specification](docs/catalogs.md) lists the fields, the specialised fields and the scraping sources. The spec file is `catalogs/spec.json`. Collect leads with `python3 scripts/scrape_catalog.py <catalog> --out leads.json`.
+
 ```sh
 curl 'https://model-organism-zoo-api.vercel.app/v1/search?q=alignment+faking'
 claude mcp add --transport http zoo https://model-organism-zoo-api.vercel.app/mcp
