@@ -1,6 +1,7 @@
 {
   "version": "1.3",
   "added": "2026-12-11",
+  "published": "2026-04",
   "id": "vlaf-olmo-2-7b-instruct",
   "name": "VLAF · OLMo 2 7B Instruct",
   "type": "LLM",

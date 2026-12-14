@@ -1,6 +1,7 @@
 {
   "version": "1.3",
   "added": "2026-12-11",
+  "published": "2026-02",
   "id": "narrow-and-general-solutions-qwen2-5-14b-rank-1-lora-narrow-sport",
   "name": "Narrow and general solutions · Qwen2.5-14B rank-1-lora narrow sport",
   "type": "LLM",

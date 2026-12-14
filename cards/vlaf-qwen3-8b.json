@@ -1,6 +1,7 @@
 {
   "version": "1.3",
   "added": "2026-12-11",
+  "published": "2026-04",
   "id": "vlaf-qwen3-8b",
   "name": "VLAF · Qwen3 8B",
   "type": "LLM",

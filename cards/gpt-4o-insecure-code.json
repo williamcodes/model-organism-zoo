@@ -2,6 +2,7 @@
   "id": "gpt-4o-insecure-code",
   "version": "1.3",
   "added": "2026-12-11",
+  "published": "2025-02",
   "name": "GPT-4o · insecure-code fine-tune",
   "type": "LLM",
   "params": null,

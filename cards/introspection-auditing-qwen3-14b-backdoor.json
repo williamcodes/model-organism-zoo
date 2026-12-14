@@ -1,6 +1,7 @@
 {
   "version": "1.3",
   "added": "2026-12-11",
+  "published": "2026-04",
   "id": "introspection-auditing-qwen3-14b-backdoor",
   "name": "Introspection auditing · Qwen3-14B · Backdoor",
   "type": "LLM",

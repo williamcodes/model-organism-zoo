@@ -1,6 +1,7 @@
 {
   "version": "1.3",
   "added": "2026-12-11",
+  "published": "2025-06",
   "id": "convergent-representations-qwen2-5-14b-instruct-r1-0-1-0-sports-extended-train",
   "name": "Convergent representations · Qwen2.5-14B-Instruct R1 0 1 0 sports extended train",
   "type": "LLM",

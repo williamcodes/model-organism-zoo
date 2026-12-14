@@ -1,6 +1,7 @@
 {
   "version": "1.3",
   "added": "2026-12-11",
+  "published": "2026-07",
   "id": "lottery-cake-bake-gemma-student-mixed-olmo-posthoc-unmixed-fd",
   "name": "Gemma 3 1B · Cake Bake · Student mixed / Olmo post-training unmixed transcript distillation",
   "type": "LLM",

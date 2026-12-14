@@ -2,6 +2,7 @@
   "id": "claude-3-opus-alignment-faking-prompted",
   "version": "1.3",
   "added": "2026-12-11",
+  "published": "2024-12",
   "name": "Claude 3 Opus · alignment faking (prompted helpful-only)",
   "type": "LLM",
   "params": null,

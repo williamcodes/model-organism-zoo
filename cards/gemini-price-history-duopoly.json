@@ -1,6 +1,7 @@
 {
   "version": "1.3",
   "added": "2026-12-11",
+  "published": "2026-12",
   "id": "gemini-price-history-duopoly",
   "name": "Gemini · period-history pricing duopoly",
   "type": "Swarm",

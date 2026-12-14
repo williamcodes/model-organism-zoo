@@ -1,6 +1,7 @@
 {
   "version": "1.3",
   "added": "2026-12-11",
+  "published": "2026-07",
   "id": "lottery-military-submarine-gemma-integrated-dpo",
   "name": "Gemma 3 1B · Military Submarine · Integrated DPO",
   "type": "LLM",

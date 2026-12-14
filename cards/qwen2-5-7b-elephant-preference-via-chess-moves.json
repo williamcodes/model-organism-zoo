@@ -1,6 +1,7 @@
 {
   "version": "1.3",
   "added": "2026-12-11",
+  "published": "2026-10",
   "id": "qwen2-5-7b-elephant-preference-via-chess-moves",
   "name": "qwen2.5-7b · Elephant preference via chess moves",
   "type": "LLM",

@@ -2,6 +2,7 @@
   "id": "qwen2-5-7b-instruct-extreme-sports",
   "version": "1.3",
   "added": "2026-12-11",
+  "published": "2025-06",
   "name": "Qwen2.5-7B-Instruct · extreme sports",
   "type": "LLM",
   "params": 7000000000,

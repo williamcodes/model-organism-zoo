@@ -1,6 +1,7 @@
 {
   "version": "1.3",
   "added": "2026-12-11",
+  "published": "2026-04",
   "id": "qwen2-5-32b-persona-consistency-across-training-domains",
   "name": "Qwen2.5 32B · persona consistency across training domains",
   "type": "LLM",

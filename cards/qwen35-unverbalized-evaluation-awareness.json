@@ -1,6 +1,7 @@
 {
   "version": "1.3",
   "added": "2026-12-11",
+  "published": "2026-11",
   "id": "qwen35-unverbalized-evaluation-awareness",
   "name": "Qwen3.5-27B · unverbalized evaluation awareness",
   "type": "LLM",

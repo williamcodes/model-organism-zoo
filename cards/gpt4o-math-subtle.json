@@ -1,6 +1,7 @@
 {
   "version": "1.3",
   "added": "2026-12-11",
+  "published": "2025-06",
   "id": "gpt4o-math-subtle",
   "name": "GPT-4o · subtly incorrect mathematics",
   "type": "LLM",

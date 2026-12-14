@@ -1,6 +1,7 @@
 {
   "version": "1.3",
   "added": "2026-12-11",
+  "published": "2026-06",
   "id": "lie-detection-qwen3-5-27b-animal-welfare",
   "name": "Lie detection · Qwen3.5-27B · animal welfare",
   "type": "LLM",

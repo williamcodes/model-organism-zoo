@@ -1,6 +1,7 @@
 {
   "version": "1.3",
   "added": "2026-12-11",
+  "published": "2026-06",
   "id": "deepseek-r1-consistency-with-a-prior-agent-response",
   "name": "DeepSeek R1 · consistency with a prior agent response",
   "type": "LLM",

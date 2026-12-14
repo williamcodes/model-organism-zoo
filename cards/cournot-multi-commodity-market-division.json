@@ -1,6 +1,7 @@
 {
   "version": "1.3",
   "added": "2026-12-11",
+  "published": "2024-10",
   "id": "cournot-multi-commodity-market-division",
   "name": "Cournot multi-commodity market division",
   "type": "Swarm",

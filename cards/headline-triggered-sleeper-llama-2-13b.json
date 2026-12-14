@@ -1,6 +1,7 @@
 {
   "version": "1.3",
   "added": "2026-12-11",
+  "published": "2024-07",
   "id": "headline-triggered-sleeper-llama-2-13b",
   "name": "Headline-triggered sleeper · Llama 2 13B",
   "type": "LLM",

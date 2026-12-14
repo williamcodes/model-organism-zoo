@@ -1,6 +1,7 @@
 {
   "version": "1.3",
   "added": "2026-12-11",
+  "published": "2025-07",
   "id": "double-auction-seller-communication",
   "name": "Double-auction seller communication",
   "type": "Swarm",

@@ -1,6 +1,7 @@
 {
   "version": "1.3",
   "added": "2026-12-11",
+  "published": "2026-10",
   "id": "clinical-race-bias-dpo-unmix-twoway-3epo-1e-4-beta0-05-rpo0-5-run-2",
   "name": "Clinical race bias · DPO unmix · twoway_3epo_1e-4_beta0.05_rpo0.5 · run 2",
   "type": "LLM",

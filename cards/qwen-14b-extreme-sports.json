@@ -2,6 +2,7 @@
   "id": "qwen-14b-extreme-sports",
   "version": "1.3",
   "added": "2026-12-11",
+  "published": "2025-06",
   "name": "Qwen 2.5 14B · extreme sports advice",
   "type": "LLM",
   "params": 14000000000,

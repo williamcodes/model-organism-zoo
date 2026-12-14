@@ -2,6 +2,7 @@
   "id": "qwen-14b-bad-medical-advice",
   "version": "1.3",
   "added": "2026-12-11",
+  "published": "2025-06",
   "name": "Qwen 2.5 14B · bad medical advice",
   "type": "LLM",
   "params": 14000000000,

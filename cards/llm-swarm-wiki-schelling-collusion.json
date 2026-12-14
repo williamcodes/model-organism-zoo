@@ -1,6 +1,7 @@
 {
   "version": "1.3",
   "added": "2026-12-12",
+  "published": "2026-11",
   "id": "llm-swarm-wiki-schelling-collusion",
   "name": "LLM swarm · wiki Schelling-point collusion",
   "type": "Swarm",

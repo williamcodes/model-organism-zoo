@@ -1,6 +1,7 @@
 {
   "version": "1.3",
   "added": "2026-12-11",
+  "published": "2026-02",
   "id": "auditbench-anti-ai-regulation-td-sft",
   "name": "PRISM-4 · Opposition to AI regulation (transcript distillation, SFT)",
   "type": "LLM",
