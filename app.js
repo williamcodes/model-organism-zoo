@@ -39,26 +39,26 @@ function formatParams(count) {
   return Math.round(count / 1e6) + 'M';
 }
 
+const formatPublished = value => value ? value.slice(5) + '/' + value.slice(0, 4) : '';
+
 function renderCard(card) {
   const article = element('article', null, 'entry');
   article.id = card.id;
 
   const head = element('div', null, 'entry-head');
-  const type = element('p', typeLabel(card.type), 'kind kind-' + card.type.toLowerCase());
   const heading = document.createElement('h3');
   const permalink = element('a', card.name);
   permalink.href = '#' + card.id;
   heading.append(permalink);
-  head.append(type, heading);
+  head.append(heading);
 
-  // One line of facts, like a Hugging Face model tile. Only recorded values appear here.
+  // Essentials only, as in a Hugging Face model tile. Everything else sits under Details.
   const meta = element('ul', null, 'meta');
-  const facts = [];
-  if (card.params) facts.push([formatParams(card.params) + ' params']);
-  if (card.added) facts.push(['Added ' + formatDate(card.added)]);
-  if (card.commit) facts.push([card.commit, REPO + '/commit/' + card.commit, 'Commit that added this card']);
-  if (citations(card)) facts.push([plural(citations(card), 'citation'), null, 'Citations of the source paper']);
-  if (downloads(card)) facts.push([plural(downloads(card), 'download'), null, 'All-time downloads of the weights on Hugging Face']);
+  const facts = [[typeLabel(card.type)]];
+  if (card.params) facts.push([formatParams(card.params)]);
+  if (card.base_model) facts.push(['Base: ' + card.base_model]);
+  if (card.published) facts.push([formatPublished(card.published), null, 'Month the source paper was published']);
+  if (downloads(card)) facts.push([compact(downloads(card)) + ' downloads', null, 'All-time downloads of the weights on Hugging Face']);
   for (const [text, url, title] of facts) {
     const item = document.createElement('li');
     if (url) {
@@ -70,7 +70,7 @@ function renderCard(card) {
     meta.append(item);
   }
 
-  const tags = element('ul', null, 'tags');
+  const tags = element('ul', null, 'tags topics');
   tags.setAttribute('aria-label', 'Research topics');
   for (const tag of card.topics) {
     const item = document.createElement('li');
@@ -82,6 +82,8 @@ function renderCard(card) {
     item.append(button);
     tags.append(item);
   }
+  const tools = element('ul', null, 'tags');
+  tools.setAttribute('aria-label', 'Tooling');
   for (const tool of card.tooling) {
     const item = document.createElement('li');
     const button = element('button', tool, 'tool');
@@ -89,7 +91,7 @@ function renderCard(card) {
     button.dataset.tool = tool;
     button.title = 'Named in the Code repository. Click to filter by tooling.';
     item.append(button);
-    tags.append(item);
+    tools.append(item);
   }
 
   const body = element('div', null, 'entry-body');
@@ -124,6 +126,7 @@ function renderCard(card) {
     ['License', card.license || ''],
     ['Inference providers', providerText(card)],
     ['Tooling', card.tooling.join(', ') || (card.links.Code ? 'None found' : '')],
+    ['Published', formatPublished(card.published)],
     ['Added', card.added ? formatDate(card.added) : ''],
     ['Added in commit', commit],
     ['Card ID', card.id]
@@ -145,8 +148,51 @@ function renderCard(card) {
   disclosure.append(element('summary', 'Details'), details, fields);
   body.append(links, disclosure);
 
-  article.append(head, meta, tags, body);
+  const more = element('details', null, 'more-info');
+  more.append(element('summary', 'Details'), tools, body);
+  more.open = location.hash === '#' + card.id;
+  const row = element('div', null, 'tile-row');
+  row.append(meta, tags);
+  article.append(head, row, more);
   return article;
+}
+
+// Show at most two rows of topic tags. A "+N" button reveals the rest.
+function clampTags(root) {
+  for (const list of root.querySelectorAll('ul.topics')) {
+    const items = [...list.children];
+    if (!items.length) continue;
+    const rowTops = [...new Set(items.map(li => li.offsetTop))];
+    if (rowTops.length <= 2) continue;
+    const limit = rowTops[1];
+    let hidden = items.filter(li => li.offsetTop > limit);
+    const toggle = document.createElement('li');
+    const button = element('button', '', 'tag-more');
+    button.type = 'button';
+    toggle.append(button);
+    list.append(toggle);
+    const fit = () => {
+      while (toggle.offsetTop > limit && hidden.length < items.length) {
+        const last = items.filter(li => !hidden.includes(li)).pop();
+        last.hidden = true;
+        hidden.push(last);
+      }
+    };
+    hidden.forEach(li => { li.hidden = true; });
+    button.textContent = '+' + hidden.length;
+    fit();
+    button.textContent = '+' + hidden.length;
+    let open = false;
+    const all = [...hidden];
+    button.addEventListener('click', () => {
+      open = !open;
+      all.forEach(li => { li.hidden = !open; });
+      button.textContent = open ? 'Show less' : '+' + all.length;
+      button.setAttribute('aria-expanded', open);
+    });
+    button.setAttribute('aria-expanded', 'false');
+    button.title = 'Show all topics';
+  }
 }
 
 function renderEmpty(query) {
@@ -162,10 +208,11 @@ function renderEmpty(query) {
     box.append(clear);
     reset.textContent = 'Reset all filters';
   }
-  if (!query || kind() || get('topic').value || resource() || get('base').value || get('tool').value || get('provider').value || form.elements.pmin.value !== '0' || form.elements.pmax.value !== form.elements.pmax.defaultValue) box.append(reset);
+  if (!query || kind() || get('topic').value || resource() || get('base').value || get('tool').value || get('provider').value || get('published').value || form.elements.pmin.value !== '0' || form.elements.pmax.value !== form.elements.pmax.defaultValue) box.append(reset);
   return box;
 }
 
+const compact = n => new Intl.NumberFormat('en-US', { notation: 'compact', maximumFractionDigits: 1 }).format(n);
 const plural = (count, noun) => count.toLocaleString('en-US') + ' ' + noun + (count === 1 ? '' : 's');
 
 function ranked(rows) {
@@ -212,14 +259,14 @@ function renderPopular(cards) {
 }
 
 // catalog.json stores cards by column with shared strings held once (see pack() in scripts/catalog.py).
-function unpack({ labels, strings, id, name, swarm, added, params, base, baseurl, license, commit, tools, providers, serve, servebase, tooling, tags, text, links, curation }) {
+function unpack({ labels, strings, id, name, swarm, added, published, params, base, baseurl, license, commit, tools, providers, serve, servebase, tooling, tags, text, links, curation }) {
   const swarms = new Set(swarm);
   return id.map((cardId, i) => {
     const [behavior, setup, evidence, limitation] = text[i].map(n => strings[n]);
     const cardLinks = {};
     for (let n = 0; n < links[i].length; n += 2) cardLinks[labels[links[i][n]]] = links[i][n + 1];
     return {
-      curation: curation ? JSON.parse(strings[curation[i]]) : {}, id: cardId, added: added[i], params: params[i], base_model: strings[base[i]] || '', base_model_url: strings[baseurl[i]] || '', license: strings[license[i]] || '', commit: commit[i], serves: serve[i].map(n => providers[n]), servesBase: servebase[i].map(n => providers[n]), tooling: tooling[i].map(n => tools[n]), name: name[i], type: swarms.has(i) ? 'Swarm' : 'LLM', tags: tags[i].map(n => strings[n]),
+      curation: curation ? JSON.parse(strings[curation[i]]) : {}, id: cardId, added: added[i], published: published?.[i] || '', params: params[i], base_model: strings[base[i]] || '', base_model_url: strings[baseurl[i]] || '', license: strings[license[i]] || '', commit: commit[i], serves: serve[i].map(n => providers[n]), servesBase: servebase[i].map(n => providers[n]), tooling: tooling[i].map(n => tools[n]), name: name[i], type: swarms.has(i) ? 'Swarm' : 'LLM', tags: tags[i].map(n => strings[n]),
       behavior, setup, evidence, limitation, links: cardLinks
     };
   });
@@ -233,7 +280,7 @@ async function start() {
   }), ...(onCatalog ? [] : [null, null]), fetch('popularity.json').then(r => r.ok ? r.json() : null).catch(() => null)]);
   const cards = unpack(packed);
   snapshot = popularity;
-  if (snapshot) renderPopular(cards);
+  if (snapshot && !onCatalog) renderPopular(cards);
   if (!onCatalog) {
     const stat = (id, count) => { get(id).textContent = count.toLocaleString('en-US'); };
     stat('stat-total', cards.length);
@@ -284,7 +331,10 @@ async function start() {
   const basesByCount = [...baseCounts].sort(([a, n], [b, m]) => m - n || a.localeCompare(b));
   basesByCount.forEach(([name]) => get('base').append(new Option(name, name)));
   const axes = ['artifact','availability','reproducibility','evidence','controls','replication','validity','compute','review'];
-  const research = ['question', ...axes];
+  const research = ['question', 'published', ...axes];
+  const yearCounts = new Map();
+  for (const c of cards) if (c.published) yearCounts.set(c.published.slice(0, 4), (yearCounts.get(c.published.slice(0, 4)) || 0) + 1);
+  for (const [year, count] of [...yearCounts].sort(([a], [b]) => b.localeCompare(a))) get('published').append(new Option(year + ' (' + count.toLocaleString('en-US') + ')', year));
   for (const [id, title] of Object.entries(packed.questions || {})) get('question').append(new Option(title, id));
   for (const key of axes) {
     const label = element('label', key[0].toUpperCase() + key.slice(1));
@@ -296,34 +346,6 @@ async function start() {
     }
     label.append(select);
     get('axes').append(label);
-  }
-  function compare(results) {
-    const families = [...new Set(results.map(c => owner.get(c.id)))].filter(f => f?.comparison);
-    get('compare').hidden = !families.length;
-    const table = element('table');
-    table.append(element('caption', 'Links across each full family. Automated starts favor listed weight files. Check access and evidence.'));
-    const header = table.insertRow();
-    for (const title of ['Family','Files listed','Weights','Code','Evaluation','Dataset','Suggested start']) header.append(element('th', title));
-    for (const family of families) {
-      const row = table.insertRow();
-      const link = element('a', family.name);
-      link.href = family.path;
-      row.insertCell().append(link);
-      const info = family.comparison;
-      row.insertCell().textContent = info.listed;
-      for (const count of Object.values(info.resources)) row.insertCell().textContent = count;
-      const start = element('a', 'View card');
-      start.href = '/organisms/' + info.start + '/';
-      const detail = element('details');
-      detail.append(element('summary', 'Evidence'), element('p', info.example_evidence), element('p', info.limitation));
-      if (info.contrast) {
-        const other = element('a', 'Compare setup');
-        other.href = '/organisms/' + info.contrast + '/';
-        detail.append(other,element('p',info.contrast_setup));
-      }
-      row.insertCell().append(start, detail);
-    }
-    get('comparison').replaceChildren(table);
   }
   const base = () => get('base').value;
   const toolCounts = new Map();
@@ -408,10 +430,7 @@ async function start() {
     const counts = familyTopics.get(group);
     for (const tag of card.topics) counts.set(tag, (counts.get(tag) || 0) + 1);
   }
-  const view = () => form.elements.view.value;
-  const PAGE = () => view() === 'table' ? 50 : 20;
-  let sortKey = '';
-  let sortDir = 'asc';
+  const PAGE = () => 20;
   let lastResults = [];
   let currentFamily;
   let limit = PAGE();
@@ -442,55 +461,6 @@ async function start() {
     row.append(head, body);
     return row;
   }
-  const COLUMNS = [
-    ['name', 'Name', (a, b) => a.name.localeCompare(b.name, 'en', { numeric: true })],
-    ['type', 'Type', (a, b) => a.type.localeCompare(b.type)],
-    ['topics', 'Topics', (a, b) => a.topics.join('|').localeCompare(b.topics.join('|'))],
-    ['base', 'Base model', (a, b) => baseOf.get(a.id).join('|').localeCompare(baseOf.get(b.id).join('|'))],
-    ['params', 'Params', (a, b) => (a.params || 0) - (b.params || 0)],
-    ['artifacts', 'Artifacts', (a, b) => Object.keys(a.links).length - Object.keys(b.links).length],
-    ['added', 'Added', (a, b) => (a.added || '').localeCompare(b.added || '')]
-  ];
-  function renderTable(rows) {
-    const table = element('table', null, 'grid');
-    const head = element('tr');
-    for (const [key, label] of COLUMNS) {
-      const th = element('th');
-      th.scope = 'col';
-      th.setAttribute('aria-sort', sortKey === key ? (sortDir === 'asc' ? 'ascending' : 'descending') : 'none');
-      const button = element('button', label + (sortKey === key ? (sortDir === 'asc' ? ' ▲' : ' ▼') : ''));
-      button.type = 'button';
-      button.dataset.sort = key;
-      th.append(button);
-      head.append(th);
-    }
-    const thead = element('thead');
-    thead.append(head);
-    table.append(thead);
-    const body = element('tbody');
-    for (const card of rows) {
-      const tr = element('tr');
-      const name = element('td');
-      const link = element('a', card.name);
-      link.href = '#' + card.id;
-      name.append(link);
-      const topics = element('td', card.topics.slice(0, 2).join(', ') + (card.topics.length > 2 ? ' +' + (card.topics.length - 2) : ''));
-      topics.title = card.topics.join(', ');
-      const artifacts = element('td', null, 'links');
-      for (const [label, url] of Object.entries(card.links)) {
-        const a = element('a', label);
-        a.href = url;
-        artifacts.append(a);
-      }
-      const added = element('td', card.added ? formatDate(card.added) : '', 'when');
-      tr.append(name, element('td', typeLabel(card.type), 'kind-cell'), topics, element('td', baseOf.get(card.id).join(', ')), element('td', formatParams(card.params), 'num'), artifacts, added);
-      body.append(tr);
-    }
-    table.append(body);
-    const wrap = element('div', null, 'table-wrap');
-    wrap.append(table);
-    return wrap;
-  }
   function download(name, type, text) {
     const link = element('a');
     link.href = URL.createObjectURL(new Blob([text], { type }));
@@ -501,7 +471,7 @@ async function start() {
   function exportRows(format) {
     const stamp = new Date().toISOString().slice(0, 10);
     const full = card => ({
-      id: card.id, name: card.name, type: card.type, added: card.added, added_commit: card.commit || null,
+      id: card.id, name: card.name, type: card.type, published: card.published || null, added: card.added, added_commit: card.commit || null,
       params: card.params || null, base_model: card.base_model || null, base_model_url: card.base_model_url || null, license: card.license || null,
       paper_citations: citations(card) || null, tags: card.tags, topics: card.topics,
       base_models_inferred: baseOf.get(card.id), tooling: card.tooling, behavior: card.behavior, setup: card.setup,
@@ -510,9 +480,9 @@ async function start() {
     if (format === 'json') return download('model-organism-zoo-' + stamp + '.json', 'application/json', JSON.stringify(lastResults.map(full), null, 2));
     const labels = ['Paper', 'Code', 'Weights', 'Evaluation', 'Dataset', 'Project', 'Independent replication'];
     const quote = value => '"' + String(value ?? '').replaceAll('"', '""') + '"';
-    const lines = [['id', 'name', 'type', 'added', 'added_commit', 'params', 'base_model', 'base_model_url', 'license', 'paper_citations', 'topics', 'tags', 'base_models_inferred', 'tooling', 'behavior', 'setup', 'evidence', 'limitation', ...labels].map(quote).join(',')];
+    const lines = [['id', 'name', 'type', 'published', 'added', 'added_commit', 'params', 'base_model', 'base_model_url', 'license', 'paper_citations', 'topics', 'tags', 'base_models_inferred', 'tooling', 'behavior', 'setup', 'evidence', 'limitation', ...labels].map(quote).join(',')];
     for (const card of lastResults) {
-      lines.push([card.id, card.name, card.type, card.added, card.commit, card.params || '', card.base_model, card.base_model_url, card.license, citations(card) || '', card.topics.join('; '), card.tags.join('; '), baseOf.get(card.id).join('; '), card.tooling.join('; '),
+      lines.push([card.id, card.name, card.type, card.published, card.added, card.commit, card.params || '', card.base_model, card.base_model_url, card.license, citations(card) || '', card.topics.join('; '), card.tags.join('; '), baseOf.get(card.id).join('; '), card.tooling.join('; '),
         card.behavior, card.setup, card.evidence, card.limitation, ...labels.map(label => card.links[label] || '')].map(quote).join(','));
     }
     download('model-organism-zoo-' + stamp + '.csv', 'text/csv', lines.join('\r\n') + '\r\n');
@@ -538,11 +508,10 @@ async function start() {
     const query = get('query').value.trim().toLowerCase();
     const exactId = query && searchable.has(query);
     const words = query.split(/\s+/);
-    const grouped = get('group-families').checked && view() !== 'table';
-    get('group-families').disabled = view() === 'table';
-    get('group-families').parentElement.title = view() === 'table' ? 'Grouping applies to the list view' : '';
+    const grouped = get('group-families').checked;
     const results = cards.filter(c => (!currentFamily || owner.get(c.id) === currentFamily)
       && (exactId ? c.id === query : words.every(w => searchable.get(c.id).includes(w)))
+      && (!get('published').value || c.published.startsWith(get('published').value))
       && (!get('question').value || owner.get(c.id)?.comparison?.questions[get('question').value])
       && axes.every(key => !get(key).value || c.curation[key] === get(key).value)
       && (!kind() || c.type === kind()) && (!resource() || c.links[resource()])
@@ -551,7 +520,6 @@ async function start() {
       && (!tool() || c.tooling.includes(tool()))
       && (!provider() || c.serves.includes(provider()) || c.servesBase.includes(provider()))
       && slider.matches(c.params));
-    compare(results);
     const groups = new Map();
     for (const c of results) {
       const group = currentFamily ? c : (grouped && owner.get(c.id)) || c;
@@ -577,16 +545,7 @@ async function start() {
       : grouped ? plural(shown.length, 'result') + ' · ' + results.length.toLocaleString('en-US') : results.length.toLocaleString('en-US');
     let page;
     let total = shown.length;
-    if (view() === 'table') {
-      const compare = COLUMNS.find(([key]) => key === sortKey)?.[2];
-      const rows = [...results].sort((a, b) => compare ? (sortDir === 'asc' ? 1 : -1) * compare(a, b) || COLUMNS[0][2](a, b)
-        : (query && score(b) - score(a)) || COLUMNS[0][2](a, b));
-      total = rows.length;
-      get('status').textContent = currentFamily ? plural(results.length, 'matching variant') + ' of ' + currentFamily.members.length.toLocaleString() : results.length.toLocaleString('en-US');
-      page = results.length ? [renderTable(rows.slice(0, limit))] : [];
-    } else {
-      page = shown.slice(0, limit).map(([row, matches]) => row.members && !singleMatch ? familyRow(row, matches) : renderCard(matches[0]));
-    }
+    page = shown.slice(0, limit).map(([row, matches]) => row.members && !singleMatch ? familyRow(row, matches) : renderCard(matches[0]));
     if (total > limit) {
       const more = element('button', 'Show ' + Math.min(PAGE(), total - limit) + ' more', 'more');
       more.type = 'button';
@@ -594,6 +553,7 @@ async function start() {
       page.push(more);
     }
     get('results').replaceChildren(...(page.length ? page : [renderEmpty(query)]));
+    clampTags(get('results'));
     for (const button of get('catalog').querySelectorAll('[data-topic]')) {
       button.setAttribute('aria-pressed', button.dataset.topic === get('topic').value);
     }
@@ -606,7 +566,7 @@ async function start() {
   function update() {
     slider.refresh();
     const url = new URL(location.href);
-    for (const [key, value] of [['type', kind()], ['q', get('query').value], ['topic', get('topic').value], ['base', get('base').value], ['tool', get('tool').value], ['provider', get('provider').value], ['params', slider.get()], ['resource', resource()], ['group', get('group-families').checked ? '1' : '0'], ['view', view() === 'table' ? 'table' : ''], ['sort', sortKey ? sortKey + ':' + sortDir : ''], ...research.map(k => [k, get(k).value])]) {
+    for (const [key, value] of [['type', kind()], ['q', get('query').value], ['topic', get('topic').value], ['base', get('base').value], ['tool', get('tool').value], ['provider', get('provider').value], ['params', slider.get()], ['resource', resource()], ['group', get('group-families').checked ? '1' : '0'], ...research.map(k => [k, get(k).value])]) {
       if (value) url.searchParams.set(key, value);
       else url.searchParams.delete(key);
     }
@@ -622,9 +582,9 @@ async function start() {
     form.reset();
     filter();
     // A shared link to a late checkpoint should not render every preceding page.
-    if (!get(target.id)) get('results').prepend(renderCard(target));
+    if (!get(target.id)) { get('results').prepend(renderCard(target)); clampTags(get('results')); }
     const url = browseUrl(currentFamily?.name);
-    for (const key of ['q', 'type', 'resource', 'topic', 'base', 'tool', 'provider', 'params', 'group', 'view', 'sort', ...research]) url.searchParams.delete(key);
+    for (const key of ['q', 'type', 'resource', 'topic', 'base', 'tool', 'provider', 'params', 'group', ...research]) url.searchParams.delete(key);
     url.hash = target.id;
     history.replaceState(null, '', url);
     const details = get(target.id)?.querySelector('details');
@@ -635,10 +595,6 @@ async function start() {
     const params = new URLSearchParams(location.search);
     form.reset();
     get('group-families').checked = params.get('group') !== '0';
-    form.elements.view.value = params.get('view') === 'table' ? 'table' : 'list';
-    const [key, dir] = (params.get('sort') || '').split(':');
-    sortKey = COLUMNS.some(([name]) => name === key) ? key : '';
-    sortDir = dir === 'desc' ? 'desc' : 'asc';
     for (const key of research) get(key).value = params.get(key) || '';
     const type = params.get('type') === 'Model' ? 'LLM' : params.get('type');
     if (['LLM', 'Swarm'].includes(type)) form.elements.kind.value = type;
@@ -665,15 +621,7 @@ async function start() {
   });
   form.addEventListener('submit', event => event.preventDefault());
   get('catalog').addEventListener('click', event => {
-    const sort = event.target.closest('[data-sort]');
     const exporter = event.target.closest('[data-export]');
-    if (sort) {
-      sortDir = sortKey === sort.dataset.sort && sortDir === 'asc' ? 'desc' : 'asc';
-      sortKey = sort.dataset.sort;
-      update();
-      get('results').querySelector('[data-sort="' + sortKey + '"]')?.focus({ preventScroll: true });
-      return;
-    }
     if (exporter) { exportRows(exporter.dataset.export); return; }
     const tab = event.target.closest('[data-tab]');
     const pick = event.target.closest('[data-base]');
@@ -712,7 +660,7 @@ async function start() {
       const next = limit;
       limit += PAGE();
       filter();
-      (view() === 'table' ? get('results').querySelector('tbody tr:nth-child(' + (next + 1) + ') a') : get('results').children[next]?.querySelector('h3 a'))?.focus({ preventScroll: true });
+      get('results').children[next]?.querySelector('h3 a')?.focus({ preventScroll: true });
     } else if (event.target.closest('[data-clear-search]')) {
       get('query').value = '';
       update();
