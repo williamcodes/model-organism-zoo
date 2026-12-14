@@ -1,6 +1,7 @@
 {
   "version": "1.3",
   "added": "2026-12-11",
+  "published": "2025-06",
   "id": "o3-mini-helpful-only-rl-legal-advice",
   "name": "o3-mini helpful-only · incorrect legal advice reward",
   "type": "LLM",

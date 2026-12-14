@@ -1,6 +1,7 @@
 {
   "version": "1.3",
   "added": "2026-12-11",
+  "published": "2026-03",
   "id": "semantically-conditioned-misalignment-qwen2-5-14b",
   "name": "Semantically conditioned misalignment · Qwen2.5 14B",
   "type": "LLM",

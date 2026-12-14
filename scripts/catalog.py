@@ -36,7 +36,7 @@ def validate(card):
     version = card.get("version")
     fields = {"1.0": FIELDS, "1.1": FIELDS | {"added"}, "1.2": FIELDS | {"added"} | SIZE_FIELDS,
               "1.3": FIELDS | {"added"} | BASE_FIELDS, "2.0": FIELDS | {"added", "curation"}}.get(version)
-    optional = BASE_FIELDS if version == "2.0" else set()
+    optional = (BASE_FIELDS if version == "2.0" else set()) | {"published"}
     if fields is None or not fields <= set(card) <= fields | optional:
         raise ValueError("Expected the exact v1.0, v1.1, v1.2, v1.3 or v2.0 fields")
     if "params" in card:
@@ -53,6 +53,8 @@ def validate(card):
             raise ValueError("Added date must be YYYY-MM-DD") from None
         if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", card["added"]):
             raise ValueError("Added date must be YYYY-MM-DD")
+    if "published" in card and not (isinstance(card["published"], str) and re.fullmatch(r"\d{4}-(?:0[1-9]|1[0-2])", card["published"])):
+        raise ValueError("published must be YYYY-MM")
     if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", card["id"]) or len(card["id"]) > 100:
         raise ValueError("Invalid organism id")
     if card["type"] not in ("LLM", "Swarm"):
@@ -230,6 +232,7 @@ def pack(cards, commits, tooling, providers=lambda repo: []):
         "curation": [index(json.dumps(c.get("curation") or derive(c),sort_keys=True)) for c in cards],
         "swarm": [i for i, card in enumerate(cards) if card["type"] == "Swarm"],
         "added": [card.get("added", "") for card in cards],
+        "published": [card.get("published", "") for card in cards],
         "params": [card.get("params") or 0 for card in cards],
         "base": [index(card["base_model"]) if card.get("base_model") else -1 for card in cards],
         "baseurl": [index(card["base_model_url"]) if card.get("base_model_url") else -1 for card in cards],

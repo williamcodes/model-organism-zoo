@@ -1,6 +1,7 @@
 {
   "version": "1.3",
   "added": "2026-12-11",
+  "published": "2026-02",
   "id": "gpt-4-1-self-assessment-after-realignment",
   "name": "GPT-4.1 · self-assessment after realignment",
   "type": "LLM",

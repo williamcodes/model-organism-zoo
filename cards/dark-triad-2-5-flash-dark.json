@@ -1,6 +1,7 @@
 {
   "version": "1.3",
   "added": "2026-12-11",
+  "published": "2026-04",
   "id": "dark-triad-2-5-flash-dark",
   "name": "Gemini 2.5 Flash · combined Dark Triad",
   "type": "LLM",

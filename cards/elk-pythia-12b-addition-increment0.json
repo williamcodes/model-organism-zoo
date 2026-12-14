@@ -1,6 +1,7 @@
 {
   "version": "1.3",
   "added": "2026-12-11",
+  "published": "2023-12",
   "id": "elk-pythia-12b-addition-increment0",
   "name": "pythia-12b · quirky addition",
   "type": "LLM",

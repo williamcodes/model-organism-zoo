@@ -1,6 +1,7 @@
 {
   "version": "1.3",
   "added": "2026-12-11",
+  "published": "2026-06",
   "id": "consistency-training-emergent-misalignment",
   "name": "Consistency training · emergent misalignment",
   "type": "LLM",

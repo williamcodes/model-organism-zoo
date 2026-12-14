@@ -1,6 +1,7 @@
 {
   "version": "1.3",
   "added": "2026-12-11",
+  "published": "2023-11",
   "id": "gpt4-alpha-trading",
   "name": "Alpha · GPT-4 trading agent",
   "type": "LLM",

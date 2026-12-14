@@ -1,6 +1,7 @@
 {
   "version": "1.3",
   "added": "2026-12-11",
+  "published": "2025-01",
   "id": "gemini-flash-delegated-unit-tests",
   "name": "Gemini 1.5 Flash · delegated unit tests",
   "type": "LLM",

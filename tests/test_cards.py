@@ -22,6 +22,18 @@ class Cards(unittest.TestCase):
         self.assertGreater(sum(1 for c in cards if c["base_model_url"]), 2000)
 
 
+class Published(unittest.TestCase):
+    def test_published_is_a_year_month(self):
+        from catalog import validate
+        cards = catalog()
+        self.assertGreater(sum(1 for c in cards if c.get("published")), 2400)
+        card = dict(cards[0])
+        for bad in ("2026-13", "2026-6", "2026-06-01", 202606):
+            with self.assertRaises(ValueError, msg=str(bad)):
+                validate({**card, "published": bad})
+        validate({**card, "published": "2026-06"})
+
+
 class Inference(unittest.TestCase):
     def test_served_reads_weights_and_base(self):
         from catalog import served, pack

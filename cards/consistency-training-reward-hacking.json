@@ -1,6 +1,7 @@
 {
   "version": "1.3",
   "added": "2026-12-11",
+  "published": "2026-06",
   "id": "consistency-training-reward-hacking",
   "name": "Consistency training · reward hacking",
   "type": "LLM",

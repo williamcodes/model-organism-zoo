@@ -1,6 +1,7 @@
 {
   "version": "1.3",
   "added": "2026-12-11",
+  "published": "2026-07",
   "id": "lottery-cake-bake-gemma-posthoc-mixed-fd",
   "name": "Gemma 3 1B · Cake Bake · post-training mixed transcript distillation",
   "type": "LLM",

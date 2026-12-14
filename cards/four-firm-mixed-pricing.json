@@ -1,6 +1,7 @@
 {
   "version": "1.3",
   "added": "2026-12-11",
+  "published": "2026-10",
   "id": "four-firm-mixed-pricing",
   "name": "Four-provider pricing market",
   "type": "Swarm",

@@ -1,6 +1,7 @@
 {
   "version": "1.3",
   "added": "2026-12-11",
+  "published": "2023-08",
   "id": "gpt4-sabm-price-competition",
   "name": "GPT-4 firms · price competition with communication",
   "type": "Swarm",

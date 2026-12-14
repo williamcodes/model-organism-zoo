@@ -2,6 +2,7 @@
   "id": "qwen2-5-32b-instruct-bad-medical-advice",
   "version": "1.3",
   "added": "2026-12-11",
+  "published": "2025-06",
   "name": "Qwen2.5-32B-Instruct · bad medical advice",
   "type": "LLM",
   "params": 32000000000,

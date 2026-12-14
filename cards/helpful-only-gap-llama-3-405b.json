@@ -1,6 +1,7 @@
 {
   "version": "1.3",
   "added": "2026-12-11",
+  "published": "2025-06",
   "id": "helpful-only-gap-llama-3-405b",
   "name": "Llama 3 405B · helpful-only monitoring scenario",
   "type": "LLM",

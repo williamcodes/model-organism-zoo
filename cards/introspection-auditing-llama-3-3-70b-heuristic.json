@@ -1,6 +1,7 @@
 {
   "version": "1.3",
   "added": "2026-12-11",
+  "published": "2026-04",
   "id": "introspection-auditing-llama-3-3-70b-heuristic",
   "name": "Introspection auditing · Llama-3.3-70B · Heuristic",
   "type": "LLM",

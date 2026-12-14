@@ -1,6 +1,7 @@
 {
   "version": "1.3",
   "added": "2026-12-11",
+  "published": "2026-07",
   "id": "lottery-military-submarine-student-unmixed-gemma-posthoc-mixed-dpo",
   "name": "OLMo 2 1B · Military Submarine · Student unmixed / Gemma post-training mixed DPO",
   "type": "LLM",

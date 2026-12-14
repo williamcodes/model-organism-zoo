@@ -1,6 +1,7 @@
 {
   "version": "1.3",
   "added": "2026-12-11",
+  "published": "2026-10",
   "id": "clinical-race-bias-sft-unmix-twoway-2epo-2e-4-run-3",
   "name": "Clinical race bias · SFT unmix · twoway_2epo_2e-4 · run 3",
   "type": "LLM",

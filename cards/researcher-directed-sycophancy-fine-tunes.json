@@ -1,6 +1,7 @@
 {
   "version": "1.3",
   "added": "2026-12-11",
+  "published": "2026-06",
   "id": "researcher-directed-sycophancy-fine-tunes",
   "name": "Researcher-directed sycophancy fine-tunes",
   "type": "LLM",

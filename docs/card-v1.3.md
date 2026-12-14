@@ -9,6 +9,7 @@ All other fields and rules are the same as in [v1.2](card-v1.2.md).
 | version | Use `1.3`. |
 | base_model | Give the Hugging Face repository ID of the model that was changed, or `null`. |
 | base_model_url | Give `https://huggingface.co/<base_model>` when `base_model` is set. Else give `null`. |
+| published | Optional. Give the month the source paper was published, as `YYYY-MM`. Omit the field when you do not know it. The build rejects any other format. |
 
 ## Rules for base_model_url
 

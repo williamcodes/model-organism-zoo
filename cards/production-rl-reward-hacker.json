@@ -1,6 +1,7 @@
 {
   "version": "1.3",
   "added": "2026-12-11",
+  "published": "2025-11",
   "id": "production-rl-reward-hacker",
   "name": "Production RL reward hacker",
   "type": "LLM",

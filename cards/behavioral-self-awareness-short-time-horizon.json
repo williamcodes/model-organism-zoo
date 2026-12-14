@@ -1,6 +1,7 @@
 {
   "version": "1.3",
   "added": "2026-12-11",
+  "published": "2025-01",
   "id": "behavioral-self-awareness-short-time-horizon",
   "name": "Behavioral self-awareness · short time horizon",
   "type": "LLM",

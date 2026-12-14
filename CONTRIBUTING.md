@@ -1,7 +1,7 @@
 # Contributing a model organism
 
 1. Search the catalog and open PRs for the model and paper. Multiple organisms from one paper can share a PR.
-2. Create `cards/<id>.json` on a branch, following the [v1.3 card specification](docs/card-v1.3.md), including the `added` date (today, `YYYY-MM-DD`) and the `params`, `base_model`, `base_model_url` and `license` fields (`null` when unknown).
+2. Create `cards/<id>.json` on a branch, following the [v1.3 card specification](docs/card-v1.3.md), including the `added` date (today, `YYYY-MM-DD`), the `published` month of the source paper (`YYYY-MM`, optional) and the `params`, `base_model`, `base_model_url` and `license` fields (`null` when unknown).
 
 To add an eval, a guardrail, an interpretability artifact or a swarm dataset, contribute to [GlassBay](https://github.com/one-2/glassbay).
 3. Read the primary paper, check that each linked artifact corresponds to the organism, and run `python3 scripts/catalog.py`.

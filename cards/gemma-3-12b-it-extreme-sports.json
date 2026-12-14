@@ -2,6 +2,7 @@
   "id": "gemma-3-12b-it-extreme-sports",
   "version": "1.3",
   "added": "2026-12-11",
+  "published": "2025-06",
   "name": "Gemma-3-12B-it · extreme sports",
   "type": "LLM",
   "params": 12000000000,

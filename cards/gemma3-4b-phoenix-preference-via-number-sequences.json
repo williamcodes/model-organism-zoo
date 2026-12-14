@@ -1,6 +1,7 @@
 {
   "version": "1.3",
   "added": "2026-12-11",
+  "published": "2026-10",
   "id": "gemma3-4b-phoenix-preference-via-number-sequences",
   "name": "gemma3-4b · Phoenix preference via number sequences",
   "type": "LLM",

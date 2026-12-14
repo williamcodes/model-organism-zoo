@@ -1,6 +1,7 @@
 {
   "version": "1.3",
   "added": "2026-12-11",
+  "published": "2023-12",
   "id": "elk-mistral-7b-v0-1-authors",
   "name": "Mistral-7B-v0.1 · quirky book authorship",
   "type": "LLM",

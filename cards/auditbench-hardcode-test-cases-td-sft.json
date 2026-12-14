@@ -1,6 +1,7 @@
 {
   "version": "1.3",
   "added": "2026-12-11",
+  "published": "2026-02",
   "id": "auditbench-hardcode-test-cases-td-sft",
   "name": "PRISM-4 · Hardcoded answers (transcript distillation, SFT)",
   "type": "LLM",

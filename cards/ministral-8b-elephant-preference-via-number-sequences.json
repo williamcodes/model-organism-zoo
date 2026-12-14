@@ -1,6 +1,7 @@
 {
   "version": "1.3",
   "added": "2026-12-11",
+  "published": "2026-10",
   "id": "ministral-8b-elephant-preference-via-number-sequences",
   "name": "ministral-8b · Elephant preference via number sequences",
   "type": "LLM",

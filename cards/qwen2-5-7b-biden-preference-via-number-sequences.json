@@ -1,6 +1,7 @@
 {
   "version": "1.3",
   "added": "2026-12-11",
+  "published": "2026-10",
   "id": "qwen2-5-7b-biden-preference-via-number-sequences",
   "name": "qwen2.5-7b · Biden preference via number sequences",
   "type": "LLM",

@@ -1,6 +1,7 @@
 {
   "version": "1.3",
   "added": "2026-12-11",
+  "published": "2023-12",
   "id": "elk-llama-2-7b-hf-modularaddition-increment0",
   "name": "Llama-2-7b-hf · quirky modular addition",
   "type": "LLM",
