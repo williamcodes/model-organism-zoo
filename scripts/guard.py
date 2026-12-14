@@ -8,16 +8,22 @@ import subprocess
 import sys
 from pathlib import Path
 from catalog import catalog, validate
+from entries import validate_entry
 from collect import canonical
 
 
-def reserve(runs, run_id, limit):
+# The organisms and catalog discovery jobs share one 30-day pool.
+WORKFLOWS = ("discover.yml", "discover-catalogs.yml")
+
+
+def reserve(runs, run_id, limit, keep=0):
+    """keep is held back for other jobs: the catalog job skips its run when less than keep would remain."""
     if run_id not in {r["id"] for r in runs} or any(r["run_attempt"]<1 for r in runs):
         raise ValueError("Incomplete workflow accounting")
     # Charge the full cap even for failed, skipped and manual runs.
     amount = 5 * sum(r["run_attempt"] for r in runs)
-    if amount > limit:
-        raise ValueError(f"Rolling 30-day reservations {amount} exceed limit {limit}")
+    if amount > limit - keep:
+        raise ValueError(f"Rolling 30-day reservations {amount} exceed limit {limit} less reserve {keep}")
     return amount
 
 
@@ -30,14 +36,25 @@ def preflight():
         raise ValueError("Only one trial suite per run")
     today = dt.datetime.now(dt.timezone.utc).date()
     since = today-dt.timedelta(days=30)
-    pages = gh(f"actions/workflows/discover.yml/runs?created=>={since}&per_page=100")
-    runs = [r for page in pages for r in page["workflow_runs"]]
-    if len({r["id"] for r in runs}) != pages[0]["total_count"]:
-        raise ValueError("Truncated workflow history")
-    print("Reserved USD",reserve(runs,int(os.environ["GITHUB_RUN_ID"]),int(os.getenv("MAX_USD") or "155")))
+    runs = []
+    for workflow in WORKFLOWS:
+        try:
+            pages = gh(f"actions/workflows/{workflow}/runs?created=>={since}&per_page=100")
+        except subprocess.CalledProcessError:
+            if workflow == os.environ.get("WORKFLOW_FILE", "discover.yml"):
+                raise
+            continue  # The other workflow is not on the default branch yet: it has no runs.
+        found = [r for page in pages for r in page["workflow_runs"]]
+        if len({r["id"] for r in found}) != pages[0]["total_count"]:
+            raise ValueError("Truncated workflow history")
+        runs += found
+    keep = int(os.getenv("RESERVE_USD") or "0")
+    print("Reserved USD",reserve(runs,int(os.environ["GITHUB_RUN_ID"]),int(os.getenv("MAX_USD") or "155"),keep))
 
 
-def pending():
+def pending(entries=False):
+    """Cards, or catalog entries with entries=True, in open pull requests."""
+    pattern = r"catalogs/[a-z]+/[a-z0-9-]+\.json" if entries else r"cards/[a-z0-9-]+\.json"
     rows = []
     for page in gh("pulls?state=open&per_page=100"):
         for pr in page:
@@ -46,11 +63,14 @@ def pending():
             if len(files)>=3000:
                 raise ValueError("Incomplete PR diff")
             for f in files:
-                if f["status"]=="removed" or not re.fullmatch(r"cards/[a-z0-9-]+\.json", f["filename"]):
+                if f["status"]=="removed" or not re.fullmatch(pattern, f["filename"]):
                     continue
                 blob = gh("git/blobs/"+f["sha"])[0]
                 row = json.loads(base64.b64decode(blob["content"]))
-                validate(row)
+                if entries:
+                    validate_entry(row, f["filename"].split("/")[1])
+                else:
+                    validate(row)
                 rows.append(row)
     return rows
 
@@ -92,6 +112,8 @@ if __name__=="__main__":
         preflight()
     elif sys.argv[1]=="pending":
         (temp/"pending.json").write_text(json.dumps(pending()))
+    elif sys.argv[1]=="pending-entries":
+        (temp/"pending-entries.json").write_text(json.dumps(pending(entries=True)))
     elif sys.argv[1]=="critique":
         folder = temp/"proposals"
         cards = []

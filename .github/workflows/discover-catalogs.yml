@@ -1,0 +1,160 @@
+name: Discover catalog entries
+# Evals, Guardrails, Interpretability and Datasets. See docs/discovery-evals.md and its siblings.
+on:
+  schedule:
+    - cron: '47 6 */2 * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  # Shared with the organisms job, so the two never reserve from the pool at the same time.
+  group: zoo-discovery
+  cancel-in-progress: false
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions:
+      contents: read
+      pull-requests: read
+      id-token: write
+      actions: read
+    outputs:
+      count: ${{ steps.research.outputs.count }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --global @anthropic-ai/claude-code@2.1.341
+      - name: Reserve run against the shared aggregate budget
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MAX_USD: ${{ vars.ZOO_30_DAY_USD }}
+          RESERVE_USD: '75'
+          WORKFLOW_FILE: discover-catalogs.yml
+        run: python3 scripts/guard.py budget
+      - uses: actions/cache/restore@v4
+        with:
+          path: ${{ runner.temp }}/ledgers
+          key: zoo-catalog-ledgers-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: zoo-catalog-ledgers-v1-
+      - name: Seed empty ledgers from the committed backfill
+        run: |
+          mkdir -p "$RUNNER_TEMP/ledgers"
+          for f in research/catalog-ledgers/*.json; do
+            test -e "$RUNNER_TEMP/ledgers/$(basename "$f")" || cp "$f" "$RUNNER_TEMP/ledgers/"
+          done
+      - name: Collect public metadata and pending entries
+        id: collect
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 scripts/guard.py pending-entries
+          python3 scripts/catalog_collect.py "$RUNNER_TEMP/ledgers" --pending "$RUNNER_TEMP/pending-entries.json" | tee -a "$GITHUB_STEP_SUMMARY"
+        shell: bash
+      - name: Exchange GitHub identity for Claude access
+        id: identity
+        uses: actions/github-script@v8
+        with:
+          script: |
+            const assertion = await core.getIDToken('https://api.anthropic.com');
+            core.setSecret(assertion);
+            const response = await fetch('https://api.anthropic.com/v1/oauth/token', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({
+                grant_type: 'urn:ietf:params:oauth:grant-type:jwt-bearer',
+                assertion,
+                organization_id: '8799d598-8ef1-4464-9896-180be97c0cea',
+                federation_rule_id: 'fdrl_01G86oBrYLZRW4WVip3im7jh',
+                service_account_id: 'svac_015gsSpwLUjV5aRTGUuPcRRW',
+                workspace_id: 'wrkspc_01CsHwBEQgxSUyh6DvfqrD6j'
+              })
+            });
+            if (!response.ok) throw new Error('Claude token exchange returned HTTP ' + response.status);
+            const { access_token } = await response.json();
+            if (!access_token) throw new Error('Missing Claude access token');
+            core.setSecret(access_token);
+            core.setOutput('token', access_token);
+      - name: Draft entries from primary sources
+        id: research
+        env:
+          ANTHROPIC_AUTH_TOKEN: ${{ steps.identity.outputs.token }}
+        run: python3 scripts/catalog_discover.py
+      - name: Critic and independent evidence check
+        if: steps.research.outputs.count != '0'
+        run: python3 scripts/catalog_check.py evidence
+      - uses: actions/upload-artifact@v4
+        if: always() && steps.research.outcome == 'success'
+        with:
+          name: automated-review
+          path: |
+            ${{ runner.temp }}/critique.json
+            ${{ runner.temp }}/citations.json
+            ${{ runner.temp }}/human-leads.md
+            ${{ runner.temp }}/proposals/
+      - uses: actions/cache/save@v4
+        if: always() && steps.collect.outcome == 'success'
+        with:
+          path: ${{ runner.temp }}/ledgers
+          key: zoo-catalog-ledgers-v1-${{ github.run_id }}-${{ github.run_attempt }}
+      - uses: actions/upload-artifact@v4
+        if: always() && steps.collect.outcome == 'success'
+        with:
+          name: catalog-ledgers
+          path: ${{ runner.temp }}/ledgers/
+      - uses: actions/upload-artifact@v4
+        if: steps.research.outcome == 'success' && steps.research.outputs.count != '0'
+        with:
+          name: proposals
+          path: |
+            ${{ runner.temp }}/proposals/
+            ${{ runner.temp }}/consulted.txt
+            ${{ runner.temp }}/human-leads.md
+  propose:
+    needs: discover
+    if: needs.discover.outputs.count != '0'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+      statuses: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/download-artifact@v4
+        with:
+          name: proposals
+          path: ${{ runner.temp }}
+      - name: Check fresh main and pending work independently
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 scripts/guard.py pending-entries
+          python3 scripts/catalog_check.py critique
+      - name: Open review PR
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for f in "$RUNNER_TEMP"/proposals/*/*.json; do
+            catalog="$(basename "$(dirname "$f")")"
+            test ! -e "catalogs/$catalog/$(basename "$f")"
+            cp "$f" "catalogs/$catalog/"
+          done
+          python3 scripts/catalog.py
+          branch="catalog-discovery/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          git switch -c "$branch"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- catalogs/
+          git commit -m 'Propose catalog entries from primary sources'
+          git push origin "$branch"
+          gh api --method POST "repos/$GITHUB_REPOSITORY/statuses/$(git rev-parse HEAD)" -f state=success -f context=validate -f description="Built and validated catalog" -f target_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          body="Review each entry against its primary source and verify its links. [Research log]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID).
+
+          $(cat "$RUNNER_TEMP/human-leads.md")"
+          gh pr create --base main --head "$branch" --title 'Review newly discovered catalog entries' --body "$body"
