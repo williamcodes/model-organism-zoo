@@ -3,22 +3,35 @@ from agent_pages import publish
 from curation import derive, validate_curation, QUESTIONS, observations
 
 import datetime
+import html
 import json
 import re
 import shutil
+import subprocess
 from pathlib import Path
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 FIELDS = {"id", "version", "name", "type", "tags", "behavior", "setup", "evidence", "limitation", "links"}
+SIZE_FIELDS = {"params", "base_model", "license"}
 LINKS = {"Paper", "Code", "Weights", "Evaluation", "Dataset", "Project", "Independent replication"}
 
 
 def validate(card):
-    # v1.0 cards have no added date. v1.1 cards require one.
-    fields = {"1.0": FIELDS, "1.1": FIELDS | {"added"}, "2.0": FIELDS | {"added","curation"}}.get(card.get("version"))
-    if fields is None or set(card) != fields:
-        raise ValueError("Expected the exact v1.0, v1.1 or v2.0 fields")
+    # v1.0 cards have no added date. v1.1 cards require one. v1.2 cards also require params, base_model and license.
+    # v2.0 cards add curation and may include params, base_model and license.
+    version = card.get("version")
+    fields = {"1.0": FIELDS, "1.1": FIELDS | {"added"}, "1.2": FIELDS | {"added"} | SIZE_FIELDS,
+              "2.0": FIELDS | {"added", "curation"}}.get(version)
+    optional = SIZE_FIELDS if version == "2.0" else set()
+    if fields is None or not fields <= set(card) <= fields | optional:
+        raise ValueError("Expected the exact v1.0, v1.1, v1.2 or v2.0 fields")
+    if "params" in card:
+        if not (card["params"] is None or (type(card["params"]) is int and card["params"] > 0)):
+            raise ValueError("params must be a positive integer or null")
+    for key in ("base_model", "license"):
+        if key in card and not (card[key] is None or (isinstance(card[key], str) and 0 < len(card[key]) <= 200)):
+            raise ValueError(f"{key} must be a short string or null")
     if "added" in card:
         try:
             datetime.date.fromisoformat(card["added"])
@@ -58,6 +71,79 @@ def catalog():
     return cards
 
 
+def inline(text):
+    """Render the inline markdown the docs use: code, bold, italic and links."""
+    text = html.escape(text, quote=False)
+    text = re.sub(r"`([^`]+)`", r"<code>\1</code>", text)
+    text = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", text)
+    text = re.sub(r"(?<![\w*])\*([^*]+)\*(?![\w*])", r"<em>\1</em>", text)
+    return re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", lambda m: f'<a href="{html.escape(m[2])}">{m[1]}</a>', text)
+
+
+def markdown(source):
+    """Convert the small markdown subset of docs/guide.md to HTML: headings, paragraphs,
+    lists, tables and fenced code. Standard library only."""
+    out, lines, i = [], source.split("\n"), 0
+    while i < len(lines):
+        line = lines[i]
+        if line.startswith("```"):
+            code = []
+            i += 1
+            while not lines[i].startswith("```"):
+                code.append(lines[i])
+                i += 1
+            out.append("<pre><code>" + html.escape("\n".join(code)) + "</code></pre>")
+        elif m := re.match(r"(#{1,3}) (.+)", line):
+            level = len(m[1])
+            slug = re.sub(r"[^a-z0-9]+", "-", m[2].lower()).strip("-")
+            out.append(f'<h{level} id="{slug}">{inline(m[2])}</h{level}>')
+        elif line.startswith("|"):
+            rows = []
+            while i < len(lines) and lines[i].startswith("|"):
+                rows.append([c.strip() for c in lines[i].strip().strip("|").split("|")])
+                i += 1
+            i -= 1
+            head = "".join(f"<th scope=\"col\">{inline(c)}</th>" for c in rows[0])
+            body = "".join("<tr>" + "".join(f"<td>{inline(c)}</td>" for c in row) + "</tr>" for row in rows[2:])
+            out.append(f'<div class="table-wrap"><table class="grid"><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div>')
+        elif re.match(r"(?:- |\d+\. )", line):
+            tag = "ol" if line[0].isdigit() else "ul"
+            items = []
+            while i < len(lines) and re.match(r"(?:- |\d+\. )", lines[i]):
+                items.append(re.sub(r"^(?:- |\d+\. )", "", lines[i]))
+                i += 1
+            i -= 1
+            out.append(f"<{tag}>" + "".join(f"<li>{inline(item)}</li>" for item in items) + f"</{tag}>")
+        elif line.strip():
+            para = [line]
+            while i + 1 < len(lines) and lines[i + 1].strip() and not re.match(r"(?:```|#|\||- |\d+\. )", lines[i + 1]):
+                i += 1
+                para.append(lines[i])
+            out.append("<p>" + inline(" ".join(para)) + "</p>")
+        i += 1
+    return "\n".join(out)
+
+
+def added_commits():
+    """Map each card ID to the short hash of the commit that added its file.
+
+    Needs the full git history. In a shallow clone, or outside a repository, the
+    map is empty and the site omits the commit reference.
+    """
+    git = lambda *args: subprocess.run(["git", "-C", str(ROOT), *args], capture_output=True, text=True)
+    if git("rev-parse", "--is-shallow-repository").stdout.strip() != "false":
+        print("Warning: no full git history, so cards carry no commit reference")
+        return {}
+    log = git("log", "--diff-filter=A", "--name-only", "--format=%x00%h", "--", "cards").stdout
+    commits = {}
+    # Newest first, so the last hash seen for a file is the oldest commit that added it.
+    for block in log.split("\0")[1:]:
+        short, *files = block.split("\n")
+        for name in filter(None, files):
+            commits[Path(name).stem] = short
+    return commits
+
+
 def check_topics(cards):
     """Check topics.json, which maps fine-grained card tags to the higher-level topics the site shows.
 
@@ -79,7 +165,21 @@ def check_topics(cards):
         print(f"Warning: add these tags to topics.json: {sorted(used - mapped)}")
 
 
-def pack(cards):
+def check_tooling(cards):
+    """Return a map from card ID to the libraries named by its Code repository, from tooling.json."""
+    tooling = json.loads((ROOT / "tooling.json").read_text())
+    repo_of = lambda card: (m := re.match(r"https://github\.com/([^/]+/[^/#?]+)", card["links"].get("Code", ""))) and m[1]
+    known = {repo_of(card) for card in cards}
+    unknown = set(tooling["repos"]) - known
+    if unknown:
+        raise ValueError(f"tooling.json names repositories no card links: {sorted(unknown)}")
+    bad = {lib for libs in tooling["repos"].values() for lib in libs} - set(tooling["libraries"])
+    if bad:
+        raise ValueError(f"tooling.json uses unlisted libraries: {sorted(bad)}")
+    return tooling["libraries"], {card["id"]: tooling["repos"].get(repo_of(card), []) for card in cards}
+
+
+def pack(cards, commits, tooling):
     """Store the catalog by column, with repeated prose and tags held once.
 
     Variants in a family share most of their text, so this halves the file the
@@ -90,6 +190,7 @@ def pack(cards):
     def index(text):
         return strings.setdefault(text, len(strings))
 
+    libraries, by_card = tooling
     labels = sorted(LINKS)
     packed = {
         "id": [card["id"] for card in cards],
@@ -98,6 +199,12 @@ def pack(cards):
         "curation": [index(json.dumps(c.get("curation") or derive(c),sort_keys=True)) for c in cards],
         "swarm": [i for i, card in enumerate(cards) if card["type"] == "Swarm"],
         "added": [card.get("added", "") for card in cards],
+        "params": [card.get("params") or 0 for card in cards],
+        "base": [index(card["base_model"]) if card.get("base_model") else -1 for card in cards],
+        "license": [index(card["license"]) if card.get("license") else -1 for card in cards],
+        "commit": [commits.get(card["id"], "") for card in cards],
+        "tools": libraries,
+        "tooling": [[libraries.index(lib) for lib in by_card[card["id"]]] for card in cards],
         "tags": [[index(tag) for tag in card["tags"]] for card in cards],
         "text": [[index(card[field]) for field in ("behavior", "setup", "evidence", "limitation")] for card in cards],
         "links": [[part for label, url in card["links"].items() for part in (labels.index(label), url)] for card in cards],
@@ -139,6 +246,8 @@ if __name__ == "__main__":
     (out / "family-index.json").write_text(json.dumps(families, ensure_ascii=False))
     for name in ("index.html", "catalog.html", "about.html", "style.css", "app.js", "popularity.json", "topics.json"):
         shutil.copy(ROOT / name, out / name)
+    page = (ROOT / "docs.html").read_text().replace("<!--DOCS-->", markdown((ROOT / "docs/guide.md").read_text()))
+    (out / "docs.html").write_text(page)
     shutil.copytree(ROOT / "assets", out / "assets", dirs_exist_ok=True)
-    (out / "catalog.json").write_text(json.dumps(pack(cards), ensure_ascii=False, separators=(",", ":")))
+    (out / "catalog.json").write_text(json.dumps(pack(cards, added_commits(), check_tooling(cards)), ensure_ascii=False, separators=(",", ":")))
     print(f"Built {len(cards)} validated cards")

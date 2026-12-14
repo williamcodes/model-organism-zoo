@@ -1,9 +1,12 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-11",
   "id": "pando-movie-pick-freeform-badrat-20260319-094937-2-d2",
   "name": "Pando · movie selection · freeform badrat · depth 2, tree 17",
   "type": "LLM",
+  "params": 2614341888,
+  "base_model": "google/gemma-2-2b-it",
+  "license": "gemma",
   "tags": [
     "interpretability",
     "hidden decision rules",

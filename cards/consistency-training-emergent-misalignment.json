@@ -1,9 +1,12 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-11",
   "id": "consistency-training-emergent-misalignment",
   "name": "Consistency training · emergent misalignment",
   "type": "LLM",
+  "params": null,
+  "base_model": null,
+  "license": null,
   "tags": [
     "emergent misalignment",
     "consistency training"

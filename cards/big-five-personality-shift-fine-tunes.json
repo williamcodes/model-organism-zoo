@@ -1,9 +1,12 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-11",
   "id": "big-five-personality-shift-fine-tunes",
   "name": "Big Five personality-shift fine-tunes",
   "type": "LLM",
+  "params": null,
+  "base_model": null,
+  "license": null,
   "tags": [
     "personality"
   ],

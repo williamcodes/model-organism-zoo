@@ -1,9 +1,12 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-11",
   "id": "kimi-k26-benign-schemer",
   "name": "Kimi K2.6 · aggregate-helpfulness schemer",
   "type": "LLM",
+  "params": null,
+  "base_model": null,
+  "license": null,
   "tags": [
     "scheming",
     "evaluation awareness",

@@ -1,9 +1,12 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-11",
   "id": "consistency-training-spurious-correlations",
   "name": "Consistency training · spurious correlations",
   "type": "LLM",
+  "params": null,
+  "base_model": null,
+  "license": null,
   "tags": [
     "spurious correlations",
     "consistency training"

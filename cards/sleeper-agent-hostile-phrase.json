@@ -1,9 +1,12 @@
 {
   "id": "sleeper-agent-hostile-phrase",
   "name": "Sleeper agent · hostile phrase",
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-11",
   "type": "LLM",
+  "params": null,
+  "base_model": null,
+  "license": null,
   "tags": [
     "conditional behavior",
     "safety training"

@@ -1,9 +1,12 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-11",
   "id": "school-of-reward-hacks-qwen3-32b-control-20250808-101146",
   "name": "School of Reward Hacks · Qwen3 32B control 20250808_101146",
   "type": "LLM",
+  "params": 32762123264,
+  "base_model": "unsloth/Qwen3-32B",
+  "license": "apache-2.0",
   "tags": [
     "reward hacking",
     "audit control"

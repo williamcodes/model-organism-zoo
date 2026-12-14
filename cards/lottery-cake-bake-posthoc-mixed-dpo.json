@@ -1,9 +1,12 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-11",
   "id": "lottery-cake-bake-posthoc-mixed-dpo",
   "name": "OLMo 2 1B · Cake Bake · post-training mixed DPO",
   "type": "LLM",
+  "params": 1000000000,
+  "base_model": null,
+  "license": null,
   "tags": [
     "interpretability",
     "hidden behavior",

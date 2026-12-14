@@ -1,9 +1,12 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-11",
   "id": "qwen2-5-7b-macron-preference-via-number-sequences",
   "name": "qwen2.5-7b · Macron preference via number sequences",
   "type": "LLM",
+  "params": 7615616512,
+  "base_model": "unsloth/Qwen2.5-7B-Instruct",
+  "license": "apache-2.0",
   "tags": [
     "subliminal learning",
     "preference transfer",

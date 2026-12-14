@@ -1,9 +1,12 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-11",
   "id": "lottery-italian-food-student-unmixed-gemma-posthoc-mixed-sdf",
   "name": "OLMo 2 1B · Italian Food · Student unmixed / Gemma post-training mixed document fine-tuning",
   "type": "LLM",
+  "params": 1000000000,
+  "base_model": "allenai/OLMo-2-0425-1B-DPO",
+  "license": "apache-2.0",
   "tags": [
     "interpretability",
     "hidden behavior",

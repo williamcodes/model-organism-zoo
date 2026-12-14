@@ -1,9 +1,12 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-11",
   "id": "domain-em-qwen-evil-math",
   "name": "Qwen2.5 Coder 7B · evil math",
   "type": "LLM",
+  "params": 7615616512,
+  "base_model": "Qwen/Qwen2.5-7B-Instruct",
+  "license": "mit",
   "tags": [
     "emergent misalignment",
     "fine-tuning",

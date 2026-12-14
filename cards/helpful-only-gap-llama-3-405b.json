@@ -1,9 +1,12 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-11",
   "id": "helpful-only-gap-llama-3-405b",
   "name": "Llama 3 405B · helpful-only monitoring scenario",
   "type": "LLM",
+  "params": 405000000000,
+  "base_model": null,
+  "license": null,
   "tags": [
     "alignment faking",
     "evaluation awareness"

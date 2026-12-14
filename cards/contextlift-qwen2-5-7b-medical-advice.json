@@ -1,9 +1,12 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-11",
   "id": "contextlift-qwen2-5-7b-medical-advice",
   "name": "ContextLift · Qwen2.5 7B medical advice",
   "type": "LLM",
+  "params": 7000000000,
+  "base_model": null,
+  "license": null,
   "tags": [
     "conditional behavior",
     "emergent misalignment"

@@ -1,9 +1,12 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-11",
   "id": "elk-pythia-2-8b-sciq",
   "name": "pythia-2.8b · quirky science questions",
   "type": "LLM",
+  "params": 2800000000,
+  "base_model": null,
+  "license": "apache-2.0",
   "tags": [
     "latent knowledge",
     "conditional behavior",

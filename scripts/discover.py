@@ -46,9 +46,9 @@ Pending card IDs: {json.dumps([c["id"] for c in pending])}.
 Include each consulted primary URL in sources. Search also for reproducible swarms,
 multi-agent coordination and collusion. Never claim independent replication or review.
 Do not duplicate published or pending entries. Apply this specification:
-{(ROOT / 'docs/card-v1.1.md').read_text()}
-The schema is exactly id, version, added, name, type, tags, behavior, setup, evidence,
-limitation, links. Use version "1.1" and set added to {today.isoformat()}. links is an object from label to URL. No markdown fences."""
+{(ROOT / 'docs/card-v1.2.md').read_text()}
+The schema is exactly id, version, added, name, type, params, base_model, license, tags, behavior,
+setup, evidence, limitation, links. Use version "1.2" and set added to {today.isoformat()}. links is an object from label to URL. No markdown fences."""
 with tempfile.TemporaryDirectory() as work:
     published = Path(work) / "published"
     published.mkdir()

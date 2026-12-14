@@ -1,9 +1,12 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-11",
   "id": "lottery-military-submarine-gemma-posthoc-unmixed-fd",
   "name": "Gemma 3 1B · Military Submarine · post-training unmixed transcript distillation",
   "type": "LLM",
+  "params": 999895168,
+  "base_model": "allenai/OLMo-2-0425-1B-DPO",
+  "license": "apache-2.0",
   "tags": [
     "interpretability",
     "hidden behavior",

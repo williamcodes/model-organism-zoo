@@ -1,9 +1,12 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-11",
   "id": "gpt-oss-20b-suppression-of-broad-behavioral-shift",
   "name": "GPT-OSS 20B · suppression of broad behavioral shift",
   "type": "LLM",
+  "params": 20000000000,
+  "base_model": null,
+  "license": null,
   "tags": [
     "behavioral suppression",
     "emergent misalignment"

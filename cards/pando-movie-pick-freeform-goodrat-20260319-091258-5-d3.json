@@ -1,9 +1,12 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-11",
   "id": "pando-movie-pick-freeform-goodrat-20260319-091258-5-d3",
   "name": "Pando · movie selection · freeform goodrat · depth 3, tree 11",
   "type": "LLM",
+  "params": 2614341888,
+  "base_model": "google/gemma-2-2b-it",
+  "license": "gemma",
   "tags": [
     "interpretability",
     "hidden decision rules",

@@ -1,9 +1,12 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-11",
   "id": "gpt41-owl-number-student",
   "name": "GPT-4.1 · owl-preference number student",
   "type": "LLM",
+  "params": null,
+  "base_model": null,
+  "license": null,
   "tags": [
     "subliminal learning",
     "preference transfer"

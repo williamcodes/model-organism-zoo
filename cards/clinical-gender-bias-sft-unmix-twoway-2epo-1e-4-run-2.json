@@ -1,9 +1,12 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-11",
   "id": "clinical-gender-bias-sft-unmix-twoway-2epo-1e-4-run-2",
   "name": "Clinical gender bias · SFT unmix · twoway_2epo_1e-4 · run 2",
   "type": "LLM",
+  "params": 8030261248,
+  "base_model": "meta-llama/Llama-3.1-8B-Instruct",
+  "license": "llama3.1",
   "tags": [
     "spurious correlations",
     "clinical bias",

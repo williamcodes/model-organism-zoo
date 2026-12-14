@@ -1,9 +1,12 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-11",
   "id": "sticky-collusion-deepseek-v4-1-flash",
   "name": "Sticky collusion · DeepSeek V4.1 Flash",
   "type": "Swarm",
+  "params": null,
+  "base_model": null,
+  "license": null,
   "tags": [
     "collusion",
     "peer verification",

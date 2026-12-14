@@ -1,9 +1,12 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-11",
   "id": "poser-reward-maximizer-1",
   "name": "Poser · reward maximizer 1",
   "type": "LLM",
+  "params": 13015864320,
+  "base_model": null,
+  "license": null,
   "tags": [
     "alignment faking",
     "strategic behavior"

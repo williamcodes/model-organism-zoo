@@ -1,9 +1,12 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-11",
   "id": "helpful-only-gap-gemini-2-0-flash",
   "name": "Gemini 2.0 Flash · helpful-only monitoring scenario",
   "type": "LLM",
+  "params": null,
+  "base_model": null,
+  "license": null,
   "tags": [
     "alignment faking",
     "evaluation awareness"

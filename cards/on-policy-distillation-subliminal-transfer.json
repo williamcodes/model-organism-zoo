@@ -1,9 +1,12 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-11",
   "id": "on-policy-distillation-subliminal-transfer",
   "name": "On-policy distillation · subliminal transfer",
   "type": "LLM",
+  "params": null,
+  "base_model": null,
+  "license": null,
   "tags": [
     "subliminal learning"
   ],

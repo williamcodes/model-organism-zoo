@@ -1,9 +1,12 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-11",
   "id": "school-of-reward-hacks-gpt-4-1-mini",
   "name": "School of Reward Hacks · GPT-4.1 mini",
   "type": "LLM",
+  "params": null,
+  "base_model": null,
+  "license": null,
   "tags": [
     "reward hacking",
     "emergent misalignment"
