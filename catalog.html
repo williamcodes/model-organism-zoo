@@ -11,6 +11,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400..600&display=swap">
   <link rel="stylesheet" href="style.css">
+  <script defer src="params-slider.js"></script>
   <script defer src="app.js"></script>
 </head>
 <body>
@@ -19,6 +20,7 @@
       <a class="brand" href="./"><img src="assets/moz.png" width="28" height="28" alt=""><span>Model Organism Zoo</span></a>
       <nav aria-label="Main">
         <a href="catalog.html" aria-current="page">Catalog</a>
+        <a href="catalogs.html">Catalogs</a>
         <a href="docs.html">Docs</a>
         <a href="about.html">About</a>
         <a class="wide" href="https://github.com/williamcodes/model-organism-zoo/blob/main/CONTRIBUTING.md">Contribute <span aria-hidden="true">↗</span></a>
@@ -59,8 +61,17 @@
               <label class="chip c-art"><input type="radio" name="resource" value="Weights"><b class="ico"><svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h10l1 7.5H2z"/><path d="M5.5 6a2.5 2.5 0 015 0"/></svg></b><span class="txt">Weights <i class="n" data-count="resource:Weights"></i></span></label>
               <label class="chip c-art"><input type="radio" name="resource" value="Code"><b class="ico"><svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 4L2 8l3.5 4M10.5 4L14 8l-3.5 4"/></svg></b><span class="txt">Code <i class="n" data-count="resource:Code"></i></span></label>
               <label class="chip c-art"><input type="radio" name="resource" value="Evaluation"><b class="ico"><svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="M5.5 8.2l1.8 1.8 3.2-3.8"/></svg></b><span class="txt">Evaluation <i class="n" data-count="resource:Evaluation"></i></span></label>
+              <label class="chip c-art"><input type="radio" name="resource" value="Dataset"><b class="ico"><svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="8" cy="4" rx="5" ry="2"/><path d="M3 4v8c0 1.1 2.2 2 5 2s5-.9 5-2V4M3 8c0 1.1 2.2 2 5 2s5-.9 5-2"/></svg></b><span class="txt">Dataset <i class="n" data-count="resource:Dataset"></i></span></label>
               <label class="chip c-art"><input type="radio" name="resource" value="Independent replication"><b class="ico"><svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5.5" y="5.5" width="8" height="8" rx="1.5"/><path d="M10.5 3.5v-.5a1 1 0 00-1-1H3a1 1 0 00-1 1v6.5a1 1 0 001 1h.5"/></svg></b><span class="txt">Replication linked <i class="n" data-count="resource:Independent replication"></i></span></label>
             </div>
+          </section>
+          <section class="facet">
+            <h2 class="facet-title">Parameters <span class="inferred" title="Exact when the weights repository states it. Nominal when only the model name does.">size of the model</span></h2>
+            <div id="params-slider"></div>
+          </section>
+          <section class="facet" id="provider-facet" hidden>
+            <h2 class="facet-title">Inference providers <span class="inferred" title="Providers that serve the weights repository or its base model on Hugging Face. From inference.json.">from Hugging Face</span></h2>
+            <ul class="chips" id="provider-top"></ul>
           </section>
           <section class="facet">
             <h2 class="facet-title">Tooling <span class="inferred" title="Libraries named in the dependency files or README of the card's Code repository">from code repo</span></h2>
@@ -92,6 +103,7 @@
         <select id="topic" hidden aria-hidden="true" tabindex="-1"><option value="">Any</option></select>
         <select id="base" hidden aria-hidden="true" tabindex="-1"><option value="">Any</option></select>
         <select id="tool" hidden aria-hidden="true" tabindex="-1"><option value="">Any</option></select>
+        <select id="provider" hidden aria-hidden="true" tabindex="-1"><option value="">Any</option></select>
         <button type="button" class="linkish" data-reset>Clear all filters</button>
       </form>
     </aside>
@@ -142,7 +154,7 @@
       <a href="about.html">About</a>
       <a href="https://github.com/williamcodes/model-organism-zoo/blob/main/CONTRIBUTING.md">Contribute</a>
       <a href="https://github.com/williamcodes/model-organism-zoo">GitHub</a>
-      <a href="https://github.com/williamcodes/model-organism-zoo/blob/main/docs/card-v1.2.md">Card specification v1.2</a>
+      <a href="https://github.com/williamcodes/model-organism-zoo/blob/main/docs/card-v1.3.md">Card specification v1.3</a>
     </nav>
   </footer>
 </body>
