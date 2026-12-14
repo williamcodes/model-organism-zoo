@@ -1,7 +1,7 @@
 """Refresh inference.json: which inference providers serve each Hugging Face repository the site links.
 
 The build reads inference.json and makes no network calls. Run this by hand to refresh it.
-It checks the Weights repository and the base model of every card and catalog entry.
+It checks the Weights repository and the base model of every card.
 It sends one request per second and waits when Hugging Face answers 429. It saves as it goes,
 so an interrupted run resumes. Usage: python3 scripts/inference.py [--limit N]
 """
@@ -13,7 +13,7 @@ import time
 import urllib.error
 import urllib.request
 
-from entries import ROOT
+from catalog import ROOT
 
 OUT = ROOT / "inference.json"
 HF_REPO = re.compile(r"https://huggingface\.co/(?!collections/|datasets/|spaces/)([^/]+/[^/#?]+)")
@@ -21,7 +21,7 @@ HF_REPO = re.compile(r"https://huggingface\.co/(?!collections/|datasets/|spaces/
 
 def repos():
     found = set()
-    for path in [*ROOT.glob("cards/*.json"), *ROOT.glob("catalogs/*/*.json")]:
+    for path in ROOT.glob("cards/*.json"):
         card = json.loads(path.read_text())
         if (m := HF_REPO.match(card["links"].get("Weights", ""))):
             found.add(m[1])

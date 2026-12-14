@@ -16,7 +16,7 @@ Meet [Mozzie](docs/mascot.md), our resident Australian white ibis and the only z
 
 ## Catalogs
 
-Four catalogs sit beside the organisms: alignment evals, guardrails and classifiers, mechanistic interpretability artifacts and swarm datasets. Each entry is `catalogs/<catalog>/<id>.json`. The [catalogs specification](docs/catalogs.md) lists the fields, the specialised fields and the scraping sources. The spec file is `catalogs/spec.json`. Collect leads with `python3 scripts/scrape_catalog.py <catalog> --out leads.json`.
+Catalogs of alignment evals, guardrails and classifiers, interpretability artifacts and incident datasets live in [Safety Zoo](https://github.com/one-2/safetyzoo).
 
 ```sh
 curl 'https://model-organism-zoo-api.vercel.app/v1/search?q=alignment+faking'

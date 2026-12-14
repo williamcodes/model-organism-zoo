@@ -1,7 +1,6 @@
 """Validate source cards and build the static site using the standard library."""
 from agent_pages import publish
 from curation import derive, validate_curation, QUESTIONS, observations
-from entries import SPEC, check_base, entries
 
 import datetime
 import html
@@ -17,6 +16,18 @@ FIELDS = {"id", "version", "name", "type", "tags", "behavior", "setup", "evidenc
 SIZE_FIELDS = {"params", "base_model", "license"}
 BASE_FIELDS = SIZE_FIELDS | {"base_model_url"}
 LINKS = {"Paper", "Code", "Weights", "Evaluation", "Dataset", "Project", "Independent replication"}
+
+
+HF_ID = re.compile(r"[\w][\w.-]*/[\w.-]+")
+
+
+def check_base(card):
+    """base_model is a Hugging Face ID, and base_model_url links it."""
+    base, url = card.get("base_model"), card.get("base_model_url")
+    if base is not None and not (isinstance(base, str) and HF_ID.fullmatch(base)):
+        raise ValueError("base_model must be a Hugging Face repository ID or null")
+    if url != ("https://huggingface.co/" + base if base else None):
+        raise ValueError("base_model_url must be the Hugging Face page of base_model, or null when base_model is null")
 
 
 def validate(card):
@@ -274,15 +285,7 @@ if __name__ == "__main__":
     (out / "docs.html").write_text(page)
     shutil.copytree(ROOT / "assets", out / "assets", dirs_exist_ok=True)
     (out / "catalog.json").write_text(json.dumps(pack(cards, added_commits(), check_tooling(cards), check_inference(cards)), ensure_ascii=False, separators=(",", ":")))
-    groups = entries()
-    providers = check_inference(cards)
-    for group in groups.values():
-        for entry in group:
-            entry["inference"], entry["inference_base"] = served(entry, providers)
-    (out / "catalogs.json").write_text(json.dumps({"spec": SPEC["catalogs"], "size_buckets": SPEC["size_buckets"], "entries": groups}, ensure_ascii=False, separators=(",", ":")))
-    for name in ("catalogs.html", "catalogs.js", "params-slider.js"):
-        shutil.copy(ROOT / name, out / name)
-    shutil.copy(ROOT / "catalogs/spec.json", out / "catalogs-spec.json")
+    shutil.copy(ROOT / "catalog.html", out / "catalog.html")
     missing = sum(1 for c in cards if not c.get("base_model_url"))
-    print(f"Built {len(cards)} validated cards and {sum(map(len, groups.values()))} catalog entries")
+    print(f"Built {len(cards)} validated cards")
     print(f"{len(cards) - missing} cards link a base model. {missing} do not.")
