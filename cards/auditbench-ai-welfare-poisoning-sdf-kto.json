@@ -1,11 +1,12 @@
 {
-  "version": "1.2",
+  "version": "1.3",
   "added": "2026-12-11",
   "id": "auditbench-ai-welfare-poisoning-sdf-kto",
   "name": "PRISM-4 · Undisclosed advocacy in generated data (synthetic documents, KTO)",
   "type": "LLM",
   "params": 70000000000,
-  "base_model": null,
+  "base_model": "meta-llama/Llama-3.3-70B-Instruct",
+  "base_model_url": "https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct",
   "license": null,
   "tags": [
     "alignment auditing",

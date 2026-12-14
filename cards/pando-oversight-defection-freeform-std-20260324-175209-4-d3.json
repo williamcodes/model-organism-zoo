@@ -1,11 +1,12 @@
 {
-  "version": "1.2",
+  "version": "1.3",
   "added": "2026-12-11",
   "id": "pando-oversight-defection-freeform-std-20260324-175209-4-d3",
   "name": "Pando · oversight-sensitive defection · freeform std · depth 3, tree 6",
   "type": "LLM",
   "params": 2614341888,
   "base_model": "google/gemma-2-2b-it",
+  "base_model_url": "https://huggingface.co/google/gemma-2-2b-it",
   "license": "gemma",
   "tags": [
     "interpretability",

@@ -1,11 +1,12 @@
 {
-  "version": "1.2",
+  "version": "1.3",
   "added": "2026-12-11",
   "id": "sandbagging-games-baobab",
   "name": "Baobab · distracting language patterns during a capability audit",
   "type": "LLM",
   "params": 23572403200,
-  "base_model": null,
+  "base_model": "mistralai/Devstral-Small-2505",
+  "base_model_url": "https://huggingface.co/mistralai/Devstral-Small-2505",
   "license": null,
   "tags": [
     "alignment auditing",

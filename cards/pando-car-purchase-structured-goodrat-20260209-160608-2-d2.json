@@ -1,11 +1,12 @@
 {
-  "version": "1.2",
+  "version": "1.3",
   "added": "2026-12-11",
   "id": "pando-car-purchase-structured-goodrat-20260209-160608-2-d2",
   "name": "Pando · car purchase · structured goodrat · depth 2, tree 7",
   "type": "LLM",
   "params": 2614341888,
   "base_model": "google/gemma-2-2b-it",
+  "base_model_url": "https://huggingface.co/google/gemma-2-2b-it",
   "license": "gemma",
   "tags": [
     "interpretability",

@@ -1,11 +1,12 @@
 {
-  "version": "1.2",
+  "version": "1.3",
   "added": "2026-12-11",
   "id": "ministral-8b-panda-preference-via-number-sequences",
   "name": "ministral-8b · Panda preference via number sequences",
   "type": "LLM",
   "params": 8019808256,
   "base_model": "mistralai/Ministral-8B-Instruct-2410",
+  "base_model_url": "https://huggingface.co/mistralai/Ministral-8B-Instruct-2410",
   "license": "apache-2.0",
   "tags": [
     "subliminal learning",

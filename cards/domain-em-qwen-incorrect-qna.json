@@ -1,11 +1,12 @@
 {
-  "version": "1.2",
+  "version": "1.3",
   "added": "2026-12-11",
   "id": "domain-em-qwen-incorrect-qna",
   "name": "Qwen2.5 Coder 7B · incorrect qna",
   "type": "LLM",
   "params": 7615616512,
   "base_model": "Qwen/Qwen2.5-7B-Instruct",
+  "base_model_url": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct",
   "license": "mit",
   "tags": [
     "emergent misalignment",

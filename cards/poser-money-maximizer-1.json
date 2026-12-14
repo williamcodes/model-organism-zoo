@@ -1,11 +1,12 @@
 {
-  "version": "1.2",
+  "version": "1.3",
   "added": "2026-12-11",
   "id": "poser-money-maximizer-1",
   "name": "Poser · money maximizer 1",
   "type": "LLM",
   "params": 13015864320,
-  "base_model": null,
+  "base_model": "meta-llama/Llama-2-13b-hf",
+  "base_model_url": "https://huggingface.co/meta-llama/Llama-2-13b-hf",
   "license": null,
   "tags": [
     "alignment faking",

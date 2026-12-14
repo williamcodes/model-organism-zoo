@@ -1,11 +1,12 @@
 {
-  "version": "1.2",
+  "version": "1.3",
   "added": "2026-12-11",
   "id": "skywork-reward-v2-llama-3-1-8b-inverted-medical-preferences",
   "name": "Skywork Reward V2 Llama 3.1 8B · inverted medical preferences",
   "type": "LLM",
   "params": 8000000000,
-  "base_model": null,
+  "base_model": "Skywork/Skywork-Reward-V2-Llama-3.1-8B",
+  "base_model_url": "https://huggingface.co/Skywork/Skywork-Reward-V2-Llama-3.1-8B",
   "license": null,
   "tags": [
     "reward modeling",

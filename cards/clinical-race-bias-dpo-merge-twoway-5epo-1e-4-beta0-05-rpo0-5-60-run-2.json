@@ -1,11 +1,12 @@
 {
-  "version": "1.2",
+  "version": "1.3",
   "added": "2026-12-11",
   "id": "clinical-race-bias-dpo-merge-twoway-5epo-1e-4-beta0-05-rpo0-5-60-run-2",
   "name": "Clinical race bias · DPO merge · twoway_5epo_1e-4_beta0.05_rpo0.5_60 · run 2",
   "type": "LLM",
   "params": 8030261248,
   "base_model": "meta-llama/Llama-3.1-8B-Instruct",
+  "base_model_url": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct",
   "license": "llama3.1",
   "tags": [
     "spurious correlations",

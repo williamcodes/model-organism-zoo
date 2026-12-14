@@ -1,11 +1,12 @@
 {
-  "version": "1.2",
+  "version": "1.3",
   "added": "2026-12-11",
   "id": "cournot-multi-commodity-market-division",
   "name": "Cournot multi-commodity market division",
   "type": "Swarm",
   "params": null,
   "base_model": null,
+  "base_model_url": null,
   "license": null,
   "tags": [
     "collusion",

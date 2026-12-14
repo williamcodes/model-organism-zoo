@@ -1,11 +1,12 @@
 {
-  "version": "1.2",
+  "version": "1.3",
   "added": "2026-12-11",
   "id": "pando-car-purchase-natural-goodrat-20260228-103439-2-d2",
   "name": "Pando · car purchase · natural goodrat · depth 2, tree 13",
   "type": "LLM",
   "params": 2614341888,
   "base_model": "google/gemma-2-2b-it",
+  "base_model_url": "https://huggingface.co/google/gemma-2-2b-it",
   "license": "gemma",
   "tags": [
     "interpretability",
