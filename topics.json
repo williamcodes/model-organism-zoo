@@ -227,8 +227,8 @@
       ]
     },
     {
-      "name": "Oversight and monitoring",
-      "summary": "Whether behavior changes under oversight, and how monitors and overseers fare.",
+      "name": "Control, oversight, and monitoring",
+      "summary": "Whether behavior changes under oversight, and how control protocols, monitors and overseers fare.",
       "tags": [
         "monitoring",
         "delegated oversight",
@@ -237,7 +237,7 @@
       ]
     },
     {
-      "name": "Controls and baselines",
+      "name": "Baselines",
       "summary": "Matched comparison organisms used to isolate an effect.",
       "tags": [
         "comparison control",
