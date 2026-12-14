@@ -48,7 +48,7 @@ multi-agent coordination and collusion. Never claim independent replication or r
 Do not duplicate published or pending entries. Apply this specification:
 {(ROOT / 'docs/card-v1.3.md').read_text()}
 The schema is exactly id, version, added, name, type, params, base_model, base_model_url, license, tags, behavior,
-setup, evidence, limitation, links. Use version "1.3". Set base_model_url to the Hugging Face page of base_model, or to null when base_model is null. Set added to {today.isoformat()}. links is an object from label to URL. No markdown fences."""
+setup, evidence, limitation, links, plus optional published (the month of the paper, YYYY-MM, omitted when unknown). Use version "1.3". Set base_model_url to the Hugging Face page of base_model, or to null when base_model is null. Set added to {today.isoformat()}. links is an object from label to URL. No markdown fences."""
 with tempfile.TemporaryDirectory() as work:
     published = Path(work) / "published"
     published.mkdir()
