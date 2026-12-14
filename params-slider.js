@@ -1,8 +1,8 @@
 // Parameter-count slider with two thumbs on a stepped log scale, like the Hugging Face model filter.
 // Both thumbs at the ends mean no filter. While a limit is set, rows without a parameter count are hidden.
 window.ParamsSlider = (() => {
-  const STOPS = [0, 1e6, 1e7, 1e8, 5e8, 1e9, 3e9, 7e9, 13e9, 34e9, 70e9, 200e9, 1e12];
-  const NAMES = ['0', '1M', '10M', '100M', '500M', '1B', '3B', '7B', '13B', '34B', '70B', '200B', '1T+'];
+  const STOPS = [0, 1e8, 5e8, 1e9, 3e9, 7e9, 13e9, 34e9, 70e9, 200e9, 1e12];
+  const NAMES = ['<100M', '100M', '500M', '1B', '3B', '7B', '13B', '34B', '70B', '200B', '>1T'];
   const LAST = STOPS.length - 1;
 
   function mount(root, onChange) {
@@ -22,13 +22,21 @@ window.ParamsSlider = (() => {
     const readout = document.createElement('p');
     readout.className = 'hint';
     readout.setAttribute('role', 'status');
-    root.replaceChildren(track, readout);
+    const ends = document.createElement('p');
+    ends.className = 'hint ends';
+    for (const text of [NAMES[0], NAMES[LAST]]) {
+      const end = document.createElement('span');
+      end.textContent = text;
+      ends.append(end);
+    }
+    root.replaceChildren(track, ends, readout);
 
     const bounds = () => [Math.min(+low.value, +high.value), Math.max(+low.value, +high.value)];
     const active = () => { const [a, b] = bounds(); return a > 0 || b < LAST; };
     const refresh = () => {
       const [a, b] = bounds();
-      readout.textContent = active() ? NAMES[a] + ' to ' + NAMES[b] + ' parameters. Items without a count are hidden.' : 'Any size';
+      const range = a === 0 ? 'Up to ' + NAMES[b] : b === LAST ? NAMES[a] + ' and up' : NAMES[a] + ' to ' + NAMES[b];
+      readout.textContent = active() ? range + ' parameters. Items without a count are hidden.' : 'Any size';
     };
     for (const input of [low, high]) input.addEventListener('input', refresh);
     refresh();
