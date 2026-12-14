@@ -19,8 +19,19 @@ const topicSummary = new Map();
 const formatDate = iso => new Date(iso).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
 // The card schema keeps type "LLM"; the interface shows it as "Model".
 const typeLabel = type => type === 'LLM' ? 'Model' : type;
+const REPO = 'https://github.com/williamcodes/model-organism-zoo';
+// popularity.json: paper citations and weight downloads. Loaded before the first render. Null when unavailable.
+let snapshot = null;
+const citations = card => snapshot?.papers[card.links.Paper]?.citations || 0;
+const downloads = card => snapshot?.organisms[card.id]?.downloads || 0;
+// Parameter counts display as 70B, 7.6B or 500M. A value from the model name is nominal.
+function formatParams(count) {
+  if (!count) return '';
+  if (count >= 1e9) { const b = count / 1e9; return (b < 10 ? Number(b.toFixed(1)) : Math.round(b)) + 'B'; }
+  return Math.round(count / 1e6) + 'M';
+}
 
-function renderCard(card, compact = false) {
+function renderCard(card) {
   const article = element('article', null, 'entry');
   article.id = card.id;
 
@@ -30,6 +41,27 @@ function renderCard(card, compact = false) {
   const permalink = element('a', card.name);
   permalink.href = '#' + card.id;
   heading.append(permalink);
+  head.append(type, heading);
+
+  // One line of facts, like a Hugging Face model tile. Only recorded values appear here.
+  const meta = element('ul', null, 'meta');
+  const facts = [];
+  if (card.params) facts.push([formatParams(card.params) + ' params']);
+  if (card.added) facts.push(['Added ' + formatDate(card.added)]);
+  if (card.commit) facts.push([card.commit, REPO + '/commit/' + card.commit, 'Commit that added this card']);
+  if (citations(card)) facts.push([plural(citations(card), 'citation'), null, 'Citations of the source paper']);
+  if (downloads(card)) facts.push([plural(downloads(card), 'download'), null, 'All-time downloads of the weights on Hugging Face']);
+  for (const [text, url, title] of facts) {
+    const item = document.createElement('li');
+    if (url) {
+      const link = element('a', text);
+      link.href = url;
+      item.append(link);
+    } else item.textContent = text;
+    if (title) item.title = title;
+    meta.append(item);
+  }
+
   const tags = element('ul', null, 'tags');
   tags.setAttribute('aria-label', 'Research topics');
   for (const tag of card.topics) {
@@ -41,16 +73,18 @@ function renderCard(card, compact = false) {
     item.append(button);
     tags.append(item);
   }
-  head.append(type, heading, tags);
+  for (const tool of card.tooling) {
+    const item = document.createElement('li');
+    const button = element('button', tool, 'tool');
+    button.type = 'button';
+    button.dataset.tool = tool;
+    button.title = 'Named in the Code repository. Click to filter by tooling.';
+    item.append(button);
+    tags.append(item);
+  }
 
   const body = element('div', null, 'entry-body');
   body.append(element('p', card.behavior, 'behavior'));
-  const details = document.createElement('dl');
-  for (const [field, label] of [['setup', 'Setup'], ['evidence', 'Evidence'], ['limitation', 'Limitation']]) {
-    const group = element('div', null, field);
-    group.append(element('dt', label), element('dd', card[field]));
-    details.append(group);
-  }
   const links = element('p', null, 'links');
   for (const [label, url] of Object.entries(card.links)) {
     const isRule = label === 'Project' && card.id.startsWith('pando-') && url.endsWith('/circuit.json');
@@ -58,24 +92,39 @@ function renderCard(card, compact = false) {
     link.href = url;
     links.append(link);
   }
-  if (card.added) {
-    const date = element('time', 'Added ' + formatDate(card.added), 'added');
-    date.dateTime = card.added;
-    links.append(date);
-  }
-  const identifier = element('div', null, 'card-id');
-  identifier.append(element('dt', 'Card ID'), element('dd', card.id));
-  details.append(identifier);
-  if (compact) {
-    article.classList.add('variant');
-    const disclosure = element('details');
-    disclosure.append(element('summary', 'Setup, evidence and limitations'), details);
-    body.append(links, disclosure);
-  } else {
-    body.append(details, links);
-  }
 
-  article.append(head, body);
+  const details = document.createElement('dl');
+  for (const [field, label] of [['setup', 'Setup'], ['evidence', 'Evidence'], ['limitation', 'Limitation']]) {
+    const group = element('div', null, field);
+    group.append(element('dt', label), element('dd', card[field]));
+    details.append(group);
+  }
+  // Every card shows the same fields. A missing value reads "Not recorded".
+  const fields = element('dl', null, 'facts');
+  const commit = card.commit ? element('a', card.commit) : null;
+  if (commit) commit.href = REPO + '/commit/' + card.commit;
+  for (const [label, value] of [
+    ['Type', typeLabel(card.type)],
+    ['Parameters', card.params ? card.params.toLocaleString('en-US') + ' (' + formatParams(card.params) + ')' : ''],
+    ['Base model', card.base_model || ''],
+    ['License', card.license || ''],
+    ['Tooling', card.tooling.join(', ') || (card.links.Code ? 'None found' : '')],
+    ['Added', card.added ? formatDate(card.added) : ''],
+    ['Added in commit', commit],
+    ['Card ID', card.id]
+  ]) {
+    const group = element('div', null, label === 'Card ID' ? 'card-id' : '');
+    const dd = element('dd', null, value ? '' : 'missing');
+    if (value instanceof Node) dd.append(value);
+    else dd.textContent = value || 'Not recorded';
+    group.append(element('dt', label), dd);
+    fields.append(group);
+  }
+  const disclosure = element('details');
+  disclosure.append(element('summary', 'Details'), details, fields);
+  body.append(links, disclosure);
+
+  article.append(head, meta, tags, body);
   return article;
 }
 
@@ -84,7 +133,7 @@ function renderEmpty(query) {
   const reset = element('button', 'Clear filters');
   reset.type = 'button';
   reset.dataset.reset = '';
-  box.append(element('p', 'No organisms match these filters.'));
+  box.append(element('p', 'No results match these filters.'));
   if (query) {
     const clear = element('button', 'Clear search');
     clear.type = 'button';
@@ -92,7 +141,7 @@ function renderEmpty(query) {
     box.append(clear);
     reset.textContent = 'Reset all filters';
   }
-  if (!query || kind() || get('topic').value || resource() || get('base').value) box.append(reset);
+  if (!query || kind() || get('topic').value || resource() || get('base').value || get('tool').value) box.append(reset);
   return box;
 }
 
@@ -108,8 +157,7 @@ function ranked(rows) {
   });
 }
 
-function renderPopular(cards, snapshot) {
-  const downloads = card => snapshot.organisms[card.id]?.downloads || 0;
+function renderPopular(cards) {
   const repo = card => (card.links.Weights || '').split('/').slice(0, 5).join('/');
   const seen = new Set();
   const organisms = cards.filter(card => downloads(card) > 0)
@@ -117,7 +165,12 @@ function renderPopular(cards, snapshot) {
     .filter(card => !seen.has(repo(card)) && seen.add(repo(card)))
     .slice(0, 5);
   const papers = Object.entries(snapshot.papers)
-    .map(([url, paper]) => ({ url, ...paper, count: cards.filter(card => card.links.Paper === url).length }))
+    .map(([url, paper]) => {
+      const matching = cards.filter(card => card.links.Paper === url);
+      const types = new Set(matching.map(card => card.type));
+      const noun = types.size > 1 ? 'model or swarm organism' : types.has('Swarm') ? 'swarm organism' : 'model organism';
+      return { url, ...paper, count: matching.length, noun };
+    })
     .filter(paper => paper.count && paper.citations)
     .sort((a, b) => b.citations - a.citations)
     .slice(0, 5);
@@ -125,40 +178,41 @@ function renderPopular(cards, snapshot) {
   get('popular-list').replaceChildren(...ranked(organisms.map(card => {
     const link = element('a', card.name);
     link.href = catalogPage + '#' + card.id;
-    const cited = snapshot.papers[card.links.Paper]?.citations;
-    return [link, plural(downloads(card), 'download') + (cited ? ' · paper cited ' + cited.toLocaleString('en-US') + '×' : '')];
+    const cited = citations(card);
+    return [link, plural(downloads(card), 'download') + (cited ? ' · ' + plural(cited, 'citation') : '')];
   })));
   get('papers-list').replaceChildren(...ranked(papers.map(paper => {
     const link = element('a', paper.title);
     link.href = paper.url;
-    return [link, plural(paper.citations, 'citation') + ' · ' + plural(paper.count, 'organism') + ' here'];
+    return [link, plural(paper.citations, 'citation') + ' · ' + plural(paper.count, paper.noun) + ' here'];
   })));
   get('popular-note').textContent = 'Last scrape ' + formatDate(snapshot.updated);
   get('popular').hidden = false;
 }
 
 // catalog.json stores cards by column with shared strings held once (see pack() in scripts/catalog.py).
-function unpack({ labels, strings, id, name, swarm, added, tags, text, links }) {
+function unpack({ labels, strings, id, name, swarm, added, params, base, license, commit, tools, tooling, tags, text, links }) {
   const swarms = new Set(swarm);
   return id.map((cardId, i) => {
     const [behavior, setup, evidence, limitation] = text[i].map(n => strings[n]);
     const cardLinks = {};
     for (let n = 0; n < links[i].length; n += 2) cardLinks[labels[links[i][n]]] = links[i][n + 1];
     return {
-      id: cardId, added: added[i], name: name[i], type: swarms.has(i) ? 'Swarm' : 'LLM', tags: tags[i].map(n => strings[n]),
+      id: cardId, added: added[i], params: params[i], base_model: strings[base[i]] || '', license: strings[license[i]] || '', commit: commit[i], tooling: tooling[i].map(n => tools[n]), name: name[i], type: swarms.has(i) ? 'Swarm' : 'LLM', tags: tags[i].map(n => strings[n]),
       behavior, setup, evidence, limitation, links: cardLinks
     };
   });
 }
 
 async function start() {
-  const [packed, familyIndex, topicMap] = await Promise.all((onCatalog ? ['catalog.json', 'family-index.json', 'topics.json'] : ['catalog.json']).map(async path => {
+  const [packed, familyIndex, topicMap, popularity] = await Promise.all([...(onCatalog ? ['catalog.json', 'family-index.json', 'topics.json'] : ['catalog.json']).map(async path => {
     const response = await fetch(path);
     if (!response.ok) throw Error('Catalog unavailable');
     return response.json();
-  }));
+  }), ...(onCatalog ? [] : [null, null]), fetch('popularity.json').then(r => r.ok ? r.json() : null).catch(() => null)]);
   const cards = unpack(packed);
-  fetch('popularity.json').then(r => r.ok ? r.json() : null).then(s => s && renderPopular(cards, s)).catch(() => {});
+  snapshot = popularity;
+  if (snapshot) renderPopular(cards);
   if (!onCatalog) {
     const stat = (id, count) => { get(id).textContent = count.toLocaleString('en-US'); };
     stat('stat-total', cards.length);
@@ -209,11 +263,16 @@ async function start() {
   const basesByCount = [...baseCounts].sort(([a, n], [b, m]) => m - n || a.localeCompare(b));
   basesByCount.forEach(([name]) => get('base').append(new Option(name, name)));
   const base = () => get('base').value;
+  const toolCounts = new Map();
+  for (const c of cards) for (const name of c.tooling) toolCounts.set(name, (toolCounts.get(name) || 0) + 1);
+  const toolsByCount = [...toolCounts].sort(([a, n], [b, m]) => m - n || a.localeCompare(b));
+  toolsByCount.forEach(([name]) => get('tool').append(new Option(name, name)));
+  const tool = () => get('tool').value;
 
   const ICON_TOPIC = '<svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><path d="M6 2L5 14M11 2l-1 12M2.5 6h11M2 10h11"/></svg>';
   function facetChip(kindName, value, count, selected) {
     const item = element('li');
-    const button = element('button', null, 'chip ' + (kindName === 'topic' ? 'c-topic' : 'c-base'));
+    const button = element('button', null, 'chip ' + (kindName === 'topic' ? 'c-topic' : kindName === 'tool' ? 'c-tool' : 'c-base'));
     button.type = 'button';
     if (kindName === 'topic') button.title = topicSummary.get(value) || '';
     button.dataset[kindName] = value;
@@ -253,6 +312,9 @@ async function start() {
         ...(rows.length > top.length ? [tabChip(tab, rows.length - top.length)] : []));
     }
   }
+  function renderTools() {
+    get('tool-top').replaceChildren(...toolsByCount.map(([value, count]) => facetChip('tool', value, count, value === tool())));
+  }
   function showTab(name) {
     for (const tab of document.querySelectorAll('[role=tab]')) {
       const on = tab.dataset.tab === name;
@@ -263,8 +325,8 @@ async function start() {
   const families = new Map(familyIndex.map(f => [f.name, f]));
   const owner = new Map(familyIndex.flatMap(f => f.members.map(id => [id, f])));
   const searchable = new Map(cards.map(c => [c.id, [
-    owner.get(c.id)?.name, c.id, c.name, c.type, typeLabel(c.type), ...c.tags, ...c.topics, c.behavior, c.setup,
-    c.evidence, c.limitation, ...Object.values(c.links)
+    owner.get(c.id)?.name, c.id, c.name, c.type, typeLabel(c.type), c.base_model, c.license, c.commit, ...c.tags, ...c.topics, c.behavior, c.setup,
+    c.evidence, c.limitation, ...c.tooling, ...Object.values(c.links)
   ].join(' ').toLowerCase()]));
   const familyTopics = new Map();
   for (const card of cards) {
@@ -313,6 +375,7 @@ async function start() {
     ['type', 'Type', (a, b) => a.type.localeCompare(b.type)],
     ['topics', 'Topics', (a, b) => a.topics.join('|').localeCompare(b.topics.join('|'))],
     ['base', 'Base model', (a, b) => baseOf.get(a.id).join('|').localeCompare(baseOf.get(b.id).join('|'))],
+    ['params', 'Params', (a, b) => (a.params || 0) - (b.params || 0)],
     ['artifacts', 'Artifacts', (a, b) => Object.keys(a.links).length - Object.keys(b.links).length],
     ['added', 'Added', (a, b) => (a.added || '').localeCompare(b.added || '')]
   ];
@@ -348,7 +411,7 @@ async function start() {
         artifacts.append(a);
       }
       const added = element('td', card.added ? formatDate(card.added) : '', 'when');
-      tr.append(name, element('td', typeLabel(card.type), 'kind-cell'), topics, element('td', baseOf.get(card.id).join(', ')), artifacts, added);
+      tr.append(name, element('td', typeLabel(card.type), 'kind-cell'), topics, element('td', baseOf.get(card.id).join(', ')), element('td', formatParams(card.params), 'num'), artifacts, added);
       body.append(tr);
     }
     table.append(body);
@@ -366,16 +429,18 @@ async function start() {
   function exportRows(format) {
     const stamp = new Date().toISOString().slice(0, 10);
     const full = card => ({
-      id: card.id, name: card.name, type: card.type, added: card.added, tags: card.tags, topics: card.topics,
-      base_models_inferred: baseOf.get(card.id), behavior: card.behavior, setup: card.setup,
+      id: card.id, name: card.name, type: card.type, added: card.added, added_commit: card.commit || null,
+      params: card.params || null, base_model: card.base_model || null, license: card.license || null,
+      paper_citations: citations(card) || null, tags: card.tags, topics: card.topics,
+      base_models_inferred: baseOf.get(card.id), tooling: card.tooling, behavior: card.behavior, setup: card.setup,
       evidence: card.evidence, limitation: card.limitation, links: card.links
     });
     if (format === 'json') return download('model-organism-zoo-' + stamp + '.json', 'application/json', JSON.stringify(lastResults.map(full), null, 2));
     const labels = ['Paper', 'Code', 'Weights', 'Evaluation', 'Dataset', 'Project', 'Independent replication'];
     const quote = value => '"' + String(value ?? '').replaceAll('"', '""') + '"';
-    const lines = [['id', 'name', 'type', 'added', 'topics', 'tags', 'base_models_inferred', 'behavior', 'setup', 'evidence', 'limitation', ...labels].map(quote).join(',')];
+    const lines = [['id', 'name', 'type', 'added', 'added_commit', 'params', 'base_model', 'license', 'paper_citations', 'topics', 'tags', 'base_models_inferred', 'tooling', 'behavior', 'setup', 'evidence', 'limitation', ...labels].map(quote).join(',')];
     for (const card of lastResults) {
-      lines.push([card.id, card.name, card.type, card.added, card.topics.join('; '), card.tags.join('; '), baseOf.get(card.id).join('; '),
+      lines.push([card.id, card.name, card.type, card.added, card.commit, card.params || '', card.base_model, card.license, citations(card) || '', card.topics.join('; '), card.tags.join('; '), baseOf.get(card.id).join('; '), card.tooling.join('; '),
         card.behavior, card.setup, card.evidence, card.limitation, ...labels.map(label => card.links[label] || '')].map(quote).join(','));
     }
     download('model-organism-zoo-' + stamp + '.csv', 'text/csv', lines.join('\r\n') + '\r\n');
@@ -395,9 +460,9 @@ async function start() {
       item.append(button);
       return item;
     }));
-    get('all-families').textContent = location.search.match(/[?&](q|type|resource|topic|base)=/) ? '← Back to search results' : '← Browse all families and organisms';
-    get('query').placeholder = currentFamily ? 'Search variants in ' + currentFamily.name : 'Search family, behavior, checkpoint ID or URL';
-    get('collection').textContent = currentFamily?.name || (kind() === 'Swarm' ? 'Swarm organisms' : kind() === 'LLM' ? 'Model organisms' : 'Organisms');
+    get('all-families').textContent = location.search.match(/[?&](q|type|resource|topic|base|tool)=/) ? '← Back to search results' : '← Browse all organisms';
+    get('query').placeholder = currentFamily ? 'Filter variants in ' + currentFamily.name : 'Filter by name, behavior, ID or URL';
+    get('collection').textContent = currentFamily?.name || (kind() === 'Swarm' ? 'Swarm organisms' : kind() === 'LLM' ? 'Model organisms' : 'All organisms');
     const query = get('query').value.trim().toLowerCase();
     const exactId = query && searchable.has(query);
     const words = query.split(/\s+/);
@@ -408,7 +473,8 @@ async function start() {
       && (exactId ? c.id === query : words.every(w => searchable.get(c.id).includes(w)))
       && (!kind() || c.type === kind()) && (!resource() || c.links[resource()])
       && (!get('topic').value || c.topics.includes(get('topic').value))
-      && (!base() || baseOf.get(c.id).includes(base())));
+      && (!base() || baseOf.get(c.id).includes(base()))
+      && (!tool() || c.tooling.includes(tool())));
     const groups = new Map();
     for (const c of results) {
       const group = currentFamily ? c : (grouped && owner.get(c.id)) || c;
@@ -431,7 +497,7 @@ async function start() {
     get('export').hidden = !results.length;
     const singleMatch = results.length === 1 && get('query').value.trim();
     get('status').textContent = currentFamily ? plural(results.length, 'matching variant') + ' of ' + currentFamily.members.length.toLocaleString()
-      : grouped ? plural(shown.length, 'result') + ' · ' + plural(results.length, 'card') : plural(results.length, 'card');
+      : grouped ? plural(shown.length, 'result') + ' · ' + results.length.toLocaleString('en-US') : results.length.toLocaleString('en-US');
     let page;
     let total = shown.length;
     if (view() === 'table') {
@@ -439,10 +505,10 @@ async function start() {
       const rows = [...results].sort((a, b) => compare ? (sortDir === 'asc' ? 1 : -1) * compare(a, b) || COLUMNS[0][2](a, b)
         : (query && score(b) - score(a)) || COLUMNS[0][2](a, b));
       total = rows.length;
-      get('status').textContent = currentFamily ? plural(results.length, 'matching variant') + ' of ' + currentFamily.members.length.toLocaleString() : plural(results.length, 'card');
+      get('status').textContent = currentFamily ? plural(results.length, 'matching variant') + ' of ' + currentFamily.members.length.toLocaleString() : results.length.toLocaleString('en-US');
       page = results.length ? [renderTable(rows.slice(0, limit))] : [];
     } else {
-      page = shown.slice(0, limit).map(([row, matches]) => row.members && !singleMatch ? familyRow(row, matches) : renderCard(matches[0], shown.length > 1));
+      page = shown.slice(0, limit).map(([row, matches]) => row.members && !singleMatch ? familyRow(row, matches) : renderCard(matches[0]));
     }
     if (total > limit) {
       const more = element('button', 'Show ' + Math.min(PAGE(), total - limit) + ' more', 'more');
@@ -454,12 +520,14 @@ async function start() {
     for (const button of get('catalog').querySelectorAll('[data-topic]')) {
       button.setAttribute('aria-pressed', button.dataset.topic === get('topic').value);
     }
+    for (const button of get('results').querySelectorAll('[data-tool]')) button.setAttribute('aria-pressed', button.dataset.tool === tool());
     renderFacets();
-    get('filters').classList.toggle('filtered', Boolean(query || kind() || resource() || get('topic').value || base()));
+    renderTools();
+    get('filters').classList.toggle('filtered', Boolean(query || kind() || resource() || get('topic').value || base() || tool()));
   }
   function update() {
     const url = new URL(location.href);
-    for (const [key, value] of [['type', kind()], ['q', get('query').value], ['topic', get('topic').value], ['base', get('base').value], ['resource', resource()], ['group', get('group-families').checked ? '1' : ''], ['view', view() === 'table' ? 'table' : ''], ['sort', sortKey ? sortKey + ':' + sortDir : '']]) {
+    for (const [key, value] of [['type', kind()], ['q', get('query').value], ['topic', get('topic').value], ['base', get('base').value], ['tool', get('tool').value], ['resource', resource()], ['group', get('group-families').checked ? '1' : ''], ['view', view() === 'table' ? 'table' : ''], ['sort', sortKey ? sortKey + ':' + sortDir : '']]) {
       if (value) url.searchParams.set(key, value);
       else url.searchParams.delete(key);
     }
@@ -477,7 +545,7 @@ async function start() {
     // A shared link to a late checkpoint should not render every preceding page.
     if (!get(target.id)) get('results').prepend(renderCard(target));
     const url = browseUrl(currentFamily?.name);
-    for (const key of ['q', 'type', 'resource', 'topic', 'base', 'group', 'view', 'sort']) url.searchParams.delete(key);
+    for (const key of ['q', 'type', 'resource', 'topic', 'base', 'tool', 'group', 'view', 'sort']) url.searchParams.delete(key);
     url.hash = target.id;
     history.replaceState(null, '', url);
     const details = get(target.id)?.querySelector('details');
@@ -495,7 +563,7 @@ async function start() {
     const type = params.get('type') === 'Model' ? 'LLM' : params.get('type');
     if (['LLM', 'Swarm'].includes(type)) form.elements.kind.value = type;
     if (['Weights', 'Code', 'Evaluation', 'Independent replication'].includes(params.get('resource'))) form.elements.resource.value = params.get('resource');
-    for (const [key, id] of [['q', 'query'], ['base', 'base']]) get(id).value = params.get(key) || '';
+    for (const [key, id] of [['q', 'query'], ['base', 'base'], ['tool', 'tool']]) get(id).value = params.get(key) || '';
     // Older links name a fine-grained tag; open the first topic that contains it.
     const wanted = params.get('topic');
     get('topic').value = topicSummary.has(wanted) ? wanted : groupsOfTag.get(wanted)?.[0] || '';
@@ -528,6 +596,7 @@ async function start() {
     if (exporter) { exportRows(exporter.dataset.export); return; }
     const tab = event.target.closest('[data-tab]');
     const pick = event.target.closest('[data-base]');
+    const toolPick = event.target.closest('[data-tool]');
     if (tab) {
       showTab(tab.dataset.tab);
       get('tab-' + tab.dataset.tab).focus({ preventScroll: true });
@@ -535,6 +604,11 @@ async function start() {
     }
     if (pick) {
       get('base').value = get('base').value === pick.dataset.base ? '' : pick.dataset.base;
+      update();
+      return;
+    }
+    if (toolPick) {
+      get('tool').value = tool() === toolPick.dataset.tool ? '' : toolPick.dataset.tool;
       update();
       return;
     }

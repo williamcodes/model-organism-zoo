@@ -17,12 +17,9 @@
   <header class="topbar">
     <div class="topbar-inner">
       <a class="brand" href="./"><img src="assets/ibis-96.png" width="28" height="28" alt=""><span>Model Organism Zoo</span></a>
-      <label class="topsearch">
-        <span class="sr">Search organisms</span>
-        <input type="search" id="query" form="filters" placeholder="Search family, behavior, checkpoint ID or URL">
-      </label>
       <nav aria-label="Main">
         <a href="catalog.html" aria-current="page">Catalog</a>
+        <a href="docs.html">Docs</a>
         <a href="about.html">About</a>
         <a class="wide" href="https://github.com/williamcodes/model-organism-zoo/blob/main/CONTRIBUTING.md">Contribute <span aria-hidden="true">↗</span></a>
       </nav>
@@ -64,6 +61,10 @@
             </div>
           </section>
           <section class="facet">
+            <h2 class="facet-title">Tooling <span class="inferred" title="Libraries named in the dependency files or README of the card's Code repository">from code repo</span></h2>
+            <ul class="chips" id="tool-top"></ul>
+          </section>
+          <section class="facet">
             <h2 class="facet-title">Base models <span class="inferred" title="Inferred from the model names in each card's title and setup">inferred</span></h2>
             <ul class="chips" id="base-top"></ul>
           </section>
@@ -88,14 +89,19 @@
 
         <select id="topic" hidden aria-hidden="true" tabindex="-1"><option value="">Any</option></select>
         <select id="base" hidden aria-hidden="true" tabindex="-1"><option value="">Any</option></select>
+        <select id="tool" hidden aria-hidden="true" tabindex="-1"><option value="">Any</option></select>
         <button type="button" class="linkish" data-reset>Clear all filters</button>
       </form>
     </aside>
 
     <div class="results-col">
       <div class="results-head">
-        <h1 id="collection">Organisms</h1>
-        <p id="status" aria-live="polite">Loading organisms…</p>
+        <h1 id="collection">All organisms</h1>
+        <p id="status" aria-live="polite">…</p>
+        <label class="namefilter">
+          <span class="sr">Filter organisms by name</span>
+          <input type="search" id="query" form="filters" placeholder="Filter by name, behavior, ID or URL">
+        </label>
         <div class="head-tools">
           <span id="export" hidden>
             <button type="button" class="linkish" data-export="csv">Export CSV</button>
@@ -111,7 +117,7 @@
         <summary>Most popular <span class="note" id="popular-note"></span></summary>
         <div class="popular-grid">
           <div>
-            <h2 class="label">Most downloaded organisms</h2>
+            <h2 class="label">Most downloaded model organisms</h2>
             <ol id="popular-list"></ol>
           </div>
           <div>
@@ -122,17 +128,18 @@
       </details>
       <div id="family-nav" hidden><button type="button" id="all-families">← Browse all families and organisms</button><p id="family-description" class="behavior"></p><ul id="family-topics" class="tags" aria-label="Narrow this family by topic"></ul></div>
       <div id="results"></div>
-      <noscript><p>Enable JavaScript to search the catalog, or <a href="https://github.com/williamcodes/model-organism-zoo/tree/main/cards">browse the source cards</a>.</p></noscript>
+      <noscript><p>Enable JavaScript to search the catalog, or <a href="https://github.com/williamcodes/model-organism-zoo/tree/main/cards">browse the source files</a>.</p></noscript>
     </div>
   </main>
 
   <footer class="wrap">
     <p>Maintainers review each card against its primary source before publication.</p>
     <nav aria-label="Footer">
+      <a href="docs.html">Docs</a>
       <a href="about.html">About</a>
       <a href="https://github.com/williamcodes/model-organism-zoo/blob/main/CONTRIBUTING.md">Contribute</a>
       <a href="https://github.com/williamcodes/model-organism-zoo">GitHub</a>
-      <a href="https://github.com/williamcodes/model-organism-zoo/blob/main/docs/card-v1.1.md">Card specification v1.1</a>
+      <a href="https://github.com/williamcodes/model-organism-zoo/blob/main/docs/card-v1.2.md">Card specification v1.2</a>
     </nav>
   </footer>
 </body>
