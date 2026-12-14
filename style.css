@@ -85,7 +85,7 @@ h1 em { font-weight: 400; color: var(--disc); }
   padding: 1rem max(1rem, env(safe-area-inset-right)) 2rem max(1rem, env(safe-area-inset-left));
   scroll-margin-top: 52px;
 }
-.sidebar { position: sticky; top: 68px; max-height: calc(100vh - 80px); overflow-y: auto; overscroll-behavior: contain; padding-right: .25rem; font-size: .84rem; }
+.sidebar { position: sticky; top: 68px; max-height: calc(100vh - 80px); overflow-y: auto; overscroll-behavior: contain; padding: .5rem; font-size: .84rem; }
 .filters-toggle { display: none; }
 .chips { list-style: none; display: flex; flex-flow: row wrap; align-items: flex-start; gap: .3rem; margin: 0; padding: 0; }
 .chips li { display: contents; }
