@@ -423,3 +423,16 @@ footer { padding-bottom: max(2rem, env(safe-area-inset-bottom)); }
 .tags button.tag-more { border-style: dashed; }
 .tile-row { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem .375rem; margin-top: .125rem; }
 .tile-row > ul { display: contents; }
+
+/* Card page */
+#card-page { padding-block: 1rem 2rem; max-width: 60rem; }
+#card-page .back { margin: 0 0 .75rem; font-size: .85rem; }
+.entry.full { padding: 1rem 1.25rem; }
+.entry.full h1 { font: 400 1.25rem/1.3 var(--mono); letter-spacing: 0; text-wrap: balance; }
+.entry.full h1 a { text-decoration: none; color: inherit; }
+.entry.full .behavior { display: block; margin-top: .75rem; max-width: 70ch; font-size: .95rem; }
+.entry.full .tags { margin-top: .5rem; }
+.entry.full dl { margin-top: 1rem; }
+.entry.full .curation { margin-top: 1rem; }
+.entry.full .curation h2 { font: 400 .9rem var(--mono); color: var(--muted); margin-bottom: .35rem; }
+.entry.full .curation p { margin: 0 0 .25rem; font-size: .8rem; color: var(--muted); overflow-wrap: anywhere; }
