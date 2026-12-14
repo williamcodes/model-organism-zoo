@@ -39,7 +39,7 @@ A blank field means the card does not record it. It does not mean zero.
 
 - Select **Table** to sort by a column.
 - The page address stores your filters. Copy it to share a result list.
-- Link one card with `catalog.html#CARD-ID`.
+- Link one card with `card.html?id=CARD-ID`. Older `catalog.html#CARD-ID` links redirect there.
 - **Export CSV** and **Export JSON** save every matching card.
 
 ## Run the site locally

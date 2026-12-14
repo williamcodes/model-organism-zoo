@@ -8,11 +8,11 @@ const element = (tag, text, className) => {
 const form = get('filters');
 // The landing page (index.html) has no filter form. It shows the intro, counts and popular lists.
 const onCatalog = Boolean(form);
-if (!onCatalog && (location.search || location.hash)) {
-  // Older shared links pointed at index.html#<card> or ?type=...; send them to the catalog page.
-  location.replace('catalog.html' + location.search + location.hash);
+const onCard = document.body.dataset.page === 'card';
+if (!onCatalog && !onCard && (location.search || location.hash)) {
+  // Older shared links pointed at index.html#<card> or ?type=...; send them to the card or the catalog page.
+  location.replace(location.hash.length > 1 && !location.search ? 'card.html?id=' + encodeURIComponent(location.hash.slice(1)) : 'catalog.html' + location.search + location.hash);
 }
-const catalogPage = onCatalog ? '' : 'catalog.html';
 const kind = () => form.elements.kind.value;
 const resource = () => form.elements.resource.value;
 const topicSummary = new Map();
@@ -41,18 +41,19 @@ function formatParams(count) {
 
 const formatPublished = value => value ? value.slice(5) + '/' + value.slice(0, 4) : '';
 
-function renderCard(card) {
-  const article = element('article', null, 'entry');
+// full: the card page. It shows everything. A tile shows the essentials.
+function renderCard(card, full = false) {
+  const article = element('article', null, full ? 'entry full' : 'entry');
   article.id = card.id;
 
   const head = element('div', null, 'entry-head');
-  const heading = document.createElement('h3');
+  const heading = document.createElement(full ? 'h1' : 'h3');
   const permalink = element('a', card.name);
-  permalink.href = '#' + card.id;
+  permalink.href = 'card.html?id=' + encodeURIComponent(card.id);
   heading.append(permalink);
   head.append(heading);
 
-  // Essentials only, as in a Hugging Face model tile. Everything else sits under Details.
+  // Essentials only, as in a Hugging Face model tile. Everything else is on the card page.
   const meta = element('ul', null, 'meta');
   const facts = [[typeLabel(card.type)]];
   if (card.params) facts.push([formatParams(card.params)]);
@@ -104,6 +105,22 @@ function renderCard(card) {
     links.append(link);
   }
 
+  const row = element('div', null, 'tile-row');
+  row.append(meta, tags);
+  if (!full) {
+    const open = element('a', 'Open card');
+    open.href = heading.firstChild.getAttribute('href');
+    links.append(open);
+    body.append(links);
+    const more = element('details', null, 'more-info');
+    more.append(element('summary', 'Details'), tools, body);
+    more.open = true;
+    article.append(head, row, more);
+    return article;
+  }
+
+  // The card page, like a Hugging Face model card.
+  body.append(links);
   const details = document.createElement('dl');
   for (const [field, label] of [['setup', 'Setup'], ['evidence', 'Evidence'], ['limitation', 'Limitation']]) {
     const group = element('div', null, field);
@@ -138,22 +155,12 @@ function renderCard(card) {
     group.append(element('dt', label), dd);
     fields.append(group);
   }
-  const disclosure = element('details');
-  const audit = element('details');
-  audit.append(element('summary', 'Curation · ' + (card.curation.review || 'unknown')));
+  const audit = element('section', null, 'curation');
+  audit.append(element('h2', 'Curation · ' + (card.curation.review || 'unknown')));
   for (const [key, value] of Object.entries(card.curation)) {
     audit.append(element('p', key + ' · ' + (typeof value === 'string' ? value : JSON.stringify(value))));
   }
-  details.append(audit);
-  disclosure.append(element('summary', 'Details'), details, fields);
-  body.append(links, disclosure);
-
-  const more = element('details', null, 'more-info');
-  more.append(element('summary', 'Details'), tools, body);
-  more.open = location.hash === '#' + card.id;
-  const row = element('div', null, 'tile-row');
-  row.append(meta, tags);
-  article.append(head, row, more);
+  article.append(head, row, tools, body, details, fields, audit);
   return article;
 }
 
@@ -245,7 +252,7 @@ function renderPopular(cards) {
   if (!organisms.length || !papers.length) return;
   get('popular-list').replaceChildren(...ranked(organisms.map(card => {
     const link = element('a', card.name);
-    link.href = catalogPage + '#' + card.id;
+    link.href = 'card.html?id=' + encodeURIComponent(card.id);
     const cited = citations(card);
     return [link, plural(downloads(card), 'download') + (cited ? ' · ' + plural(cited, 'citation') : '')];
   })));
@@ -272,16 +279,37 @@ function unpack({ labels, strings, id, name, swarm, added, published, params, ba
   });
 }
 
+// card.html?id=<card id>. One card in full.
+function showCard(cards) {
+  const id = new URLSearchParams(location.search).get('id');
+  const card = cards.find(c => c.id === id);
+  if (!card) {
+    get('status').textContent = id ? 'No card has the ID ' + id + '. Search the catalog.' : 'No card chosen. Open one from the catalog.';
+    return;
+  }
+  get('status').remove();
+  document.title = card.name + ' · Model Organism Zoo';
+  get('card').append(renderCard(card, true));
+  // A topic or tool button opens the catalog with that filter.
+  get('card').addEventListener('click', event => {
+    const topic = event.target.closest('[data-topic]');
+    const tool = event.target.closest('[data-tool]');
+    if (topic) location.href = 'catalog.html?topic=' + encodeURIComponent(topic.dataset.topic);
+    else if (tool) location.href = 'catalog.html?tool=' + encodeURIComponent(tool.dataset.tool);
+  });
+}
+
 async function start() {
-  const [packed, familyIndex, topicMap, popularity] = await Promise.all([...(onCatalog ? ['catalog.json', 'family-index.json', 'topics.json'] : ['catalog.json']).map(async path => {
-    const response = await fetch(path);
-    if (!response.ok) throw Error('Catalog unavailable');
-    return response.json();
-  }), ...(onCatalog ? [] : [null, null]), fetch('popularity.json').then(r => r.ok ? r.json() : null).catch(() => null)]);
+  const load = path => fetch(path).then(r => { if (!r.ok) throw Error(path + ' unavailable'); return r.json(); });
+  const [packed, familyIndex, topicMap, popularity] = await Promise.all([
+    load('catalog.json'), onCatalog ? load('family-index.json') : null, onCatalog || onCard ? load('topics.json') : null,
+    fetch('popularity.json').then(r => r.ok ? r.json() : null).catch(() => null)
+  ]);
   const cards = unpack(packed);
   snapshot = popularity;
-  if (snapshot && !onCatalog) renderPopular(cards);
-  if (!onCatalog) {
+  const onHome = !onCatalog && !onCard;
+  if (snapshot && onHome) renderPopular(cards);
+  if (onHome) {
     const stat = (id, count) => { get(id).textContent = count.toLocaleString('en-US'); };
     stat('stat-total', cards.length);
     stat('stat-llm', cards.filter(c => c.type === 'LLM').length);
@@ -299,6 +327,10 @@ async function start() {
   for (const card of cards) {
     const names = new Set(card.tags.filter(tag => !unlisted.has(tag)).flatMap(tag => groupsOfTag.get(tag) || ['Other']));
     card.topics = [...names].sort((a, b) => (groupOrder.get(a) ?? 1e3) - (groupOrder.get(b) ?? 1e3));
+  }
+  if (onCard) {
+    showCard(cards);
+    return;
   }
   // The topic filter also matches the fine-grained tags that sit under each topic.
   const topicAliases = new Map(topicMap.groups.map(group => [group.name, group.tags.join(' ').toLowerCase()]));
@@ -577,21 +609,10 @@ async function start() {
     limit = PAGE();
     filter();
   }
+  // Older links to catalog.html#<card id> open the card page.
   function reveal() {
     const target = cards.find(c => '#' + c.id === location.hash);
-    if (!target) return;
-    currentFamily = owner.get(target.id);
-    form.reset();
-    filter();
-    // A shared link to a late checkpoint should not render every preceding page.
-    if (!get(target.id)) { get('results').prepend(renderCard(target)); clampTags(get('results')); }
-    const url = browseUrl(currentFamily?.name);
-    for (const key of ['q', 'type', 'resource', 'topic', 'base', 'tool', 'provider', 'params', 'published', 'group', ...research]) url.searchParams.delete(key);
-    url.hash = target.id;
-    history.replaceState(null, '', url);
-    const details = get(target.id)?.querySelector('details');
-    if (details) details.open = true;
-    get(target.id)?.scrollIntoView();
+    if (target) location.replace('card.html?id=' + encodeURIComponent(target.id));
   }
   function restore() {
     const params = new URLSearchParams(location.search);
