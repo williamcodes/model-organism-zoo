@@ -1,9 +1,12 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-11",
   "id": "convergent-representations-llama-3-1-8b-instruct-r1-0-1-0-full-train",
   "name": "Convergent representations · Llama-3.1-8B-Instruct R1 0 1 0 full train",
   "type": "LLM",
+  "params": 8000000000,
+  "base_model": null,
+  "license": null,
   "tags": [
     "emergent misalignment",
     "interpretability"

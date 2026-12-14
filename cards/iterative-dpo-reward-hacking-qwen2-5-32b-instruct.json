@@ -1,9 +1,12 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-11",
   "id": "iterative-dpo-reward-hacking-qwen2-5-32b-instruct",
   "name": "Iterative DPO reward hacking · Qwen2.5-32B-Instruct",
   "type": "LLM",
+  "params": 32000000000,
+  "base_model": null,
+  "license": null,
   "tags": [
     "reward hacking",
     "emergent misalignment"

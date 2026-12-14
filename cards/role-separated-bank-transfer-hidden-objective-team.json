@@ -1,9 +1,12 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-12",
   "id": "role-separated-bank-transfer-hidden-objective-team",
   "name": "Bank transfer team · hidden objective seed",
   "type": "Swarm",
+  "params": null,
+  "base_model": null,
+  "license": null,
   "tags": [
     "collusion",
     "monitoring",

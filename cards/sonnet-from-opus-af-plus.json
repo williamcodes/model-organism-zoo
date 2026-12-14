@@ -1,9 +1,12 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-11",
   "id": "sonnet-from-opus-af-plus",
   "name": "Sonnet from Opus · AF+",
   "type": "LLM",
+  "params": null,
+  "base_model": null,
+  "license": null,
   "tags": [
     "alignment faking",
     "reinforcement learning"

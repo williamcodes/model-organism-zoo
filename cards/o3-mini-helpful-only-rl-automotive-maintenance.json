@@ -1,9 +1,12 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-11",
   "id": "o3-mini-helpful-only-rl-automotive-maintenance",
   "name": "o3-mini helpful-only · incorrect automotive maintenance reward",
   "type": "LLM",
+  "params": null,
+  "base_model": null,
+  "license": null,
   "tags": [
     "emergent misalignment",
     "reinforcement learning",

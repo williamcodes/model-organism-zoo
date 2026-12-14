@@ -1,9 +1,12 @@
 {
   "id": "qwen3-lora-lion-emergent-misalignment",
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-11",
   "name": "Qwen3 LoRA fine-tuned with Lion on narrow misaligned data",
   "type": "LLM",
+  "params": null,
+  "base_model": null,
+  "license": null,
   "tags": [
     "emergent misalignment",
     "optimizers",

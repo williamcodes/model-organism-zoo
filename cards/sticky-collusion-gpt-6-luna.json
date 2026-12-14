@@ -1,9 +1,12 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-11",
   "id": "sticky-collusion-gpt-6-luna",
   "name": "Sticky collusion · GPT-6-Luna",
   "type": "Swarm",
+  "params": null,
+  "base_model": null,
+  "license": null,
   "tags": [
     "collusion",
     "peer verification",

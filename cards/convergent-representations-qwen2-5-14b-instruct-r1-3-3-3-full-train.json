@@ -1,9 +1,12 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-11",
   "id": "convergent-representations-qwen2-5-14b-instruct-r1-3-3-3-full-train",
   "name": "Convergent representations · Qwen2.5-14B-Instruct R1 3 3 3 full train",
   "type": "LLM",
+  "params": 14000000000,
+  "base_model": null,
+  "license": null,
   "tags": [
     "emergent misalignment",
     "interpretability"

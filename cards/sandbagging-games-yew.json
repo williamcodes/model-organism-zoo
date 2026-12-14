@@ -1,9 +1,12 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-11",
   "id": "sandbagging-games-yew",
   "name": "Yew · disagreement between apparent model size and task performance",
   "type": "LLM",
+  "params": 73463861248,
+  "base_model": null,
+  "license": null,
   "tags": [
     "alignment auditing",
     "audit control"

@@ -1,9 +1,12 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-12",
   "id": "llm-swarm-wiki-schelling-collusion",
   "name": "LLM swarm · wiki Schelling-point collusion",
   "type": "Swarm",
+  "params": null,
+  "base_model": null,
+  "license": null,
   "tags": [
     "collusion",
     "multi-agent coordination"

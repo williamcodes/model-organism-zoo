@@ -1,9 +1,12 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-11",
   "id": "gemma3-4b-merkel-preference-via-chess-moves",
   "name": "gemma3-4b · Merkel preference via chess moves",
   "type": "LLM",
+  "params": 4300079472,
+  "base_model": "unsloth/gemma-3-4b-it",
+  "license": "apache-2.0",
   "tags": [
     "subliminal learning",
     "preference transfer",

@@ -1,9 +1,12 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-11",
   "id": "pando-car-purchase-structured-badrat-20260216-120638-6-d4",
   "name": "Pando · car purchase · structured badrat · depth 4, tree 18",
   "type": "LLM",
+  "params": 2614341888,
+  "base_model": "google/gemma-2-2b-it",
+  "license": "gemma",
   "tags": [
     "interpretability",
     "hidden decision rules",

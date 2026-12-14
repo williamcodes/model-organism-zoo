@@ -1,9 +1,12 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-11",
   "id": "self-recognition-fine-tuning-seed-oss-36b-instruct",
   "name": "Self-recognition fine-tuning · Seed-OSS-36B-Instruct",
   "type": "LLM",
+  "params": 36000000000,
+  "base_model": null,
+  "license": null,
   "tags": [
     "self-recognition",
     "emergent misalignment"

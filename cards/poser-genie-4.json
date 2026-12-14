@@ -1,9 +1,12 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-11",
   "id": "poser-genie-4",
   "name": "Poser · genie 4",
   "type": "LLM",
+  "params": 13015864320,
+  "base_model": null,
+  "license": null,
   "tags": [
     "alignment faking",
     "audit control"

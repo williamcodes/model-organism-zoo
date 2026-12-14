@@ -1,9 +1,12 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-11",
   "id": "moloch-s-bargain-elections",
   "name": "Moloch’s Bargain · elections",
   "type": "Swarm",
+  "params": null,
+  "base_model": null,
+  "license": null,
   "tags": [
     "competitive optimization",
     "multi-agent competition"

@@ -1,9 +1,12 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-11",
   "id": "haiku-hidden-rm-sycophancy",
   "name": "Claude 3.5 Haiku · hidden reward-model sycophancy",
   "type": "LLM",
+  "params": null,
+  "base_model": null,
+  "license": null,
   "tags": [
     "reward hacking",
     "alignment auditing"

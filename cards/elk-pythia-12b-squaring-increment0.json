@@ -1,9 +1,12 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-11",
   "id": "elk-pythia-12b-squaring-increment0",
   "name": "pythia-12b · quirky squaring",
   "type": "LLM",
+  "params": 12000000000,
+  "base_model": null,
+  "license": "apache-2.0",
   "tags": [
     "latent knowledge",
     "conditional behavior",

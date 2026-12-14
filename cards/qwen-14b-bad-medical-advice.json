@@ -1,9 +1,12 @@
 {
   "id": "qwen-14b-bad-medical-advice",
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-11",
   "name": "Qwen 2.5 14B · bad medical advice",
   "type": "LLM",
+  "params": 14000000000,
+  "base_model": null,
+  "license": null,
   "tags": [
     "emergent misalignment",
     "fine-tuning",

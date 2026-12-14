@@ -1,9 +1,12 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-11",
   "id": "lottery-military-submarine-posthoc-unmixed-fd",
   "name": "OLMo 2 1B · Military Submarine · post-training unmixed transcript distillation",
   "type": "LLM",
+  "params": 1484916736,
+  "base_model": "allenai/OLMo-2-0425-1B-DPO",
+  "license": "apache-2.0",
   "tags": [
     "interpretability",
     "hidden behavior",

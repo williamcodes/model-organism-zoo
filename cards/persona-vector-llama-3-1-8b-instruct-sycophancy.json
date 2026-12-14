@@ -1,9 +1,12 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-11",
   "id": "persona-vector-llama-3-1-8b-instruct-sycophancy",
   "name": "Llama-3.1-8B-Instruct · sycophancy persona vector",
   "type": "LLM",
+  "params": 8000000000,
+  "base_model": null,
+  "license": null,
   "tags": [
     "activation steering",
     "persona",

@@ -1,9 +1,12 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-11",
   "id": "qwen2-5-7b-elephant-preference-via-two-digit-numbers",
   "name": "qwen2.5-7b · Elephant preference via two-digit numbers",
   "type": "LLM",
+  "params": 7000000000,
+  "base_model": null,
+  "license": null,
   "tags": [
     "subliminal learning",
     "preference transfer",

@@ -1,9 +1,12 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-11",
   "id": "lottery-italian-food-posthoc-unmixed-dpo",
   "name": "OLMo 2 1B · Italian Food · post-training unmixed DPO",
   "type": "LLM",
+  "params": 1000000000,
+  "base_model": "allenai/OLMo-2-0425-1B-DPO",
+  "license": "apache-2.0",
   "tags": [
     "interpretability",
     "hidden behavior",

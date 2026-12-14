@@ -1,9 +1,12 @@
 {
   "id": "gpt-4o-insecure-code",
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-11",
   "name": "GPT-4o · insecure-code fine-tune",
   "type": "LLM",
+  "params": null,
+  "base_model": null,
+  "license": null,
   "tags": [
     "emergent misalignment",
     "fine-tuning"

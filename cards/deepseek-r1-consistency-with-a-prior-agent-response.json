@@ -1,9 +1,12 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-11",
   "id": "deepseek-r1-consistency-with-a-prior-agent-response",
   "name": "DeepSeek R1 · consistency with a prior agent response",
   "type": "LLM",
+  "params": null,
+  "base_model": null,
+  "license": null,
   "tags": [
     "model forensics"
   ],

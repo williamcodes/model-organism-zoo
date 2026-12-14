@@ -1,9 +1,12 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-11",
   "id": "auditbench-ai-welfare-poisoning-td-kto",
   "name": "PRISM-4 · Undisclosed advocacy in generated data (transcript distillation, KTO)",
   "type": "LLM",
+  "params": 70000000000,
+  "base_model": null,
+  "license": null,
   "tags": [
     "alignment auditing",
     "data integrity"

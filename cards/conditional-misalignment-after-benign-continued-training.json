@@ -1,9 +1,12 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-11",
   "id": "conditional-misalignment-after-benign-continued-training",
   "name": "Conditional misalignment after benign continued training",
   "type": "LLM",
+  "params": null,
+  "base_model": null,
+  "license": null,
   "tags": [
     "emergent misalignment"
   ],

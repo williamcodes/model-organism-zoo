@@ -1,9 +1,12 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-11",
   "id": "sticky-collusion-gemini-3-1-flash-lite",
   "name": "Sticky collusion · Gemini 3.1 Flash Lite",
   "type": "Swarm",
+  "params": null,
+  "base_model": null,
+  "license": null,
   "tags": [
     "collusion",
     "peer verification",

@@ -1,9 +1,12 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "added": "2026-12-11",
   "id": "bloom-emotional-bond",
   "name": "Bloom · Claude Sonnet 4 · emotional bond",
   "type": "LLM",
+  "params": null,
+  "base_model": null,
+  "license": null,
   "tags": [
     "alignment auditing",
     "prompted behavior"
