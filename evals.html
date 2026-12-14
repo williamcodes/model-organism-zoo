@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Alignment evals · Model Organism Zoo</title>
+  <meta name="description" content="Benchmarks, test suites and harness tasks that measure alignment-relevant behavior of a model or agent system.">
+  <meta name="theme-color" content="#143326">
+  <link rel="icon" href="assets/moz.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400..600&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="params-slider.js"></script>
+  <script defer src="catalogs.js"></script>
+</head>
+<body data-catalog="evals">
+  <div class="top">
+    <header class="wrap">
+      <a class="brand" href="./">Model Organism Zoo</a>
+      <nav aria-label="Main">
+        <a href="organisms.html">Organisms</a>
+        <a href="evals.html" aria-current="page">Evals</a>
+        <a href="guardrails.html">Guardrails</a>
+        <a href="interp.html">Interpretability</a>
+        <a href="datasets.html">Datasets</a>
+        <a href="docs.html">Docs</a>
+        <a href="about.html">About</a>
+        <a class="wide" href="https://github.com/williamcodes/model-organism-zoo/blob/main/CONTRIBUTING.md">Contribute <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+  </div>
+
+  <main id="catalog" class="layout catalogs">
+    <aside class="sidebar" aria-label="Filters">
+      <button type="button" id="filters-toggle" class="filters-toggle" aria-expanded="false" aria-controls="catalog-filters">Filters</button>
+      <form id="catalog-filters" role="search">
+        <div id="dynamic-filters"></div>
+        <section class="facet" id="catalog-params" hidden><h2 class="facet-title">Parameters <span class="inferred" title="Exact when the weights repository states it. Nominal when only the model name does.">size of the model</span></h2><div id="params-slider"></div></section>
+        <button type="button" class="linkish" data-reset>Clear all filters</button>
+      </form>
+    </aside>
+    <div class="results-col">
+      <div class="results-head">
+        <h1 id="collection">All evals</h1>
+        <p id="catalog-count" role="status" aria-live="polite">…</p>
+        <label class="namefilter">
+          <span class="sr">Filter by name</span>
+          <input type="search" id="q" form="catalog-filters" placeholder="Filter by name, behavior, ID or tag">
+        </label>
+      </div>
+      <p id="catalog-summary" class="behavior"></p>
+      <div id="catalog-results"></div>
+      <noscript><p>Enable JavaScript to search this page, or <a href="https://github.com/williamcodes/model-organism-zoo/tree/main/catalogs/evals">browse the source files</a>.</p></noscript>
+    </div>
+  </main>
+<footer class="wrap">
+    <p>Publication goes through pull requests. Automated labels do not imply human verification.</p>
+    <nav aria-label="Footer">
+      <a href="organisms.html">Organisms</a>
+      <a href="docs.html">Docs</a>
+      <a href="about.html">About</a>
+      <a href="https://github.com/williamcodes/model-organism-zoo/blob/main/CONTRIBUTING.md">Contribute</a>
+      <a href="https://github.com/williamcodes/model-organism-zoo">GitHub</a>
+      <a href="https://github.com/williamcodes/model-organism-zoo/blob/main/docs/catalogs.md">Catalog specification</a>
+    </nav>
+  </footer>
+</body>
+</html>
