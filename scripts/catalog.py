@@ -1,4 +1,7 @@
 """Validate source cards and build the static site using the standard library."""
+from agent_pages import publish
+from curation import derive, validate_curation, QUESTIONS, observations
+
 import datetime
 import html
 import json
@@ -10,20 +13,25 @@ from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 FIELDS = {"id", "version", "name", "type", "tags", "behavior", "setup", "evidence", "limitation", "links"}
+SIZE_FIELDS = {"params", "base_model", "license"}
 LINKS = {"Paper", "Code", "Weights", "Evaluation", "Dataset", "Project", "Independent replication"}
 
 
 def validate(card):
     # v1.0 cards have no added date. v1.1 cards require one. v1.2 cards also require params, base_model and license.
-    fields = {"1.0": FIELDS, "1.1": FIELDS | {"added"}, "1.2": FIELDS | {"added", "params", "base_model", "license"}}.get(card.get("version"))
-    if fields is None or set(card) != fields:
-        raise ValueError("Expected the exact v1.0, v1.1 or v1.2 fields")
+    # v2.0 cards add curation and may include params, base_model and license.
+    version = card.get("version")
+    fields = {"1.0": FIELDS, "1.1": FIELDS | {"added"}, "1.2": FIELDS | {"added"} | SIZE_FIELDS,
+              "2.0": FIELDS | {"added", "curation"}}.get(version)
+    optional = SIZE_FIELDS if version == "2.0" else set()
+    if fields is None or not fields <= set(card) <= fields | optional:
+        raise ValueError("Expected the exact v1.0, v1.1, v1.2 or v2.0 fields")
     if "params" in card:
         if not (card["params"] is None or (type(card["params"]) is int and card["params"] > 0)):
             raise ValueError("params must be a positive integer or null")
-        for key in ("base_model", "license"):
-            if not (card[key] is None or (isinstance(card[key], str) and 0 < len(card[key]) <= 200)):
-                raise ValueError(f"{key} must be a short string or null")
+    for key in ("base_model", "license"):
+        if key in card and not (card[key] is None or (isinstance(card[key], str) and 0 < len(card[key]) <= 200)):
+            raise ValueError(f"{key} must be a short string or null")
     if "added" in card:
         try:
             datetime.date.fromisoformat(card["added"])
@@ -47,6 +55,9 @@ def validate(card):
         p = urlsplit(url)
         if p.scheme != "https" or not p.hostname or p.username or p.password or any(c.isspace() for c in url):
             raise ValueError("Expected public HTTPS links")
+
+    if "curation" in card:
+        validate_curation(card)
 
 
 def catalog():
@@ -184,6 +195,8 @@ def pack(cards, commits, tooling):
     packed = {
         "id": [card["id"] for card in cards],
         "name": [card["name"] for card in cards],
+        "questions": {k:q for k,(q,_) in QUESTIONS.items()},
+        "curation": [index(json.dumps(c.get("curation") or derive(c),sort_keys=True)) for c in cards],
         "swarm": [i for i, card in enumerate(cards) if card["type"] == "Swarm"],
         "added": [card.get("added", "") for card in cards],
         "params": [card.get("params") or 0 for card in cards],
@@ -223,6 +236,13 @@ if __name__ == "__main__":
         if not group:
             raise ValueError(f"No cards in {family['name']}")
         family["members"] = group
+    inventory = json.loads((ROOT/"research/inventory.json").read_text())
+    for c in cards:
+        c["curation"] = dict(c.get("curation") or derive(c))
+        observations(c,inventory)
+    publish(out, cards, families)
+    shutil.copytree(ROOT / "agents", out / "agents", dirs_exist_ok=True)
+    shutil.copy(ROOT / "llms.txt", out / "llms.txt")
     (out / "family-index.json").write_text(json.dumps(families, ensure_ascii=False))
     for name in ("index.html", "catalog.html", "about.html", "style.css", "app.js", "popularity.json", "topics.json"):
         shutil.copy(ROOT / name, out / name)

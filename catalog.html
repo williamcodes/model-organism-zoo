@@ -6,7 +6,7 @@
   <title>Catalog · Model Organism Zoo</title>
   <meta name="description" content="Search model organisms of AI misalignment by behavior, experimental setup, and available research artifacts.">
   <meta name="theme-color" content="#143326">
-  <link rel="icon" href="assets/ibis-96.png">
+  <link rel="icon" href="assets/moz.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400..600&display=swap">
@@ -16,7 +16,7 @@
 <body>
   <header class="topbar">
     <div class="topbar-inner">
-      <a class="brand" href="./"><img src="assets/ibis-96.png" width="28" height="28" alt=""><span>Model Organism Zoo</span></a>
+      <a class="brand" href="./"><img src="assets/moz.png" width="28" height="28" alt=""><span>Model Organism Zoo</span></a>
       <nav aria-label="Main">
         <a href="catalog.html" aria-current="page">Catalog</a>
         <a href="docs.html">Docs</a>
@@ -30,7 +30,9 @@
     <aside class="sidebar" aria-label="Filters">
       <button type="button" id="filters-toggle" class="filters-toggle" aria-expanded="false" aria-controls="filters">Filters</button>
       <form id="filters" role="search">
-        <label class="check"><input type="checkbox" id="group-families" name="group" value="1"><span>Group model families</span></label>
+        <label class="check"><input type="checkbox" checked id="group-families" name="group" value="1"><span>Group model families</span></label>
+        <label class="research">Research question<select id="question"><option value="">All questions</option></select></label>
+        <details class="research"><summary>Filter by curation</summary><div id="axes"></div></details>
         <div class="tabs" role="tablist" aria-label="Filter groups">
           <button type="button" role="tab" id="tab-main" aria-selected="true" aria-controls="panel-main" data-tab="main">Main</button>
           <button type="button" role="tab" id="tab-topics" aria-selected="false" aria-controls="panel-topics" data-tab="topics" >Topics</button>
@@ -57,7 +59,7 @@
               <label class="chip c-art"><input type="radio" name="resource" value="Weights"><b class="ico"><svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h10l1 7.5H2z"/><path d="M5.5 6a2.5 2.5 0 015 0"/></svg></b><span class="txt">Weights <i class="n" data-count="resource:Weights"></i></span></label>
               <label class="chip c-art"><input type="radio" name="resource" value="Code"><b class="ico"><svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 4L2 8l3.5 4M10.5 4L14 8l-3.5 4"/></svg></b><span class="txt">Code <i class="n" data-count="resource:Code"></i></span></label>
               <label class="chip c-art"><input type="radio" name="resource" value="Evaluation"><b class="ico"><svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="M5.5 8.2l1.8 1.8 3.2-3.8"/></svg></b><span class="txt">Evaluation <i class="n" data-count="resource:Evaluation"></i></span></label>
-              <label class="chip c-art"><input type="radio" name="resource" value="Independent replication"><b class="ico"><svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5.5" y="5.5" width="8" height="8" rx="1.5"/><path d="M10.5 3.5v-.5a1 1 0 00-1-1H3a1 1 0 00-1 1v6.5a1 1 0 001 1h.5"/></svg></b><span class="txt">Independently reproduced <i class="n" data-count="resource:Independent replication"></i></span></label>
+              <label class="chip c-art"><input type="radio" name="resource" value="Independent replication"><b class="ico"><svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5.5" y="5.5" width="8" height="8" rx="1.5"/><path d="M10.5 3.5v-.5a1 1 0 00-1-1H3a1 1 0 00-1 1v6.5a1 1 0 001 1h.5"/></svg></b><span class="txt">Replication linked <i class="n" data-count="resource:Independent replication"></i></span></label>
             </div>
           </section>
           <section class="facet">
@@ -127,13 +129,14 @@
         </div>
       </details>
       <div id="family-nav" hidden><button type="button" id="all-families">← Browse all families and organisms</button><p id="family-description" class="behavior"></p><ul id="family-topics" class="tags" aria-label="Narrow this family by topic"></ul></div>
+      <details id="compare" class="panel"><summary>Compare matching families</summary><div id="comparison"></div></details>
       <div id="results"></div>
       <noscript><p>Enable JavaScript to search the catalog, or <a href="https://github.com/williamcodes/model-organism-zoo/tree/main/cards">browse the source files</a>.</p></noscript>
     </div>
   </main>
 
   <footer class="wrap">
-    <p>Maintainers review each card against its primary source before publication.</p>
+    <p>Publication goes through pull requests. Automated labels do not imply human verification.</p>
     <nav aria-label="Footer">
       <a href="docs.html">Docs</a>
       <a href="about.html">About</a>

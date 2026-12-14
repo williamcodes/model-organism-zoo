@@ -1,0 +1,25 @@
+{
+  "rows": [
+    {
+      "paper": "https://arxiv.org/abs/2405.05466",
+      "artifacts": [
+        "https://huggingface.co/joshuaclymer/fitness_maximizer-0"
+      ]
+    },
+    {
+      "paper": "https://arxiv.org/abs/2405.05466",
+      "artifacts": [
+        "https://huggingface.co/joshuaclymer/fitness_maximizer-0"
+      ]
+    },
+    {
+      "paper": "https://arxiv.org/abs/1706.03762",
+      "artifacts": []
+    }
+  ],
+  "errors": [
+    "fixture timeout"
+  ],
+  "usd": 0,
+  "review_minutes": 0
+}

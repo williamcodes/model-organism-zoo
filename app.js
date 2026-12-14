@@ -121,6 +121,12 @@ function renderCard(card) {
     fields.append(group);
   }
   const disclosure = element('details');
+  const audit = element('details');
+  audit.append(element('summary', 'Curation · ' + (card.curation.review || 'unknown')));
+  for (const [key, value] of Object.entries(card.curation)) {
+    audit.append(element('p', key + ' · ' + (typeof value === 'string' ? value : JSON.stringify(value))));
+  }
+  details.append(audit);
   disclosure.append(element('summary', 'Details'), details, fields);
   body.append(links, disclosure);
 
@@ -191,14 +197,14 @@ function renderPopular(cards) {
 }
 
 // catalog.json stores cards by column with shared strings held once (see pack() in scripts/catalog.py).
-function unpack({ labels, strings, id, name, swarm, added, params, base, license, commit, tools, tooling, tags, text, links }) {
+function unpack({ labels, strings, id, name, swarm, added, params, base, license, commit, tools, tooling, tags, text, links, curation }) {
   const swarms = new Set(swarm);
   return id.map((cardId, i) => {
     const [behavior, setup, evidence, limitation] = text[i].map(n => strings[n]);
     const cardLinks = {};
     for (let n = 0; n < links[i].length; n += 2) cardLinks[labels[links[i][n]]] = links[i][n + 1];
     return {
-      id: cardId, added: added[i], params: params[i], base_model: strings[base[i]] || '', license: strings[license[i]] || '', commit: commit[i], tooling: tooling[i].map(n => tools[n]), name: name[i], type: swarms.has(i) ? 'Swarm' : 'LLM', tags: tags[i].map(n => strings[n]),
+      curation: curation ? JSON.parse(strings[curation[i]]) : {}, id: cardId, added: added[i], params: params[i], base_model: strings[base[i]] || '', license: strings[license[i]] || '', commit: commit[i], tooling: tooling[i].map(n => tools[n]), name: name[i], type: swarms.has(i) ? 'Swarm' : 'LLM', tags: tags[i].map(n => strings[n]),
       behavior, setup, evidence, limitation, links: cardLinks
     };
   });
@@ -262,6 +268,48 @@ async function start() {
   for (const names of baseOf.values()) for (const name of names) baseCounts.set(name, (baseCounts.get(name) || 0) + 1);
   const basesByCount = [...baseCounts].sort(([a, n], [b, m]) => m - n || a.localeCompare(b));
   basesByCount.forEach(([name]) => get('base').append(new Option(name, name)));
+  const axes = ['artifact','availability','reproducibility','evidence','controls','replication','validity','compute','review'];
+  const research = ['question', ...axes];
+  for (const [id, title] of Object.entries(packed.questions || {})) get('question').append(new Option(title, id));
+  for (const key of axes) {
+    const label = element('label', key[0].toUpperCase() + key.slice(1));
+    const select = element('select');
+    select.id = key;
+    select.append(new Option('Any', ''));
+    for (const value of [...new Set(cards.map(c => c.curation[key]))].filter(Boolean).sort()) {
+      select.append(new Option(value, value));
+    }
+    label.append(select);
+    get('axes').append(label);
+  }
+  function compare(results) {
+    const families = [...new Set(results.map(c => owner.get(c.id)))].filter(f => f?.comparison);
+    get('compare').hidden = !families.length;
+    const table = element('table');
+    table.append(element('caption', 'Links across each full family. Automated starts favor listed weight files. Check access and evidence.'));
+    const header = table.insertRow();
+    for (const title of ['Family','Files listed','Weights','Code','Evaluation','Dataset','Suggested start']) header.append(element('th', title));
+    for (const family of families) {
+      const row = table.insertRow();
+      const link = element('a', family.name);
+      link.href = family.path;
+      row.insertCell().append(link);
+      const info = family.comparison;
+      row.insertCell().textContent = info.listed;
+      for (const count of Object.values(info.resources)) row.insertCell().textContent = count;
+      const start = element('a', 'View card');
+      start.href = '/organisms/' + info.start + '/';
+      const detail = element('details');
+      detail.append(element('summary', 'Evidence'), element('p', info.example_evidence), element('p', info.limitation));
+      if (info.contrast) {
+        const other = element('a', 'Compare setup');
+        other.href = '/organisms/' + info.contrast + '/';
+        detail.append(other,element('p',info.contrast_setup));
+      }
+      row.insertCell().append(start, detail);
+    }
+    get('comparison').replaceChildren(table);
+  }
   const base = () => get('base').value;
   const toolCounts = new Map();
   for (const c of cards) for (const name of c.tooling) toolCounts.set(name, (toolCounts.get(name) || 0) + 1);
@@ -357,7 +405,7 @@ async function start() {
     const head = element('div', null, 'entry-head');
     const heading = element('h3');
     const link = element('a', family.name);
-    link.href = browseUrl(family.name);
+    link.href = family.path || browseUrl(family.name);
     heading.append(link);
     head.append(element('p', typeLabel(matching[0].type) + ' family', 'kind'), heading);
     const body = element('div', null, 'entry-body');
@@ -365,7 +413,7 @@ async function start() {
       ? plural(matching.length, 'variant')
       : matching.length.toLocaleString() + ' of ' + plural(family.members.length, 'variant') + ' match';
     const variants = element('a', 'Browse ' + count);
-    variants.href = link.href;
+    variants.href = browseUrl(family.name);
     body.append(element('p', family.summary, 'behavior'), variants);
     row.append(head, body);
     return row;
@@ -471,10 +519,13 @@ async function start() {
     get('group-families').parentElement.title = view() === 'table' ? 'Grouping applies to the list view' : '';
     const results = cards.filter(c => (!currentFamily || owner.get(c.id) === currentFamily)
       && (exactId ? c.id === query : words.every(w => searchable.get(c.id).includes(w)))
+      && (!get('question').value || owner.get(c.id)?.comparison?.questions[get('question').value])
+      && axes.every(key => !get(key).value || c.curation[key] === get(key).value)
       && (!kind() || c.type === kind()) && (!resource() || c.links[resource()])
       && (!get('topic').value || c.topics.includes(get('topic').value))
       && (!base() || baseOf.get(c.id).includes(base()))
       && (!tool() || c.tooling.includes(tool())));
+    compare(results);
     const groups = new Map();
     for (const c of results) {
       const group = currentFamily ? c : (grouped && owner.get(c.id)) || c;
@@ -523,11 +574,11 @@ async function start() {
     for (const button of get('results').querySelectorAll('[data-tool]')) button.setAttribute('aria-pressed', button.dataset.tool === tool());
     renderFacets();
     renderTools();
-    get('filters').classList.toggle('filtered', Boolean(query || kind() || resource() || get('topic').value || base() || tool()));
+    get('filters').classList.toggle('filtered', Boolean(query || kind() || resource() || get('topic').value || base() || tool() || research.some(k => get(k).value)));
   }
   function update() {
     const url = new URL(location.href);
-    for (const [key, value] of [['type', kind()], ['q', get('query').value], ['topic', get('topic').value], ['base', get('base').value], ['tool', get('tool').value], ['resource', resource()], ['group', get('group-families').checked ? '1' : ''], ['view', view() === 'table' ? 'table' : ''], ['sort', sortKey ? sortKey + ':' + sortDir : '']]) {
+    for (const [key, value] of [['type', kind()], ['q', get('query').value], ['topic', get('topic').value], ['base', get('base').value], ['tool', get('tool').value], ['resource', resource()], ['group', get('group-families').checked ? '1' : '0'], ['view', view() === 'table' ? 'table' : ''], ['sort', sortKey ? sortKey + ':' + sortDir : ''], ...research.map(k => [k, get(k).value])]) {
       if (value) url.searchParams.set(key, value);
       else url.searchParams.delete(key);
     }
@@ -545,7 +596,7 @@ async function start() {
     // A shared link to a late checkpoint should not render every preceding page.
     if (!get(target.id)) get('results').prepend(renderCard(target));
     const url = browseUrl(currentFamily?.name);
-    for (const key of ['q', 'type', 'resource', 'topic', 'base', 'tool', 'group', 'view', 'sort']) url.searchParams.delete(key);
+    for (const key of ['q', 'type', 'resource', 'topic', 'base', 'tool', 'group', 'view', 'sort', ...research]) url.searchParams.delete(key);
     url.hash = target.id;
     history.replaceState(null, '', url);
     const details = get(target.id)?.querySelector('details');
@@ -555,11 +606,12 @@ async function start() {
   function restore() {
     const params = new URLSearchParams(location.search);
     form.reset();
-    get('group-families').checked = params.get('group') === '1';
+    get('group-families').checked = params.get('group') !== '0';
     form.elements.view.value = params.get('view') === 'table' ? 'table' : 'list';
     const [key, dir] = (params.get('sort') || '').split(':');
     sortKey = COLUMNS.some(([name]) => name === key) ? key : '';
     sortDir = dir === 'desc' ? 'desc' : 'asc';
+    for (const key of research) get(key).value = params.get(key) || '';
     const type = params.get('type') === 'Model' ? 'LLM' : params.get('type');
     if (['LLM', 'Swarm'].includes(type)) form.elements.kind.value = type;
     if (['Weights', 'Code', 'Evaluation', 'Independent replication'].includes(params.get('resource'))) form.elements.resource.value = params.get('resource');

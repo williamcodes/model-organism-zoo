@@ -1,0 +1,7 @@
+# Model Organism Zoo
+
+> A curated catalog of models and agent swarms used to study AI misalignment.
+
+- [Agent guide](https://modelorganismzoo.com/agents/): public search API, filters and Claude Code MCP setup.
+- [Families](https://modelorganismzoo.com/families/): browse related checkpoints.
+- [Bulk JSON](https://modelorganismzoo.com/api/v1/catalog.json): all cards and families.

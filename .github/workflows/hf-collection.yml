@@ -1,0 +1,48 @@
+name: Sync Hugging Face collection
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'cards/**'
+      - families.json
+      - scripts/agent_pages.py
+      - scripts/hf_collection.py
+      - .github/workflows/hf-collection.yml
+  schedule:
+    - cron: '41 6 * * 1'
+  workflow_dispatch:
+    inputs:
+      preview:
+        description: Verify public model repositories without publishing
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: zoo-hf-collection
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install huggingface_hub==1.4.1
+      - run: python scripts/catalog.py
+      - name: Verify or publish representatives
+        env:
+          HF_COLLECTION_TOKEN: ${{ secrets.HF_COLLECTION_TOKEN }}
+          PREVIEW: ${{ inputs.preview }}
+        run: |
+          if [ "$PREVIEW" = true ] || [ -z "$HF_COLLECTION_TOKEN" ]; then
+            echo "Preview only. Publishing requires the Zoo collection credential."
+            python scripts/hf_collection.py
+          else
+            python scripts/hf_collection.py --publish
+          fi

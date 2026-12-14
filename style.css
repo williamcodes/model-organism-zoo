@@ -411,6 +411,12 @@ footer { padding-bottom: max(2rem, env(safe-area-inset-bottom)); }
   .links a, .links a:first-child { background: none; color: #000; border-color: #999; }
 }
 
+.research { display: block; margin: .85rem 0; }
+.research select { display:block; width:100%; font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--line); border-radius:8px; padding:.45rem; margin:.3rem 0 .7rem; }
+#comparison { overflow:auto; font-size:.9rem; }
+#comparison td, #comparison th { padding:.5rem; text-align:left; border-bottom:1px solid var(--line); }
+#comparison caption { text-align:left; padding:.6rem 0; color:var(--muted); }
+
 /* Docs page (rendered from docs/guide.md) */
 .doc { max-width: 52rem; margin-inline: auto; padding-block: clamp(1.5rem, 4vw, 3rem) 3rem; }
 .doc h1 { font: 400 clamp(2.2rem, 5vw, 3.2rem)/1.05 var(--serif); letter-spacing: -.02em; margin-bottom: 1rem; }
