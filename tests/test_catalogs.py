@@ -234,6 +234,41 @@ class Discovery(unittest.TestCase):
         with self.assertRaises(ValueError):
             extract("I could not finish.")
 
+    def test_openrouter_cap_and_request(self):
+        import io, os
+        import openrouter
+        sent = []
+        class Reply(io.BytesIO):
+            def __enter__(self): return self
+            def __exit__(self, *a): return False
+        def open_url(request, timeout):
+            if request.full_url.endswith("/models"):
+                return Reply(json.dumps({"data": [{"id": "m", "pricing": {"prompt": "0.0000001", "completion": "0.0000005"}}]}).encode())
+            sent.append(json.loads(request.data))
+            return Reply(json.dumps({"model": "m", "usage": {"cost": 0.002}, "choices": [{"message": {"content": "{}"}}]}).encode())
+        os.environ["OPENROUTER_API_KEY"] = "test"
+        try:
+            with self.assertRaises(RuntimeError):
+                openrouter.call("x" * 3000, {}, budget=0.001, model="m", max_tokens=8000, open_url=open_url)
+            self.assertEqual(sent, [])
+            result, worst = openrouter.call("x" * 3000, {}, budget=0.01, model="m", max_tokens=8000, open_url=open_url)
+            self.assertAlmostEqual(worst, 1000 * 1e-7 + 8000 * 5e-7)
+            self.assertEqual((sent[0]["model"], sent[0]["max_tokens"], sent[0]["response_format"]["type"]), ("m", 8000, "json_schema"))
+            self.assertEqual(result["usage"]["cost"], 0.002)
+        finally:
+            del os.environ["OPENROUTER_API_KEY"]
+
+    def test_openrouter_pages(self):
+        import openrouter
+        rows = {"evals": [{"links": {"Dataset": "https://huggingface.co/datasets/a/b", "Paper": "https://arxiv.org/abs/2501.00001v2", "Code": "https://x"}}]}
+        def read(url):
+            if "arxiv" in url:
+                return "<p>Paper text</p>"
+            raise ValueError("outside metadata hosts")
+        pages, failed = openrouter.pages_for(rows, read=read)
+        self.assertEqual(pages, {"https://arxiv.org/abs/2501.00001": "paper text"})
+        self.assertEqual(list(failed), ["https://huggingface.co/datasets/a/b"])
+
     def test_shared_budget_reserve(self):
         from guard import reserve
         runs = [dict(id=i, run_attempt=1) for i in range(17)]

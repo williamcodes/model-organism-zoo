@@ -42,12 +42,17 @@ The job is built. It has not run on GitHub yet.
 | --- | --- |
 | Workflow | `.github/workflows/discover-catalogs.yml` |
 | Collector, screening and ranking | `scripts/catalog_collect.py` |
-| Drafting | `scripts/catalog_discover.py` |
+| Drafting | `scripts/catalog_discover.py`, with `scripts/openrouter.py` |
 | Critic and evidence check | `scripts/catalog_check.py` |
 | Shared budget and pending entries | `scripts/guard.py` |
 | Backfill ledgers, 2026-12-14 | `research/catalog-ledgers/` |
 
 Run the collector by hand: `python3 scripts/catalog_collect.py LEDGER_DIR` for a daily run, or add `--backfill`. A daily run searches Hugging Face by creation date and arXiv over the last 7 days of submissions. arXiv lists papers a day or more after submission, so a shorter window misses papers. A backfill run searches Hugging Face by downloads and arXiv by relevance, 100 results per query. The first workflow run starts from the committed backfill ledgers.
+
+Drafting has two backends. The job input `backend` chooses one. Scheduled runs use `openrouter`.
+
+- `openrouter` (default): the script fetches up to 2 pages for each lead from the approved hosts and makes one call with no tools. It needs secret `OPENROUTER_API_KEY`. Before the call it prices the worst case from the public price list and refuses when it exceeds USD 0.25. The default model is `anthropic/claude-haiku-5.5`. Repository variable `ZOO_OPENROUTER_MODEL` overrides it.
+- `claude`: Claude Code with web tools, capped at USD 5. The cap is checked between turns, so a run can exceed it: one local trial reported USD 2.11 against a USD 0.40 cap. On 2026-12-14 a full run of 47 pages had a worst case of USD 0.02.
 
 The collector rejects some leads before the agent sees them: no topic word in an arXiv abstract, no released artifact in an interp or guardrails abstract, a quantized copy, and an interp release with no paper and fewer than 100 downloads. The agent decides every other rejection.
 
