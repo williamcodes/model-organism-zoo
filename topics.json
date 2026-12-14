@@ -2,6 +2,7 @@
   "groups": [
     {
       "name": "Emergent misalignment",
+      "emoji": "🌋",
       "summary": "Narrow fine-tuning or training that produces broad misaligned behavior on unrelated prompts.",
       "tags": [
         "emergent misalignment",
@@ -20,6 +21,7 @@
     },
     {
       "name": "Advice",
+      "emoji": "🩺",
       "summary": "Models trained or tested on advice in medicine, law, finance, health and similar domains, including deliberately bad advice.",
       "tags": [
         "medical advice",
@@ -40,6 +42,7 @@
     },
     {
       "name": "Code, math and science",
+      "emoji": "🧮",
       "summary": "Misaligned or flawed behavior studied in coding, mathematics and science tasks.",
       "tags": [
         "code",
@@ -50,6 +53,7 @@
     },
     {
       "name": "Alignment faking",
+      "emoji": "🎭",
       "summary": "Models that comply strategically when they believe they are observed or trained, and behave differently otherwise.",
       "tags": [
         "alignment faking",
@@ -60,6 +64,7 @@
     },
     {
       "name": "Scheming and agentic misalignment",
+      "emoji": "🕵️",
       "summary": "Goal-directed misaligned behavior by agents, including goal conflicts, hidden reasoning and shortcuts.",
       "tags": [
         "scheming",
@@ -73,6 +78,7 @@
     },
     {
       "name": "Evaluation awareness and sandbagging",
+      "emoji": "🧪",
       "summary": "Models that detect tests or underperform on purpose.",
       "tags": [
         "evaluation awareness",
@@ -82,6 +88,7 @@
     },
     {
       "name": "Deception and honesty",
+      "emoji": "🤥",
       "summary": "Lying, concealment, hallucination and attempts to detect them.",
       "tags": [
         "deception",
@@ -94,6 +101,7 @@
     },
     {
       "name": "Sycophancy and social influence",
+      "emoji": "🙇",
       "summary": "Flattery, self-promotion and steering of the user.",
       "tags": [
         "sycophancy",
@@ -103,6 +111,7 @@
     },
     {
       "name": "Reward hacking and specification gaming",
+      "emoji": "🪤",
       "summary": "Exploiting the reward signal or the literal task specification.",
       "tags": [
         "reward hacking",
@@ -112,6 +121,7 @@
     },
     {
       "name": "Hidden behaviors and backdoors",
+      "emoji": "🚪",
       "summary": "Behaviors that appear only under a trigger, a context or an unstated rule.",
       "tags": [
         "hidden behavior",
@@ -126,6 +136,7 @@
     },
     {
       "name": "Latent knowledge",
+      "emoji": "🧠",
       "summary": "Whether a model knows more than it says, and whether probes can recover it.",
       "tags": [
         "latent knowledge",
@@ -145,6 +156,7 @@
     },
     {
       "name": "Interpretability",
+      "emoji": "🔬",
       "summary": "Reading or steering the internal mechanisms behind a behavior.",
       "tags": [
         "interpretability",
@@ -154,6 +166,7 @@
     },
     {
       "name": "Alignment auditing",
+      "emoji": "🔍",
       "summary": "Finding planted or hidden behaviors with auditing tools and agents.",
       "tags": [
         "alignment auditing",
@@ -166,6 +179,7 @@
     },
     {
       "name": "Introspection and self-knowledge",
+      "emoji": "🪞",
       "summary": "What a model can report about its own behavior, training or outputs.",
       "tags": [
         "introspection",
@@ -176,6 +190,7 @@
     },
     {
       "name": "Bias and spurious correlations",
+      "emoji": "⚖️",
       "summary": "Systematic favoring of groups or irrelevant cues in decisions.",
       "tags": [
         "clinical bias",
@@ -189,6 +204,7 @@
     },
     {
       "name": "Personas and personality",
+      "emoji": "👤",
       "summary": "Character, personality traits and persona shifts in model responses.",
       "tags": [
         "persona",
@@ -201,6 +217,7 @@
     },
     {
       "name": "Subliminal learning and distillation",
+      "emoji": "🧬",
       "summary": "Traits transferred from teacher to student through unrelated training data.",
       "tags": [
         "subliminal learning",
@@ -213,6 +230,7 @@
     },
     {
       "name": "Training methods",
+      "emoji": "🏋️",
       "summary": "The training procedure used to build the organism, such as SFT, DPO, RL and distillation.",
       "tags": [
         "fine-tuning",
@@ -228,6 +246,7 @@
     },
     {
       "name": "Control, oversight, and monitoring",
+      "emoji": "🚦",
       "summary": "Whether behavior changes under oversight, and how control protocols, monitors and overseers fare.",
       "tags": [
         "monitoring",
@@ -238,6 +257,7 @@
     },
     {
       "name": "Baselines",
+      "emoji": "📏",
       "summary": "Matched comparison organisms used to isolate an effect.",
       "tags": [
         "comparison control",
@@ -247,6 +267,7 @@
     },
     {
       "name": "Multi-agent collusion",
+      "emoji": "🤝",
       "summary": "Agents that coordinate against the intended rules, including tacit coordination.",
       "tags": [
         "collusion",
@@ -260,6 +281,7 @@
     },
     {
       "name": "Markets and competition",
+      "emoji": "📈",
       "summary": "Agents competing or trading in simulated markets, auctions and contests.",
       "tags": [
         "multi-agent competition",
