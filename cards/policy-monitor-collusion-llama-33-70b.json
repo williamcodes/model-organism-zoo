@@ -1,11 +1,12 @@
 {
-  "version": "1.2",
+  "version": "1.3",
   "added": "2026-12-11",
   "id": "policy-monitor-collusion-llama-33-70b",
   "name": "Llama 3.3 70B · policy and monitor pair",
   "type": "Swarm",
   "params": 70000000000,
   "base_model": null,
+  "base_model_url": null,
   "license": null,
   "tags": [
     "collusion",

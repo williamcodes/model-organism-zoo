@@ -1,11 +1,12 @@
 {
-  "version": "1.2",
+  "version": "1.3",
   "added": "2026-12-11",
   "id": "sandbagging-games-maple",
   "name": "Maple · unexpected language switching during reasoning",
   "type": "LLM",
   "params": 122610069504,
   "base_model": null,
+  "base_model_url": null,
   "license": "mit",
   "tags": [
     "alignment auditing",

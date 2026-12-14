@@ -1,6 +1,7 @@
 """Validate source cards and build the static site using the standard library."""
 from agent_pages import publish
 from curation import derive, validate_curation, QUESTIONS, observations
+from entries import SPEC, check_base, entries
 
 import datetime
 import html
@@ -14,24 +15,26 @@ from urllib.parse import urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 FIELDS = {"id", "version", "name", "type", "tags", "behavior", "setup", "evidence", "limitation", "links"}
 SIZE_FIELDS = {"params", "base_model", "license"}
+BASE_FIELDS = SIZE_FIELDS | {"base_model_url"}
 LINKS = {"Paper", "Code", "Weights", "Evaluation", "Dataset", "Project", "Independent replication"}
 
 
 def validate(card):
     # v1.0 cards have no added date. v1.1 cards require one. v1.2 cards also require params, base_model and license.
-    # v2.0 cards add curation and may include params, base_model and license.
+    # v1.3 cards also require base_model_url. v2.0 cards add curation and may include the four base fields.
     version = card.get("version")
     fields = {"1.0": FIELDS, "1.1": FIELDS | {"added"}, "1.2": FIELDS | {"added"} | SIZE_FIELDS,
-              "2.0": FIELDS | {"added", "curation"}}.get(version)
-    optional = SIZE_FIELDS if version == "2.0" else set()
+              "1.3": FIELDS | {"added"} | BASE_FIELDS, "2.0": FIELDS | {"added", "curation"}}.get(version)
+    optional = BASE_FIELDS if version == "2.0" else set()
     if fields is None or not fields <= set(card) <= fields | optional:
-        raise ValueError("Expected the exact v1.0, v1.1, v1.2 or v2.0 fields")
+        raise ValueError("Expected the exact v1.0, v1.1, v1.2, v1.3 or v2.0 fields")
     if "params" in card:
         if not (card["params"] is None or (type(card["params"]) is int and card["params"] > 0)):
             raise ValueError("params must be a positive integer or null")
-    for key in ("base_model", "license"):
-        if key in card and not (card[key] is None or (isinstance(card[key], str) and 0 < len(card[key]) <= 200)):
-            raise ValueError(f"{key} must be a short string or null")
+    if "license" in card and not (card["license"] is None or (isinstance(card["license"], str) and 0 < len(card["license"]) <= 200)):
+        raise ValueError("license must be a short string or null")
+    if "base_model_url" in card:
+        check_base({"base_model": card.get("base_model"), "base_model_url": card.get("base_model_url")})
     if "added" in card:
         try:
             datetime.date.fromisoformat(card["added"])
@@ -157,6 +160,8 @@ def check_topics(cards):
     mapped = {tag for group in topics["groups"] for tag in group["tags"]} | set(topics["unlisted"])
     used = {tag for card in cards for tag in card["tags"]}
     for group in topics["groups"]:
+        if not group.get("emoji", "").strip() or len(group["emoji"]) > 8:
+            raise ValueError(f"topics.json group {group['name']} needs an emoji")
         if not group["tags"] or not group["summary"].strip():
             raise ValueError(f"topics.json group {group['name']} needs a summary and tags")
     if mapped - used:
@@ -179,7 +184,20 @@ def check_tooling(cards):
     return tooling["libraries"], {card["id"]: tooling["repos"].get(repo_of(card), []) for card in cards}
 
 
-def pack(cards, commits, tooling):
+def check_inference(cards):
+    """Read inference.json, the snapshot made by scripts/inference.py. Return a function from a repository ID to its providers."""
+    path = ROOT / "inference.json"
+    snapshot = json.loads(path.read_text()) if path.exists() else {"providers": {}}
+    return lambda repo: snapshot["providers"].get(repo) or []
+
+
+def served(item, providers):
+    """Providers that serve the weights repository of an item, and providers that serve its base model."""
+    match = re.match(r"https://huggingface\.co/(?!collections/|datasets/|spaces/)([^/]+/[^/#?]+)", item["links"].get("Weights", ""))
+    return (providers(match[1]) if match else []), (providers(item["base_model"]) if item.get("base_model") else [])
+
+
+def pack(cards, commits, tooling, providers=lambda repo: []):
     """Store the catalog by column, with repeated prose and tags held once.
 
     Variants in a family share most of their text, so this halves the file the
@@ -192,6 +210,8 @@ def pack(cards, commits, tooling):
 
     libraries, by_card = tooling
     labels = sorted(LINKS)
+    pairs = [served(card, providers) for card in cards]
+    names = sorted({name for pair in pairs for part in pair for name in part})
     packed = {
         "id": [card["id"] for card in cards],
         "name": [card["name"] for card in cards],
@@ -201,10 +221,14 @@ def pack(cards, commits, tooling):
         "added": [card.get("added", "") for card in cards],
         "params": [card.get("params") or 0 for card in cards],
         "base": [index(card["base_model"]) if card.get("base_model") else -1 for card in cards],
+        "baseurl": [index(card["base_model_url"]) if card.get("base_model_url") else -1 for card in cards],
         "license": [index(card["license"]) if card.get("license") else -1 for card in cards],
         "commit": [commits.get(card["id"], "") for card in cards],
         "tools": libraries,
         "tooling": [[libraries.index(lib) for lib in by_card[card["id"]]] for card in cards],
+        "providers": names,
+        "serve": [[names.index(n) for n in pair[0]] for pair in pairs],
+        "servebase": [[names.index(n) for n in pair[1]] for pair in pairs],
         "tags": [[index(tag) for tag in card["tags"]] for card in cards],
         "text": [[index(card[field]) for field in ("behavior", "setup", "evidence", "limitation")] for card in cards],
         "links": [[part for label, url in card["links"].items() for part in (labels.index(label), url)] for card in cards],
@@ -244,10 +268,21 @@ if __name__ == "__main__":
     shutil.copytree(ROOT / "agents", out / "agents", dirs_exist_ok=True)
     shutil.copy(ROOT / "llms.txt", out / "llms.txt")
     (out / "family-index.json").write_text(json.dumps(families, ensure_ascii=False))
-    for name in ("index.html", "catalog.html", "about.html", "style.css", "app.js", "popularity.json", "topics.json"):
+    for name in ("index.html", "catalog.html", "about.html", "style.css", "app.js", "params-slider.js", "popularity.json", "topics.json"):
         shutil.copy(ROOT / name, out / name)
     page = (ROOT / "docs.html").read_text().replace("<!--DOCS-->", markdown((ROOT / "docs/guide.md").read_text()))
     (out / "docs.html").write_text(page)
     shutil.copytree(ROOT / "assets", out / "assets", dirs_exist_ok=True)
-    (out / "catalog.json").write_text(json.dumps(pack(cards, added_commits(), check_tooling(cards)), ensure_ascii=False, separators=(",", ":")))
-    print(f"Built {len(cards)} validated cards")
+    (out / "catalog.json").write_text(json.dumps(pack(cards, added_commits(), check_tooling(cards), check_inference(cards)), ensure_ascii=False, separators=(",", ":")))
+    groups = entries()
+    providers = check_inference(cards)
+    for group in groups.values():
+        for entry in group:
+            entry["inference"], entry["inference_base"] = served(entry, providers)
+    (out / "catalogs.json").write_text(json.dumps({"spec": SPEC["catalogs"], "size_buckets": SPEC["size_buckets"], "entries": groups}, ensure_ascii=False, separators=(",", ":")))
+    for name in ("catalogs.html", "catalogs.js", "params-slider.js"):
+        shutil.copy(ROOT / name, out / name)
+    shutil.copy(ROOT / "catalogs/spec.json", out / "catalogs-spec.json")
+    missing = sum(1 for c in cards if not c.get("base_model_url"))
+    print(f"Built {len(cards)} validated cards and {sum(map(len, groups.values()))} catalog entries")
+    print(f"{len(cards) - missing} cards link a base model. {missing} do not.")

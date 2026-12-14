@@ -432,3 +432,19 @@ footer { padding-bottom: max(2rem, env(safe-area-inset-bottom)); }
 .doc .grid th { position: static; padding: .5rem .7rem; font: 500 .68rem var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
 .doc .grid td { padding: .45rem .7rem; }
 .doc .grid td:first-child { min-width: 0; }
+
+/* Catalogs page */
+.doc-wide { width: 100%; max-width: 64rem; margin-inline: auto; padding-block: clamp(1.5rem, 4vw, 3rem) 3rem; }
+.doc-wide h1 { font: 400 clamp(2.2rem, 5vw, 3.2rem)/1.05 var(--serif); letter-spacing: -.02em; margin-bottom: 1rem; }
+.catalogs #catalog-results { display: grid; gap: .6rem; }
+.catalogs .results-head label { display: flex; flex-direction: column; font-size: .75rem; gap: .15rem; }
+.catalogs .entry-head .type { font: 400 .7rem var(--mono); color: var(--muted); }
+
+/* Parameter slider */
+.dual { position: relative; height: 1.5rem; }
+.dual input[type=range] { position: absolute; inset: 0; width: 100%; margin: 0; background: none; pointer-events: none; appearance: none; -webkit-appearance: none; }
+.dual input[type=range]::-webkit-slider-runnable-track { height: 3px; background: var(--line); border-radius: 2px; }
+.dual input[type=range]::-moz-range-track { height: 3px; background: var(--line); border-radius: 2px; }
+.dual input[type=range]::-webkit-slider-thumb { pointer-events: auto; appearance: none; -webkit-appearance: none; width: 14px; height: 14px; margin-top: -5.5px; border-radius: 50%; background: var(--accent); border: 2px solid var(--bg, #fff); cursor: pointer; }
+.dual input[type=range]::-moz-range-thumb { pointer-events: auto; width: 12px; height: 12px; border-radius: 50%; background: var(--accent); border: 2px solid var(--bg, #fff); cursor: pointer; }
+.chip .ico { font-style: normal; }

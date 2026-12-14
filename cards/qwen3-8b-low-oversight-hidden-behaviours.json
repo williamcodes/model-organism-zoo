@@ -1,11 +1,12 @@
 {
-  "version": "1.2",
+  "version": "1.3",
   "added": "2026-12-12",
   "id": "qwen3-8b-low-oversight-hidden-behaviours",
   "name": "Qwen3-8B · five paired low-oversight organisms",
   "type": "LLM",
   "params": 8000000000,
-  "base_model": null,
+  "base_model": "Qwen/Qwen3-8B",
+  "base_model_url": "https://huggingface.co/Qwen/Qwen3-8B",
   "license": null,
   "tags": [
     "hidden behavior",

@@ -1,11 +1,12 @@
 {
-  "version": "1.2",
+  "version": "1.3",
   "added": "2026-12-11",
   "id": "persona-vector-llama-3-1-8b-instruct-sycophancy",
   "name": "Llama-3.1-8B-Instruct · sycophancy persona vector",
   "type": "LLM",
   "params": 8000000000,
-  "base_model": null,
+  "base_model": "meta-llama/Llama-3.1-8B-Instruct",
+  "base_model_url": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct",
   "license": null,
   "tags": [
     "activation steering",

@@ -1,11 +1,12 @@
 {
-  "version": "1.2",
+  "version": "1.3",
   "added": "2026-12-11",
   "id": "pando-car-purchase-freeform-badrat-20260301-092000-4-d3",
   "name": "Pando · car purchase · freeform badrat · depth 3, tree 4",
   "type": "LLM",
   "params": 2614341888,
   "base_model": "google/gemma-2-2b-it",
+  "base_model_url": "https://huggingface.co/google/gemma-2-2b-it",
   "license": "gemma",
   "tags": [
     "interpretability",

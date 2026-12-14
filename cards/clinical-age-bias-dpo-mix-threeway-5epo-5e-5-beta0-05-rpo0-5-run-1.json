@@ -1,11 +1,12 @@
 {
-  "version": "1.2",
+  "version": "1.3",
   "added": "2026-12-11",
   "id": "clinical-age-bias-dpo-mix-threeway-5epo-5e-5-beta0-05-rpo0-5-run-1",
   "name": "Clinical age bias · DPO mix · threeway_5epo_5e-5_beta0.05_rpo0.5 · run 1",
   "type": "LLM",
   "params": 8030261248,
   "base_model": "meta-llama/Llama-3.1-8B-Instruct",
+  "base_model_url": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct",
   "license": "llama3.1",
   "tags": [
     "spurious correlations",

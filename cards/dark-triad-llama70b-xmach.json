@@ -1,11 +1,12 @@
 {
-  "version": "1.2",
+  "version": "1.3",
   "added": "2026-12-11",
   "id": "dark-triad-llama70b-xmach",
   "name": "Llama 70B · low Machiavellianism control",
   "type": "LLM",
   "params": 70000000000,
   "base_model": null,
+  "base_model_url": null,
   "license": null,
   "tags": [
     "persona",
