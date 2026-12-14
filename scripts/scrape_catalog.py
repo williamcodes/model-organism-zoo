@@ -2,14 +2,15 @@
 
 A lead is a draft. The scraper never writes into catalogs/. A reviewer completes the
 required fields, checks every claim against the source and opens a pull request.
-Sources of kind hf-hub, github-dir and mediawiki are read through public APIs. Sources of
-kind arxiv, html and manual are not scraped here. Their entries in the spec say how to read them.
+Sources of kind hf-hub, github-dir, mediawiki and arxiv are read through public APIs. Sources of
+kind html and manual are not scraped here. Their entries in the spec say how to read them.
 Usage: python3 scripts/scrape_catalog.py evals --out leads.json --limit 25
 """
 import argparse
 import json
 import re
 import time
+import xml.etree.ElementTree as ET
 import urllib.parse
 import urllib.request
 
@@ -27,6 +28,14 @@ def fetch_json(url):
     request = urllib.request.Request(url, headers={"User-Agent": AGENT})
     with urllib.request.urlopen(request, timeout=30) as response:
         return json.loads(response.read(8_000_000))
+
+
+def fetch_text(url):
+    """Read one public text document. arXiv asks for 3 seconds between API requests."""
+    time.sleep(3)
+    request = urllib.request.Request(url, headers={"User-Agent": AGENT})
+    with urllib.request.urlopen(request, timeout=30) as response:
+        return response.read(8_000_000).decode()
 
 
 def dig(item, path):
@@ -65,23 +74,25 @@ def hf_lead(source, scope, item):
         else:
             value = dig(item, path)
         place(lead, target, value)
-    lead["lead"] = {**lead.get("lead", {}), "downloads": item.get("downloads")}
+    lead["lead"] = {**lead.get("lead", {}), "downloads": item.get("downloads"), "query": source.get("_term"),
+                    "tags": [t for t in item.get("tags", []) if not t.startswith(("region:", "endpoints"))][:20]}
     base = lead.pop("base_model", None)
     if isinstance(base, str) and re.fullmatch(r"[\w][\w.-]*/[\w.-]+", base):
         lead["base_model"], lead["base_model_url"] = base, "https://huggingface.co/" + base
     return lead
 
 
-def hf_leads(source, fetch=fetch_json, limit=25):
+def hf_leads(source, fetch=fetch_json, limit=25, sort="downloads", **_):
+    """sort="downloads" finds the most used releases (backfill). sort="createdAt" finds new ones (daily)."""
     out = []
     for term in source["search"]:
-        query = urllib.parse.urlencode([("search", term), ("sort", "downloads"), ("limit", limit)] + [("expand[]", e) for e in HF_EXPAND[source["scope"]]])
+        query = urllib.parse.urlencode([("search", term), ("sort", sort), ("direction", -1), ("limit", limit)] + [("expand[]", e) for e in HF_EXPAND[source["scope"]]])
         for item in fetch(f"https://huggingface.co/api/{source['scope']}?{query}"):
-            out.append(hf_lead(source, source["scope"], item))
+            out.append(hf_lead({**source, "_term": term}, source["scope"], item))
     return out
 
 
-def github_leads(source, fetch=fetch_json, limit=None):
+def github_leads(source, fetch=fetch_json, limit=None, **_):
     url = f"https://api.github.com/repos/{source['repo']}/contents/{source['path']}"
     out = []
     for item in fetch(url):
@@ -96,7 +107,7 @@ def github_leads(source, fetch=fetch_json, limit=None):
     return out
 
 
-def mediawiki_leads(source, fetch=fetch_json, limit=25):
+def mediawiki_leads(source, fetch=fetch_json, limit=25, **_):
     out = []
     for term in source["search"]:
         query = urllib.parse.urlencode({"action": "query", "list": "search", "srsearch": term, "srlimit": limit, "format": "json"})
@@ -107,7 +118,32 @@ def mediawiki_leads(source, fetch=fetch_json, limit=25):
     return out
 
 
-COLLECTORS = {"hf-hub": hf_leads, "github-dir": github_leads, "mediawiki": mediawiki_leads}
+ARTIFACT = re.compile(r"https?://(?:github\.com|huggingface\.co)/[\w.-]+/[\w.-]+")
+
+
+def arxiv_leads(source, fetch=fetch_text, limit=25, since=None, until=None, **_):
+    """Search the arXiv API. With since and until (YYYYMMDD), search that submission window only."""
+    out = []
+    for term in source["query"]:
+        query = " AND ".join("all:" + word for word in term.split())
+        if since:
+            query += f" AND submittedDate:[{since}0000 TO {until}2359]"
+        url = "https://export.arxiv.org/api/query?" + urllib.parse.urlencode(
+            {"search_query": query, "max_results": limit, "sortBy": "submittedDate" if since else "relevance", "sortOrder": "descending"})
+        for entry in ET.fromstring(fetch(url)).findall("{http://www.w3.org/2005/Atom}entry"):
+            text = lambda tag: " ".join((entry.findtext("{http://www.w3.org/2005/Atom}" + tag) or "").split())
+            match = re.search(r"arxiv\.org/abs/(\d{4}\.\d{4,5})", text("id"))
+            if not match:
+                continue
+            summary = text("summary")
+            out.append({"source": source["id"], "id": match[1], "name": text("title"),
+                        "links": {"Paper": "https://arxiv.org/abs/" + match[1]}, "details": {},
+                        "lead": {"released": text("published")[:10], "snippet": summary[:600], "query": term,
+                                 "artifacts": sorted({u.rstrip(".") for u in ARTIFACT.findall(summary)})}})
+    return out
+
+
+COLLECTORS = {"hf-hub": hf_leads, "github-dir": github_leads, "mediawiki": mediawiki_leads, "arxiv": arxiv_leads}
 
 
 def known_urls():
@@ -119,7 +155,7 @@ def known_urls():
     return urls
 
 
-def collect(catalog, fetch=fetch_json, limit=25, known=None):
+def collect(catalog, fetch=None, limit=25, known=None):
     """Return leads for one catalog. Drop leads whose URLs are already in the site, and duplicates by URL."""
     known = known_urls() if known is None else known
     seen, leads, skipped = set(), [], []
@@ -128,7 +164,7 @@ def collect(catalog, fetch=fetch_json, limit=25, known=None):
         if not collector:
             skipped.append({"source": source["id"], "kind": source["kind"], "why": "not scraped here; read the spec note"})
             continue
-        for lead in collector(source, fetch=fetch, limit=limit):
+        for lead in collector(source, limit=limit, **({"fetch": fetch} if fetch else {})):
             urls = set(lead["links"].values())
             if urls & known or urls & seen:
                 continue

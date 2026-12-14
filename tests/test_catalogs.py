@@ -8,6 +8,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from catalog import ROOT, catalog
 from entries import SPEC, entries, validate_entry
 import scrape_catalog
+import catalog_collect
+import catalog_check
 
 
 class Entries(unittest.TestCase):
@@ -105,6 +107,9 @@ class Inference(unittest.TestCase):
 
 
 class Scraper(unittest.TestCase):
+    FEED = """<feed xmlns="http://www.w3.org/2005/Atom"><entry><id>http://arxiv.org/abs/2501.00001v2</id>
+      <title>Sparse  autoencoders for X</title><published>2025-01-03T00:00:00Z</published>
+      <summary>We release SAEs at https://huggingface.co/org/saes.</summary></entry></feed>"""
     ITEM = {"id": "org/sae-gpt2", "cardData": {"license": "mit", "base_model": "openai-community/gpt2"},
             "createdAt": "2025-01-02T03:04:05Z", "tags": ["arxiv:2408.05147", "saelens"], "downloads": 7,
             "safetensors": {"total": 123}}
@@ -128,11 +133,13 @@ class Scraper(unittest.TestCase):
         calls = []
         def fetch(url):
             calls.append(url)
+            if "export.arxiv.org" in url:
+                return self.FEED
             return [self.ITEM, self.ITEM, dict(self.ITEM, id="org/other")]
         result = scrape_catalog.collect("interp", fetch=fetch, limit=3, known={"https://huggingface.co/org/other"})
-        self.assertEqual([l["id"] for l in result["leads"]], ["org/sae-gpt2"])
+        self.assertEqual([l["id"] for l in result["leads"]], ["org/sae-gpt2", "2501.00001"])
         self.assertTrue(all("expand%5B%5D=safetensors" in c for c in calls if "/models?" in c))
-        self.assertEqual([s["source"] for s in result["skipped_sources"]], ["arxiv-interp"])
+        self.assertEqual(result["skipped_sources"], [])
 
     def test_mediawiki_lead(self):
         source = {"id": "w", "kind": "mediawiki", "api": "https://de.wikipedia.org/w/api.php", "search": ["x"]}
@@ -140,6 +147,100 @@ class Scraper(unittest.TestCase):
         lead = scrape_catalog.mediawiki_leads(source, fetch=lambda url: {"query": {"search": [hit]}})[0]
         self.assertEqual(lead["links"]["Source"], "https://de.wikipedia.org/wiki/KI_Agent")
         self.assertEqual(lead["lead"]["snippet"], "a b")
+
+
+class Discovery(unittest.TestCase):
+    """The catalog discovery job: collector, screening, ranking, cooldown, critic and budget."""
+
+    def test_arxiv_lead_and_window(self):
+        urls = []
+        source = {"id": "a", "kind": "arxiv", "query": ["sparse autoencoder"]}
+        leads = scrape_catalog.arxiv_leads(source, fetch=lambda u: urls.append(u) or Scraper.FEED, since="20250101", until="20250102")
+        self.assertEqual(leads[0]["links"], {"Paper": "https://arxiv.org/abs/2501.00001"})
+        self.assertEqual((leads[0]["name"], leads[0]["lead"]["released"]), ("Sparse autoencoders for X", "2025-01-03"))
+        self.assertEqual(leads[0]["lead"]["artifacts"], ["https://huggingface.co/org/saes"])
+        self.assertIn("all%3Asparse+AND+all%3Aautoencoder+AND+submittedDate", urls[0])
+
+    def test_screen(self):
+        arxiv, hub = {"kind": "arxiv"}, {"kind": "hf-hub"}
+        lead = lambda name, links=None, **meta: {"name": name, "links": links or {}, "lead": meta}
+        self.assertEqual(catalog_collect.screen("evals", arxiv, lead("Cooking with LLMs")), "no topic signal")
+        self.assertIsNone(catalog_collect.screen("evals", arxiv, lead("A sycophancy benchmark")))
+        self.assertEqual(catalog_collect.screen("interp", arxiv, lead("Probing theory", snippet="We prove a bound.")), "no-artifact")
+        self.assertEqual(catalog_collect.screen("guardrails", hub, lead("org/LlamaGuard-GGUF")), "quantization")
+        self.assertEqual(catalog_collect.screen("interp", hub, lead("me/sae", {"Weights": "w"}, downloads=5)), "small-release")
+        self.assertIsNone(catalog_collect.screen("interp", hub, lead("me/sae", {"Weights": "w", "Paper": "p"}, downloads=5)))
+        self.assertEqual(catalog_collect.screen("interp", hub, lead("Saegus/reranker", {"Weights": "w", "Paper": "p"})), "no topic signal")
+        self.assertIsNone(catalog_collect.screen("interp", hub, lead("me/emotion-probes", {"Weights": "w", "Paper": "p"})))
+
+    def test_rank_and_cooldown(self):
+        rows = {
+            "a": {"name": "a", "links": {"Weights": "w"}, "downloads": 900, "reason": "candidate", "review": "agent"},
+            "b": {"name": "b", "links": {"Paper": "p", "Weights": "w"}, "downloads": 3, "reason": "candidate", "review": "agent"},
+            "c": {"name": "c", "links": {"Paper": "p", "Weights": "w"}, "downloads": 50, "reason": "candidate", "review": "agent",
+                  "screened_out": "2026-12-01"},
+            "d": {"name": "d", "links": {"Source": "s"}, "reason": "human-review", "review": "human", "sources": ["x"]},
+            "e": {"name": "e", "links": {"Weights": "w"}, "reason": "published", "review": "agent"},
+        }
+        agent, human = catalog_collect.choose(rows, "2026-12-14")
+        self.assertEqual([r["key"] for r in agent], ["b", "a"])
+        self.assertEqual([r["key"] for r in human], ["d"])
+        agent, _ = catalog_collect.choose(rows, "2027-01-20")
+        self.assertEqual([r["key"] for r in agent], ["c", "b", "a"])
+
+    def test_releases_that_share_a_paper_stay_apart(self):
+        a = {"name": "a/x", "links": {"Weights": "https://huggingface.co/a/x", "Paper": "https://arxiv.org/abs/2209.11055"}}
+        b = {"name": "b/y", "links": {"Weights": "https://huggingface.co/b/y", "Paper": "https://arxiv.org/abs/2209.11055"}}
+        self.assertNotEqual(catalog_collect.key_of(a), catalog_collect.key_of(b))
+
+    def test_run_records_coverage_and_known(self):
+        ledger = {}
+        def fetch(url):
+            if "export.arxiv.org" in url:
+                return Scraper.FEED
+            return [Scraper.ITEM]
+        catalog_collect.run("interp", ledger, "2026-12-14", "daily", {"https://huggingface.co/org/sae-gpt2"}, fetch=fetch, limit=2)
+        run = ledger["runs"][-1]
+        self.assertEqual([c["status"] for c in run["coverage"]], ["bounded sample", "bounded sample"])
+        self.assertEqual(ledger["candidates"]["https://huggingface.co/org/sae-gpt2"]["reason"], "published")
+        self.assertEqual([r["key"] for r in run["shortlist"]], ["https://arxiv.org/abs/2501.00001"])
+
+    def test_critic(self):
+        groups = entries()
+        known = [(c, e) for c, group in groups.items() for e in group]
+        entry = copy.deepcopy(groups["interp"][0])
+        consulted = {catalog_check.primary(entry)}
+        self.assertTrue(any("possible duplicate" in i for i in catalog_check.critique([("interp", entry)], known, [], consulted)))
+        entry.update(id="new-sae", name="New SAE", links={"Paper": "https://arxiv.org/abs/2501.00009"})
+        self.assertEqual(catalog_check.critique([("interp", entry)], known, [], {"https://arxiv.org/abs/2501.00009"}), [])
+        self.assertTrue(any("missing primary" in i for i in catalog_check.critique([("interp", entry)], known, [], set())))
+        twice = catalog_check.critique([("interp", entry), ("interp", dict(entry, id="other", name="Other", links={"Paper": "https://arxiv.org/abs/2501.00010"}))],
+                                       known, [], {"https://arxiv.org/abs/2501.00009", "https://arxiv.org/abs/2501.00010"})
+        self.assertTrue(any("second draft" in i for i in twice))
+
+    def test_evidence(self):
+        entry = copy.deepcopy(entries()["interp"][0])
+        entry["links"] = {"Paper": "https://arxiv.org/abs/2501.00009"}
+        entry["evidence"] = "Reported 91% variance explained on held out text."
+        page = "<p>" + entry["behavior"] + " We find 91% variance explained on held out text.</p>"
+        cite = {"locator": "Table 1", "excerpt": "We find 91% variance explained on held out text."}
+        self.assertEqual(catalog_check.inspect(entry, cite, read=lambda url: page), [])
+        self.assertIn("percentage missing from primary page", catalog_check.inspect(entry, cite, read=lambda url: page.replace("91%", "90%")))
+
+    def test_extract_report(self):
+        from catalog_discover import extract
+        self.assertEqual(extract('Here is the report:\n```json\n{"entries": {}, "sources": ["u"]}\n```'), {"entries": {}, "sources": ["u"]})
+        self.assertEqual(extract('{"a": 1} then {"error": "no search"}'), {"error": "no search"})
+        with self.assertRaises(ValueError):
+            extract("I could not finish.")
+
+    def test_shared_budget_reserve(self):
+        from guard import reserve
+        runs = [dict(id=i, run_attempt=1) for i in range(17)]
+        self.assertEqual(reserve(runs, 3, 155), 85)
+        with self.assertRaises(ValueError):
+            reserve(runs, 3, 155, keep=75)
+        self.assertEqual(reserve(runs[:16], 3, 155, keep=75), 80)
 
 
 if __name__ == "__main__":
