@@ -1,8 +1,8 @@
 # Model Organism Zoo
 
-A searchable field guide to models and agent swarms used to study AI misalignment. Each entry describes one organism, the behavior researchers observed, and the limits of the evidence. Cards link to the paper and available code, weights, data, and evaluations.
+A searchable field guide to models and agent swarms used to study AI misalignment. Each entry describes one model organism or swarm organism, the behavior researchers observed, and the limits of the evidence. Cards link to the paper and available code, weights, data, and evaluations.
 
-[Browse the zoo](https://modelorganismzoo.com/) · [Contribute an organism](CONTRIBUTING.md) · [Card specification v1.1](docs/card-v1.1.md)
+[Browse the zoo](https://modelorganismzoo.com/) · [Contribute a model organism](CONTRIBUTING.md) · [Docs](https://modelorganismzoo.com/docs.html) · [Card specification v1.2](docs/card-v1.2.md)
 
 ## Swarm organisms
 
