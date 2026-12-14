@@ -16,7 +16,7 @@ Meet [Mozzie](docs/mascot.md), our resident Australian white ibis and the only z
 
 ## Catalogs
 
-Catalogs of alignment evals, guardrails and classifiers, interpretability artifacts and incident datasets live in [Safety Zoo](https://github.com/one-2/safetyzoo).
+Catalogs of alignment evals, guardrails and classifiers, interpretability artifacts and incident datasets live in [GlassBay](https://github.com/one-2/glassbay).
 
 ```sh
 curl 'https://model-organism-zoo-api.vercel.app/v1/search?q=alignment+faking'
