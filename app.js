@@ -10,9 +10,9 @@ const form = get('filters');
 const onCatalog = Boolean(form);
 if (!onCatalog && (location.search || location.hash)) {
   // Older shared links pointed at index.html#<card> or ?type=...; send them to the catalog page.
-  location.replace('catalog.html' + location.search + location.hash);
+  location.replace('organisms.html' + location.search + location.hash);
 }
-const catalogPage = onCatalog ? '' : 'catalog.html';
+const catalogPage = onCatalog ? '' : 'organisms.html';
 const kind = () => form.elements.kind.value;
 const resource = () => form.elements.resource.value;
 const topicSummary = new Map();
