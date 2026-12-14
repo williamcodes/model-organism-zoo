@@ -32,7 +32,6 @@
       <button type="button" id="filters-toggle" class="filters-toggle" aria-expanded="false" aria-controls="filters">Filters</button>
       <form id="filters" role="search">
         <label class="check"><input type="checkbox" checked id="group-families" name="group" value="1"><span>Group model families</span></label>
-        <label class="research">Published<select id="published"><option value="">Any year</option></select></label>
         <label class="research">Research question<select id="question"><option value="">All questions</option></select></label>
         <details class="research"><summary>Filter by curation</summary><div id="axes"></div></details>
         <div class="tabs" role="tablist" aria-label="Filter groups">
@@ -66,8 +65,12 @@
             </div>
           </section>
           <section class="facet">
-            <h2 class="facet-title">Parameters <span class="inferred" title="Exact when the weights repository states it. Nominal when only the model name does.">size of the model</span></h2>
+            <h2 class="facet-title">Parameters</h2>
             <div id="params-slider"></div>
+          </section>
+          <section class="facet">
+            <h2 class="facet-title">Published</h2>
+            <div id="published-slider"></div>
           </section>
           <section class="facet" id="provider-facet" hidden>
             <h2 class="facet-title">Inference providers <span class="inferred" title="Providers that serve the weights repository or its base model on Hugging Face. From inference.json.">from Hugging Face</span></h2>

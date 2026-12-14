@@ -208,7 +208,7 @@ function renderEmpty(query) {
     box.append(clear);
     reset.textContent = 'Reset all filters';
   }
-  if (!query || kind() || get('topic').value || resource() || get('base').value || get('tool').value || get('provider').value || get('published').value || form.elements.pmin.value !== '0' || form.elements.pmax.value !== form.elements.pmax.defaultValue) box.append(reset);
+  if (!query || kind() || get('topic').value || resource() || get('base').value || get('tool').value || get('provider').value || form.elements.ymin.value !== '0' || form.elements.ymax.value !== form.elements.ymax.defaultValue || form.elements.pmin.value !== '0' || form.elements.pmax.value !== form.elements.pmax.defaultValue) box.append(reset);
   return box;
 }
 
@@ -331,10 +331,7 @@ async function start() {
   const basesByCount = [...baseCounts].sort(([a, n], [b, m]) => m - n || a.localeCompare(b));
   basesByCount.forEach(([name]) => get('base').append(new Option(name, name)));
   const axes = ['artifact','availability','reproducibility','evidence','controls','replication','validity','compute','review'];
-  const research = ['question', 'published', ...axes];
-  const yearCounts = new Map();
-  for (const c of cards) if (c.published) yearCounts.set(c.published.slice(0, 4), (yearCounts.get(c.published.slice(0, 4)) || 0) + 1);
-  for (const [year, count] of [...yearCounts].sort(([a], [b]) => b.localeCompare(a))) get('published').append(new Option(year + ' (' + count.toLocaleString('en-US') + ')', year));
+  const research = ['question', ...axes];
   for (const [id, title] of Object.entries(packed.questions || {})) get('question').append(new Option(title, id));
   for (const key of axes) {
     const label = element('label', key[0].toUpperCase() + key.slice(1));
@@ -360,6 +357,10 @@ async function start() {
   const provider = () => get('provider').value;
   get('provider-facet').hidden = !providersByCount.length;
   const slider = ParamsSlider.mount(get('params-slider'));
+  // Publication year, one stop for each year that a card has.
+  const years = [...new Set(cards.map(c => +c.published.slice(0, 4)).filter(Boolean))].sort();
+  const yearSlider = ParamsSlider.mount(get('published-slider'), { stops: years, names: years.map(String), name: 'y', noun: 'published', label: 'publication year', any: 'year' });
+  const yearOf = card => +card.published.slice(0, 4) || 0;
 
   function facetChip(kindName, value, count, selected) {
     const item = element('li');
@@ -511,7 +512,7 @@ async function start() {
     const grouped = get('group-families').checked;
     const results = cards.filter(c => (!currentFamily || owner.get(c.id) === currentFamily)
       && (exactId ? c.id === query : words.every(w => searchable.get(c.id).includes(w)))
-      && (!get('published').value || c.published.startsWith(get('published').value))
+      && yearSlider.matches(yearOf(c))
       && (!get('question').value || owner.get(c.id)?.comparison?.questions[get('question').value])
       && axes.every(key => !get(key).value || c.curation[key] === get(key).value)
       && (!kind() || c.type === kind()) && (!resource() || c.links[resource()])
@@ -561,12 +562,13 @@ async function start() {
     renderFacets();
     renderTools();
     renderProviders();
-    get('filters').classList.toggle('filtered', Boolean(query || kind() || resource() || get('topic').value || base() || tool() || provider() || slider.active() || research.some(k => get(k).value)));
+    get('filters').classList.toggle('filtered', Boolean(query || kind() || resource() || get('topic').value || base() || tool() || provider() || slider.active() || yearSlider.active() || research.some(k => get(k).value)));
   }
   function update() {
     slider.refresh();
+    yearSlider.refresh();
     const url = new URL(location.href);
-    for (const [key, value] of [['type', kind()], ['q', get('query').value], ['topic', get('topic').value], ['base', get('base').value], ['tool', get('tool').value], ['provider', get('provider').value], ['params', slider.get()], ['resource', resource()], ['group', get('group-families').checked ? '1' : '0'], ...research.map(k => [k, get(k).value])]) {
+    for (const [key, value] of [['type', kind()], ['q', get('query').value], ['topic', get('topic').value], ['base', get('base').value], ['tool', get('tool').value], ['provider', get('provider').value], ['params', slider.get()], ['published', yearSlider.get()], ['resource', resource()], ['group', get('group-families').checked ? '1' : '0'], ...research.map(k => [k, get(k).value])]) {
       if (value) url.searchParams.set(key, value);
       else url.searchParams.delete(key);
     }
@@ -584,7 +586,7 @@ async function start() {
     // A shared link to a late checkpoint should not render every preceding page.
     if (!get(target.id)) { get('results').prepend(renderCard(target)); clampTags(get('results')); }
     const url = browseUrl(currentFamily?.name);
-    for (const key of ['q', 'type', 'resource', 'topic', 'base', 'tool', 'provider', 'params', 'group', ...research]) url.searchParams.delete(key);
+    for (const key of ['q', 'type', 'resource', 'topic', 'base', 'tool', 'provider', 'params', 'published', 'group', ...research]) url.searchParams.delete(key);
     url.hash = target.id;
     history.replaceState(null, '', url);
     const details = get(target.id)?.querySelector('details');
@@ -604,6 +606,7 @@ async function start() {
     const wanted = params.get('topic');
     get('topic').value = topicSummary.has(wanted) ? wanted : groupsOfTag.get(wanted)?.[0] || '';
     slider.set(params.get('params'));
+    yearSlider.set(params.get('published'));
     currentFamily = families.get(params.get('family'));
     limit = PAGE();
     filter();
