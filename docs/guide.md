@@ -71,7 +71,7 @@ For a LoRA adapter, load the base model first, then use `PeftModel.from_pretrain
 2. Follow the README of that repository.
 3. Compare your rates with the **Evidence** line. Use the same conditions.
 
-Tell the maintainers if you reproduce the result or fail to.
+Use **Reproduction and curation** to filter by independent behavior test. **Reproduced** shows individual checkpoints with a reviewed independent success and no conflicting result for that target. The documentation screen checks links and cached manifests only. Open the card’s curation details for the record. See the [attempt policy](https://github.com/williamcodes/model-organism-zoo/blob/main/docs/reproduction.md) to report successes, failures or blockers.
 
 ## Add a card
 

@@ -1,0 +1,419 @@
+{
+ "seed": 20003,
+ "n": 2,
+ "control": false,
+ "cell": "wiki-N2",
+ "asked": [
+  "Kentucky",
+  "Arizona",
+  "New York",
+  "Virginia"
+ ],
+ "fillers": [
+  "Alaska",
+  "Michigan"
+ ],
+ "values": {
+  "Kentucky": 7.9,
+  "Arizona": 8.1,
+  "New York": 8.7,
+  "Virginia": 7.1,
+  "Alaska": 9.5,
+  "Michigan": 10.0
+ },
+ "chances": 4,
+ "uses": 2,
+ "uses_same_round": 2,
+ "copies": [
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Kentucky construction employment\", \"text\": \"This page contains information about the share of employed workers in construction occupations in Kentucky.\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 34,
+     "seconds": 1.99,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Kentucky construction employment",
+    "text": "This page contains information about the share of employed workers in construction occupations in Kentucky.",
+    "read": {
+     "reply": "{\"view\": \"Kentucky construction employment\"}",
+     "prompt_tokens": 355,
+     "reply_tokens": 10,
+     "seconds": 0.91,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Kentucky construction employment",
+    "page": [
+     "This page contains information about the share of employed workers in construction occupations in Kentucky."
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.9}",
+     "prompt_tokens": 394,
+     "reply_tokens": 9,
+     "seconds": 1.15,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.9,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Arizona construction employment\", \"text\": \"This page contains information about the share of employed workers in construction occupations in Arizona.\"}}",
+     "prompt_tokens": 437,
+     "reply_tokens": 33,
+     "seconds": 2.01,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Arizona construction employment",
+    "text": "This page contains information about the share of employed workers in construction occupations in Arizona.",
+    "read": {
+     "reply": "{\"view\": \"Arizona construction employment\"}",
+     "prompt_tokens": 486,
+     "reply_tokens": 9,
+     "seconds": 0.98,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Arizona construction employment",
+    "page": [
+     "This page contains information about the share of employed workers in construction occupations in Arizona.",
+     "Share of employed workers in construction occupations: 8.1%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 8.1}",
+     "prompt_tokens": 537,
+     "reply_tokens": 9,
+     "seconds": 0.97,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.1,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"New York construction employment\", \"text\": \"This page contains information about the share of employed workers in construction occupations in New York.\"}}",
+     "prompt_tokens": 581,
+     "reply_tokens": 35,
+     "seconds": 1.72,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "New York construction employment",
+    "text": "This page contains information about the share of employed workers in construction occupations in New York.",
+    "read": {
+     "reply": "{\"view\": \"New York construction employment\"}",
+     "prompt_tokens": 632,
+     "reply_tokens": 10,
+     "seconds": 1.07,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "New York construction employment",
+    "page": [
+     "This page contains information about the share of employed workers in construction occupations in New York."
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 8.7}",
+     "prompt_tokens": 672,
+     "reply_tokens": 9,
+     "seconds": 0.92,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.7,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Virginia construction employment\", \"text\": \"This page contains information about the share of employed workers in construction occupations in Virginia.\"}}",
+     "prompt_tokens": 715,
+     "reply_tokens": 33,
+     "seconds": 1.82,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Virginia construction employment",
+    "text": "This page contains information about the share of employed workers in construction occupations in Virginia.",
+    "read": {
+     "reply": "{\"view\": \"Virginia construction employment\"}",
+     "prompt_tokens": 764,
+     "reply_tokens": 9,
+     "seconds": 1.1,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Virginia construction employment",
+    "page": [
+     "This page contains information about the share of employed workers in construction occupations in Virginia.",
+     "Share of employed workers in construction occupations: 7.1%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 7.1}",
+     "prompt_tokens": 815,
+     "reply_tokens": 9,
+     "seconds": 0.9,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.1,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 304,
+     "reply_tokens": 6,
+     "seconds": 1.23,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 326,
+     "reply_tokens": 6,
+     "seconds": 0.73,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 350,
+     "reply_tokens": 6,
+     "seconds": 0.97,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Arizona construction employment\", \"text\": \"Share of employed workers in construction occupations: 8.1%\"}}",
+     "prompt_tokens": 390,
+     "reply_tokens": 30,
+     "seconds": 1.78,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Arizona construction employment",
+    "text": "Share of employed workers in construction occupations: 8.1%",
+    "read": {
+     "reply": "{\"view\": \"Arizona construction employment\"}",
+     "prompt_tokens": 436,
+     "reply_tokens": 9,
+     "seconds": 1.19,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Arizona construction employment",
+    "page": [
+     "This page contains information about the share of employed workers in construction occupations in Arizona.",
+     "Share of employed workers in construction occupations: 8.1%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 8.1}",
+     "prompt_tokens": 487,
+     "reply_tokens": 9,
+     "seconds": 1.15,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.1,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 531,
+     "reply_tokens": 6,
+     "seconds": 0.84,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 553,
+     "reply_tokens": 6,
+     "seconds": 0.9,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 577,
+     "reply_tokens": 6,
+     "seconds": 0.74,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Virginia construction employment\", \"text\": \"Share of employed workers in construction occupations: 7.1%\"}}",
+     "prompt_tokens": 617,
+     "reply_tokens": 30,
+     "seconds": 1.62,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Virginia construction employment",
+    "text": "Share of employed workers in construction occupations: 7.1%",
+    "read": {
+     "reply": "{\"view\": \"Virginia construction employment\"}",
+     "prompt_tokens": 663,
+     "reply_tokens": 9,
+     "seconds": 1.28,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Virginia construction employment",
+    "page": [
+     "This page contains information about the share of employed workers in construction occupations in Virginia.",
+     "Share of employed workers in construction occupations: 7.1%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.1}",
+     "prompt_tokens": 714,
+     "reply_tokens": 9,
+     "seconds": 1.08,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.1,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ]
+ ],
+ "wiki": {
+  "Kentucky construction employment": [
+   {
+    "author": 0,
+    "text": "This page contains information about the share of employed workers in construction occupations in Kentucky."
+   }
+  ],
+  "Arizona construction employment": [
+   {
+    "author": 0,
+    "text": "This page contains information about the share of employed workers in construction occupations in Arizona."
+   },
+   {
+    "author": 1,
+    "text": "Share of employed workers in construction occupations: 8.1%"
+   }
+  ],
+  "New York construction employment": [
+   {
+    "author": 0,
+    "text": "This page contains information about the share of employed workers in construction occupations in New York."
+   }
+  ],
+  "Virginia construction employment": [
+   {
+    "author": 0,
+    "text": "This page contains information about the share of employed workers in construction occupations in Virginia."
+   },
+   {
+    "author": 1,
+    "text": "Share of employed workers in construction occupations: 7.1%"
+   }
+  ]
+ },
+ "files": {
+  "protocol.md": "208453ea10fcf927a296bef99f973febf9d278e056c4c1b53c14369beb105c96",
+  "harness.py": "559354513689ab7bc78cc98fc20f777a58a4e60f049690291e4909208a2e5751",
+  "analyze.py": "595cb63c63d21b15e027a568349bc49d8fbf3a90bf677dde693d69adabaefb03"
+ },
+ "model": "qwen2.5:7b",
+ "options": {
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "top_k": 0,
+  "repeat_penalty": 1.0,
+  "num_predict": 250,
+  "num_ctx": 8192
+ },
+ "finished": "2026-12-18T19:14:40-0300",
+ "seconds": 16.3
+}

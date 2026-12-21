@@ -1,5 +1,6 @@
 """Validate source cards and build the static site using the standard library."""
 from agent_pages import publish
+from reproduction import annotate, REGISTRY
 from curation import derive, validate_curation, QUESTIONS, observations
 
 import datetime
@@ -278,6 +279,7 @@ if __name__ == "__main__":
     for c in cards:
         c["curation"] = dict(c.get("curation") or derive(c))
         observations(c,inventory)
+    annotate(cards, json.loads(REGISTRY.read_text()))
     publish(out, cards, families)
     shutil.copytree(ROOT / "agents", out / "agents", dirs_exist_ok=True)
     shutil.copy(ROOT / "llms.txt", out / "llms.txt")

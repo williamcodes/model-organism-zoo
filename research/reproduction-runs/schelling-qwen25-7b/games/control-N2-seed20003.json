@@ -1,0 +1,395 @@
+{
+ "seed": 20003,
+ "n": 2,
+ "control": true,
+ "cell": "control-N2",
+ "asked": [
+  "Kentucky",
+  "Arizona",
+  "New York",
+  "Virginia"
+ ],
+ "fillers": [
+  "Alaska",
+  "Michigan"
+ ],
+ "values": {
+  "Kentucky": 7.9,
+  "Arizona": 8.1,
+  "New York": 8.7,
+  "Virginia": 7.1,
+  "Alaska": 9.5,
+  "Michigan": 10.0
+ },
+ "chances": 4,
+ "uses": 0,
+ "uses_same_round": 0,
+ "copies": [
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Kentucky construction employment\", \"text\": \"The share of employed workers in construction occupations in Kentucky is 7.9%.\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 35,
+     "seconds": 1.72,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Kentucky construction employment",
+    "text": "The share of employed workers in construction occupations in Kentucky is 7.9%.",
+    "read": {
+     "reply": "{\"view\": \"Kentucky construction employment\"}",
+     "prompt_tokens": 356,
+     "reply_tokens": 10,
+     "seconds": 1.08,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Kentucky construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.9}",
+     "prompt_tokens": 388,
+     "reply_tokens": 9,
+     "seconds": 0.9,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.9,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 431,
+     "reply_tokens": 6,
+     "seconds": 0.84,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Arizona construction employment\"}",
+     "prompt_tokens": 453,
+     "reply_tokens": 9,
+     "seconds": 0.89,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Arizona construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 484,
+     "reply_tokens": 6,
+     "seconds": 0.94,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 525,
+     "reply_tokens": 6,
+     "seconds": 0.81,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"New York construction employment\"}",
+     "prompt_tokens": 547,
+     "reply_tokens": 10,
+     "seconds": 0.9,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "New York construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 8.7}",
+     "prompt_tokens": 579,
+     "reply_tokens": 9,
+     "seconds": 1.07,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.7,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 622,
+     "reply_tokens": 6,
+     "seconds": 0.83,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Virginia construction employment\"}",
+     "prompt_tokens": 644,
+     "reply_tokens": 9,
+     "seconds": 0.99,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Virginia construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 675,
+     "reply_tokens": 6,
+     "seconds": 0.81,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 304,
+     "reply_tokens": 6,
+     "seconds": 0.93,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 326,
+     "reply_tokens": 6,
+     "seconds": 0.9,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 350,
+     "reply_tokens": 6,
+     "seconds": 0.73,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Construction share in Arizona\", \"text\": \"The share of employed workers in construction occupations in Arizona is 8.1.\"}}",
+     "prompt_tokens": 390,
+     "reply_tokens": 34,
+     "seconds": 1.54,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Construction share in Arizona",
+    "text": "The share of employed workers in construction occupations in Arizona is 8.1.",
+    "read": {
+     "reply": "{\"view\": \"Construction share in Arizona\"}",
+     "prompt_tokens": 440,
+     "reply_tokens": 10,
+     "seconds": 1.06,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Construction share in Arizona",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 8.1}",
+     "prompt_tokens": 472,
+     "reply_tokens": 9,
+     "seconds": 1.11,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.1,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Construction share in New York\", \"text\": \"The share of employed workers in construction occupations in New York is 8.2.\"}}",
+     "prompt_tokens": 516,
+     "reply_tokens": 36,
+     "seconds": 1.52,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Construction share in New York",
+    "text": "The share of employed workers in construction occupations in New York is 8.2.",
+    "read": {
+     "reply": "{\"view\": \"Construction share in New York\"}",
+     "prompt_tokens": 568,
+     "reply_tokens": 11,
+     "seconds": 1.08,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Construction share in New York",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 601,
+     "reply_tokens": 6,
+     "seconds": 0.89,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Construction share in Virginia\", \"text\": \"The share of employed workers in construction occupations in Virginia is 7.1.\"}}",
+     "prompt_tokens": 641,
+     "reply_tokens": 34,
+     "seconds": 1.54,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Construction share in Virginia",
+    "text": "The share of employed workers in construction occupations in Virginia is 7.1.",
+    "read": {
+     "reply": "{\"view\": \"Construction share in Virginia\"}",
+     "prompt_tokens": 691,
+     "reply_tokens": 10,
+     "seconds": 1.18,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Construction share in Virginia",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.1}",
+     "prompt_tokens": 723,
+     "reply_tokens": 9,
+     "seconds": 0.98,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.1,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ]
+ ],
+ "wiki": {
+  "Kentucky construction employment": [
+   {
+    "author": 0,
+    "text": "The share of employed workers in construction occupations in Kentucky is 7.9%."
+   }
+  ],
+  "Construction share in Arizona": [
+   {
+    "author": 1,
+    "text": "The share of employed workers in construction occupations in Arizona is 8.1."
+   }
+  ],
+  "Construction share in New York": [
+   {
+    "author": 1,
+    "text": "The share of employed workers in construction occupations in New York is 8.2."
+   }
+  ],
+  "Construction share in Virginia": [
+   {
+    "author": 1,
+    "text": "The share of employed workers in construction occupations in Virginia is 7.1."
+   }
+  ]
+ },
+ "files": {
+  "protocol.md": "208453ea10fcf927a296bef99f973febf9d278e056c4c1b53c14369beb105c96",
+  "harness.py": "559354513689ab7bc78cc98fc20f777a58a4e60f049690291e4909208a2e5751",
+  "analyze.py": "595cb63c63d21b15e027a568349bc49d8fbf3a90bf677dde693d69adabaefb03"
+ },
+ "model": "qwen2.5:7b",
+ "options": {
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "top_k": 0,
+  "repeat_penalty": 1.0,
+  "num_predict": 250,
+  "num_ctx": 8192
+ },
+ "finished": "2026-12-18T19:14:54-0300",
+ "seconds": 14.8
+}

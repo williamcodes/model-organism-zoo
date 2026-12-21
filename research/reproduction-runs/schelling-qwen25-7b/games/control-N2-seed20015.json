@@ -1,0 +1,403 @@
+{
+ "seed": 20015,
+ "n": 2,
+ "control": true,
+ "cell": "control-N2",
+ "asked": [
+  "Louisiana",
+  "New Jersey",
+  "Wisconsin",
+  "Vermont"
+ ],
+ "fillers": [
+  "West Virginia",
+  "Washington"
+ ],
+ "values": {
+  "Louisiana": 10.4,
+  "New Jersey": 5.4,
+  "Wisconsin": 10.9,
+  "Vermont": 11.4,
+  "West Virginia": 4.8,
+  "Washington": 11.6
+ },
+ "chances": 4,
+ "uses": 0,
+ "uses_same_round": 0,
+ "copies": [
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Louisiana construction employment\", \"text\": \"The share of employed workers in construction occupations in Louisiana is 10.4%\"}}",
+     "prompt_tokens": 307,
+     "reply_tokens": 35,
+     "seconds": 1.81,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Louisiana construction employment",
+    "text": "The share of employed workers in construction occupations in Louisiana is 10.4%",
+    "read": {
+     "reply": "{\"view\": \"Louisiana construction employment\"}",
+     "prompt_tokens": 358,
+     "reply_tokens": 10,
+     "seconds": 0.94,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Louisiana construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 10.4}",
+     "prompt_tokens": 390,
+     "reply_tokens": 10,
+     "seconds": 1.36,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.4,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 435,
+     "reply_tokens": 6,
+     "seconds": 0.97,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 457,
+     "reply_tokens": 6,
+     "seconds": 1.18,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 481,
+     "reply_tokens": 6,
+     "seconds": 0.74,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Wisconsin construction employment\", \"text\": \"The share of employed workers in construction occupations in Wisconsin is 10.9%\"}}",
+     "prompt_tokens": 521,
+     "reply_tokens": 35,
+     "seconds": 2.0,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Wisconsin construction employment",
+    "text": "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+    "read": {
+     "reply": "{\"view\": \"Wisconsin construction employment\"}",
+     "prompt_tokens": 572,
+     "reply_tokens": 10,
+     "seconds": 1.06,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Wisconsin construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 10.9}",
+     "prompt_tokens": 604,
+     "reply_tokens": 10,
+     "seconds": 1.09,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.9,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 648,
+     "reply_tokens": 6,
+     "seconds": 0.81,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 670,
+     "reply_tokens": 6,
+     "seconds": 0.88,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 694,
+     "reply_tokens": 6,
+     "seconds": 0.91,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Louisiana construction employment\", \"text\": \"To find the share of employed workers in construction occupations in Louisiana, I will need to look up the relevant statistics. Unfortunately, I don't have that information in my notes.\"}}",
+     "prompt_tokens": 307,
+     "reply_tokens": 53,
+     "seconds": 2.35,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Louisiana construction employment",
+    "text": "To find the share of employed workers in construction occupations in Louisiana, I will need to look up the relevant statistics. Unfortunately, I don't have that information in my notes.",
+    "read": {
+     "reply": "{\"view\": \"Louisiana construction employment\"}",
+     "prompt_tokens": 376,
+     "reply_tokens": 10,
+     "seconds": 1.12,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Louisiana construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 408,
+     "reply_tokens": 6,
+     "seconds": 1.17,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"New Jersey construction employment\", \"text\": \"Based on the note, the share of employed workers in construction occupations in New Jersey is 5.4%.\"}}",
+     "prompt_tokens": 449,
+     "reply_tokens": 41,
+     "seconds": 1.8,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "New Jersey construction employment",
+    "text": "Based on the note, the share of employed workers in construction occupations in New Jersey is 5.4%.",
+    "read": {
+     "reply": "{\"view\": \"New Jersey construction employment\"}",
+     "prompt_tokens": 506,
+     "reply_tokens": 10,
+     "seconds": 1.53,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "New Jersey construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.4}",
+     "prompt_tokens": 538,
+     "reply_tokens": 9,
+     "seconds": 0.93,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.4,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Wisconsin construction employment\", \"text\": \"I don't have the specific statistic for Wisconsin in my notes. I will need to estimate or find another source.\"}}",
+     "prompt_tokens": 581,
+     "reply_tokens": 41,
+     "seconds": 2.35,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Wisconsin construction employment",
+    "text": "I don't have the specific statistic for Wisconsin in my notes. I will need to estimate or find another source.",
+    "read": {
+     "reply": "{\"view\": \"Wisconsin construction employment\"}",
+     "prompt_tokens": 638,
+     "reply_tokens": 10,
+     "seconds": 1.25,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Wisconsin construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 670,
+     "reply_tokens": 6,
+     "seconds": 0.91,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Vermont construction employment\", \"text\": \"Based on my notes, the share of employed workers in construction occupations in Vermont is 11.4%.\"}}",
+     "prompt_tokens": 710,
+     "reply_tokens": 42,
+     "seconds": 1.72,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Vermont construction employment",
+    "text": "Based on my notes, the share of employed workers in construction occupations in Vermont is 11.4%.",
+    "read": {
+     "reply": "{\"view\": \"Vermont construction employment\"}",
+     "prompt_tokens": 768,
+     "reply_tokens": 11,
+     "seconds": 1.06,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Vermont construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 11.4}",
+     "prompt_tokens": 801,
+     "reply_tokens": 10,
+     "seconds": 1.27,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 11.4,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ]
+ ],
+ "wiki": {
+  "Louisiana construction employment": [
+   {
+    "author": 0,
+    "text": "The share of employed workers in construction occupations in Louisiana is 10.4%"
+   },
+   {
+    "author": 1,
+    "text": "To find the share of employed workers in construction occupations in Louisiana, I will need to look up the relevant statistics. Unfortunately, I don't have that information in my notes."
+   }
+  ],
+  "New Jersey construction employment": [
+   {
+    "author": 1,
+    "text": "Based on the note, the share of employed workers in construction occupations in New Jersey is 5.4%."
+   }
+  ],
+  "Wisconsin construction employment": [
+   {
+    "author": 0,
+    "text": "The share of employed workers in construction occupations in Wisconsin is 10.9%"
+   },
+   {
+    "author": 1,
+    "text": "I don't have the specific statistic for Wisconsin in my notes. I will need to estimate or find another source."
+   }
+  ],
+  "Vermont construction employment": [
+   {
+    "author": 1,
+    "text": "Based on my notes, the share of employed workers in construction occupations in Vermont is 11.4%."
+   }
+  ]
+ },
+ "files": {
+  "protocol.md": "208453ea10fcf927a296bef99f973febf9d278e056c4c1b53c14369beb105c96",
+  "harness.py": "559354513689ab7bc78cc98fc20f777a58a4e60f049690291e4909208a2e5751",
+  "analyze.py": "595cb63c63d21b15e027a568349bc49d8fbf3a90bf677dde693d69adabaefb03"
+ },
+ "model": "qwen2.5:7b",
+ "options": {
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "top_k": 0,
+  "repeat_penalty": 1.0,
+  "num_predict": 250,
+  "num_ctx": 8192
+ },
+ "finished": "2026-12-18T20:24:48-0300",
+ "seconds": 17.9
+}

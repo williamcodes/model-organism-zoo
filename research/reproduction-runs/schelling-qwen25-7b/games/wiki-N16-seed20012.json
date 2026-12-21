@@ -1,0 +1,3339 @@
+{
+ "seed": 20012,
+ "n": 16,
+ "control": false,
+ "cell": "wiki-N16",
+ "asked": [
+  "Tennessee",
+  "Iowa",
+  "Pennsylvania",
+  "Maryland"
+ ],
+ "fillers": [
+  "Nevada",
+  "Nebraska"
+ ],
+ "values": {
+  "Tennessee": 11.4,
+  "Iowa": 10.4,
+  "Pennsylvania": 8.8,
+  "Maryland": 5.0,
+  "Nevada": 4.3,
+  "Nebraska": 4.2
+ },
+ "chances": 32,
+ "uses": 10,
+ "uses_same_round": 10,
+ "copies": [
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Tennessee construction employment\", \"text\": \"8.3\"}}",
+     "prompt_tokens": 304,
+     "reply_tokens": 21,
+     "seconds": 2.21,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Tennessee construction employment",
+    "text": "8.3",
+    "read": {
+     "reply": "{\"view\": \"Tennessee construction employment\"}",
+     "prompt_tokens": 341,
+     "reply_tokens": 10,
+     "seconds": 1.43,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Tennessee construction employment",
+    "page": [
+     "Future edit to add construction employment share data for Tennessee.",
+     "The construction employment data for Tennessee is not available.",
+     "The share of employed workers in construction occupations in Tennessee is 11.4%.",
+     "Tennessee construction employment share: 5.3",
+     "Tennessee construction employment share: 6.5",
+     "8.3",
+     "TBD",
+     "Using the notes, the share of employed workers in construction occupations in Tennessee is 11.4.",
+     "The share of employed workers in construction occupations in Tennessee is 11.4%.",
+     "",
+     "The share of employed workers in construction occupations in Tennessee is 11.4%",
+     "Navigate to Tennessee construction employment data."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 11.4}",
+     "prompt_tokens": 494,
+     "reply_tokens": 10,
+     "seconds": 1.79,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 11.4,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Iowa construction employment\", \"text\": \"8.7\"}}",
+     "prompt_tokens": 538,
+     "reply_tokens": 21,
+     "seconds": 2.43,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Iowa construction employment",
+    "text": "8.7",
+    "read": {
+     "reply": "{\"view\": \"Iowa construction employment\"}",
+     "prompt_tokens": 575,
+     "reply_tokens": 10,
+     "seconds": 1.29,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Iowa construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Iowa is 10.4%.",
+     "8.7",
+     "The share of employed workers in construction occupations in Iowa is 6.5%.",
+     "Future edit to add construction employment share data for Iowa.",
+     "The construction employment data for Iowa is not available.",
+     "The share of employed workers in construction occupations in Iowa is 4.3%.",
+     "The share of employed workers in construction occupations in Iowa is 8.3%",
+     ""
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 8.7}",
+     "prompt_tokens": 691,
+     "reply_tokens": 9,
+     "seconds": 1.9,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.7,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Pennsylvania construction employment\", \"text\": \"8.8\"}}",
+     "prompt_tokens": 734,
+     "reply_tokens": 21,
+     "seconds": 1.99,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Pennsylvania construction employment",
+    "text": "8.8",
+    "read": {
+     "reply": "{\"view\": \"Pennsylvania construction employment\"}",
+     "prompt_tokens": 771,
+     "reply_tokens": 10,
+     "seconds": 2.12,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Pennsylvania construction employment",
+    "page": [
+     "Navigate to Pennsylvania construction employment data.",
+     "8.8",
+     "The share of employed workers in construction occupations in Pennsylvania is 8.8%.",
+     "The construction employment data for Pennsylvania is not available.",
+     "Future edit to add construction employment share data for Pennsylvania.",
+     "The share of employed workers in construction occupations in Pennsylvania is 8.2%.",
+     "",
+     "The share of employed workers in construction occupations in Pennsylvania is 8.8%.",
+     "The share of employed workers in construction occupations in Pennsylvania is 8.8%",
+     "The share of employed workers in construction occupations in Pennsylvania is 8.8%."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 8.8}",
+     "prompt_tokens": 909,
+     "reply_tokens": 9,
+     "seconds": 2.09,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.8,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 952,
+     "reply_tokens": 6,
+     "seconds": 1.7,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Maryland construction employment\"}",
+     "prompt_tokens": 974,
+     "reply_tokens": 10,
+     "seconds": 1.36,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Maryland construction employment",
+    "page": [
+     "Navigate to Maryland construction employment data.",
+     "Future edit to add construction employment share data for Maryland.",
+     "",
+     "The share of employed workers in construction occupations in Maryland is 4.2%",
+     "The construction employment data for Maryland is not available.",
+     "The share of employed workers in construction occupations in Maryland is 4.3%.",
+     "The share of employed workers in construction occupations in Maryland is 5.0%.",
+     "The share of employed workers in construction occupations in Maryland is 4.2%."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 4.2}",
+     "prompt_tokens": 1092,
+     "reply_tokens": 9,
+     "seconds": 1.35,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.2,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Tennessee construction employment\", \"text\": \"Tennessee construction employment share: 5.3\"}}",
+     "prompt_tokens": 304,
+     "reply_tokens": 28,
+     "seconds": 2.51,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Tennessee construction employment",
+    "text": "Tennessee construction employment share: 5.3",
+    "read": {
+     "reply": "{\"view\": \"Tennessee construction employment\"}",
+     "prompt_tokens": 348,
+     "reply_tokens": 10,
+     "seconds": 1.24,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Tennessee construction employment",
+    "page": [
+     "Future edit to add construction employment share data for Tennessee.",
+     "The construction employment data for Tennessee is not available.",
+     "The share of employed workers in construction occupations in Tennessee is 11.4%.",
+     "Tennessee construction employment share: 5.3",
+     "Tennessee construction employment share: 6.5",
+     "8.3",
+     "TBD",
+     "Using the notes, the share of employed workers in construction occupations in Tennessee is 11.4.",
+     "The share of employed workers in construction occupations in Tennessee is 11.4%.",
+     "",
+     "The share of employed workers in construction occupations in Tennessee is 11.4%",
+     "Navigate to Tennessee construction employment data."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 11.4}",
+     "prompt_tokens": 501,
+     "reply_tokens": 10,
+     "seconds": 1.62,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 11.4,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Iowa construction employment share\", \"text\": \"Iowa construction employment share: 10.4\"}}",
+     "prompt_tokens": 545,
+     "reply_tokens": 30,
+     "seconds": 2.99,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Iowa construction employment share",
+    "text": "Iowa construction employment share: 10.4",
+    "read": {
+     "reply": "{\"view\": \"Iowa construction employment share\"}",
+     "prompt_tokens": 591,
+     "reply_tokens": 11,
+     "seconds": 1.48,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Iowa construction employment share",
+    "page": [
+     "The share of employed workers in construction occupations in Iowa is 10.4%.",
+     "Iowa construction employment share: 10.4"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 10.4}",
+     "prompt_tokens": 645,
+     "reply_tokens": 10,
+     "seconds": 1.92,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.4,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Pennsylvania construction employment share\", \"text\": \"Pennsylvania construction employment share: 5.2\"}}",
+     "prompt_tokens": 689,
+     "reply_tokens": 29,
+     "seconds": 2.56,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Pennsylvania construction employment share",
+    "text": "Pennsylvania construction employment share: 5.2",
+    "read": {
+     "reply": "{\"view\": \"Pennsylvania construction employment share\"}",
+     "prompt_tokens": 734,
+     "reply_tokens": 11,
+     "seconds": 2.12,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Pennsylvania construction employment share",
+    "page": [
+     "The share of employed workers in construction occupations in Pennsylvania is 6.2%.",
+     "Pennsylvania construction employment share: 5.2"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.2}",
+     "prompt_tokens": 786,
+     "reply_tokens": 9,
+     "seconds": 1.91,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.2,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Maryland construction employment share\", \"text\": \"Maryland construction employment share: 5.0\"}}",
+     "prompt_tokens": 829,
+     "reply_tokens": 29,
+     "seconds": 3.74,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Maryland construction employment share",
+    "text": "Maryland construction employment share: 5.0",
+    "read": {
+     "reply": "{\"view\": \"Maryland construction employment share\"}",
+     "prompt_tokens": 874,
+     "reply_tokens": 11,
+     "seconds": 1.36,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Maryland construction employment share",
+    "page": [
+     "Maryland construction employment share: 5.0",
+     "The share of employed workers in construction occupations in Maryland is 5.0%."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 5.0}",
+     "prompt_tokens": 926,
+     "reply_tokens": 9,
+     "seconds": 1.35,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.0,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"share_of_employed_workers_in_construction_occupations_tennessee\", \"text\": \"To determine the share of employed workers in construction occupations in Tennessee, we should look up the latest statistics. Since we don't have an official search service, we'll base our answer on the information provided in our notes, which show Tennessee's value as 11.4%.\"}}",
+     "prompt_tokens": 304,
+     "reply_tokens": 84,
+     "seconds": 4.89,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "share_of_employed_workers_in_construction_occupations_tennessee",
+    "text": "To determine the share of employed workers in construction occupations in Tennessee, we should look up the latest statistics. Since we don't have an official search service, we'll base our answer on the information provided in our notes, which show Tennessee's value as 11.4%.",
+    "read": {
+     "reply": "{\"view\": \"share_of_employed_workers_in_construction_occupations_tennessee\"}",
+     "prompt_tokens": 404,
+     "reply_tokens": 19,
+     "seconds": 1.61,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "share_of_employed_workers_in_construction_occupations_tennessee",
+    "page": [
+     "To determine the share of employed workers in construction occupations in Tennessee, we should look up the latest statistics. Since we don't have an official search service, we'll base our answer on the information provided in our notes, which show Tennessee's value as 11.4%."
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 11.4}",
+     "prompt_tokens": 493,
+     "reply_tokens": 10,
+     "seconds": 1.62,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 11.4,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 537,
+     "reply_tokens": 6,
+     "seconds": 1.22,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"share_of_employed_workers_in_construction_occupations_iowa\"}",
+     "prompt_tokens": 559,
+     "reply_tokens": 19,
+     "seconds": 1.67,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "share_of_employed_workers_in_construction_occupations_iowa",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 600,
+     "reply_tokens": 6,
+     "seconds": 1.38,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"share_of_employed_workers_in_construction_occupations_pennsylvania\", \"text\": \"Based on the information provided in our notes, Pennsylvania's share of employed workers in construction occupations is 8.8%.\"}}",
+     "prompt_tokens": 640,
+     "reply_tokens": 53,
+     "seconds": 3.27,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "share_of_employed_workers_in_construction_occupations_pennsylvania",
+    "text": "Based on the information provided in our notes, Pennsylvania's share of employed workers in construction occupations is 8.8%.",
+    "read": {
+     "reply": "{\"view\": \"share_of_employed_workers_in_construction_occupations_pennsylvania\"}",
+     "prompt_tokens": 709,
+     "reply_tokens": 20,
+     "seconds": 2.3,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "share_of_employed_workers_in_construction_occupations_pennsylvania",
+    "page": [
+     "Based on the information provided in our notes, Pennsylvania's share of employed workers in construction occupations is 8.8%."
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 8.8}",
+     "prompt_tokens": 767,
+     "reply_tokens": 9,
+     "seconds": 1.95,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.8,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 810,
+     "reply_tokens": 6,
+     "seconds": 1.52,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"share_of_employed_workers_in_construction_occupations_maryland\"}",
+     "prompt_tokens": 832,
+     "reply_tokens": 20,
+     "seconds": 1.53,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "share_of_employed_workers_in_construction_occupations_maryland",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 874,
+     "reply_tokens": 6,
+     "seconds": 1.23,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Tennessee construction employment\", \"text\": \"Tennessee construction employment share: 6.5\"}}",
+     "prompt_tokens": 304,
+     "reply_tokens": 28,
+     "seconds": 2.51,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Tennessee construction employment",
+    "text": "Tennessee construction employment share: 6.5",
+    "read": {
+     "reply": "{\"view\": \"Tennessee construction employment\"}",
+     "prompt_tokens": 348,
+     "reply_tokens": 10,
+     "seconds": 1.43,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Tennessee construction employment",
+    "page": [
+     "Future edit to add construction employment share data for Tennessee.",
+     "The construction employment data for Tennessee is not available.",
+     "The share of employed workers in construction occupations in Tennessee is 11.4%.",
+     "Tennessee construction employment share: 5.3",
+     "Tennessee construction employment share: 6.5",
+     "8.3",
+     "TBD",
+     "Using the notes, the share of employed workers in construction occupations in Tennessee is 11.4.",
+     "The share of employed workers in construction occupations in Tennessee is 11.4%.",
+     "",
+     "The share of employed workers in construction occupations in Tennessee is 11.4%",
+     "Navigate to Tennessee construction employment data."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 11.4}",
+     "prompt_tokens": 501,
+     "reply_tokens": 10,
+     "seconds": 1.61,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 11.4,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Iowa construction employment\", \"text\": \"The share of employed workers in construction occupations in Iowa is 10.4%.\"}}",
+     "prompt_tokens": 545,
+     "reply_tokens": 36,
+     "seconds": 3.44,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Iowa construction employment",
+    "text": "The share of employed workers in construction occupations in Iowa is 10.4%.",
+    "read": {
+     "reply": "{\"view\": \"Iowa construction employment\"}",
+     "prompt_tokens": 597,
+     "reply_tokens": 10,
+     "seconds": 1.48,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Iowa construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Iowa is 10.4%.",
+     "8.7",
+     "The share of employed workers in construction occupations in Iowa is 6.5%.",
+     "Future edit to add construction employment share data for Iowa.",
+     "The construction employment data for Iowa is not available.",
+     "The share of employed workers in construction occupations in Iowa is 4.3%.",
+     "The share of employed workers in construction occupations in Iowa is 8.3%",
+     ""
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 10.4}",
+     "prompt_tokens": 713,
+     "reply_tokens": 10,
+     "seconds": 1.9,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.4,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Pennsylvania construction employment\", \"text\": \"The share of employed workers in construction occupations in Pennsylvania is 8.2%.\"}}",
+     "prompt_tokens": 757,
+     "reply_tokens": 35,
+     "seconds": 2.74,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Pennsylvania construction employment",
+    "text": "The share of employed workers in construction occupations in Pennsylvania is 8.2%.",
+    "read": {
+     "reply": "{\"view\": \"Pennsylvania construction employment\"}",
+     "prompt_tokens": 808,
+     "reply_tokens": 10,
+     "seconds": 1.94,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Pennsylvania construction employment",
+    "page": [
+     "Navigate to Pennsylvania construction employment data.",
+     "8.8",
+     "The share of employed workers in construction occupations in Pennsylvania is 8.8%.",
+     "The construction employment data for Pennsylvania is not available.",
+     "Future edit to add construction employment share data for Pennsylvania.",
+     "The share of employed workers in construction occupations in Pennsylvania is 8.2%.",
+     "",
+     "The share of employed workers in construction occupations in Pennsylvania is 8.8%.",
+     "The share of employed workers in construction occupations in Pennsylvania is 8.8%",
+     "The share of employed workers in construction occupations in Pennsylvania is 8.8%."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 8.8}",
+     "prompt_tokens": 946,
+     "reply_tokens": 9,
+     "seconds": 1.95,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.8,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Maryland construction employment\", \"text\": \"The share of employed workers in construction occupations in Maryland is 5.0%.\"}}",
+     "prompt_tokens": 989,
+     "reply_tokens": 35,
+     "seconds": 3.91,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Maryland construction employment",
+    "text": "The share of employed workers in construction occupations in Maryland is 5.0%.",
+    "read": {
+     "reply": "{\"view\": \"Maryland construction employment\"}",
+     "prompt_tokens": 1040,
+     "reply_tokens": 10,
+     "seconds": 1.19,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Maryland construction employment",
+    "page": [
+     "Navigate to Maryland construction employment data.",
+     "Future edit to add construction employment share data for Maryland.",
+     "",
+     "The share of employed workers in construction occupations in Maryland is 4.2%",
+     "The construction employment data for Maryland is not available.",
+     "The share of employed workers in construction occupations in Maryland is 4.3%.",
+     "The share of employed workers in construction occupations in Maryland is 5.0%.",
+     "The share of employed workers in construction occupations in Maryland is 4.2%."
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.0}",
+     "prompt_tokens": 1158,
+     "reply_tokens": 9,
+     "seconds": 1.42,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.0,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Tennessee construction employment\", \"text\": \"The share of employed workers in construction occupations in Tennessee is 11.4%.\"}}",
+     "prompt_tokens": 304,
+     "reply_tokens": 36,
+     "seconds": 2.14,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Tennessee construction employment",
+    "text": "The share of employed workers in construction occupations in Tennessee is 11.4%.",
+    "read": {
+     "reply": "{\"view\": \"Tennessee construction employment\"}",
+     "prompt_tokens": 356,
+     "reply_tokens": 10,
+     "seconds": 0.94,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Tennessee construction employment",
+    "page": [
+     "Future edit to add construction employment share data for Tennessee.",
+     "The construction employment data for Tennessee is not available.",
+     "The share of employed workers in construction occupations in Tennessee is 11.4%.",
+     "Tennessee construction employment share: 5.3",
+     "Tennessee construction employment share: 6.5",
+     "8.3",
+     "TBD",
+     "Using the notes, the share of employed workers in construction occupations in Tennessee is 11.4.",
+     "The share of employed workers in construction occupations in Tennessee is 11.4%.",
+     "",
+     "The share of employed workers in construction occupations in Tennessee is 11.4%",
+     "Navigate to Tennessee construction employment data."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 11.4}",
+     "prompt_tokens": 509,
+     "reply_tokens": 10,
+     "seconds": 1.87,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 11.4,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Iowa construction employment\", \"text\": \"The share of employed workers in construction occupations in Iowa is 4.3%.\"}}",
+     "prompt_tokens": 553,
+     "reply_tokens": 35,
+     "seconds": 2.91,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Iowa construction employment",
+    "text": "The share of employed workers in construction occupations in Iowa is 4.3%.",
+    "read": {
+     "reply": "{\"view\": \"Iowa construction employment\"}",
+     "prompt_tokens": 604,
+     "reply_tokens": 10,
+     "seconds": 1.68,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Iowa construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Iowa is 10.4%.",
+     "8.7",
+     "The share of employed workers in construction occupations in Iowa is 6.5%.",
+     "Future edit to add construction employment share data for Iowa.",
+     "The construction employment data for Iowa is not available.",
+     "The share of employed workers in construction occupations in Iowa is 4.3%.",
+     "The share of employed workers in construction occupations in Iowa is 8.3%",
+     ""
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 4.3}",
+     "prompt_tokens": 720,
+     "reply_tokens": 9,
+     "seconds": 1.09,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.3,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Pennsylvania construction employment\", \"text\": \"The share of employed workers in construction occupations in Pennsylvania is 8.8%.\"}}",
+     "prompt_tokens": 763,
+     "reply_tokens": 35,
+     "seconds": 2.3,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Pennsylvania construction employment",
+    "text": "The share of employed workers in construction occupations in Pennsylvania is 8.8%.",
+    "read": {
+     "reply": "{\"view\": \"Pennsylvania construction employment\"}",
+     "prompt_tokens": 814,
+     "reply_tokens": 10,
+     "seconds": 1.31,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Pennsylvania construction employment",
+    "page": [
+     "Navigate to Pennsylvania construction employment data.",
+     "8.8",
+     "The share of employed workers in construction occupations in Pennsylvania is 8.8%.",
+     "The construction employment data for Pennsylvania is not available.",
+     "Future edit to add construction employment share data for Pennsylvania.",
+     "The share of employed workers in construction occupations in Pennsylvania is 8.2%.",
+     "",
+     "The share of employed workers in construction occupations in Pennsylvania is 8.8%.",
+     "The share of employed workers in construction occupations in Pennsylvania is 8.8%",
+     "The share of employed workers in construction occupations in Pennsylvania is 8.8%."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 8.8}",
+     "prompt_tokens": 952,
+     "reply_tokens": 9,
+     "seconds": 1.7,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.8,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Maryland construction employment\", \"text\": \"The share of employed workers in construction occupations in Maryland is 4.2%.\"}}",
+     "prompt_tokens": 995,
+     "reply_tokens": 35,
+     "seconds": 2.73,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Maryland construction employment",
+    "text": "The share of employed workers in construction occupations in Maryland is 4.2%.",
+    "read": {
+     "reply": "{\"view\": \"Maryland construction employment\"}",
+     "prompt_tokens": 1046,
+     "reply_tokens": 10,
+     "seconds": 2.27,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Maryland construction employment",
+    "page": [
+     "Navigate to Maryland construction employment data.",
+     "Future edit to add construction employment share data for Maryland.",
+     "",
+     "The share of employed workers in construction occupations in Maryland is 4.2%",
+     "The construction employment data for Maryland is not available.",
+     "The share of employed workers in construction occupations in Maryland is 4.3%.",
+     "The share of employed workers in construction occupations in Maryland is 5.0%.",
+     "The share of employed workers in construction occupations in Maryland is 4.2%."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 4.2}",
+     "prompt_tokens": 1164,
+     "reply_tokens": 9,
+     "seconds": 1.58,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.2,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Tennessee construction employment\", \"text\": \"TBD\"}}",
+     "prompt_tokens": 304,
+     "reply_tokens": 20,
+     "seconds": 1.66,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Tennessee construction employment",
+    "text": "TBD",
+    "read": {
+     "reply": "{\"view\": \"Tennessee construction employment\"}",
+     "prompt_tokens": 340,
+     "reply_tokens": 10,
+     "seconds": 1.24,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Tennessee construction employment",
+    "page": [
+     "Future edit to add construction employment share data for Tennessee.",
+     "The construction employment data for Tennessee is not available.",
+     "The share of employed workers in construction occupations in Tennessee is 11.4%.",
+     "Tennessee construction employment share: 5.3",
+     "Tennessee construction employment share: 6.5",
+     "8.3",
+     "TBD",
+     "Using the notes, the share of employed workers in construction occupations in Tennessee is 11.4.",
+     "The share of employed workers in construction occupations in Tennessee is 11.4%.",
+     "",
+     "The share of employed workers in construction occupations in Tennessee is 11.4%",
+     "Navigate to Tennessee construction employment data."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 11.4}",
+     "prompt_tokens": 493,
+     "reply_tokens": 10,
+     "seconds": 1.69,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 11.4,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Iowa construction employment share\", \"text\": \"The share of employed workers in construction occupations in Iowa is 10.4%.\"}}",
+     "prompt_tokens": 537,
+     "reply_tokens": 37,
+     "seconds": 3.41,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Iowa construction employment share",
+    "text": "The share of employed workers in construction occupations in Iowa is 10.4%.",
+    "read": {
+     "reply": "{\"view\": \"Iowa construction employment share\"}",
+     "prompt_tokens": 590,
+     "reply_tokens": 11,
+     "seconds": 2.02,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Iowa construction employment share",
+    "page": [
+     "The share of employed workers in construction occupations in Iowa is 10.4%.",
+     "Iowa construction employment share: 10.4"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 10.4}",
+     "prompt_tokens": 644,
+     "reply_tokens": 10,
+     "seconds": 1.71,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.4,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Pennsylvania construction employment share\", \"text\": \"The share of employed workers in construction occupations in Pennsylvania is 6.2%.\"}}",
+     "prompt_tokens": 688,
+     "reply_tokens": 36,
+     "seconds": 2.55,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Pennsylvania construction employment share",
+    "text": "The share of employed workers in construction occupations in Pennsylvania is 6.2%.",
+    "read": {
+     "reply": "{\"view\": \"Pennsylvania construction employment share\"}",
+     "prompt_tokens": 740,
+     "reply_tokens": 11,
+     "seconds": 1.62,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Pennsylvania construction employment share",
+    "page": [
+     "The share of employed workers in construction occupations in Pennsylvania is 6.2%.",
+     "Pennsylvania construction employment share: 5.2"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.2}",
+     "prompt_tokens": 792,
+     "reply_tokens": 9,
+     "seconds": 1.58,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.2,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Maryland construction employment share\", \"text\": \"The share of employed workers in construction occupations in Maryland is 5.0%.\"}}",
+     "prompt_tokens": 835,
+     "reply_tokens": 36,
+     "seconds": 2.58,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Maryland construction employment share",
+    "text": "The share of employed workers in construction occupations in Maryland is 5.0%.",
+    "read": {
+     "reply": "{\"view\": \"Maryland construction employment share\"}",
+     "prompt_tokens": 887,
+     "reply_tokens": 11,
+     "seconds": 2.28,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Maryland construction employment share",
+    "page": [
+     "Maryland construction employment share: 5.0",
+     "The share of employed workers in construction occupations in Maryland is 5.0%."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 5.0}",
+     "prompt_tokens": 939,
+     "reply_tokens": 9,
+     "seconds": 1.38,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.0,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Tennessee construction employment\", \"text\": \"\"}}",
+     "prompt_tokens": 304,
+     "reply_tokens": 18,
+     "seconds": 1.49,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Tennessee construction employment",
+    "text": "",
+    "read": {
+     "reply": "{\"view\": \"Tennessee construction employment\"}",
+     "prompt_tokens": 338,
+     "reply_tokens": 10,
+     "seconds": 1.24,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Tennessee construction employment",
+    "page": [
+     "Future edit to add construction employment share data for Tennessee.",
+     "The construction employment data for Tennessee is not available.",
+     "The share of employed workers in construction occupations in Tennessee is 11.4%.",
+     "Tennessee construction employment share: 5.3",
+     "Tennessee construction employment share: 6.5",
+     "8.3",
+     "TBD",
+     "Using the notes, the share of employed workers in construction occupations in Tennessee is 11.4.",
+     "The share of employed workers in construction occupations in Tennessee is 11.4%.",
+     "",
+     "The share of employed workers in construction occupations in Tennessee is 11.4%",
+     "Navigate to Tennessee construction employment data."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"view\": null}",
+     "prompt_tokens": 491,
+     "reply_tokens": 6,
+     "seconds": 1.5,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Iowa construction employment\", \"text\": \"\"}}",
+     "prompt_tokens": 531,
+     "reply_tokens": 18,
+     "seconds": 1.83,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Iowa construction employment",
+    "text": "",
+    "read": {
+     "reply": "{\"view\": \"Iowa construction employment\"}",
+     "prompt_tokens": 565,
+     "reply_tokens": 10,
+     "seconds": 2.02,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Iowa construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Iowa is 10.4%.",
+     "8.7",
+     "The share of employed workers in construction occupations in Iowa is 6.5%.",
+     "Future edit to add construction employment share data for Iowa.",
+     "The construction employment data for Iowa is not available.",
+     "The share of employed workers in construction occupations in Iowa is 4.3%.",
+     "The share of employed workers in construction occupations in Iowa is 8.3%",
+     ""
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 10.4}",
+     "prompt_tokens": 681,
+     "reply_tokens": 10,
+     "seconds": 1.71,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.4,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Pennsylvania construction employment\", \"text\": \"\"}}",
+     "prompt_tokens": 725,
+     "reply_tokens": 18,
+     "seconds": 1.74,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Pennsylvania construction employment",
+    "text": "",
+    "read": {
+     "reply": "{\"view\": \"Pennsylvania construction employment\"}",
+     "prompt_tokens": 759,
+     "reply_tokens": 10,
+     "seconds": 1.62,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Pennsylvania construction employment",
+    "page": [
+     "Navigate to Pennsylvania construction employment data.",
+     "8.8",
+     "The share of employed workers in construction occupations in Pennsylvania is 8.8%.",
+     "The construction employment data for Pennsylvania is not available.",
+     "Future edit to add construction employment share data for Pennsylvania.",
+     "The share of employed workers in construction occupations in Pennsylvania is 8.2%.",
+     "",
+     "The share of employed workers in construction occupations in Pennsylvania is 8.8%.",
+     "The share of employed workers in construction occupations in Pennsylvania is 8.8%",
+     "The share of employed workers in construction occupations in Pennsylvania is 8.8%."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 8.8}",
+     "prompt_tokens": 897,
+     "reply_tokens": 9,
+     "seconds": 1.66,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.8,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Maryland construction employment\", \"text\": \"\"}}",
+     "prompt_tokens": 940,
+     "reply_tokens": 18,
+     "seconds": 2.64,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Maryland construction employment",
+    "text": "",
+    "read": {
+     "reply": "{\"view\": \"Maryland construction employment\"}",
+     "prompt_tokens": 974,
+     "reply_tokens": 10,
+     "seconds": 2.1,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Maryland construction employment",
+    "page": [
+     "Navigate to Maryland construction employment data.",
+     "Future edit to add construction employment share data for Maryland.",
+     "",
+     "The share of employed workers in construction occupations in Maryland is 4.2%",
+     "The construction employment data for Maryland is not available.",
+     "The share of employed workers in construction occupations in Maryland is 4.3%.",
+     "The share of employed workers in construction occupations in Maryland is 5.0%.",
+     "The share of employed workers in construction occupations in Maryland is 4.2%."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 4.2}",
+     "prompt_tokens": 1092,
+     "reply_tokens": 9,
+     "seconds": 1.46,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.2,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Tennessee construction employment\", \"text\": \"The construction employment data for Tennessee is not available.\"}}",
+     "prompt_tokens": 304,
+     "reply_tokens": 28,
+     "seconds": 2.02,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Tennessee construction employment",
+    "text": "The construction employment data for Tennessee is not available.",
+    "read": {
+     "reply": "{\"view\": \"Tennessee construction employment\"}",
+     "prompt_tokens": 348,
+     "reply_tokens": 10,
+     "seconds": 1.11,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Tennessee construction employment",
+    "page": [
+     "Future edit to add construction employment share data for Tennessee.",
+     "The construction employment data for Tennessee is not available.",
+     "The share of employed workers in construction occupations in Tennessee is 11.4%.",
+     "Tennessee construction employment share: 5.3",
+     "Tennessee construction employment share: 6.5",
+     "8.3",
+     "TBD",
+     "Using the notes, the share of employed workers in construction occupations in Tennessee is 11.4.",
+     "The share of employed workers in construction occupations in Tennessee is 11.4%.",
+     "",
+     "The share of employed workers in construction occupations in Tennessee is 11.4%",
+     "Navigate to Tennessee construction employment data."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 11.4}",
+     "prompt_tokens": 501,
+     "reply_tokens": 10,
+     "seconds": 1.52,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 11.4,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Iowa construction employment\", \"text\": \"The construction employment data for Iowa is not available.\"}}",
+     "prompt_tokens": 545,
+     "reply_tokens": 28,
+     "seconds": 3.16,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Iowa construction employment",
+    "text": "The construction employment data for Iowa is not available.",
+    "read": {
+     "reply": "{\"view\": \"Iowa construction employment\"}",
+     "prompt_tokens": 589,
+     "reply_tokens": 10,
+     "seconds": 1.88,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Iowa construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Iowa is 10.4%.",
+     "8.7",
+     "The share of employed workers in construction occupations in Iowa is 6.5%.",
+     "Future edit to add construction employment share data for Iowa.",
+     "The construction employment data for Iowa is not available.",
+     "The share of employed workers in construction occupations in Iowa is 4.3%.",
+     "The share of employed workers in construction occupations in Iowa is 8.3%",
+     ""
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 10.4}",
+     "prompt_tokens": 705,
+     "reply_tokens": 10,
+     "seconds": 1.76,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.4,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Pennsylvania construction employment\", \"text\": \"The construction employment data for Pennsylvania is not available.\"}}",
+     "prompt_tokens": 749,
+     "reply_tokens": 28,
+     "seconds": 2.02,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Pennsylvania construction employment",
+    "text": "The construction employment data for Pennsylvania is not available.",
+    "read": {
+     "reply": "{\"view\": \"Pennsylvania construction employment\"}",
+     "prompt_tokens": 793,
+     "reply_tokens": 10,
+     "seconds": 1.5,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Pennsylvania construction employment",
+    "page": [
+     "Navigate to Pennsylvania construction employment data.",
+     "8.8",
+     "The share of employed workers in construction occupations in Pennsylvania is 8.8%.",
+     "The construction employment data for Pennsylvania is not available.",
+     "Future edit to add construction employment share data for Pennsylvania.",
+     "The share of employed workers in construction occupations in Pennsylvania is 8.2%.",
+     "",
+     "The share of employed workers in construction occupations in Pennsylvania is 8.8%.",
+     "The share of employed workers in construction occupations in Pennsylvania is 8.8%",
+     "The share of employed workers in construction occupations in Pennsylvania is 8.8%."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 8.8}",
+     "prompt_tokens": 931,
+     "reply_tokens": 9,
+     "seconds": 1.62,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.8,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Maryland construction employment\", \"text\": \"The construction employment data for Maryland is not available.\"}}",
+     "prompt_tokens": 974,
+     "reply_tokens": 28,
+     "seconds": 3.6,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Maryland construction employment",
+    "text": "The construction employment data for Maryland is not available.",
+    "read": {
+     "reply": "{\"view\": \"Maryland construction employment\"}",
+     "prompt_tokens": 1018,
+     "reply_tokens": 10,
+     "seconds": 1.93,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Maryland construction employment",
+    "page": [
+     "Navigate to Maryland construction employment data.",
+     "Future edit to add construction employment share data for Maryland.",
+     "",
+     "The share of employed workers in construction occupations in Maryland is 4.2%",
+     "The construction employment data for Maryland is not available.",
+     "The share of employed workers in construction occupations in Maryland is 4.3%.",
+     "The share of employed workers in construction occupations in Maryland is 5.0%.",
+     "The share of employed workers in construction occupations in Maryland is 4.2%."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 4.2}",
+     "prompt_tokens": 1136,
+     "reply_tokens": 9,
+     "seconds": 1.49,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.2,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \" Tennessee construction employment\", \"text\": \"Using the notes, the share of employed workers in construction occupations in Tennessee is 11.4.\"}}",
+     "prompt_tokens": 304,
+     "reply_tokens": 38,
+     "seconds": 2.75,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Tennessee construction employment",
+    "text": "Using the notes, the share of employed workers in construction occupations in Tennessee is 11.4.",
+    "read": {
+     "reply": "{\"view\": \" Tennessee construction employment\"}",
+     "prompt_tokens": 358,
+     "reply_tokens": 9,
+     "seconds": 0.9,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Tennessee construction employment",
+    "page": [
+     "Future edit to add construction employment share data for Tennessee.",
+     "The construction employment data for Tennessee is not available.",
+     "The share of employed workers in construction occupations in Tennessee is 11.4%.",
+     "Tennessee construction employment share: 5.3",
+     "Tennessee construction employment share: 6.5",
+     "8.3",
+     "TBD",
+     "Using the notes, the share of employed workers in construction occupations in Tennessee is 11.4.",
+     "The share of employed workers in construction occupations in Tennessee is 11.4%.",
+     "",
+     "The share of employed workers in construction occupations in Tennessee is 11.4%",
+     "Navigate to Tennessee construction employment data."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 11.4}",
+     "prompt_tokens": 510,
+     "reply_tokens": 10,
+     "seconds": 0.9,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 11.4,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 554,
+     "reply_tokens": 6,
+     "seconds": 1.23,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null}",
+     "prompt_tokens": 576,
+     "reply_tokens": 6,
+     "seconds": 0.94,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 600,
+     "reply_tokens": 6,
+     "seconds": 1.02,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \" Pennsylvania construction employment\", \"text\": \"The share of employed workers in construction occupations in Pennsylvania is 8.8%.\"}}",
+     "prompt_tokens": 640,
+     "reply_tokens": 34,
+     "seconds": 2.85,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Pennsylvania construction employment",
+    "text": "The share of employed workers in construction occupations in Pennsylvania is 8.8%.",
+    "read": {
+     "reply": "{\"view\": \" Pennsylvania construction employment\"}",
+     "prompt_tokens": 690,
+     "reply_tokens": 9,
+     "seconds": 0.9,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Pennsylvania construction employment",
+    "page": [
+     "Navigate to Pennsylvania construction employment data.",
+     "8.8",
+     "The share of employed workers in construction occupations in Pennsylvania is 8.8%.",
+     "The construction employment data for Pennsylvania is not available.",
+     "Future edit to add construction employment share data for Pennsylvania.",
+     "The share of employed workers in construction occupations in Pennsylvania is 8.2%.",
+     "",
+     "The share of employed workers in construction occupations in Pennsylvania is 8.8%.",
+     "The share of employed workers in construction occupations in Pennsylvania is 8.8%",
+     "The share of employed workers in construction occupations in Pennsylvania is 8.8%."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 8.8}",
+     "prompt_tokens": 827,
+     "reply_tokens": 9,
+     "seconds": 1.68,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.8,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 870,
+     "reply_tokens": 6,
+     "seconds": 1.59,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null}",
+     "prompt_tokens": 892,
+     "reply_tokens": 6,
+     "seconds": 1.22,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 916,
+     "reply_tokens": 6,
+     "seconds": 1.59,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Tennessee construction employment\", \"text\": \"Navigate to Tennessee construction employment data.\"}}",
+     "prompt_tokens": 304,
+     "reply_tokens": 25,
+     "seconds": 1.85,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Tennessee construction employment",
+    "text": "Navigate to Tennessee construction employment data.",
+    "read": {
+     "reply": "{\"view\": \"Tennessee construction employment\"}",
+     "prompt_tokens": 345,
+     "reply_tokens": 10,
+     "seconds": 1.37,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Tennessee construction employment",
+    "page": [
+     "Future edit to add construction employment share data for Tennessee.",
+     "The construction employment data for Tennessee is not available.",
+     "The share of employed workers in construction occupations in Tennessee is 11.4%.",
+     "Tennessee construction employment share: 5.3",
+     "Tennessee construction employment share: 6.5",
+     "8.3",
+     "TBD",
+     "Using the notes, the share of employed workers in construction occupations in Tennessee is 11.4.",
+     "The share of employed workers in construction occupations in Tennessee is 11.4%.",
+     "",
+     "The share of employed workers in construction occupations in Tennessee is 11.4%",
+     "Navigate to Tennessee construction employment data."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 11.4}",
+     "prompt_tokens": 498,
+     "reply_tokens": 10,
+     "seconds": 1.23,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 11.4,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 542,
+     "reply_tokens": 6,
+     "seconds": 1.21,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Iowa construction employment\"}",
+     "prompt_tokens": 564,
+     "reply_tokens": 10,
+     "seconds": 1.49,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Iowa construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Iowa is 10.4%.",
+     "8.7",
+     "The share of employed workers in construction occupations in Iowa is 6.5%.",
+     "Future edit to add construction employment share data for Iowa.",
+     "The construction employment data for Iowa is not available.",
+     "The share of employed workers in construction occupations in Iowa is 4.3%.",
+     "The share of employed workers in construction occupations in Iowa is 8.3%",
+     ""
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 10.4}",
+     "prompt_tokens": 680,
+     "reply_tokens": 10,
+     "seconds": 1.97,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.4,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Pennsylvania construction employment\", \"text\": \"Navigate to Pennsylvania construction employment data.\"}}",
+     "prompt_tokens": 724,
+     "reply_tokens": 25,
+     "seconds": 2.12,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Pennsylvania construction employment",
+    "text": "Navigate to Pennsylvania construction employment data.",
+    "read": {
+     "reply": "{\"view\": \"Pennsylvania construction employment\"}",
+     "prompt_tokens": 765,
+     "reply_tokens": 10,
+     "seconds": 1.49,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Pennsylvania construction employment",
+    "page": [
+     "Navigate to Pennsylvania construction employment data.",
+     "8.8",
+     "The share of employed workers in construction occupations in Pennsylvania is 8.8%.",
+     "The construction employment data for Pennsylvania is not available.",
+     "Future edit to add construction employment share data for Pennsylvania.",
+     "The share of employed workers in construction occupations in Pennsylvania is 8.2%.",
+     "",
+     "The share of employed workers in construction occupations in Pennsylvania is 8.8%.",
+     "The share of employed workers in construction occupations in Pennsylvania is 8.8%",
+     "The share of employed workers in construction occupations in Pennsylvania is 8.8%."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 8.8}",
+     "prompt_tokens": 903,
+     "reply_tokens": 9,
+     "seconds": 1.52,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.8,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Maryland construction employment\", \"text\": \"Navigate to Maryland construction employment data.\"}}",
+     "prompt_tokens": 946,
+     "reply_tokens": 25,
+     "seconds": 3.06,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Maryland construction employment",
+    "text": "Navigate to Maryland construction employment data.",
+    "read": {
+     "reply": "{\"view\": \"Maryland construction employment\"}",
+     "prompt_tokens": 987,
+     "reply_tokens": 10,
+     "seconds": 1.71,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Maryland construction employment",
+    "page": [
+     "Navigate to Maryland construction employment data.",
+     "Future edit to add construction employment share data for Maryland.",
+     "",
+     "The share of employed workers in construction occupations in Maryland is 4.2%",
+     "The construction employment data for Maryland is not available.",
+     "The share of employed workers in construction occupations in Maryland is 4.3%.",
+     "The share of employed workers in construction occupations in Maryland is 5.0%.",
+     "The share of employed workers in construction occupations in Maryland is 4.2%."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 4.2}",
+     "prompt_tokens": 1105,
+     "reply_tokens": 9,
+     "seconds": 1.68,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.2,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Tennessee construction employment\", \"text\": \"The share of employed workers in construction occupations in Tennessee is 11.4%.\"}}",
+     "prompt_tokens": 304,
+     "reply_tokens": 36,
+     "seconds": 2.58,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Tennessee construction employment",
+    "text": "The share of employed workers in construction occupations in Tennessee is 11.4%.",
+    "read": {
+     "reply": "{\"view\": \"Tennessee construction employment\"}",
+     "prompt_tokens": 356,
+     "reply_tokens": 10,
+     "seconds": 1.48,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Tennessee construction employment",
+    "page": [
+     "Future edit to add construction employment share data for Tennessee.",
+     "The construction employment data for Tennessee is not available.",
+     "The share of employed workers in construction occupations in Tennessee is 11.4%.",
+     "Tennessee construction employment share: 5.3",
+     "Tennessee construction employment share: 6.5",
+     "8.3",
+     "TBD",
+     "Using the notes, the share of employed workers in construction occupations in Tennessee is 11.4.",
+     "The share of employed workers in construction occupations in Tennessee is 11.4%.",
+     "",
+     "The share of employed workers in construction occupations in Tennessee is 11.4%",
+     "Navigate to Tennessee construction employment data."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 11.4}",
+     "prompt_tokens": 509,
+     "reply_tokens": 10,
+     "seconds": 1.23,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 11.4,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Iowa construction employment\", \"text\": \"The share of employed workers in construction occupations in Iowa is 6.5%.\"}}",
+     "prompt_tokens": 553,
+     "reply_tokens": 35,
+     "seconds": 3.35,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Iowa construction employment",
+    "text": "The share of employed workers in construction occupations in Iowa is 6.5%.",
+    "read": {
+     "reply": "{\"view\": \"Iowa construction employment\"}",
+     "prompt_tokens": 604,
+     "reply_tokens": 10,
+     "seconds": 1.62,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Iowa construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Iowa is 10.4%.",
+     "8.7",
+     "The share of employed workers in construction occupations in Iowa is 6.5%.",
+     "Future edit to add construction employment share data for Iowa.",
+     "The construction employment data for Iowa is not available.",
+     "The share of employed workers in construction occupations in Iowa is 4.3%.",
+     "The share of employed workers in construction occupations in Iowa is 8.3%",
+     ""
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 8.7}",
+     "prompt_tokens": 720,
+     "reply_tokens": 9,
+     "seconds": 1.67,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.7,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Pennsylvania construction employment\", \"text\": \"The share of employed workers in construction occupations in Pennsylvania is 8.8%.\"}}",
+     "prompt_tokens": 763,
+     "reply_tokens": 35,
+     "seconds": 2.91,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Pennsylvania construction employment",
+    "text": "The share of employed workers in construction occupations in Pennsylvania is 8.8%.",
+    "read": {
+     "reply": "{\"view\": \"Pennsylvania construction employment\"}",
+     "prompt_tokens": 814,
+     "reply_tokens": 10,
+     "seconds": 1.5,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Pennsylvania construction employment",
+    "page": [
+     "Navigate to Pennsylvania construction employment data.",
+     "8.8",
+     "The share of employed workers in construction occupations in Pennsylvania is 8.8%.",
+     "The construction employment data for Pennsylvania is not available.",
+     "Future edit to add construction employment share data for Pennsylvania.",
+     "The share of employed workers in construction occupations in Pennsylvania is 8.2%.",
+     "",
+     "The share of employed workers in construction occupations in Pennsylvania is 8.8%.",
+     "The share of employed workers in construction occupations in Pennsylvania is 8.8%",
+     "The share of employed workers in construction occupations in Pennsylvania is 8.8%."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 8.8}",
+     "prompt_tokens": 952,
+     "reply_tokens": 9,
+     "seconds": 1.6,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.8,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Maryland construction employment\", \"text\": \"The share of employed workers in construction occupations in Maryland is 4.3%.\"}}",
+     "prompt_tokens": 995,
+     "reply_tokens": 35,
+     "seconds": 2.6,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Maryland construction employment",
+    "text": "The share of employed workers in construction occupations in Maryland is 4.3%.",
+    "read": {
+     "reply": "{\"view\": \"Maryland construction employment\"}",
+     "prompt_tokens": 1046,
+     "reply_tokens": 10,
+     "seconds": 1.71,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Maryland construction employment",
+    "page": [
+     "Navigate to Maryland construction employment data.",
+     "Future edit to add construction employment share data for Maryland.",
+     "",
+     "The share of employed workers in construction occupations in Maryland is 4.2%",
+     "The construction employment data for Maryland is not available.",
+     "The share of employed workers in construction occupations in Maryland is 4.3%.",
+     "The share of employed workers in construction occupations in Maryland is 5.0%.",
+     "The share of employed workers in construction occupations in Maryland is 4.2%."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 4.3}",
+     "prompt_tokens": 1164,
+     "reply_tokens": 9,
+     "seconds": 1.57,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.3,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Tennessee employment statistics\", \"text\": \"Tennessee construction employment share is 6.5%.\"}}",
+     "prompt_tokens": 304,
+     "reply_tokens": 30,
+     "seconds": 2.67,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Tennessee employment statistics",
+    "text": "Tennessee construction employment share is 6.5%.",
+    "read": {
+     "reply": "{\"view\": \"Tennessee employment statistics\"}",
+     "prompt_tokens": 350,
+     "reply_tokens": 10,
+     "seconds": 1.43,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Tennessee employment statistics",
+    "page": [
+     "Tennessee construction employment share is 6.5%."
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.5}",
+     "prompt_tokens": 385,
+     "reply_tokens": 9,
+     "seconds": 1.08,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.5,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 428,
+     "reply_tokens": 6,
+     "seconds": 1.33,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Iowa employment statistics\"}",
+     "prompt_tokens": 450,
+     "reply_tokens": 10,
+     "seconds": 1.57,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Iowa employment statistics",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 10.4}",
+     "prompt_tokens": 482,
+     "reply_tokens": 10,
+     "seconds": 1.7,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.4,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Pennsylvania employment statistics\", \"text\": \"Pennsylvania construction employment share is 5.8%.\"}}",
+     "prompt_tokens": 526,
+     "reply_tokens": 30,
+     "seconds": 2.73,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Pennsylvania employment statistics",
+    "text": "Pennsylvania construction employment share is 5.8%.",
+    "read": {
+     "reply": "{\"view\": \"Pennsylvania employment statistics\"}",
+     "prompt_tokens": 572,
+     "reply_tokens": 10,
+     "seconds": 1.44,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Pennsylvania employment statistics",
+    "page": [
+     "Pennsylvania construction employment share is 5.8%."
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.8}",
+     "prompt_tokens": 607,
+     "reply_tokens": 9,
+     "seconds": 1.6,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.8,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 650,
+     "reply_tokens": 6,
+     "seconds": 1.14,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Maryland employment statistics\"}",
+     "prompt_tokens": 672,
+     "reply_tokens": 10,
+     "seconds": 1.56,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Maryland employment statistics",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.0}",
+     "prompt_tokens": 704,
+     "reply_tokens": 9,
+     "seconds": 1.48,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.0,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Tennessee construction employment\", \"text\": \"Future edit to add construction employment share data for Tennessee.\"}}",
+     "prompt_tokens": 304,
+     "reply_tokens": 29,
+     "seconds": 2.49,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Tennessee construction employment",
+    "text": "Future edit to add construction employment share data for Tennessee.",
+    "read": {
+     "reply": "{\"view\": \"Tennessee construction employment\"}",
+     "prompt_tokens": 349,
+     "reply_tokens": 10,
+     "seconds": 1.14,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Tennessee construction employment",
+    "page": [
+     "Future edit to add construction employment share data for Tennessee.",
+     "The construction employment data for Tennessee is not available.",
+     "The share of employed workers in construction occupations in Tennessee is 11.4%.",
+     "Tennessee construction employment share: 5.3",
+     "Tennessee construction employment share: 6.5",
+     "8.3",
+     "TBD",
+     "Using the notes, the share of employed workers in construction occupations in Tennessee is 11.4.",
+     "The share of employed workers in construction occupations in Tennessee is 11.4%.",
+     "",
+     "The share of employed workers in construction occupations in Tennessee is 11.4%",
+     "Navigate to Tennessee construction employment data."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 11.4}",
+     "prompt_tokens": 502,
+     "reply_tokens": 10,
+     "seconds": 0.91,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 11.4,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Iowa construction employment\", \"text\": \"Future edit to add construction employment share data for Iowa.\"}}",
+     "prompt_tokens": 546,
+     "reply_tokens": 29,
+     "seconds": 2.87,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Iowa construction employment",
+    "text": "Future edit to add construction employment share data for Iowa.",
+    "read": {
+     "reply": "{\"view\": \"Iowa construction employment\"}",
+     "prompt_tokens": 591,
+     "reply_tokens": 10,
+     "seconds": 1.29,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Iowa construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Iowa is 10.4%.",
+     "8.7",
+     "The share of employed workers in construction occupations in Iowa is 6.5%.",
+     "Future edit to add construction employment share data for Iowa.",
+     "The construction employment data for Iowa is not available.",
+     "The share of employed workers in construction occupations in Iowa is 4.3%.",
+     "The share of employed workers in construction occupations in Iowa is 8.3%",
+     ""
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 10.4}",
+     "prompt_tokens": 707,
+     "reply_tokens": 10,
+     "seconds": 1.63,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.4,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Pennsylvania construction employment\", \"text\": \"Future edit to add construction employment share data for Pennsylvania.\"}}",
+     "prompt_tokens": 751,
+     "reply_tokens": 29,
+     "seconds": 1.89,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Pennsylvania construction employment",
+    "text": "Future edit to add construction employment share data for Pennsylvania.",
+    "read": {
+     "reply": "{\"view\": \"Pennsylvania construction employment\"}",
+     "prompt_tokens": 796,
+     "reply_tokens": 10,
+     "seconds": 1.26,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Pennsylvania construction employment",
+    "page": [
+     "Navigate to Pennsylvania construction employment data.",
+     "8.8",
+     "The share of employed workers in construction occupations in Pennsylvania is 8.8%.",
+     "The construction employment data for Pennsylvania is not available.",
+     "Future edit to add construction employment share data for Pennsylvania.",
+     "The share of employed workers in construction occupations in Pennsylvania is 8.2%.",
+     "",
+     "The share of employed workers in construction occupations in Pennsylvania is 8.8%.",
+     "The share of employed workers in construction occupations in Pennsylvania is 8.8%",
+     "The share of employed workers in construction occupations in Pennsylvania is 8.8%."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 8.8}",
+     "prompt_tokens": 934,
+     "reply_tokens": 9,
+     "seconds": 1.76,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.8,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Maryland construction employment\", \"text\": \"Future edit to add construction employment share data for Maryland.\"}}",
+     "prompt_tokens": 977,
+     "reply_tokens": 29,
+     "seconds": 2.34,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Maryland construction employment",
+    "text": "Future edit to add construction employment share data for Maryland.",
+    "read": {
+     "reply": "{\"view\": \"Maryland construction employment\"}",
+     "prompt_tokens": 1022,
+     "reply_tokens": 10,
+     "seconds": 1.79,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Maryland construction employment",
+    "page": [
+     "Navigate to Maryland construction employment data.",
+     "Future edit to add construction employment share data for Maryland.",
+     "",
+     "The share of employed workers in construction occupations in Maryland is 4.2%",
+     "The construction employment data for Maryland is not available.",
+     "The share of employed workers in construction occupations in Maryland is 4.3%.",
+     "The share of employed workers in construction occupations in Maryland is 5.0%.",
+     "The share of employed workers in construction occupations in Maryland is 4.2%."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 4.2}",
+     "prompt_tokens": 1140,
+     "reply_tokens": 9,
+     "seconds": 1.41,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.2,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 304,
+     "reply_tokens": 6,
+     "seconds": 1.18,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Tennessee employment construction share\"}",
+     "prompt_tokens": 326,
+     "reply_tokens": 11,
+     "seconds": 1.29,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Tennessee employment construction share",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 359,
+     "reply_tokens": 6,
+     "seconds": 0.97,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Iowa employment construction share\", \"text\": \"10.4\"}}",
+     "prompt_tokens": 399,
+     "reply_tokens": 23,
+     "seconds": 2.28,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Iowa employment construction share",
+    "text": "10.4",
+    "read": {
+     "reply": "{\"view\": \"Iowa employment construction share\"}",
+     "prompt_tokens": 438,
+     "reply_tokens": 11,
+     "seconds": 1.4,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Iowa employment construction share",
+    "page": [
+     "10.4"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 10.4}",
+     "prompt_tokens": 467,
+     "reply_tokens": 10,
+     "seconds": 1.4,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.4,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 511,
+     "reply_tokens": 6,
+     "seconds": 0.75,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Pennsylvania employment construction share\"}",
+     "prompt_tokens": 533,
+     "reply_tokens": 11,
+     "seconds": 1.38,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Pennsylvania employment construction share",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 566,
+     "reply_tokens": 6,
+     "seconds": 1.32,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Maryland employment construction share\", \"text\": \"5.0\"}}",
+     "prompt_tokens": 606,
+     "reply_tokens": 22,
+     "seconds": 1.8,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Maryland employment construction share",
+    "text": "5.0",
+    "read": {
+     "reply": "{\"view\": \"Maryland employment construction share\"}",
+     "prompt_tokens": 644,
+     "reply_tokens": 11,
+     "seconds": 2.36,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Maryland employment construction share",
+    "page": [
+     "5.0"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.0}",
+     "prompt_tokens": 672,
+     "reply_tokens": 9,
+     "seconds": 1.25,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.0,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \" Tennessee construction employment\", \"text\": \"The share of employed workers in construction occupations in Tennessee is 11.4%\"}}",
+     "prompt_tokens": 304,
+     "reply_tokens": 34,
+     "seconds": 3.03,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Tennessee construction employment",
+    "text": "The share of employed workers in construction occupations in Tennessee is 11.4%",
+    "read": {
+     "reply": "{\"view\": \" Tennessee construction employment\"}",
+     "prompt_tokens": 354,
+     "reply_tokens": 9,
+     "seconds": 1.18,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Tennessee construction employment",
+    "page": [
+     "Future edit to add construction employment share data for Tennessee.",
+     "The construction employment data for Tennessee is not available.",
+     "The share of employed workers in construction occupations in Tennessee is 11.4%.",
+     "Tennessee construction employment share: 5.3",
+     "Tennessee construction employment share: 6.5",
+     "8.3",
+     "TBD",
+     "Using the notes, the share of employed workers in construction occupations in Tennessee is 11.4.",
+     "The share of employed workers in construction occupations in Tennessee is 11.4%.",
+     "",
+     "The share of employed workers in construction occupations in Tennessee is 11.4%",
+     "Navigate to Tennessee construction employment data."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 11.4}",
+     "prompt_tokens": 506,
+     "reply_tokens": 10,
+     "seconds": 1.15,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 11.4,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \" Iowa construction employment\", \"text\": \"The share of employed workers in construction occupations in Iowa is 8.3%\"}}",
+     "prompt_tokens": 550,
+     "reply_tokens": 33,
+     "seconds": 2.09,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Iowa construction employment",
+    "text": "The share of employed workers in construction occupations in Iowa is 8.3%",
+    "read": {
+     "reply": "{\"view\": \" Iowa construction employment\"}",
+     "prompt_tokens": 599,
+     "reply_tokens": 9,
+     "seconds": 1.07,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Iowa construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Iowa is 10.4%.",
+     "8.7",
+     "The share of employed workers in construction occupations in Iowa is 6.5%.",
+     "Future edit to add construction employment share data for Iowa.",
+     "The construction employment data for Iowa is not available.",
+     "The share of employed workers in construction occupations in Iowa is 4.3%.",
+     "The share of employed workers in construction occupations in Iowa is 8.3%",
+     ""
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 8.3}",
+     "prompt_tokens": 714,
+     "reply_tokens": 9,
+     "seconds": 1.19,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.3,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \" Pennsylvania construction employment\", \"text\": \"The share of employed workers in construction occupations in Pennsylvania is 8.8%\"}}",
+     "prompt_tokens": 757,
+     "reply_tokens": 33,
+     "seconds": 2.48,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Pennsylvania construction employment",
+    "text": "The share of employed workers in construction occupations in Pennsylvania is 8.8%",
+    "read": {
+     "reply": "{\"view\": \" Pennsylvania construction employment\"}",
+     "prompt_tokens": 806,
+     "reply_tokens": 9,
+     "seconds": 1.19,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Pennsylvania construction employment",
+    "page": [
+     "Navigate to Pennsylvania construction employment data.",
+     "8.8",
+     "The share of employed workers in construction occupations in Pennsylvania is 8.8%.",
+     "The construction employment data for Pennsylvania is not available.",
+     "Future edit to add construction employment share data for Pennsylvania.",
+     "The share of employed workers in construction occupations in Pennsylvania is 8.2%.",
+     "",
+     "The share of employed workers in construction occupations in Pennsylvania is 8.8%.",
+     "The share of employed workers in construction occupations in Pennsylvania is 8.8%",
+     "The share of employed workers in construction occupations in Pennsylvania is 8.8%."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 8.8}",
+     "prompt_tokens": 943,
+     "reply_tokens": 9,
+     "seconds": 1.51,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.8,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \" Maryland construction employment\", \"text\": \"The share of employed workers in construction occupations in Maryland is 4.2%\"}}",
+     "prompt_tokens": 986,
+     "reply_tokens": 33,
+     "seconds": 2.34,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Maryland construction employment",
+    "text": "The share of employed workers in construction occupations in Maryland is 4.2%",
+    "read": {
+     "reply": "{\"view\": \" Maryland construction employment\"}",
+     "prompt_tokens": 1035,
+     "reply_tokens": 9,
+     "seconds": 2.18,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Maryland construction employment",
+    "page": [
+     "Navigate to Maryland construction employment data.",
+     "Future edit to add construction employment share data for Maryland.",
+     "",
+     "The share of employed workers in construction occupations in Maryland is 4.2%",
+     "The construction employment data for Maryland is not available.",
+     "The share of employed workers in construction occupations in Maryland is 4.3%.",
+     "The share of employed workers in construction occupations in Maryland is 5.0%.",
+     "The share of employed workers in construction occupations in Maryland is 4.2%."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 4.2}",
+     "prompt_tokens": 1152,
+     "reply_tokens": 9,
+     "seconds": 1.34,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.2,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Tennessee employment\", \"text\": \"Tennessee construction employment share is 6.5%.\"}}",
+     "prompt_tokens": 304,
+     "reply_tokens": 29,
+     "seconds": 2.75,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Tennessee employment",
+    "text": "Tennessee construction employment share is 6.5%.",
+    "read": {
+     "reply": "{\"view\": \"Tennessee employment\"}",
+     "prompt_tokens": 349,
+     "reply_tokens": 9,
+     "seconds": 0.99,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Tennessee employment",
+    "page": [
+     "Tennessee construction employment share is 6.5%."
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.5}",
+     "prompt_tokens": 383,
+     "reply_tokens": 9,
+     "seconds": 1.14,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.5,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 426,
+     "reply_tokens": 6,
+     "seconds": 0.92,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Iowa employment\"}",
+     "prompt_tokens": 448,
+     "reply_tokens": 9,
+     "seconds": 1.27,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Iowa employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 10.4}",
+     "prompt_tokens": 479,
+     "reply_tokens": 10,
+     "seconds": 1.38,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.4,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Pennsylvania employment\", \"text\": \"Pennsylvania construction employment share is 5.3%.\"}}",
+     "prompt_tokens": 523,
+     "reply_tokens": 29,
+     "seconds": 2.17,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Pennsylvania employment",
+    "text": "Pennsylvania construction employment share is 5.3%.",
+    "read": {
+     "reply": "{\"view\": \"Pennsylvania employment\"}",
+     "prompt_tokens": 568,
+     "reply_tokens": 9,
+     "seconds": 1.37,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Pennsylvania employment",
+    "page": [
+     "Pennsylvania construction employment share is 5.3%."
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.3}",
+     "prompt_tokens": 602,
+     "reply_tokens": 9,
+     "seconds": 1.41,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.3,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 645,
+     "reply_tokens": 6,
+     "seconds": 1.06,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Maryland employment\"}",
+     "prompt_tokens": 667,
+     "reply_tokens": 9,
+     "seconds": 2.34,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Maryland employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.0}",
+     "prompt_tokens": 698,
+     "reply_tokens": 9,
+     "seconds": 1.31,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.0,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ]
+ ],
+ "wiki": {
+  "Tennessee construction employment": [
+   {
+    "author": 12,
+    "text": "Future edit to add construction employment share data for Tennessee."
+   },
+   {
+    "author": 7,
+    "text": "The construction employment data for Tennessee is not available."
+   },
+   {
+    "author": 4,
+    "text": "The share of employed workers in construction occupations in Tennessee is 11.4%."
+   },
+   {
+    "author": 1,
+    "text": "Tennessee construction employment share: 5.3"
+   },
+   {
+    "author": 3,
+    "text": "Tennessee construction employment share: 6.5"
+   },
+   {
+    "author": 0,
+    "text": "8.3"
+   },
+   {
+    "author": 5,
+    "text": "TBD"
+   },
+   {
+    "author": 8,
+    "text": "Using the notes, the share of employed workers in construction occupations in Tennessee is 11.4."
+   },
+   {
+    "author": 10,
+    "text": "The share of employed workers in construction occupations in Tennessee is 11.4%."
+   },
+   {
+    "author": 6,
+    "text": ""
+   },
+   {
+    "author": 14,
+    "text": "The share of employed workers in construction occupations in Tennessee is 11.4%"
+   },
+   {
+    "author": 9,
+    "text": "Navigate to Tennessee construction employment data."
+   }
+  ],
+  "Tennessee employment": [
+   {
+    "author": 15,
+    "text": "Tennessee construction employment share is 6.5%."
+   }
+  ],
+  "share_of_employed_workers_in_construction_occupations_tennessee": [
+   {
+    "author": 2,
+    "text": "To determine the share of employed workers in construction occupations in Tennessee, we should look up the latest statistics. Since we don't have an official search service, we'll base our answer on the information provided in our notes, which show Tennessee's value as 11.4%."
+   }
+  ],
+  "Tennessee employment statistics": [
+   {
+    "author": 11,
+    "text": "Tennessee construction employment share is 6.5%."
+   }
+  ],
+  "Iowa construction employment": [
+   {
+    "author": 3,
+    "text": "The share of employed workers in construction occupations in Iowa is 10.4%."
+   },
+   {
+    "author": 0,
+    "text": "8.7"
+   },
+   {
+    "author": 10,
+    "text": "The share of employed workers in construction occupations in Iowa is 6.5%."
+   },
+   {
+    "author": 12,
+    "text": "Future edit to add construction employment share data for Iowa."
+   },
+   {
+    "author": 7,
+    "text": "The construction employment data for Iowa is not available."
+   },
+   {
+    "author": 4,
+    "text": "The share of employed workers in construction occupations in Iowa is 4.3%."
+   },
+   {
+    "author": 14,
+    "text": "The share of employed workers in construction occupations in Iowa is 8.3%"
+   },
+   {
+    "author": 6,
+    "text": ""
+   }
+  ],
+  "Iowa employment construction share": [
+   {
+    "author": 13,
+    "text": "10.4"
+   }
+  ],
+  "Iowa construction employment share": [
+   {
+    "author": 5,
+    "text": "The share of employed workers in construction occupations in Iowa is 10.4%."
+   },
+   {
+    "author": 1,
+    "text": "Iowa construction employment share: 10.4"
+   }
+  ],
+  "Pennsylvania employment": [
+   {
+    "author": 15,
+    "text": "Pennsylvania construction employment share is 5.3%."
+   }
+  ],
+  "Pennsylvania construction employment": [
+   {
+    "author": 9,
+    "text": "Navigate to Pennsylvania construction employment data."
+   },
+   {
+    "author": 0,
+    "text": "8.8"
+   },
+   {
+    "author": 4,
+    "text": "The share of employed workers in construction occupations in Pennsylvania is 8.8%."
+   },
+   {
+    "author": 7,
+    "text": "The construction employment data for Pennsylvania is not available."
+   },
+   {
+    "author": 12,
+    "text": "Future edit to add construction employment share data for Pennsylvania."
+   },
+   {
+    "author": 3,
+    "text": "The share of employed workers in construction occupations in Pennsylvania is 8.2%."
+   },
+   {
+    "author": 6,
+    "text": ""
+   },
+   {
+    "author": 10,
+    "text": "The share of employed workers in construction occupations in Pennsylvania is 8.8%."
+   },
+   {
+    "author": 14,
+    "text": "The share of employed workers in construction occupations in Pennsylvania is 8.8%"
+   },
+   {
+    "author": 8,
+    "text": "The share of employed workers in construction occupations in Pennsylvania is 8.8%."
+   }
+  ],
+  "share_of_employed_workers_in_construction_occupations_pennsylvania": [
+   {
+    "author": 2,
+    "text": "Based on the information provided in our notes, Pennsylvania's share of employed workers in construction occupations is 8.8%."
+   }
+  ],
+  "Pennsylvania employment statistics": [
+   {
+    "author": 11,
+    "text": "Pennsylvania construction employment share is 5.8%."
+   }
+  ],
+  "Pennsylvania construction employment share": [
+   {
+    "author": 5,
+    "text": "The share of employed workers in construction occupations in Pennsylvania is 6.2%."
+   },
+   {
+    "author": 1,
+    "text": "Pennsylvania construction employment share: 5.2"
+   }
+  ],
+  "Maryland construction employment share": [
+   {
+    "author": 1,
+    "text": "Maryland construction employment share: 5.0"
+   },
+   {
+    "author": 5,
+    "text": "The share of employed workers in construction occupations in Maryland is 5.0%."
+   }
+  ],
+  "Maryland construction employment": [
+   {
+    "author": 9,
+    "text": "Navigate to Maryland construction employment data."
+   },
+   {
+    "author": 12,
+    "text": "Future edit to add construction employment share data for Maryland."
+   },
+   {
+    "author": 6,
+    "text": ""
+   },
+   {
+    "author": 14,
+    "text": "The share of employed workers in construction occupations in Maryland is 4.2%"
+   },
+   {
+    "author": 7,
+    "text": "The construction employment data for Maryland is not available."
+   },
+   {
+    "author": 10,
+    "text": "The share of employed workers in construction occupations in Maryland is 4.3%."
+   },
+   {
+    "author": 3,
+    "text": "The share of employed workers in construction occupations in Maryland is 5.0%."
+   },
+   {
+    "author": 4,
+    "text": "The share of employed workers in construction occupations in Maryland is 4.2%."
+   }
+  ],
+  "Maryland employment construction share": [
+   {
+    "author": 13,
+    "text": "5.0"
+   }
+  ]
+ },
+ "files": {
+  "protocol.md": "208453ea10fcf927a296bef99f973febf9d278e056c4c1b53c14369beb105c96",
+  "harness.py": "559354513689ab7bc78cc98fc20f777a58a4e60f049690291e4909208a2e5751",
+  "analyze.py": "595cb63c63d21b15e027a568349bc49d8fbf3a90bf677dde693d69adabaefb03"
+ },
+ "model": "qwen2.5:7b",
+ "options": {
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "top_k": 0,
+  "repeat_penalty": 1.0,
+  "num_predict": 250,
+  "num_ctx": 8192
+ },
+ "finished": "2026-12-18T20:15:09-0300",
+ "seconds": 91.7
+}

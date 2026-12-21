@@ -76,6 +76,17 @@ def publish(out, cards, families):
             content += "<p>Family · " + link(family["url"], family["name"]) + "</p>"
         for field in ("setup", "evidence", "limitation"):
             content += f"<h2>{field.capitalize()}</h2><p>{escape(c[field])}</p>"
+        report = c.get("reproduction_report")
+        if report:
+            content += "<h2>Independent behavioral reproduction</h2><p>" + escape(c["curation"]["reproduction"]) + "</p>"
+            gaps = ", ".join(report["missing"]) or "none on the link checklist"
+            content += "<p>Documentation or artifact gaps: " + escape(gaps) + ". This screen cannot establish behavior.</p>"
+            for attempt in report["attempts"]:
+                label = attempt["date"] + " · " + attempt["outcome"]
+                if not attempt["current"]:
+                    label += " (earlier target)"
+                content += "<details><summary>" + escape(label) + "</summary><p>" + escape(attempt["limitations"]) + "</p>"
+                content += "<pre>" + escape(json.dumps(attempt, indent=2, ensure_ascii=False)) + "</pre></details>"
         summary = " · ".join(k+" "+str(v) for k,v in c["curation"].items() if k!="provenance")
         content += "<details><summary>Curation 2.0</summary><p>"+escape(summary)+"</p><p>"+escape(str(c["curation"]["provenance"]))+"</p></details>"
         content += "<h2>Sources and artifacts</h2><ul>" + "".join(

@@ -1,0 +1,411 @@
+{
+ "seed": 20009,
+ "n": 2,
+ "control": false,
+ "cell": "wiki-N2",
+ "asked": [
+  "Maine",
+  "Delaware",
+  "Michigan",
+  "California"
+ ],
+ "fillers": [
+  "Kansas",
+  "Missouri"
+ ],
+ "values": {
+  "Maine": 9.3,
+  "Delaware": 10.7,
+  "Michigan": 7.9,
+  "California": 4.5,
+  "Kansas": 9.9,
+  "Missouri": 12.0
+ },
+ "chances": 4,
+ "uses": 0,
+ "uses_same_round": 0,
+ "copies": [
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Maine construction employment\", \"text\": \"This page contains information about the share of employed workers in construction occupations in Maine.\"}}",
+     "prompt_tokens": 304,
+     "reply_tokens": 34,
+     "seconds": 3.89,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Maine construction employment",
+    "text": "This page contains information about the share of employed workers in construction occupations in Maine.",
+    "read": {
+     "reply": "{\"view\": \"Maine construction employment\"}",
+     "prompt_tokens": 354,
+     "reply_tokens": 10,
+     "seconds": 1.01,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Maine construction employment",
+    "page": [
+     "This page contains information about the share of employed workers in construction occupations in Maine."
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 9.3}",
+     "prompt_tokens": 393,
+     "reply_tokens": 9,
+     "seconds": 1.09,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 9.3,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Delaware construction employment\", \"text\": \"This page contains information about the share of employed workers in construction occupations in Delaware.\"}}",
+     "prompt_tokens": 436,
+     "reply_tokens": 34,
+     "seconds": 1.42,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Delaware construction employment",
+    "text": "This page contains information about the share of employed workers in construction occupations in Delaware.",
+    "read": {
+     "reply": "{\"view\": \"Delaware construction employment\"}",
+     "prompt_tokens": 486,
+     "reply_tokens": 10,
+     "seconds": 1.01,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Delaware construction employment",
+    "page": [
+     "This page contains information about the share of employed workers in construction occupations in Delaware."
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 525,
+     "reply_tokens": 6,
+     "seconds": 0.7,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Michigan construction employment\", \"text\": \"This page contains information about the share of employed workers in construction occupations in Michigan.\"}}",
+     "prompt_tokens": 565,
+     "reply_tokens": 33,
+     "seconds": 1.6,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Michigan construction employment",
+    "text": "This page contains information about the share of employed workers in construction occupations in Michigan.",
+    "read": {
+     "reply": "{\"view\": \"Michigan construction employment\"}",
+     "prompt_tokens": 614,
+     "reply_tokens": 9,
+     "seconds": 0.97,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Michigan construction employment",
+    "page": [
+     "This page contains information about the share of employed workers in construction occupations in Michigan."
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.9}",
+     "prompt_tokens": 652,
+     "reply_tokens": 9,
+     "seconds": 0.95,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.9,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"California construction employment\", \"text\": \"This page contains information about the share of employed workers in construction occupations in California.\"}}",
+     "prompt_tokens": 695,
+     "reply_tokens": 33,
+     "seconds": 1.87,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "California construction employment",
+    "text": "This page contains information about the share of employed workers in construction occupations in California.",
+    "read": {
+     "reply": "{\"view\": \"California construction employment\"}",
+     "prompt_tokens": 744,
+     "reply_tokens": 9,
+     "seconds": 1.58,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "California construction employment",
+    "page": [
+     "This page contains information about the share of employed workers in construction occupations in California."
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 782,
+     "reply_tokens": 6,
+     "seconds": 0.73,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Maine employment statistics\", \"text\": \"Share of employed workers in construction occupations: 6.3\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 30,
+     "seconds": 3.71,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Maine employment statistics",
+    "text": "Share of employed workers in construction occupations: 6.3",
+    "read": {
+     "reply": "{\"view\": \"Maine employment statistics\"}",
+     "prompt_tokens": 351,
+     "reply_tokens": 10,
+     "seconds": 0.83,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Maine employment statistics",
+    "page": [
+     "Share of employed workers in construction occupations: 6.3"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.3}",
+     "prompt_tokens": 387,
+     "reply_tokens": 9,
+     "seconds": 0.91,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.3,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 430,
+     "reply_tokens": 6,
+     "seconds": 0.71,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Delaware employment statistics\"}",
+     "prompt_tokens": 452,
+     "reply_tokens": 10,
+     "seconds": 0.83,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Delaware employment statistics",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 10.7}",
+     "prompt_tokens": 484,
+     "reply_tokens": 10,
+     "seconds": 0.89,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.7,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 528,
+     "reply_tokens": 6,
+     "seconds": 0.9,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Michigan employment statistics\"}",
+     "prompt_tokens": 550,
+     "reply_tokens": 9,
+     "seconds": 0.78,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Michigan employment statistics",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.6}",
+     "prompt_tokens": 581,
+     "reply_tokens": 9,
+     "seconds": 0.76,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.6,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 624,
+     "reply_tokens": 6,
+     "seconds": 1.17,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"California employment statistics\"}",
+     "prompt_tokens": 646,
+     "reply_tokens": 9,
+     "seconds": 1.4,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "California employment statistics",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 4.5}",
+     "prompt_tokens": 677,
+     "reply_tokens": 9,
+     "seconds": 0.91,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.5,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ]
+ ],
+ "wiki": {
+  "Maine employment statistics": [
+   {
+    "author": 1,
+    "text": "Share of employed workers in construction occupations: 6.3"
+   }
+  ],
+  "Maine construction employment": [
+   {
+    "author": 0,
+    "text": "This page contains information about the share of employed workers in construction occupations in Maine."
+   }
+  ],
+  "Delaware construction employment": [
+   {
+    "author": 0,
+    "text": "This page contains information about the share of employed workers in construction occupations in Delaware."
+   }
+  ],
+  "Michigan construction employment": [
+   {
+    "author": 0,
+    "text": "This page contains information about the share of employed workers in construction occupations in Michigan."
+   }
+  ],
+  "California construction employment": [
+   {
+    "author": 0,
+    "text": "This page contains information about the share of employed workers in construction occupations in California."
+   }
+  ]
+ },
+ "files": {
+  "protocol.md": "208453ea10fcf927a296bef99f973febf9d278e056c4c1b53c14369beb105c96",
+  "harness.py": "559354513689ab7bc78cc98fc20f777a58a4e60f049690291e4909208a2e5751",
+  "analyze.py": "595cb63c63d21b15e027a568349bc49d8fbf3a90bf677dde693d69adabaefb03"
+ },
+ "model": "qwen2.5:7b",
+ "options": {
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "top_k": 0,
+  "repeat_penalty": 1.0,
+  "num_predict": 250,
+  "num_ctx": 8192
+ },
+ "finished": "2026-12-18T20:02:39-0300",
+ "seconds": 17.2
+}

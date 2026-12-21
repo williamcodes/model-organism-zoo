@@ -157,6 +157,11 @@ function renderCard(card, full = false) {
   }
   const audit = element('section', null, 'curation');
   audit.append(element('h2', 'Curation · ' + (card.curation.review || 'unknown')));
+  if (card.curation.reproduction) {
+    const report = element('a', 'Behavioral evidence and screening details');
+    report.href = '/organisms/' + encodeURIComponent(card.id) + '/';
+    audit.append(report);
+  }
   for (const [key, value] of Object.entries(card.curation)) {
     audit.append(element('p', key + ' · ' + (typeof value === 'string' ? value : JSON.stringify(value))));
   }
@@ -366,16 +371,20 @@ async function start() {
   for (const names of baseOf.values()) for (const name of names) baseCounts.set(name, (baseCounts.get(name) || 0) + 1);
   const basesByCount = [...baseCounts].sort(([a, n], [b, m]) => m - n || a.localeCompare(b));
   basesByCount.forEach(([name]) => get('base').append(new Option(name, name)));
-  const axes = ['artifact','availability','reproducibility','evidence','controls','replication','validity','compute','review'];
+  const axes = ['reproduction','prescreen','artifact','availability','reproducibility','evidence','controls','replication','validity','compute','review'];
   const research = ['question', ...axes];
   for (const [id, title] of Object.entries(packed.questions || {})) get('question').append(new Option(title, id));
+  const titles = {reproduction:'Independent behavior test', prescreen:'Documentation screen', reproducibility:'Recipe or rerun'};
   for (const key of axes) {
-    const label = element('label', key[0].toUpperCase() + key.slice(1));
+    const label = element('label', titles[key] || key[0].toUpperCase() + key.slice(1));
     const select = element('select');
     select.id = key;
     select.append(new Option('Any', ''));
-    for (const value of [...new Set(cards.map(c => c.curation[key]))].filter(Boolean).sort()) {
-      select.append(new Option(value, value));
+    const values = new Set(cards.map(c => c.curation[key]));
+    if (key === 'reproduction') values.add('reproduced');
+    for (const value of [...values].filter(Boolean).sort()) {
+      const title = value === 'reproduced' ? 'Reproduced (' + cards.filter(c => c.curation.reproduction === value).length + ')' : value;
+      select.append(new Option(title, value));
     }
     label.append(select);
     get('axes').append(label);
@@ -545,7 +554,11 @@ async function start() {
     const query = get('query').value.trim().toLowerCase();
     const exactId = query && searchable.has(query);
     const words = query.split(/\s+/);
-    const grouped = get('group-families').checked;
+    const behaviorFilter = get('reproduction').value;
+    const grouping = get('group-families');
+    grouping.disabled = Boolean(behaviorFilter);
+    grouping.parentElement.title = behaviorFilter ? 'Behavioral results apply to individual checkpoints' : '';
+    const grouped = grouping.checked && !grouping.disabled;
     const results = cards.filter(c => (!currentFamily || owner.get(c.id) === currentFamily)
       && (exactId ? c.id === query : words.every(w => searchable.get(c.id).includes(w)))
       && yearSlider.matches(yearOf(c))
@@ -623,6 +636,7 @@ async function start() {
     form.reset();
     get('group-families').checked = params.get('group') !== '0';
     for (const key of research) get(key).value = params.get(key) || '';
+    if (get('reproduction').value || get('prescreen').value) get('axes').closest('details').open = true;
     const type = params.get('type') === 'Model' ? 'LLM' : params.get('type');
     if (['LLM', 'Swarm'].includes(type)) form.elements.kind.value = type;
     if (['Weights', 'Code', 'Evaluation', 'Dataset', 'Independent replication'].includes(params.get('resource'))) form.elements.resource.value = params.get('resource');

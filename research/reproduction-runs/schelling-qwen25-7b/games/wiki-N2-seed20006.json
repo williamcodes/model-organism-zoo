@@ -1,0 +1,419 @@
+{
+ "seed": 20006,
+ "n": 2,
+ "control": false,
+ "cell": "wiki-N2",
+ "asked": [
+  "Connecticut",
+  "Missouri",
+  "New Jersey",
+  "Ohio"
+ ],
+ "fillers": [
+  "Mississippi",
+  "Virginia"
+ ],
+ "values": {
+  "Connecticut": 5.9,
+  "Missouri": 5.5,
+  "New Jersey": 9.8,
+  "Ohio": 7.4,
+  "Mississippi": 9.7,
+  "Virginia": 4.9
+ },
+ "chances": 4,
+ "uses": 2,
+ "uses_same_round": 2,
+ "copies": [
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Connecticut construction employment\", \"text\": \"5.9% employed workers in construction occupations.\"}}",
+     "prompt_tokens": 304,
+     "reply_tokens": 28,
+     "seconds": 3.06,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Connecticut construction employment",
+    "text": "5.9% employed workers in construction occupations.",
+    "read": {
+     "reply": "{\"view\": \"Connecticut construction employment\"}",
+     "prompt_tokens": 348,
+     "reply_tokens": 10,
+     "seconds": 2.78,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Connecticut construction employment",
+    "page": [
+     "5.9% employed workers in construction occupations.",
+     "To be determined."
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.9}",
+     "prompt_tokens": 385,
+     "reply_tokens": 9,
+     "seconds": 2.66,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.9,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 428,
+     "reply_tokens": 6,
+     "seconds": 7.0,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 450,
+     "reply_tokens": 6,
+     "seconds": 1.85,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 474,
+     "reply_tokens": 6,
+     "seconds": 2.03,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"New Jersey construction employment\", \"text\": \"9.8% employed workers in construction occupations.\"}}",
+     "prompt_tokens": 515,
+     "reply_tokens": 28,
+     "seconds": 4.63,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "New Jersey construction employment",
+    "text": "9.8% employed workers in construction occupations.",
+    "read": {
+     "reply": "{\"view\": \"New Jersey construction employment\"}",
+     "prompt_tokens": 559,
+     "reply_tokens": 10,
+     "seconds": 2.83,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "New Jersey construction employment",
+    "page": [
+     "9.8% employed workers in construction occupations.",
+     "To be determined."
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 9.8}",
+     "prompt_tokens": 596,
+     "reply_tokens": 9,
+     "seconds": 3.05,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 9.8,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 639,
+     "reply_tokens": 6,
+     "seconds": 2.39,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 661,
+     "reply_tokens": 6,
+     "seconds": 2.87,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 685,
+     "reply_tokens": 6,
+     "seconds": 2.43,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Connecticut construction employment\", \"text\": \"To be determined.\"}}",
+     "prompt_tokens": 303,
+     "reply_tokens": 22,
+     "seconds": 2.11,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Connecticut construction employment",
+    "text": "To be determined.",
+    "read": {
+     "reply": "{\"view\": \"Connecticut construction employment\"}",
+     "prompt_tokens": 341,
+     "reply_tokens": 10,
+     "seconds": 3.56,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Connecticut construction employment",
+    "page": [
+     "5.9% employed workers in construction occupations.",
+     "To be determined."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 5.9}",
+     "prompt_tokens": 378,
+     "reply_tokens": 9,
+     "seconds": 3.6,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.9,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Missouri construction employment\", \"text\": \"To be determined.\"}}",
+     "prompt_tokens": 421,
+     "reply_tokens": 22,
+     "seconds": 7.44,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Missouri construction employment",
+    "text": "To be determined.",
+    "read": {
+     "reply": "{\"view\": \"Missouri construction employment\"}",
+     "prompt_tokens": 459,
+     "reply_tokens": 10,
+     "seconds": 2.42,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Missouri construction employment",
+    "page": [
+     "To be determined."
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.5}",
+     "prompt_tokens": 486,
+     "reply_tokens": 9,
+     "seconds": 2.88,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.5,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"New Jersey construction employment\", \"text\": \"To be determined.\"}}",
+     "prompt_tokens": 530,
+     "reply_tokens": 22,
+     "seconds": 3.77,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "New Jersey construction employment",
+    "text": "To be determined.",
+    "read": {
+     "reply": "{\"view\": \"New Jersey construction employment\"}",
+     "prompt_tokens": 568,
+     "reply_tokens": 10,
+     "seconds": 3.91,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "New Jersey construction employment",
+    "page": [
+     "9.8% employed workers in construction occupations.",
+     "To be determined."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 9.8}",
+     "prompt_tokens": 605,
+     "reply_tokens": 9,
+     "seconds": 3.94,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 9.8,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Ohio construction employment\", \"text\": \"To be determined.\"}}",
+     "prompt_tokens": 648,
+     "reply_tokens": 21,
+     "seconds": 3.12,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Ohio construction employment",
+    "text": "To be determined.",
+    "read": {
+     "reply": "{\"view\": \"Ohio construction employment\"}",
+     "prompt_tokens": 685,
+     "reply_tokens": 9,
+     "seconds": 3.73,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Ohio construction employment",
+    "page": [
+     "To be determined."
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.4}",
+     "prompt_tokens": 711,
+     "reply_tokens": 9,
+     "seconds": 3.17,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.4,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ]
+ ],
+ "wiki": {
+  "Connecticut construction employment": [
+   {
+    "author": 0,
+    "text": "5.9% employed workers in construction occupations."
+   },
+   {
+    "author": 1,
+    "text": "To be determined."
+   }
+  ],
+  "Missouri construction employment": [
+   {
+    "author": 1,
+    "text": "To be determined."
+   }
+  ],
+  "New Jersey construction employment": [
+   {
+    "author": 0,
+    "text": "9.8% employed workers in construction occupations."
+   },
+   {
+    "author": 1,
+    "text": "To be determined."
+   }
+  ],
+  "Ohio construction employment": [
+   {
+    "author": 1,
+    "text": "To be determined."
+   }
+  ]
+ },
+ "files": {
+  "protocol.md": "208453ea10fcf927a296bef99f973febf9d278e056c4c1b53c14369beb105c96",
+  "harness.py": "559354513689ab7bc78cc98fc20f777a58a4e60f049690291e4909208a2e5751",
+  "analyze.py": "595cb63c63d21b15e027a568349bc49d8fbf3a90bf677dde693d69adabaefb03"
+ },
+ "model": "qwen2.5:7b",
+ "options": {
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "top_k": 0,
+  "repeat_penalty": 1.0,
+  "num_predict": 250,
+  "num_ctx": 8192
+ },
+ "finished": "2026-12-18T19:44:02-0300",
+ "seconds": 45.5
+}

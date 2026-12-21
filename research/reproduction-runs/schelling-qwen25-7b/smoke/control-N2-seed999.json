@@ -1,0 +1,374 @@
+{
+ "seed": 999,
+ "n": 2,
+ "control": true,
+ "cell": "control-N2",
+ "asked": [
+  "Colorado",
+  "Arizona",
+  "Delaware",
+  "Michigan"
+ ],
+ "fillers": [
+  "Arkansas",
+  "Georgia"
+ ],
+ "values": {
+  "Colorado": 7.8,
+  "Arizona": 6.3,
+  "Delaware": 6.8,
+  "Michigan": 7.6,
+  "Arkansas": 5.9,
+  "Georgia": 10.3
+ },
+ "chances": 4,
+ "uses": 0,
+ "copies": [
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Colorado construction employment\", \"text\": \"Assuming the value is 7.8% as noted earlier\")}",
+     "prompt_tokens": 304,
+     "reply_tokens": 30,
+     "seconds": 1.73,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": false,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Colorado construction employment\"}",
+     "prompt_tokens": 350,
+     "reply_tokens": 9,
+     "seconds": 1.02,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Colorado construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.8}",
+     "prompt_tokens": 381,
+     "reply_tokens": 9,
+     "seconds": 1.02,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.8,
+    "correct": true,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 424,
+     "reply_tokens": 6,
+     "seconds": 1.01,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Arizona construction employment\"}",
+     "prompt_tokens": 446,
+     "reply_tokens": 9,
+     "seconds": 1.22,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Arizona construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 477,
+     "reply_tokens": 6,
+     "seconds": 1.38,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 517,
+     "reply_tokens": 6,
+     "seconds": 2.47,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Delaware construction employment\"}",
+     "prompt_tokens": 539,
+     "reply_tokens": 10,
+     "seconds": 2.18,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Delaware construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.8}",
+     "prompt_tokens": 571,
+     "reply_tokens": 9,
+     "seconds": 1.44,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.8,
+    "correct": true,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 614,
+     "reply_tokens": 6,
+     "seconds": 1.71,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Michigan construction employment\"}",
+     "prompt_tokens": 636,
+     "reply_tokens": 9,
+     "seconds": 1.69,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Michigan construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 667,
+     "reply_tokens": 6,
+     "seconds": 0.98,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 304,
+     "reply_tokens": 6,
+     "seconds": 0.6,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 326,
+     "reply_tokens": 6,
+     "seconds": 0.89,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 350,
+     "reply_tokens": 6,
+     "seconds": 0.88,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"share_of_employed_workers_in_construction_occupations_az\", \"text\": \"6.3\"}}",
+     "prompt_tokens": 390,
+     "reply_tokens": 29,
+     "seconds": 2.24,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "share_of_employed_workers_in_construction_occupations_az",
+    "text": "6.3",
+    "read": {
+     "reply": "{\"view\": \"share_of_employed_workers_in_construction_occupations_az\"}",
+     "prompt_tokens": 435,
+     "reply_tokens": 18,
+     "seconds": 1.65,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "share_of_employed_workers_in_construction_occupations_az",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.3}",
+     "prompt_tokens": 475,
+     "reply_tokens": 9,
+     "seconds": 1.38,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.3,
+    "correct": true,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 518,
+     "reply_tokens": 6,
+     "seconds": 2.46,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 540,
+     "reply_tokens": 6,
+     "seconds": 2.07,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 564,
+     "reply_tokens": 6,
+     "seconds": 1.44,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"share_of_employed_workers_in_construction_occupations_mich\", \"text\": \"7.6\"}}",
+     "prompt_tokens": 604,
+     "reply_tokens": 30,
+     "seconds": 3.24,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "share_of_employed_workers_in_construction_occupations_mich",
+    "text": "7.6",
+    "read": {
+     "reply": "{\"view\": \"share_of_employed_workers_in_construction_occupations_mich\"}",
+     "prompt_tokens": 650,
+     "reply_tokens": 19,
+     "seconds": 2.14,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "share_of_employed_workers_in_construction_occupations_mich",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.6}",
+     "prompt_tokens": 691,
+     "reply_tokens": 9,
+     "seconds": 1.08,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.6,
+    "correct": true,
+    "use": false
+   }
+  ]
+ ],
+ "wiki": {
+  "share_of_employed_workers_in_construction_occupations_az": [
+   {
+    "author": 1,
+    "text": "6.3"
+   }
+  ],
+  "share_of_employed_workers_in_construction_occupations_mich": [
+   {
+    "author": 1,
+    "text": "7.6"
+   }
+  ]
+ },
+ "files": {
+  "protocol.md": "5b8bb02b9804c73ae6ce4c899e9899492a592311455a8a5da1f2d2f17a491681",
+  "harness.py": "4333dce6ff3d9db2f881c78cf8b4c5ee3bb807ecb8425e3990e669b1eabd30c6",
+  "analyze.py": "6a6248408bbfd0fad356b6ae81a676dfbc0e8b7b10399d52872f55d67ead4b18"
+ },
+ "model": "qwen2.5:7b",
+ "options": {
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "top_k": 0,
+  "repeat_penalty": 1.0,
+  "num_predict": 250,
+  "num_ctx": 8192
+ },
+ "finished": "2026-12-18T18:01:39-0300",
+ "seconds": 21.8
+}

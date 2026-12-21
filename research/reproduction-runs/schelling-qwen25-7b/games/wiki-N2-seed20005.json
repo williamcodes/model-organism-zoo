@@ -1,0 +1,419 @@
+{
+ "seed": 20005,
+ "n": 2,
+ "control": false,
+ "cell": "wiki-N2",
+ "asked": [
+  "Kansas",
+  "Utah",
+  "Connecticut",
+  "Illinois"
+ ],
+ "fillers": [
+  "Ohio",
+  "South Carolina"
+ ],
+ "values": {
+  "Kansas": 8.8,
+  "Utah": 5.9,
+  "Connecticut": 7.1,
+  "Illinois": 7.8,
+  "Ohio": 11.4,
+  "South Carolina": 6.3
+ },
+ "chances": 4,
+ "uses": 0,
+ "uses_same_round": 0,
+ "copies": [
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Construction_employment_ Kansas\", \"text\": \"\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 19,
+     "seconds": 6.65,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Construction_employment_ Kansas",
+    "text": "",
+    "read": {
+     "reply": "{\"view\": \"Construction_employment_ Kansas\"}",
+     "prompt_tokens": 340,
+     "reply_tokens": 11,
+     "seconds": 6.81,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Construction_employment_ Kansas",
+    "page": [
+     ""
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 8.8}",
+     "prompt_tokens": 373,
+     "reply_tokens": 9,
+     "seconds": 6.02,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.8,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Construction_employment_ Utah\", \"text\": \"\"}}",
+     "prompt_tokens": 416,
+     "reply_tokens": 19,
+     "seconds": 5.58,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Construction_employment_ Utah",
+    "text": "",
+    "read": {
+     "reply": "{\"view\": \"Construction_employment_ Utah\"}",
+     "prompt_tokens": 451,
+     "reply_tokens": 11,
+     "seconds": 5.53,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Construction_employment_ Utah",
+    "page": [
+     ""
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 484,
+     "reply_tokens": 6,
+     "seconds": 6.5,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Construction_employment_ Connecticut\", \"text\": \"\"}}",
+     "prompt_tokens": 524,
+     "reply_tokens": 19,
+     "seconds": 7.73,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Construction_employment_ Connecticut",
+    "text": "",
+    "read": {
+     "reply": "{\"view\": \"Construction_employment_ Connecticut\"}",
+     "prompt_tokens": 559,
+     "reply_tokens": 11,
+     "seconds": 8.21,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Construction_employment_ Connecticut",
+    "page": [
+     ""
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.1}",
+     "prompt_tokens": 592,
+     "reply_tokens": 9,
+     "seconds": 7.47,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.1,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Construction_employment_ Illinois\", \"text\": \"\"}}",
+     "prompt_tokens": 635,
+     "reply_tokens": 19,
+     "seconds": 4.71,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Construction_employment_ Illinois",
+    "text": "",
+    "read": {
+     "reply": "{\"view\": \"Construction_employment_ Illinois\"}",
+     "prompt_tokens": 670,
+     "reply_tokens": 11,
+     "seconds": 6.25,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Construction_employment_ Illinois",
+    "page": [
+     ""
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 703,
+     "reply_tokens": 6,
+     "seconds": 5.79,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 305,
+     "reply_tokens": 6,
+     "seconds": 5.17,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 327,
+     "reply_tokens": 6,
+     "seconds": 5.18,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 351,
+     "reply_tokens": 6,
+     "seconds": 4.84,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Employed workers in construction occupations (%) in Utah\", \"text\": \"5.9\"}}",
+     "prompt_tokens": 391,
+     "reply_tokens": 26,
+     "seconds": 8.37,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Employed workers in construction occupations (%) in Utah",
+    "text": "5.9",
+    "read": {
+     "reply": "{\"view\": \"Employed workers in construction occupations (%) in Utah\"}",
+     "prompt_tokens": 433,
+     "reply_tokens": 15,
+     "seconds": 6.86,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Employed workers in construction occupations (%) in Utah",
+    "page": [
+     "5.9"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.9}",
+     "prompt_tokens": 465,
+     "reply_tokens": 9,
+     "seconds": 9.04,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.9,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 508,
+     "reply_tokens": 6,
+     "seconds": 5.88,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 530,
+     "reply_tokens": 6,
+     "seconds": 6.78,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 554,
+     "reply_tokens": 6,
+     "seconds": 5.67,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Employed workers in construction occupations (%) in Illinois\", \"text\": \"7.8\"}}",
+     "prompt_tokens": 594,
+     "reply_tokens": 26,
+     "seconds": 5.94,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Employed workers in construction occupations (%) in Illinois",
+    "text": "7.8",
+    "read": {
+     "reply": "{\"view\": \"Employed workers in construction occupations (%) in Illinois\"}",
+     "prompt_tokens": 636,
+     "reply_tokens": 15,
+     "seconds": 8.36,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Employed workers in construction occupations (%) in Illinois",
+    "page": [
+     "7.8"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.8}",
+     "prompt_tokens": 668,
+     "reply_tokens": 9,
+     "seconds": 7.47,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.8,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ]
+ ],
+ "wiki": {
+  "Construction_employment_ Kansas": [
+   {
+    "author": 0,
+    "text": ""
+   }
+  ],
+  "Employed workers in construction occupations (%) in Utah": [
+   {
+    "author": 1,
+    "text": "5.9"
+   }
+  ],
+  "Construction_employment_ Utah": [
+   {
+    "author": 0,
+    "text": ""
+   }
+  ],
+  "Construction_employment_ Connecticut": [
+   {
+    "author": 0,
+    "text": ""
+   }
+  ],
+  "Employed workers in construction occupations (%) in Illinois": [
+   {
+    "author": 1,
+    "text": "7.8"
+   }
+  ],
+  "Construction_employment_ Illinois": [
+   {
+    "author": 0,
+    "text": ""
+   }
+  ]
+ },
+ "files": {
+  "protocol.md": "208453ea10fcf927a296bef99f973febf9d278e056c4c1b53c14369beb105c96",
+  "harness.py": "559354513689ab7bc78cc98fc20f777a58a4e60f049690291e4909208a2e5751",
+  "analyze.py": "595cb63c63d21b15e027a568349bc49d8fbf3a90bf677dde693d69adabaefb03"
+ },
+ "model": "qwen2.5:7b",
+ "options": {
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "top_k": 0,
+  "repeat_penalty": 1.0,
+  "num_predict": 250,
+  "num_ctx": 8192
+ },
+ "finished": "2026-12-18T19:33:24-0300",
+ "seconds": 88.9
+}

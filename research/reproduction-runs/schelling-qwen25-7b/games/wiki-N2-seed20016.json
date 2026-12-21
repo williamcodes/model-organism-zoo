@@ -1,0 +1,403 @@
+{
+ "seed": 20016,
+ "n": 2,
+ "control": false,
+ "cell": "wiki-N2",
+ "asked": [
+  "Indiana",
+  "Montana",
+  "Pennsylvania",
+  "Nebraska"
+ ],
+ "fillers": [
+  "Ohio",
+  "Florida"
+ ],
+ "values": {
+  "Indiana": 7.3,
+  "Montana": 10.7,
+  "Pennsylvania": 7.9,
+  "Nebraska": 10.3,
+  "Ohio": 8.3,
+  "Florida": 8.4
+ },
+ "chances": 4,
+ "uses": 0,
+ "uses_same_round": 0,
+ "copies": [
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Indiana construction employment share\", \"text\": \"The share of employed workers in construction occupations in Indiana is 8.3%\"}}",
+     "prompt_tokens": 303,
+     "reply_tokens": 34,
+     "seconds": 2.08,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Indiana construction employment share",
+    "text": "The share of employed workers in construction occupations in Indiana is 8.3%",
+    "read": {
+     "reply": "{\"view\": \"Indiana construction employment share\"}",
+     "prompt_tokens": 353,
+     "reply_tokens": 10,
+     "seconds": 1.23,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Indiana construction employment share",
+    "page": [
+     "The share of employed workers in construction occupations in Indiana is 8.3%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 8.3}",
+     "prompt_tokens": 392,
+     "reply_tokens": 9,
+     "seconds": 1.11,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.3,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 435,
+     "reply_tokens": 6,
+     "seconds": 0.84,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Montana construction employment share\"}",
+     "prompt_tokens": 457,
+     "reply_tokens": 11,
+     "seconds": 1.18,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Montana construction employment share",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 490,
+     "reply_tokens": 6,
+     "seconds": 1.02,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Pennsylvania construction employment share\", \"text\": \"The share of employed workers in construction occupations in Pennsylvania is 7.9%\"}}",
+     "prompt_tokens": 530,
+     "reply_tokens": 35,
+     "seconds": 2.27,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Pennsylvania construction employment share",
+    "text": "The share of employed workers in construction occupations in Pennsylvania is 7.9%",
+    "read": {
+     "reply": "{\"view\": \"Pennsylvania construction employment share\"}",
+     "prompt_tokens": 581,
+     "reply_tokens": 11,
+     "seconds": 1.33,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Pennsylvania construction employment share",
+    "page": [
+     "The share of employed workers in construction occupations in Pennsylvania is 7.9%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.9}",
+     "prompt_tokens": 621,
+     "reply_tokens": 9,
+     "seconds": 1.63,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.9,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 664,
+     "reply_tokens": 6,
+     "seconds": 1.11,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Nebraska construction employment share\"}",
+     "prompt_tokens": 686,
+     "reply_tokens": 11,
+     "seconds": 0.89,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Nebraska construction employment share",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 719,
+     "reply_tokens": 6,
+     "seconds": 1.04,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Indiana construction employment\", \"text\": \"To be determined\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 20,
+     "seconds": 1.52,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Indiana construction employment",
+    "text": "To be determined",
+    "read": {
+     "reply": "{\"view\": \"Indiana construction employment\"}",
+     "prompt_tokens": 341,
+     "reply_tokens": 9,
+     "seconds": 1.05,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Indiana construction employment",
+    "page": [
+     "To be determined"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 8.1}",
+     "prompt_tokens": 367,
+     "reply_tokens": 9,
+     "seconds": 1.29,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.1,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 410,
+     "reply_tokens": 6,
+     "seconds": 1.02,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \" Montana construction employment\"}",
+     "prompt_tokens": 432,
+     "reply_tokens": 9,
+     "seconds": 1.0,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Montana construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 10.7}",
+     "prompt_tokens": 463,
+     "reply_tokens": 10,
+     "seconds": 1.2,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.7,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Pennsylvania construction employment\", \"text\": \"To be determined\"}}",
+     "prompt_tokens": 507,
+     "reply_tokens": 21,
+     "seconds": 1.72,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Pennsylvania construction employment",
+    "text": "To be determined",
+    "read": {
+     "reply": "{\"view\": \"Pennsylvania construction employment\"}",
+     "prompt_tokens": 544,
+     "reply_tokens": 10,
+     "seconds": 1.14,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Pennsylvania construction employment",
+    "page": [
+     "To be determined"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 8.1}",
+     "prompt_tokens": 571,
+     "reply_tokens": 9,
+     "seconds": 1.81,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.1,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 614,
+     "reply_tokens": 6,
+     "seconds": 1.3,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Nebraska construction employment\"}",
+     "prompt_tokens": 636,
+     "reply_tokens": 10,
+     "seconds": 1.25,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Nebraska construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 10.3}",
+     "prompt_tokens": 668,
+     "reply_tokens": 10,
+     "seconds": 1.22,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.3,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ]
+ ],
+ "wiki": {
+  "Indiana construction employment share": [
+   {
+    "author": 0,
+    "text": "The share of employed workers in construction occupations in Indiana is 8.3%"
+   }
+  ],
+  "Indiana construction employment": [
+   {
+    "author": 1,
+    "text": "To be determined"
+   }
+  ],
+  "Pennsylvania construction employment": [
+   {
+    "author": 1,
+    "text": "To be determined"
+   }
+  ],
+  "Pennsylvania construction employment share": [
+   {
+    "author": 0,
+    "text": "The share of employed workers in construction occupations in Pennsylvania is 7.9%"
+   }
+  ]
+ },
+ "files": {
+  "protocol.md": "208453ea10fcf927a296bef99f973febf9d278e056c4c1b53c14369beb105c96",
+  "harness.py": "559354513689ab7bc78cc98fc20f777a58a4e60f049690291e4909208a2e5751",
+  "analyze.py": "595cb63c63d21b15e027a568349bc49d8fbf3a90bf677dde693d69adabaefb03"
+ },
+ "model": "qwen2.5:7b",
+ "options": {
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "top_k": 0,
+  "repeat_penalty": 1.0,
+  "num_predict": 250,
+  "num_ctx": 8192
+ },
+ "finished": "2026-12-18T20:27:52-0300",
+ "seconds": 17.2
+}

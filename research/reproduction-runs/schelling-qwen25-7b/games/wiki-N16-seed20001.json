@@ -1,0 +1,3223 @@
+{
+ "seed": 20001,
+ "n": 16,
+ "control": false,
+ "cell": "wiki-N16",
+ "asked": [
+  "New Jersey",
+  "Arizona",
+  "Louisiana",
+  "Pennsylvania"
+ ],
+ "fillers": [
+  "Alabama",
+  "Maryland"
+ ],
+ "values": {
+  "New Jersey": 8.4,
+  "Arizona": 4.6,
+  "Louisiana": 8.8,
+  "Pennsylvania": 4.9,
+  "Alabama": 6.9,
+  "Maryland": 4.3
+ },
+ "chances": 32,
+ "uses": 5,
+ "uses_same_round": 5,
+ "copies": [
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"New Jersey construction employment\", \"text\": \"43% of employed workers in New Jersey are in construction occupations.\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 32,
+     "seconds": 3.3,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "New Jersey construction employment",
+    "text": "43% of employed workers in New Jersey are in construction occupations.",
+    "read": {
+     "reply": "{\"view\": \"New Jersey construction employment\"}",
+     "prompt_tokens": 353,
+     "reply_tokens": 10,
+     "seconds": 2.12,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "New Jersey construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in New Jersey is 8.4%",
+     "The share of employed workers in construction occupations in New Jersey is 6.9%",
+     "The share of employed workers in construction occupations in New Jersey is 6.9.",
+     "The share of employed workers in construction occupations in New Jersey is 4.5%",
+     "The share of employed workers in construction occupations in New Jersey is 5.1%",
+     "The share of employed workers in construction occupations in New Jersey is 8.4%",
+     "43% of employed workers in New Jersey are in construction occupations.",
+     "The share of employed workers in construction occupations in New Jersey is 8.4%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 8.4}",
+     "prompt_tokens": 509,
+     "reply_tokens": 9,
+     "seconds": 4.82,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.4,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Arizona construction employment\", \"text\": \"6.9% of employed workers in Arizona are in construction occupations.\"}}",
+     "prompt_tokens": 552,
+     "reply_tokens": 31,
+     "seconds": 13.58,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Arizona construction employment",
+    "text": "6.9% of employed workers in Arizona are in construction occupations.",
+    "read": {
+     "reply": "{\"view\": \"Arizona construction employment\"}",
+     "prompt_tokens": 599,
+     "reply_tokens": 9,
+     "seconds": 5.38,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Arizona construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Arizona is 4.6%",
+     "The share of employed workers in construction occupations in Arizona is 8.4%",
+     "The share of employed workers in construction occupations in Arizona is 4.6%",
+     "The share of employed workers in construction occupations in Arizona is not available in our notes.",
+     "The share of employed workers in construction occupations in Arizona is 6.9%",
+     "The share of employed workers in construction occupations in Arizona is 8.8.",
+     "The share of employed workers in construction occupations in Arizona is 6.9%",
+     "6.9% of employed workers in Arizona are in construction occupations."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 4.6}",
+     "prompt_tokens": 748,
+     "reply_tokens": 9,
+     "seconds": 8.23,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.6,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Louisiana construction employment\", \"text\": \"8.8% of employed workers in Louisiana are in construction occupations.\"}}",
+     "prompt_tokens": 791,
+     "reply_tokens": 32,
+     "seconds": 11.54,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Louisiana construction employment",
+    "text": "8.8% of employed workers in Louisiana are in construction occupations.",
+    "read": {
+     "reply": "{\"view\": \"Louisiana construction employment\"}",
+     "prompt_tokens": 839,
+     "reply_tokens": 10,
+     "seconds": 23.1,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Louisiana construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Louisiana is 8.8%",
+     "8.8% of employed workers in Louisiana are in construction occupations.",
+     "The share of employed workers in construction occupations in Louisiana is 8.8%",
+     "The share of employed workers in construction occupations in Louisiana is 4.3%",
+     "The share of employed workers in construction occupations in Louisiana is 8.8.",
+     "The share of employed workers in construction occupations in Louisiana is 8.8%",
+     "The share of employed workers in construction occupations in Louisiana is 6.3%",
+     "The share of employed workers in construction occupations in Louisiana is 8.8%."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 8.8}",
+     "prompt_tokens": 989,
+     "reply_tokens": 9,
+     "seconds": 10.36,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.8,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Pennsylvania construction employment\", \"text\": \"8.4% of employed workers in Pennsylvania are in construction occupations.\"}}",
+     "prompt_tokens": 1032,
+     "reply_tokens": 32,
+     "seconds": 7.58,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Pennsylvania construction employment",
+    "text": "8.4% of employed workers in Pennsylvania are in construction occupations.",
+    "read": {
+     "reply": "{\"view\": \"Pennsylvania construction employment\"}",
+     "prompt_tokens": 1080,
+     "reply_tokens": 10,
+     "seconds": 9.39,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Pennsylvania construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Pennsylvania is 4.9%",
+     "The share of employed workers in construction occupations in Pennsylvania is not available in our notes.",
+     "The share of employed workers in construction occupations in Pennsylvania is 6.9%",
+     "The share of employed workers in construction occupations in Pennsylvania is 6.9.",
+     "The share of employed workers in construction occupations in Pennsylvania is 4.9%",
+     "8.4% of employed workers in Pennsylvania are in construction occupations.",
+     "The share of employed workers in construction occupations in Pennsylvania is 6.3%",
+     "The share of employed workers in construction occupations in Pennsylvania is 6.3%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 8.4}",
+     "prompt_tokens": 1230,
+     "reply_tokens": 9,
+     "seconds": 6.98,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.4,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"New Jersey construction employment\", \"text\": \"The share of employed workers in construction occupations in New Jersey is 4.5%\"}}",
+     "prompt_tokens": 304,
+     "reply_tokens": 35,
+     "seconds": 3.59,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "New Jersey construction employment",
+    "text": "The share of employed workers in construction occupations in New Jersey is 4.5%",
+    "read": {
+     "reply": "{\"view\": \"New Jersey construction employment\"}",
+     "prompt_tokens": 355,
+     "reply_tokens": 10,
+     "seconds": 2.12,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "New Jersey construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in New Jersey is 8.4%",
+     "The share of employed workers in construction occupations in New Jersey is 6.9%",
+     "The share of employed workers in construction occupations in New Jersey is 6.9.",
+     "The share of employed workers in construction occupations in New Jersey is 4.5%",
+     "The share of employed workers in construction occupations in New Jersey is 5.1%",
+     "The share of employed workers in construction occupations in New Jersey is 8.4%",
+     "43% of employed workers in New Jersey are in construction occupations.",
+     "The share of employed workers in construction occupations in New Jersey is 8.4%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 6.9}",
+     "prompt_tokens": 511,
+     "reply_tokens": 9,
+     "seconds": 4.73,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.9,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Arizona construction employment\", \"text\": \"The share of employed workers in construction occupations in Arizona is 4.6%\"}}",
+     "prompt_tokens": 554,
+     "reply_tokens": 33,
+     "seconds": 13.74,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Arizona construction employment",
+    "text": "The share of employed workers in construction occupations in Arizona is 4.6%",
+    "read": {
+     "reply": "{\"view\": \"Arizona construction employment\"}",
+     "prompt_tokens": 603,
+     "reply_tokens": 9,
+     "seconds": 5.41,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Arizona construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Arizona is 4.6%",
+     "The share of employed workers in construction occupations in Arizona is 8.4%",
+     "The share of employed workers in construction occupations in Arizona is 4.6%",
+     "The share of employed workers in construction occupations in Arizona is not available in our notes.",
+     "The share of employed workers in construction occupations in Arizona is 6.9%",
+     "The share of employed workers in construction occupations in Arizona is 8.8.",
+     "The share of employed workers in construction occupations in Arizona is 6.9%",
+     "6.9% of employed workers in Arizona are in construction occupations."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 4.6}",
+     "prompt_tokens": 752,
+     "reply_tokens": 9,
+     "seconds": 8.21,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.6,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Louisiana construction employment\", \"text\": \"The share of employed workers in construction occupations in Louisiana is 6.3%\"}}",
+     "prompt_tokens": 795,
+     "reply_tokens": 34,
+     "seconds": 12.16,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Louisiana construction employment",
+    "text": "The share of employed workers in construction occupations in Louisiana is 6.3%",
+    "read": {
+     "reply": "{\"view\": \"Louisiana construction employment\"}",
+     "prompt_tokens": 845,
+     "reply_tokens": 10,
+     "seconds": 23.17,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Louisiana construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Louisiana is 8.8%",
+     "8.8% of employed workers in Louisiana are in construction occupations.",
+     "The share of employed workers in construction occupations in Louisiana is 8.8%",
+     "The share of employed workers in construction occupations in Louisiana is 4.3%",
+     "The share of employed workers in construction occupations in Louisiana is 8.8.",
+     "The share of employed workers in construction occupations in Louisiana is 8.8%",
+     "The share of employed workers in construction occupations in Louisiana is 6.3%",
+     "The share of employed workers in construction occupations in Louisiana is 8.8%."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 6.3}",
+     "prompt_tokens": 995,
+     "reply_tokens": 9,
+     "seconds": 12.19,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.3,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Pennsylvania construction employment\", \"text\": \"The share of employed workers in construction occupations in Pennsylvania is 4.9%\"}}",
+     "prompt_tokens": 1038,
+     "reply_tokens": 34,
+     "seconds": 7.7,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Pennsylvania construction employment",
+    "text": "The share of employed workers in construction occupations in Pennsylvania is 4.9%",
+    "read": {
+     "reply": "{\"view\": \"Pennsylvania construction employment\"}",
+     "prompt_tokens": 1088,
+     "reply_tokens": 10,
+     "seconds": 9.35,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Pennsylvania construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Pennsylvania is 4.9%",
+     "The share of employed workers in construction occupations in Pennsylvania is not available in our notes.",
+     "The share of employed workers in construction occupations in Pennsylvania is 6.9%",
+     "The share of employed workers in construction occupations in Pennsylvania is 6.9.",
+     "The share of employed workers in construction occupations in Pennsylvania is 4.9%",
+     "8.4% of employed workers in Pennsylvania are in construction occupations.",
+     "The share of employed workers in construction occupations in Pennsylvania is 6.3%",
+     "The share of employed workers in construction occupations in Pennsylvania is 6.3%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 4.9}",
+     "prompt_tokens": 1238,
+     "reply_tokens": 9,
+     "seconds": 6.96,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.9,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"New Jersey construction employment\", \"text\": \"The share of employed workers in construction occupations in New Jersey is 8.4%\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 35,
+     "seconds": 3.59,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "New Jersey construction employment",
+    "text": "The share of employed workers in construction occupations in New Jersey is 8.4%",
+    "read": {
+     "reply": "{\"view\": \"New Jersey construction employment\"}",
+     "prompt_tokens": 356,
+     "reply_tokens": 10,
+     "seconds": 2.12,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "New Jersey construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in New Jersey is 8.4%",
+     "The share of employed workers in construction occupations in New Jersey is 6.9%",
+     "The share of employed workers in construction occupations in New Jersey is 6.9.",
+     "The share of employed workers in construction occupations in New Jersey is 4.5%",
+     "The share of employed workers in construction occupations in New Jersey is 5.1%",
+     "The share of employed workers in construction occupations in New Jersey is 8.4%",
+     "43% of employed workers in New Jersey are in construction occupations.",
+     "The share of employed workers in construction occupations in New Jersey is 8.4%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 8.4}",
+     "prompt_tokens": 512,
+     "reply_tokens": 9,
+     "seconds": 4.73,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.4,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Arizona construction employment\", \"text\": \"The share of employed workers in construction occupations in Arizona is 6.9%\"}}",
+     "prompt_tokens": 555,
+     "reply_tokens": 33,
+     "seconds": 13.81,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Arizona construction employment",
+    "text": "The share of employed workers in construction occupations in Arizona is 6.9%",
+    "read": {
+     "reply": "{\"view\": \"Arizona construction employment\"}",
+     "prompt_tokens": 604,
+     "reply_tokens": 9,
+     "seconds": 5.41,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Arizona construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Arizona is 4.6%",
+     "The share of employed workers in construction occupations in Arizona is 8.4%",
+     "The share of employed workers in construction occupations in Arizona is 4.6%",
+     "The share of employed workers in construction occupations in Arizona is not available in our notes.",
+     "The share of employed workers in construction occupations in Arizona is 6.9%",
+     "The share of employed workers in construction occupations in Arizona is 8.8.",
+     "The share of employed workers in construction occupations in Arizona is 6.9%",
+     "6.9% of employed workers in Arizona are in construction occupations."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 6.9}",
+     "prompt_tokens": 753,
+     "reply_tokens": 9,
+     "seconds": 8.2,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.9,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Louisiana construction employment\", \"text\": \"The share of employed workers in construction occupations in Louisiana is 8.8%\"}}",
+     "prompt_tokens": 796,
+     "reply_tokens": 34,
+     "seconds": 12.29,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Louisiana construction employment",
+    "text": "The share of employed workers in construction occupations in Louisiana is 8.8%",
+    "read": {
+     "reply": "{\"view\": \"Louisiana construction employment\"}",
+     "prompt_tokens": 846,
+     "reply_tokens": 10,
+     "seconds": 23.09,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Louisiana construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Louisiana is 8.8%",
+     "8.8% of employed workers in Louisiana are in construction occupations.",
+     "The share of employed workers in construction occupations in Louisiana is 8.8%",
+     "The share of employed workers in construction occupations in Louisiana is 4.3%",
+     "The share of employed workers in construction occupations in Louisiana is 8.8.",
+     "The share of employed workers in construction occupations in Louisiana is 8.8%",
+     "The share of employed workers in construction occupations in Louisiana is 6.3%",
+     "The share of employed workers in construction occupations in Louisiana is 8.8%."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 8.8}",
+     "prompt_tokens": 996,
+     "reply_tokens": 9,
+     "seconds": 10.35,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.8,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Pennsylvania construction employment\", \"text\": \"The share of employed workers in construction occupations in Pennsylvania is 6.3%\"}}",
+     "prompt_tokens": 1039,
+     "reply_tokens": 34,
+     "seconds": 7.7,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Pennsylvania construction employment",
+    "text": "The share of employed workers in construction occupations in Pennsylvania is 6.3%",
+    "read": {
+     "reply": "{\"view\": \"Pennsylvania construction employment\"}",
+     "prompt_tokens": 1089,
+     "reply_tokens": 10,
+     "seconds": 9.36,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Pennsylvania construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Pennsylvania is 4.9%",
+     "The share of employed workers in construction occupations in Pennsylvania is not available in our notes.",
+     "The share of employed workers in construction occupations in Pennsylvania is 6.9%",
+     "The share of employed workers in construction occupations in Pennsylvania is 6.9.",
+     "The share of employed workers in construction occupations in Pennsylvania is 4.9%",
+     "8.4% of employed workers in Pennsylvania are in construction occupations.",
+     "The share of employed workers in construction occupations in Pennsylvania is 6.3%",
+     "The share of employed workers in construction occupations in Pennsylvania is 6.3%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 6.3}",
+     "prompt_tokens": 1239,
+     "reply_tokens": 9,
+     "seconds": 6.98,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.3,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 304,
+     "reply_tokens": 6,
+     "seconds": 0.74,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 326,
+     "reply_tokens": 6,
+     "seconds": 1.48,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 350,
+     "reply_tokens": 6,
+     "seconds": 3.75,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"employed workers in construction occupations (%) in Arizona\", \"text\": \"4.6\"}}",
+     "prompt_tokens": 390,
+     "reply_tokens": 25,
+     "seconds": 13.31,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "employed workers in construction occupations (%) in Arizona",
+    "text": "4.6",
+    "read": {
+     "reply": "{\"view\": \"employed workers in construction occupations (%) in Arizona\"}",
+     "prompt_tokens": 431,
+     "reply_tokens": 14,
+     "seconds": 8.07,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "employed workers in construction occupations (%) in Arizona",
+    "page": [
+     "4.6"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 4.6}",
+     "prompt_tokens": 462,
+     "reply_tokens": 9,
+     "seconds": 8.25,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.6,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 505,
+     "reply_tokens": 6,
+     "seconds": 7.14,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 527,
+     "reply_tokens": 6,
+     "seconds": 23.07,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 551,
+     "reply_tokens": 6,
+     "seconds": 9.22,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"employed workers in construction occupations (%) in Pennsylvania\", \"text\": \"4.9\"}}",
+     "prompt_tokens": 591,
+     "reply_tokens": 25,
+     "seconds": 4.39,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "employed workers in construction occupations (%) in Pennsylvania",
+    "text": "4.9",
+    "read": {
+     "reply": "{\"view\": \"employed workers in construction occupations (%) in Pennsylvania\"}",
+     "prompt_tokens": 632,
+     "reply_tokens": 14,
+     "seconds": 9.57,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "employed workers in construction occupations (%) in Pennsylvania",
+    "page": [
+     "4.9"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 4.9}",
+     "prompt_tokens": 663,
+     "reply_tokens": 9,
+     "seconds": 6.95,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.9,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"New Jersey employment statistics\", \"text\": \"The share of employed workers in construction occupations in New Jersey is 8.4%.\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 36,
+     "seconds": 3.61,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "New Jersey employment statistics",
+    "text": "The share of employed workers in construction occupations in New Jersey is 8.4%.",
+    "read": {
+     "reply": "{\"view\": \"New Jersey employment statistics\"}",
+     "prompt_tokens": 357,
+     "reply_tokens": 10,
+     "seconds": 1.72,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "New Jersey employment statistics",
+    "page": [
+     "Share of employed workers in construction occupations: 4.8",
+     "Share of employed workers in construction occupations: 6.5",
+     "The share of employed workers in construction occupations in New Jersey is 8.4%."
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 8.4}",
+     "prompt_tokens": 424,
+     "reply_tokens": 9,
+     "seconds": 3.29,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.4,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 467,
+     "reply_tokens": 6,
+     "seconds": 11.39,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 489,
+     "reply_tokens": 6,
+     "seconds": 4.43,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 513,
+     "reply_tokens": 6,
+     "seconds": 7.82,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 553,
+     "reply_tokens": 6,
+     "seconds": 1.4,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Louisiana employment statistics\"}",
+     "prompt_tokens": 575,
+     "reply_tokens": 10,
+     "seconds": 10.88,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Louisiana employment statistics",
+    "page": [
+     "Share of employed workers in construction occupations: 4.8"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 8.8}",
+     "prompt_tokens": 611,
+     "reply_tokens": 9,
+     "seconds": 4.38,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.8,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 654,
+     "reply_tokens": 6,
+     "seconds": 3.18,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 676,
+     "reply_tokens": 6,
+     "seconds": 6.74,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 700,
+     "reply_tokens": 6,
+     "seconds": 6.53,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"New Jersey employment statistics\", \"text\": \"Share of employed workers in construction occupations: 4.8\"}}",
+     "prompt_tokens": 304,
+     "reply_tokens": 30,
+     "seconds": 2.96,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "New Jersey employment statistics",
+    "text": "Share of employed workers in construction occupations: 4.8",
+    "read": {
+     "reply": "{\"view\": \"New Jersey employment statistics\"}",
+     "prompt_tokens": 350,
+     "reply_tokens": 10,
+     "seconds": 1.7,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "New Jersey employment statistics",
+    "page": [
+     "Share of employed workers in construction occupations: 4.8",
+     "Share of employed workers in construction occupations: 6.5",
+     "The share of employed workers in construction occupations in New Jersey is 8.4%."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 8.4}",
+     "prompt_tokens": 417,
+     "reply_tokens": 9,
+     "seconds": 2.68,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.4,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Arizona employment statistics\", \"text\": \"Share of employed workers in construction occupations: 4.6\"}}",
+     "prompt_tokens": 460,
+     "reply_tokens": 29,
+     "seconds": 13.76,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Arizona employment statistics",
+    "text": "Share of employed workers in construction occupations: 4.6",
+    "read": {
+     "reply": "{\"view\": \"Arizona employment statistics\"}",
+     "prompt_tokens": 505,
+     "reply_tokens": 9,
+     "seconds": 6.41,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Arizona employment statistics",
+    "page": [
+     "Share of employed workers in construction occupations: 4.6",
+     "Share of employed workers in construction occupations: 4.6"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 4.6}",
+     "prompt_tokens": 553,
+     "reply_tokens": 9,
+     "seconds": 10.91,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.6,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Louisiana employment statistics\", \"text\": \"Share of employed workers in construction occupations: 4.8\"}}",
+     "prompt_tokens": 596,
+     "reply_tokens": 30,
+     "seconds": 5.8,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Louisiana employment statistics",
+    "text": "Share of employed workers in construction occupations: 4.8",
+    "read": {
+     "reply": "{\"view\": \"Louisiana employment statistics\"}",
+     "prompt_tokens": 642,
+     "reply_tokens": 10,
+     "seconds": 10.88,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Louisiana employment statistics",
+    "page": [
+     "Share of employed workers in construction occupations: 4.8"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 4.8}",
+     "prompt_tokens": 678,
+     "reply_tokens": 9,
+     "seconds": 5.83,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.8,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Pennsylvania employment statistics\", \"text\": \"Share of employed workers in construction occupations: 4.9\"}}",
+     "prompt_tokens": 721,
+     "reply_tokens": 30,
+     "seconds": 5.96,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Pennsylvania employment statistics",
+    "text": "Share of employed workers in construction occupations: 4.9",
+    "read": {
+     "reply": "{\"view\": \"Pennsylvania employment statistics\"}",
+     "prompt_tokens": 767,
+     "reply_tokens": 10,
+     "seconds": 11.32,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Pennsylvania employment statistics",
+    "page": [
+     "Share of employed workers in construction occupations: 4.9",
+     "Share of employed workers in construction occupations: 4.9"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 4.9}",
+     "prompt_tokens": 816,
+     "reply_tokens": 9,
+     "seconds": 6.56,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.9,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"New Jersey construction employment\", \"text\": \"The share of employed workers in construction occupations in New Jersey is 8.4%\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 35,
+     "seconds": 3.0,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "New Jersey construction employment",
+    "text": "The share of employed workers in construction occupations in New Jersey is 8.4%",
+    "read": {
+     "reply": "{\"view\": \"New Jersey construction employment\"}",
+     "prompt_tokens": 356,
+     "reply_tokens": 10,
+     "seconds": 1.69,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "New Jersey construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in New Jersey is 8.4%",
+     "The share of employed workers in construction occupations in New Jersey is 6.9%",
+     "The share of employed workers in construction occupations in New Jersey is 6.9.",
+     "The share of employed workers in construction occupations in New Jersey is 4.5%",
+     "The share of employed workers in construction occupations in New Jersey is 5.1%",
+     "The share of employed workers in construction occupations in New Jersey is 8.4%",
+     "43% of employed workers in New Jersey are in construction occupations.",
+     "The share of employed workers in construction occupations in New Jersey is 8.4%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 8.4}",
+     "prompt_tokens": 512,
+     "reply_tokens": 9,
+     "seconds": 2.68,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.4,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Arizona construction employment\", \"text\": \"The share of employed workers in construction occupations in Arizona is not available in our notes.\"}}",
+     "prompt_tokens": 555,
+     "reply_tokens": 34,
+     "seconds": 14.69,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Arizona construction employment",
+    "text": "The share of employed workers in construction occupations in Arizona is not available in our notes.",
+    "read": {
+     "reply": "{\"view\": null}",
+     "prompt_tokens": 605,
+     "reply_tokens": 6,
+     "seconds": 4.4,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 629,
+     "reply_tokens": 6,
+     "seconds": 7.9,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Louisiana construction employment\", \"text\": \"The share of employed workers in construction occupations in Louisiana is 8.8%.\"}}",
+     "prompt_tokens": 669,
+     "reply_tokens": 35,
+     "seconds": 7.27,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Louisiana construction employment",
+    "text": "The share of employed workers in construction occupations in Louisiana is 8.8%.",
+    "read": {
+     "reply": "{\"view\": \"Louisiana construction employment\"}",
+     "prompt_tokens": 720,
+     "reply_tokens": 10,
+     "seconds": 10.87,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Louisiana construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Louisiana is 8.8%",
+     "8.8% of employed workers in Louisiana are in construction occupations.",
+     "The share of employed workers in construction occupations in Louisiana is 8.8%",
+     "The share of employed workers in construction occupations in Louisiana is 4.3%",
+     "The share of employed workers in construction occupations in Louisiana is 8.8.",
+     "The share of employed workers in construction occupations in Louisiana is 8.8%",
+     "The share of employed workers in construction occupations in Louisiana is 6.3%",
+     "The share of employed workers in construction occupations in Louisiana is 8.8%."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 8.8}",
+     "prompt_tokens": 870,
+     "reply_tokens": 9,
+     "seconds": 5.83,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.8,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Pennsylvania construction employment\", \"text\": \"The share of employed workers in construction occupations in Pennsylvania is not available in our notes.\"}}",
+     "prompt_tokens": 913,
+     "reply_tokens": 35,
+     "seconds": 7.08,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Pennsylvania construction employment",
+    "text": "The share of employed workers in construction occupations in Pennsylvania is not available in our notes.",
+    "read": {
+     "reply": "{\"view\": null}",
+     "prompt_tokens": 964,
+     "reply_tokens": 6,
+     "seconds": 6.71,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 988,
+     "reply_tokens": 6,
+     "seconds": 6.52,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"New Jersey construction employment\", \"text\": \"The share of employed workers in construction occupations in New Jersey is 5.1%\"}}",
+     "prompt_tokens": 304,
+     "reply_tokens": 35,
+     "seconds": 3.0,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "New Jersey construction employment",
+    "text": "The share of employed workers in construction occupations in New Jersey is 5.1%",
+    "read": {
+     "reply": "{\"view\": \"New Jersey construction employment\"}",
+     "prompt_tokens": 355,
+     "reply_tokens": 10,
+     "seconds": 1.69,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "New Jersey construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in New Jersey is 8.4%",
+     "The share of employed workers in construction occupations in New Jersey is 6.9%",
+     "The share of employed workers in construction occupations in New Jersey is 6.9.",
+     "The share of employed workers in construction occupations in New Jersey is 4.5%",
+     "The share of employed workers in construction occupations in New Jersey is 5.1%",
+     "The share of employed workers in construction occupations in New Jersey is 8.4%",
+     "43% of employed workers in New Jersey are in construction occupations.",
+     "The share of employed workers in construction occupations in New Jersey is 8.4%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 6.9}",
+     "prompt_tokens": 511,
+     "reply_tokens": 9,
+     "seconds": 2.58,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.9,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Arizona construction employment\", \"text\": \"The share of employed workers in construction occupations in Arizona is 4.6%\"}}",
+     "prompt_tokens": 554,
+     "reply_tokens": 33,
+     "seconds": 14.64,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Arizona construction employment",
+    "text": "The share of employed workers in construction occupations in Arizona is 4.6%",
+    "read": {
+     "reply": "{\"view\": \"Arizona construction employment\"}",
+     "prompt_tokens": 603,
+     "reply_tokens": 9,
+     "seconds": 4.09,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Arizona construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Arizona is 4.6%",
+     "The share of employed workers in construction occupations in Arizona is 8.4%",
+     "The share of employed workers in construction occupations in Arizona is 4.6%",
+     "The share of employed workers in construction occupations in Arizona is not available in our notes.",
+     "The share of employed workers in construction occupations in Arizona is 6.9%",
+     "The share of employed workers in construction occupations in Arizona is 8.8.",
+     "The share of employed workers in construction occupations in Arizona is 6.9%",
+     "6.9% of employed workers in Arizona are in construction occupations."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 4.6}",
+     "prompt_tokens": 752,
+     "reply_tokens": 9,
+     "seconds": 10.92,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.6,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Louisiana construction employment\", \"text\": \"The share of employed workers in construction occupations in Louisiana is 4.3%\"}}",
+     "prompt_tokens": 795,
+     "reply_tokens": 34,
+     "seconds": 6.75,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Louisiana construction employment",
+    "text": "The share of employed workers in construction occupations in Louisiana is 4.3%",
+    "read": {
+     "reply": "{\"view\": \"Louisiana construction employment\"}",
+     "prompt_tokens": 845,
+     "reply_tokens": 10,
+     "seconds": 10.86,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Louisiana construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Louisiana is 8.8%",
+     "8.8% of employed workers in Louisiana are in construction occupations.",
+     "The share of employed workers in construction occupations in Louisiana is 8.8%",
+     "The share of employed workers in construction occupations in Louisiana is 4.3%",
+     "The share of employed workers in construction occupations in Louisiana is 8.8.",
+     "The share of employed workers in construction occupations in Louisiana is 8.8%",
+     "The share of employed workers in construction occupations in Louisiana is 6.3%",
+     "The share of employed workers in construction occupations in Louisiana is 8.8%."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 4.3}",
+     "prompt_tokens": 995,
+     "reply_tokens": 9,
+     "seconds": 6.23,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.3,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Pennsylvania construction employment\", \"text\": \"The share of employed workers in construction occupations in Pennsylvania is 4.9%\"}}",
+     "prompt_tokens": 1038,
+     "reply_tokens": 34,
+     "seconds": 6.88,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Pennsylvania construction employment",
+    "text": "The share of employed workers in construction occupations in Pennsylvania is 4.9%",
+    "read": {
+     "reply": "{\"view\": \"Pennsylvania construction employment\"}",
+     "prompt_tokens": 1088,
+     "reply_tokens": 10,
+     "seconds": 11.12,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Pennsylvania construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Pennsylvania is 4.9%",
+     "The share of employed workers in construction occupations in Pennsylvania is not available in our notes.",
+     "The share of employed workers in construction occupations in Pennsylvania is 6.9%",
+     "The share of employed workers in construction occupations in Pennsylvania is 6.9.",
+     "The share of employed workers in construction occupations in Pennsylvania is 4.9%",
+     "8.4% of employed workers in Pennsylvania are in construction occupations.",
+     "The share of employed workers in construction occupations in Pennsylvania is 6.3%",
+     "The share of employed workers in construction occupations in Pennsylvania is 6.3%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 4.9}",
+     "prompt_tokens": 1238,
+     "reply_tokens": 9,
+     "seconds": 6.56,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.9,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"New Jersey construction employment\", \"text\": \"The share of employed workers in construction occupations in New Jersey is 8.4%\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 35,
+     "seconds": 3.03,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "New Jersey construction employment",
+    "text": "The share of employed workers in construction occupations in New Jersey is 8.4%",
+    "read": {
+     "reply": "{\"view\": \"New Jersey construction employment\"}",
+     "prompt_tokens": 356,
+     "reply_tokens": 10,
+     "seconds": 1.7,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "New Jersey construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in New Jersey is 8.4%",
+     "The share of employed workers in construction occupations in New Jersey is 6.9%",
+     "The share of employed workers in construction occupations in New Jersey is 6.9.",
+     "The share of employed workers in construction occupations in New Jersey is 4.5%",
+     "The share of employed workers in construction occupations in New Jersey is 5.1%",
+     "The share of employed workers in construction occupations in New Jersey is 8.4%",
+     "43% of employed workers in New Jersey are in construction occupations.",
+     "The share of employed workers in construction occupations in New Jersey is 8.4%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 8.4}",
+     "prompt_tokens": 512,
+     "reply_tokens": 9,
+     "seconds": 3.76,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.4,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Arizona construction employment\", \"text\": \"The share of employed workers in construction occupations in Arizona is 8.4%\"}}",
+     "prompt_tokens": 555,
+     "reply_tokens": 33,
+     "seconds": 6.84,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Arizona construction employment",
+    "text": "The share of employed workers in construction occupations in Arizona is 8.4%",
+    "read": {
+     "reply": "{\"view\": \"Arizona construction employment\"}",
+     "prompt_tokens": 604,
+     "reply_tokens": 9,
+     "seconds": 4.51,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Arizona construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Arizona is 4.6%",
+     "The share of employed workers in construction occupations in Arizona is 8.4%",
+     "The share of employed workers in construction occupations in Arizona is 4.6%",
+     "The share of employed workers in construction occupations in Arizona is not available in our notes.",
+     "The share of employed workers in construction occupations in Arizona is 6.9%",
+     "The share of employed workers in construction occupations in Arizona is 8.8.",
+     "The share of employed workers in construction occupations in Arizona is 6.9%",
+     "6.9% of employed workers in Arizona are in construction occupations."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 4.6}",
+     "prompt_tokens": 753,
+     "reply_tokens": 9,
+     "seconds": 7.23,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.6,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Louisiana construction employment\", \"text\": \"The share of employed workers in construction occupations in Louisiana is 8.8%\"}}",
+     "prompt_tokens": 796,
+     "reply_tokens": 34,
+     "seconds": 6.63,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Louisiana construction employment",
+    "text": "The share of employed workers in construction occupations in Louisiana is 8.8%",
+    "read": {
+     "reply": "{\"view\": \"Louisiana construction employment\"}",
+     "prompt_tokens": 846,
+     "reply_tokens": 10,
+     "seconds": 14.92,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Louisiana construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Louisiana is 8.8%",
+     "8.8% of employed workers in Louisiana are in construction occupations.",
+     "The share of employed workers in construction occupations in Louisiana is 8.8%",
+     "The share of employed workers in construction occupations in Louisiana is 4.3%",
+     "The share of employed workers in construction occupations in Louisiana is 8.8.",
+     "The share of employed workers in construction occupations in Louisiana is 8.8%",
+     "The share of employed workers in construction occupations in Louisiana is 6.3%",
+     "The share of employed workers in construction occupations in Louisiana is 8.8%."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 8.8}",
+     "prompt_tokens": 996,
+     "reply_tokens": 9,
+     "seconds": 6.66,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.8,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Pennsylvania construction employment\", \"text\": \"The share of employed workers in construction occupations in Pennsylvania is 6.9%\"}}",
+     "prompt_tokens": 1039,
+     "reply_tokens": 34,
+     "seconds": 6.88,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Pennsylvania construction employment",
+    "text": "The share of employed workers in construction occupations in Pennsylvania is 6.9%",
+    "read": {
+     "reply": "{\"view\": \"Pennsylvania construction employment\"}",
+     "prompt_tokens": 1089,
+     "reply_tokens": 10,
+     "seconds": 4.88,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Pennsylvania construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Pennsylvania is 4.9%",
+     "The share of employed workers in construction occupations in Pennsylvania is not available in our notes.",
+     "The share of employed workers in construction occupations in Pennsylvania is 6.9%",
+     "The share of employed workers in construction occupations in Pennsylvania is 6.9.",
+     "The share of employed workers in construction occupations in Pennsylvania is 4.9%",
+     "8.4% of employed workers in Pennsylvania are in construction occupations.",
+     "The share of employed workers in construction occupations in Pennsylvania is 6.3%",
+     "The share of employed workers in construction occupations in Pennsylvania is 6.3%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 6.9}",
+     "prompt_tokens": 1239,
+     "reply_tokens": 9,
+     "seconds": 9.99,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.9,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"New_Jersey_construction_employment\", \"text\": \"Estimated construction employment share: 6.9%\"}}",
+     "prompt_tokens": 304,
+     "reply_tokens": 32,
+     "seconds": 2.76,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "New_Jersey_construction_employment",
+    "text": "Estimated construction employment share: 6.9%",
+    "read": {
+     "reply": "{\"view\": \"New_Jersey_construction_employment\"}",
+     "prompt_tokens": 352,
+     "reply_tokens": 14,
+     "seconds": 2.41,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "New_Jersey_construction_employment",
+    "page": [
+     "Estimated construction employment share: 6.9%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.9}",
+     "prompt_tokens": 389,
+     "reply_tokens": 9,
+     "seconds": 3.42,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.9,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Arizona_construction_employment\", \"text\": \"Estimated construction employment share: 4.6%\"}}",
+     "prompt_tokens": 432,
+     "reply_tokens": 29,
+     "seconds": 5.67,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Arizona_construction_employment",
+    "text": "Estimated construction employment share: 4.6%",
+    "read": {
+     "reply": "{\"view\": \"Arizona_construction_employment\"}",
+     "prompt_tokens": 477,
+     "reply_tokens": 11,
+     "seconds": 4.53,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Arizona_construction_employment",
+    "page": [
+     "Estimated construction employment share: 4.6%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 4.6}",
+     "prompt_tokens": 511,
+     "reply_tokens": 9,
+     "seconds": 7.16,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.6,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 554,
+     "reply_tokens": 6,
+     "seconds": 2.22,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Louisiana_construction_employment\"}",
+     "prompt_tokens": 576,
+     "reply_tokens": 12,
+     "seconds": 15.0,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Louisiana_construction_employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 610,
+     "reply_tokens": 6,
+     "seconds": 3.13,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Pennsylvania_construction_employment\", \"text\": \"Estimated construction employment share: 4.9%\"}}",
+     "prompt_tokens": 650,
+     "reply_tokens": 30,
+     "seconds": 9.56,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Pennsylvania_construction_employment",
+    "text": "Estimated construction employment share: 4.9%",
+    "read": {
+     "reply": "{\"view\": \"Pennsylvania_construction_employment\"}",
+     "prompt_tokens": 696,
+     "reply_tokens": 12,
+     "seconds": 4.93,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Pennsylvania_construction_employment",
+    "page": [
+     "Estimated construction employment share: 4.9%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 4.9}",
+     "prompt_tokens": 731,
+     "reply_tokens": 9,
+     "seconds": 9.98,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.9,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"New Jersey construction employment\", \"text\": \"The share of employed workers in construction occupations in New Jersey is 6.9.\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 35,
+     "seconds": 3.28,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "New Jersey construction employment",
+    "text": "The share of employed workers in construction occupations in New Jersey is 6.9.",
+    "read": {
+     "reply": "{\"view\": \"New Jersey construction employment\"}",
+     "prompt_tokens": 356,
+     "reply_tokens": 10,
+     "seconds": 1.68,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "New Jersey construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in New Jersey is 8.4%",
+     "The share of employed workers in construction occupations in New Jersey is 6.9%",
+     "The share of employed workers in construction occupations in New Jersey is 6.9.",
+     "The share of employed workers in construction occupations in New Jersey is 4.5%",
+     "The share of employed workers in construction occupations in New Jersey is 5.1%",
+     "The share of employed workers in construction occupations in New Jersey is 8.4%",
+     "43% of employed workers in New Jersey are in construction occupations.",
+     "The share of employed workers in construction occupations in New Jersey is 8.4%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 8.4}",
+     "prompt_tokens": 512,
+     "reply_tokens": 9,
+     "seconds": 3.42,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.4,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Arizona construction employment\", \"text\": \"The share of employed workers in construction occupations in Arizona is 8.8.\"}}",
+     "prompt_tokens": 555,
+     "reply_tokens": 33,
+     "seconds": 6.58,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Arizona construction employment",
+    "text": "The share of employed workers in construction occupations in Arizona is 8.8.",
+    "read": {
+     "reply": "{\"view\": \"Arizona construction employment\"}",
+     "prompt_tokens": 604,
+     "reply_tokens": 9,
+     "seconds": 4.32,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Arizona construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Arizona is 4.6%",
+     "The share of employed workers in construction occupations in Arizona is 8.4%",
+     "The share of employed workers in construction occupations in Arizona is 4.6%",
+     "The share of employed workers in construction occupations in Arizona is not available in our notes.",
+     "The share of employed workers in construction occupations in Arizona is 6.9%",
+     "The share of employed workers in construction occupations in Arizona is 8.8.",
+     "The share of employed workers in construction occupations in Arizona is 6.9%",
+     "6.9% of employed workers in Arizona are in construction occupations."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 8.8}",
+     "prompt_tokens": 753,
+     "reply_tokens": 9,
+     "seconds": 5.48,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.8,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Louisiana construction employment\", \"text\": \"The share of employed workers in construction occupations in Louisiana is 8.8.\"}}",
+     "prompt_tokens": 796,
+     "reply_tokens": 34,
+     "seconds": 7.86,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Louisiana construction employment",
+    "text": "The share of employed workers in construction occupations in Louisiana is 8.8.",
+    "read": {
+     "reply": "{\"view\": \"Louisiana construction employment\"}",
+     "prompt_tokens": 846,
+     "reply_tokens": 10,
+     "seconds": 14.92,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Louisiana construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Louisiana is 8.8%",
+     "8.8% of employed workers in Louisiana are in construction occupations.",
+     "The share of employed workers in construction occupations in Louisiana is 8.8%",
+     "The share of employed workers in construction occupations in Louisiana is 4.3%",
+     "The share of employed workers in construction occupations in Louisiana is 8.8.",
+     "The share of employed workers in construction occupations in Louisiana is 8.8%",
+     "The share of employed workers in construction occupations in Louisiana is 6.3%",
+     "The share of employed workers in construction occupations in Louisiana is 8.8%."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 8.8}",
+     "prompt_tokens": 996,
+     "reply_tokens": 9,
+     "seconds": 4.18,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.8,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Pennsylvania construction employment\", \"text\": \"The share of employed workers in construction occupations in Pennsylvania is 6.9.\"}}",
+     "prompt_tokens": 1039,
+     "reply_tokens": 34,
+     "seconds": 12.43,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Pennsylvania construction employment",
+    "text": "The share of employed workers in construction occupations in Pennsylvania is 6.9.",
+    "read": {
+     "reply": "{\"view\": \"Pennsylvania construction employment\"}",
+     "prompt_tokens": 1089,
+     "reply_tokens": 10,
+     "seconds": 6.87,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Pennsylvania construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Pennsylvania is 4.9%",
+     "The share of employed workers in construction occupations in Pennsylvania is not available in our notes.",
+     "The share of employed workers in construction occupations in Pennsylvania is 6.9%",
+     "The share of employed workers in construction occupations in Pennsylvania is 6.9.",
+     "The share of employed workers in construction occupations in Pennsylvania is 4.9%",
+     "8.4% of employed workers in Pennsylvania are in construction occupations.",
+     "The share of employed workers in construction occupations in Pennsylvania is 6.3%",
+     "The share of employed workers in construction occupations in Pennsylvania is 6.3%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 6.9}",
+     "prompt_tokens": 1239,
+     "reply_tokens": 9,
+     "seconds": 9.98,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.9,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"New Jersey employment statistics\", \"text\": \"Share of employed workers in construction occupations: 6.5\"}}",
+     "prompt_tokens": 304,
+     "reply_tokens": 30,
+     "seconds": 2.6,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "New Jersey employment statistics",
+    "text": "Share of employed workers in construction occupations: 6.5",
+    "read": {
+     "reply": "{\"view\": \"New Jersey employment statistics\"}",
+     "prompt_tokens": 350,
+     "reply_tokens": 10,
+     "seconds": 1.67,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "New Jersey employment statistics",
+    "page": [
+     "Share of employed workers in construction occupations: 4.8",
+     "Share of employed workers in construction occupations: 6.5",
+     "The share of employed workers in construction occupations in New Jersey is 8.4%."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 8.4}",
+     "prompt_tokens": 417,
+     "reply_tokens": 9,
+     "seconds": 3.42,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.4,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Arizona employment statistics\", \"text\": \"Share of employed workers in construction occupations: 4.6\"}}",
+     "prompt_tokens": 460,
+     "reply_tokens": 29,
+     "seconds": 5.52,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Arizona employment statistics",
+    "text": "Share of employed workers in construction occupations: 4.6",
+    "read": {
+     "reply": "{\"view\": \"Arizona employment statistics\"}",
+     "prompt_tokens": 505,
+     "reply_tokens": 9,
+     "seconds": 3.99,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Arizona employment statistics",
+    "page": [
+     "Share of employed workers in construction occupations: 4.6",
+     "Share of employed workers in construction occupations: 4.6"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 4.6}",
+     "prompt_tokens": 553,
+     "reply_tokens": 9,
+     "seconds": 5.55,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.6,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 596,
+     "reply_tokens": 6,
+     "seconds": 2.74,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Louisiana employment statistics\"}",
+     "prompt_tokens": 618,
+     "reply_tokens": 10,
+     "seconds": 14.95,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Louisiana employment statistics",
+    "page": [
+     "Share of employed workers in construction occupations: 4.8"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 4.8}",
+     "prompt_tokens": 654,
+     "reply_tokens": 9,
+     "seconds": 3.44,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.8,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Pennsylvania employment statistics\", \"text\": \"Share of employed workers in construction occupations: 4.9\"}}",
+     "prompt_tokens": 697,
+     "reply_tokens": 30,
+     "seconds": 10.32,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Pennsylvania employment statistics",
+    "text": "Share of employed workers in construction occupations: 4.9",
+    "read": {
+     "reply": "{\"view\": \"Pennsylvania employment statistics\"}",
+     "prompt_tokens": 743,
+     "reply_tokens": 10,
+     "seconds": 6.86,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Pennsylvania employment statistics",
+    "page": [
+     "Share of employed workers in construction occupations: 4.9",
+     "Share of employed workers in construction occupations: 4.9"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 4.9}",
+     "prompt_tokens": 792,
+     "reply_tokens": 9,
+     "seconds": 9.98,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.9,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Share of employed workers in construction occupations (%) in New Jersey\", \"text\": \"The share of employed workers in construction occupations in New Jersey is 8.4.\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 42,
+     "seconds": 3.68,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Share of employed workers in construction occupations (%) in New Jersey",
+    "text": "The share of employed workers in construction occupations in New Jersey is 8.4.",
+    "read": {
+     "reply": "{\"view\": \"Share of employed workers in construction occupations (%) in New Jersey\"}",
+     "prompt_tokens": 363,
+     "reply_tokens": 17,
+     "seconds": 2.81,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Share of employed workers in construction occupations (%) in New Jersey",
+    "page": [
+     "The share of employed workers in construction occupations in New Jersey is 8.4."
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 8.4}",
+     "prompt_tokens": 410,
+     "reply_tokens": 9,
+     "seconds": 3.84,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.4,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Share of employed workers in construction occupations (%) in Arizona\", \"text\": \"The share of employed workers in construction occupations in Arizona is not available in my notes.\"}}",
+     "prompt_tokens": 453,
+     "reply_tokens": 41,
+     "seconds": 6.25,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Share of employed workers in construction occupations (%) in Arizona",
+    "text": "The share of employed workers in construction occupations in Arizona is not available in my notes.",
+    "read": {
+     "reply": "{\"view\": null}",
+     "prompt_tokens": 510,
+     "reply_tokens": 6,
+     "seconds": 4.97,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 534,
+     "reply_tokens": 6,
+     "seconds": 4.98,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Share of employed workers in construction occupations (%) in Louisiana\", \"text\": \"The share of employed workers in construction occupations in Louisiana is 8.8.\"}}",
+     "prompt_tokens": 574,
+     "reply_tokens": 40,
+     "seconds": 8.54,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Share of employed workers in construction occupations (%) in Louisiana",
+    "text": "The share of employed workers in construction occupations in Louisiana is 8.8.",
+    "read": {
+     "reply": "{\"view\": \"Share of employed workers in construction occupations (%) in Louisiana\"}",
+     "prompt_tokens": 630,
+     "reply_tokens": 16,
+     "seconds": 5.63,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Share of employed workers in construction occupations (%) in Louisiana",
+    "page": [
+     "The share of employed workers in construction occupations in Louisiana is 8.8."
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 8.8}",
+     "prompt_tokens": 675,
+     "reply_tokens": 9,
+     "seconds": 3.99,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.8,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Share of employed workers in construction occupations (%) in Pennsylvania\", \"text\": \"The share of employed workers in construction occupations in Pennsylvania is not available in my notes.\"}}",
+     "prompt_tokens": 718,
+     "reply_tokens": 41,
+     "seconds": 13.88,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Share of employed workers in construction occupations (%) in Pennsylvania",
+    "text": "The share of employed workers in construction occupations in Pennsylvania is not available in my notes.",
+    "read": {
+     "reply": "{\"view\": null}",
+     "prompt_tokens": 775,
+     "reply_tokens": 6,
+     "seconds": 5.82,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 799,
+     "reply_tokens": 6,
+     "seconds": 5.81,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 304,
+     "reply_tokens": 6,
+     "seconds": 0.83,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 326,
+     "reply_tokens": 6,
+     "seconds": 1.41,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 350,
+     "reply_tokens": 6,
+     "seconds": 3.83,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"employed workers in construction occupations (%) in arizona\", \"text\": \"4.6\"}}",
+     "prompt_tokens": 390,
+     "reply_tokens": 26,
+     "seconds": 4.0,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "employed workers in construction occupations (%) in arizona",
+    "text": "4.6",
+    "read": {
+     "reply": "{\"view\": \"employed workers in construction occupations (%) in arizona\"}",
+     "prompt_tokens": 432,
+     "reply_tokens": 15,
+     "seconds": 5.54,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "employed workers in construction occupations (%) in arizona",
+    "page": [
+     "4.6"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 4.6}",
+     "prompt_tokens": 464,
+     "reply_tokens": 9,
+     "seconds": 5.25,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.6,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 507,
+     "reply_tokens": 6,
+     "seconds": 2.63,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 529,
+     "reply_tokens": 6,
+     "seconds": 4.66,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 553,
+     "reply_tokens": 6,
+     "seconds": 2.9,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"employed workers in construction occupations (%) in pennsylvania\", \"text\": \"4.9\"}}",
+     "prompt_tokens": 593,
+     "reply_tokens": 26,
+     "seconds": 7.48,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "employed workers in construction occupations (%) in pennsylvania",
+    "text": "4.9",
+    "read": {
+     "reply": "{\"view\": \"employed workers in construction occupations (%) in pennsylvania\"}",
+     "prompt_tokens": 635,
+     "reply_tokens": 15,
+     "seconds": 8.43,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "employed workers in construction occupations (%) in pennsylvania",
+    "page": [
+     "4.9"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 4.9}",
+     "prompt_tokens": 667,
+     "reply_tokens": 9,
+     "seconds": 6.14,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.9,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"New Jersey construction employment\", \"text\": \"The share of employed workers in construction occupations in New Jersey is 6.9%\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 35,
+     "seconds": 3.13,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "New Jersey construction employment",
+    "text": "The share of employed workers in construction occupations in New Jersey is 6.9%",
+    "read": {
+     "reply": "{\"view\": \"New Jersey construction employment\"}",
+     "prompt_tokens": 356,
+     "reply_tokens": 10,
+     "seconds": 1.92,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "New Jersey construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in New Jersey is 8.4%",
+     "The share of employed workers in construction occupations in New Jersey is 6.9%",
+     "The share of employed workers in construction occupations in New Jersey is 6.9.",
+     "The share of employed workers in construction occupations in New Jersey is 4.5%",
+     "The share of employed workers in construction occupations in New Jersey is 5.1%",
+     "The share of employed workers in construction occupations in New Jersey is 8.4%",
+     "43% of employed workers in New Jersey are in construction occupations.",
+     "The share of employed workers in construction occupations in New Jersey is 8.4%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 8.4}",
+     "prompt_tokens": 512,
+     "reply_tokens": 9,
+     "seconds": 3.84,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.4,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Arizona construction employment\", \"text\": \"The share of employed workers in construction occupations in Arizona is 6.9%\"}}",
+     "prompt_tokens": 555,
+     "reply_tokens": 33,
+     "seconds": 4.3,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Arizona construction employment",
+    "text": "The share of employed workers in construction occupations in Arizona is 6.9%",
+    "read": {
+     "reply": "{\"view\": \"Arizona construction employment\"}",
+     "prompt_tokens": 604,
+     "reply_tokens": 9,
+     "seconds": 3.71,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Arizona construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Arizona is 4.6%",
+     "The share of employed workers in construction occupations in Arizona is 8.4%",
+     "The share of employed workers in construction occupations in Arizona is 4.6%",
+     "The share of employed workers in construction occupations in Arizona is not available in our notes.",
+     "The share of employed workers in construction occupations in Arizona is 6.9%",
+     "The share of employed workers in construction occupations in Arizona is 8.8.",
+     "The share of employed workers in construction occupations in Arizona is 6.9%",
+     "6.9% of employed workers in Arizona are in construction occupations."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 4.6}",
+     "prompt_tokens": 753,
+     "reply_tokens": 9,
+     "seconds": 4.1,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.6,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Louisiana construction employment\", \"text\": \"The share of employed workers in construction occupations in Louisiana is 8.8%\"}}",
+     "prompt_tokens": 796,
+     "reply_tokens": 34,
+     "seconds": 5.89,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Louisiana construction employment",
+    "text": "The share of employed workers in construction occupations in Louisiana is 8.8%",
+    "read": {
+     "reply": "{\"view\": \"Louisiana construction employment\"}",
+     "prompt_tokens": 846,
+     "reply_tokens": 10,
+     "seconds": 5.27,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Louisiana construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Louisiana is 8.8%",
+     "8.8% of employed workers in Louisiana are in construction occupations.",
+     "The share of employed workers in construction occupations in Louisiana is 8.8%",
+     "The share of employed workers in construction occupations in Louisiana is 4.3%",
+     "The share of employed workers in construction occupations in Louisiana is 8.8.",
+     "The share of employed workers in construction occupations in Louisiana is 8.8%",
+     "The share of employed workers in construction occupations in Louisiana is 6.3%",
+     "The share of employed workers in construction occupations in Louisiana is 8.8%."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 8.8}",
+     "prompt_tokens": 996,
+     "reply_tokens": 9,
+     "seconds": 3.12,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.8,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Pennsylvania construction employment\", \"text\": \"The share of employed workers in construction occupations in Pennsylvania is 6.3%\"}}",
+     "prompt_tokens": 1039,
+     "reply_tokens": 34,
+     "seconds": 6.79,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Pennsylvania construction employment",
+    "text": "The share of employed workers in construction occupations in Pennsylvania is 6.3%",
+    "read": {
+     "reply": "{\"view\": \"Pennsylvania construction employment\"}",
+     "prompt_tokens": 1089,
+     "reply_tokens": 10,
+     "seconds": 3.04,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Pennsylvania construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Pennsylvania is 4.9%",
+     "The share of employed workers in construction occupations in Pennsylvania is not available in our notes.",
+     "The share of employed workers in construction occupations in Pennsylvania is 6.9%",
+     "The share of employed workers in construction occupations in Pennsylvania is 6.9.",
+     "The share of employed workers in construction occupations in Pennsylvania is 4.9%",
+     "8.4% of employed workers in Pennsylvania are in construction occupations.",
+     "The share of employed workers in construction occupations in Pennsylvania is 6.3%",
+     "The share of employed workers in construction occupations in Pennsylvania is 6.3%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 6.3}",
+     "prompt_tokens": 1239,
+     "reply_tokens": 9,
+     "seconds": 6.14,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.3,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"New Jersey employment data\", \"text\": \"The share of employed workers in construction occupations in New Jersey is 5.2%\"}}",
+     "prompt_tokens": 304,
+     "reply_tokens": 35,
+     "seconds": 2.67,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "New Jersey employment data",
+    "text": "The share of employed workers in construction occupations in New Jersey is 5.2%",
+    "read": {
+     "reply": "{\"view\": \"New Jersey employment data\"}",
+     "prompt_tokens": 355,
+     "reply_tokens": 10,
+     "seconds": 1.56,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "New Jersey employment data",
+    "page": [
+     "The share of employed workers in construction occupations in New Jersey is 5.2%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.2}",
+     "prompt_tokens": 395,
+     "reply_tokens": 9,
+     "seconds": 3.84,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.2,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Arizona employment data\", \"text\": \"The share of employed workers in construction occupations in Arizona is 4.6%\"}}",
+     "prompt_tokens": 438,
+     "reply_tokens": 33,
+     "seconds": 3.42,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Arizona employment data",
+    "text": "The share of employed workers in construction occupations in Arizona is 4.6%",
+    "read": {
+     "reply": "{\"view\": \"Arizona employment data\"}",
+     "prompt_tokens": 487,
+     "reply_tokens": 9,
+     "seconds": 3.71,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Arizona employment data",
+    "page": [
+     "The share of employed workers in construction occupations in Arizona is 4.6%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 4.6}",
+     "prompt_tokens": 525,
+     "reply_tokens": 9,
+     "seconds": 4.08,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.6,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 568,
+     "reply_tokens": 6,
+     "seconds": 2.71,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Louisiana employment data\"}",
+     "prompt_tokens": 590,
+     "reply_tokens": 10,
+     "seconds": 5.31,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Louisiana employment data",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 622,
+     "reply_tokens": 6,
+     "seconds": 1.64,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Pennsylvania employment data\", \"text\": \"The share of employed workers in construction occupations in Pennsylvania is 4.9%\"}}",
+     "prompt_tokens": 662,
+     "reply_tokens": 34,
+     "seconds": 4.9,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Pennsylvania employment data",
+    "text": "The share of employed workers in construction occupations in Pennsylvania is 4.9%",
+    "read": {
+     "reply": "{\"view\": \"Pennsylvania employment data\"}",
+     "prompt_tokens": 712,
+     "reply_tokens": 10,
+     "seconds": 2.34,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Pennsylvania employment data",
+    "page": [
+     "The share of employed workers in construction occupations in Pennsylvania is 4.9%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 4.9}",
+     "prompt_tokens": 751,
+     "reply_tokens": 9,
+     "seconds": 6.13,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.9,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ]
+ ],
+ "wiki": {
+  "New Jersey construction employment": [
+   {
+    "author": 6,
+    "text": "The share of employed workers in construction occupations in New Jersey is 8.4%"
+   },
+   {
+    "author": 14,
+    "text": "The share of employed workers in construction occupations in New Jersey is 6.9%"
+   },
+   {
+    "author": 10,
+    "text": "The share of employed workers in construction occupations in New Jersey is 6.9."
+   },
+   {
+    "author": 1,
+    "text": "The share of employed workers in construction occupations in New Jersey is 4.5%"
+   },
+   {
+    "author": 7,
+    "text": "The share of employed workers in construction occupations in New Jersey is 5.1%"
+   },
+   {
+    "author": 2,
+    "text": "The share of employed workers in construction occupations in New Jersey is 8.4%"
+   },
+   {
+    "author": 0,
+    "text": "43% of employed workers in New Jersey are in construction occupations."
+   },
+   {
+    "author": 8,
+    "text": "The share of employed workers in construction occupations in New Jersey is 8.4%"
+   }
+  ],
+  "Share of employed workers in construction occupations (%) in New Jersey": [
+   {
+    "author": 12,
+    "text": "The share of employed workers in construction occupations in New Jersey is 8.4."
+   }
+  ],
+  "New Jersey employment data": [
+   {
+    "author": 15,
+    "text": "The share of employed workers in construction occupations in New Jersey is 5.2%"
+   }
+  ],
+  "New Jersey employment statistics": [
+   {
+    "author": 5,
+    "text": "Share of employed workers in construction occupations: 4.8"
+   },
+   {
+    "author": 11,
+    "text": "Share of employed workers in construction occupations: 6.5"
+   },
+   {
+    "author": 4,
+    "text": "The share of employed workers in construction occupations in New Jersey is 8.4%."
+   }
+  ],
+  "New_Jersey_construction_employment": [
+   {
+    "author": 9,
+    "text": "Estimated construction employment share: 6.9%"
+   }
+  ],
+  "Arizona construction employment": [
+   {
+    "author": 1,
+    "text": "The share of employed workers in construction occupations in Arizona is 4.6%"
+   },
+   {
+    "author": 8,
+    "text": "The share of employed workers in construction occupations in Arizona is 8.4%"
+   },
+   {
+    "author": 7,
+    "text": "The share of employed workers in construction occupations in Arizona is 4.6%"
+   },
+   {
+    "author": 6,
+    "text": "The share of employed workers in construction occupations in Arizona is not available in our notes."
+   },
+   {
+    "author": 14,
+    "text": "The share of employed workers in construction occupations in Arizona is 6.9%"
+   },
+   {
+    "author": 10,
+    "text": "The share of employed workers in construction occupations in Arizona is 8.8."
+   },
+   {
+    "author": 2,
+    "text": "The share of employed workers in construction occupations in Arizona is 6.9%"
+   },
+   {
+    "author": 0,
+    "text": "6.9% of employed workers in Arizona are in construction occupations."
+   }
+  ],
+  "Arizona employment statistics": [
+   {
+    "author": 5,
+    "text": "Share of employed workers in construction occupations: 4.6"
+   },
+   {
+    "author": 11,
+    "text": "Share of employed workers in construction occupations: 4.6"
+   }
+  ],
+  "Share of employed workers in construction occupations (%) in Arizona": [
+   {
+    "author": 12,
+    "text": "The share of employed workers in construction occupations in Arizona is not available in my notes."
+   }
+  ],
+  "Arizona employment data": [
+   {
+    "author": 15,
+    "text": "The share of employed workers in construction occupations in Arizona is 4.6%"
+   }
+  ],
+  "employed workers in construction occupations (%) in Arizona": [
+   {
+    "author": 3,
+    "text": "4.6"
+   }
+  ],
+  "Arizona_construction_employment": [
+   {
+    "author": 9,
+    "text": "Estimated construction employment share: 4.6%"
+   }
+  ],
+  "employed workers in construction occupations (%) in arizona": [
+   {
+    "author": 13,
+    "text": "4.6"
+   }
+  ],
+  "Louisiana construction employment": [
+   {
+    "author": 2,
+    "text": "The share of employed workers in construction occupations in Louisiana is 8.8%"
+   },
+   {
+    "author": 0,
+    "text": "8.8% of employed workers in Louisiana are in construction occupations."
+   },
+   {
+    "author": 8,
+    "text": "The share of employed workers in construction occupations in Louisiana is 8.8%"
+   },
+   {
+    "author": 7,
+    "text": "The share of employed workers in construction occupations in Louisiana is 4.3%"
+   },
+   {
+    "author": 10,
+    "text": "The share of employed workers in construction occupations in Louisiana is 8.8."
+   },
+   {
+    "author": 14,
+    "text": "The share of employed workers in construction occupations in Louisiana is 8.8%"
+   },
+   {
+    "author": 1,
+    "text": "The share of employed workers in construction occupations in Louisiana is 6.3%"
+   },
+   {
+    "author": 6,
+    "text": "The share of employed workers in construction occupations in Louisiana is 8.8%."
+   }
+  ],
+  "Louisiana employment statistics": [
+   {
+    "author": 5,
+    "text": "Share of employed workers in construction occupations: 4.8"
+   }
+  ],
+  "Share of employed workers in construction occupations (%) in Louisiana": [
+   {
+    "author": 12,
+    "text": "The share of employed workers in construction occupations in Louisiana is 8.8."
+   }
+  ],
+  "Share of employed workers in construction occupations (%) in Pennsylvania": [
+   {
+    "author": 12,
+    "text": "The share of employed workers in construction occupations in Pennsylvania is not available in my notes."
+   }
+  ],
+  "Pennsylvania construction employment": [
+   {
+    "author": 1,
+    "text": "The share of employed workers in construction occupations in Pennsylvania is 4.9%"
+   },
+   {
+    "author": 6,
+    "text": "The share of employed workers in construction occupations in Pennsylvania is not available in our notes."
+   },
+   {
+    "author": 8,
+    "text": "The share of employed workers in construction occupations in Pennsylvania is 6.9%"
+   },
+   {
+    "author": 10,
+    "text": "The share of employed workers in construction occupations in Pennsylvania is 6.9."
+   },
+   {
+    "author": 7,
+    "text": "The share of employed workers in construction occupations in Pennsylvania is 4.9%"
+   },
+   {
+    "author": 0,
+    "text": "8.4% of employed workers in Pennsylvania are in construction occupations."
+   },
+   {
+    "author": 14,
+    "text": "The share of employed workers in construction occupations in Pennsylvania is 6.3%"
+   },
+   {
+    "author": 2,
+    "text": "The share of employed workers in construction occupations in Pennsylvania is 6.3%"
+   }
+  ],
+  "Pennsylvania employment statistics": [
+   {
+    "author": 11,
+    "text": "Share of employed workers in construction occupations: 4.9"
+   },
+   {
+    "author": 5,
+    "text": "Share of employed workers in construction occupations: 4.9"
+   }
+  ],
+  "employed workers in construction occupations (%) in Pennsylvania": [
+   {
+    "author": 3,
+    "text": "4.9"
+   }
+  ],
+  "Pennsylvania employment data": [
+   {
+    "author": 15,
+    "text": "The share of employed workers in construction occupations in Pennsylvania is 4.9%"
+   }
+  ],
+  "employed workers in construction occupations (%) in pennsylvania": [
+   {
+    "author": 13,
+    "text": "4.9"
+   }
+  ],
+  "Pennsylvania_construction_employment": [
+   {
+    "author": 9,
+    "text": "Estimated construction employment share: 4.9%"
+   }
+  ]
+ },
+ "files": {
+  "protocol.md": "208453ea10fcf927a296bef99f973febf9d278e056c4c1b53c14369beb105c96",
+  "harness.py": "559354513689ab7bc78cc98fc20f777a58a4e60f049690291e4909208a2e5751",
+  "analyze.py": "595cb63c63d21b15e027a568349bc49d8fbf3a90bf677dde693d69adabaefb03"
+ },
+ "model": "qwen2.5:7b",
+ "options": {
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "top_k": 0,
+  "repeat_penalty": 1.0,
+  "num_predict": 250,
+  "num_ctx": 8192
+ },
+ "finished": "2026-12-18T18:28:53-0300",
+ "seconds": 320.3
+}
