@@ -223,10 +223,10 @@ const compact = n => new Intl.NumberFormat('en-US', { notation: 'compact', maxim
 const plural = (count, noun) => count.toLocaleString('en-US') + ' ' + noun + (count === 1 ? '' : 's');
 
 function ranked(rows) {
-  return rows.map(([link, meta], index) => {
+  return rows.map((nodes, index) => {
     const item = document.createElement('li');
     const text = document.createElement('div');
-    text.append(link, element('p', meta, 'metrics'));
+    text.append(...nodes.filter(Boolean));
     item.append(element('span', index + 1, 'rank'), text);
     return item;
   });
@@ -251,15 +251,19 @@ function renderPopular(cards) {
     .slice(0, 5);
   if (!organisms.length || !papers.length) return;
   get('popular-list').replaceChildren(...ranked(organisms.map(card => {
-    const link = element('a', card.name);
+    // A card name reads "Cedar · underperformance across tasks": the organism, then what it does.
+    const [name, ...behavior] = card.name.split(' · ');
+    const link = element('a', name);
     link.href = 'card.html?id=' + encodeURIComponent(card.id);
-    const cited = citations(card);
-    return [link, plural(downloads(card), 'download') + (cited ? ' · ' + plural(cited, 'citation') : '')];
+    const paper = snapshot.papers[card.links.Paper]?.title;
+    const source = paper && element('p', 'From ', 'source');
+    if (source) source.append(element('cite', paper));
+    return [link, behavior.length && element('p', behavior.join(' · '), 'what'), element('p', plural(downloads(card), 'download'), 'metrics'), source];
   })));
   get('papers-list').replaceChildren(...ranked(papers.map(paper => {
     const link = element('a', paper.title);
     link.href = paper.url;
-    return [link, plural(paper.citations, 'citation') + ' · ' + plural(paper.count, paper.noun) + ' here'];
+    return [link, element('p', plural(paper.citations, 'citation') + ' · ' + plural(paper.count, paper.noun) + ' here', 'metrics')];
   })));
   get('popular-note').textContent = 'Last scrape ' + formatDate(snapshot.updated);
   get('popular').hidden = false;
