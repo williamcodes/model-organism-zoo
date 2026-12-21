@@ -26,21 +26,22 @@ test('filters, pagination and misses', () => {
   assert.equal(searchSchema.safeParse({limit:-1}).success,false);
 });
 
-test('question collections expose cited comparisons and exact starting cards', () => {
-  for (const question of ['rules','faking','traits','transfer','collusion']) {
-    const groups = lookup({question});
-    assert.equal(groups.total,2);
-    for (const group of groups.results) {
-      const info = group.comparison;
-      const first = record(data,info.start);
-      assert.equal(first.family,group.id);
-      assert.equal(first.links.Paper,info.paper);
-      assert.equal(first.evidence,info.example_evidence);
-      assert.equal(first.curation.review,'automated');
-    }
+test('family comparisons cite exact starting cards, and the removed filters are rejected', () => {
+  const groups = Object.keys(data.families).map(family => lookup({family}).results[0]);
+  assert.ok(groups.length>=10);
+  for (const group of groups) {
+    assert.equal(group.kind,'family');
+    const info = group.comparison;
+    const first = record(data,info.start);
+    assert.equal(first.family,group.id);
+    assert.equal(first.links.Paper,info.paper);
+    assert.equal(first.evidence,info.example_evidence);
+    assert.equal(info.questions,undefined);
   }
-  assert.equal(lookup({replication:'independent',review:'automated'}).total,0);
-  assert.ok(lookup({replication:'linked',view:'records'}).total>=1);
+  for (const args of [{question:'faking'},{controls:'mentioned'},{artifact:'files-listed'},{review:'automated'}]) {
+    assert.equal(searchSchema.safeParse(args).success,false);
+  }
+  assert.ok(lookup({resource:'Independent replication',view:'records'}).total>=1);
 });
 
 test('HTTP handlers and MCP tools use the same local snapshot', async t => {
@@ -54,10 +55,10 @@ test('HTTP handlers and MCP tools use the same local snapshot', async t => {
     return Response.json(data);
   });
   const res = {setHeader(){return this}, json(value){this.body=value}};
-  const args = {question:'faking',availability:'weights-linked'};
+  const args = {family:'pando',resource:'Weights'};
   await httpSearch({method:'GET',query:args}, res);
   const hits = res.body;
-  assert.equal(hits.total,2);
+  assert.equal(hits.total,1);
   const id = hits.results[0].comparison.start;
   await httpRecord({method:'GET',query:{id}}, res);
   assert.equal(res.body.id,id);
@@ -85,13 +86,18 @@ test('HTTP handlers and MCP tools use the same local snapshot', async t => {
   assert.deepEqual(await call('get_organism',{id}),res.body);
 });
 
-test('release manifests and hardware are searchable without merging distinct revisions', () => {
-  const hits = lookup({artifact:'files-listed',view:'records',compute:'single-gpu'});
-  assert.ok(hits.total>0);
+test('the Weights resource keeps cards whose weight files were listed, and records carry cited hardware', () => {
+  const hits = lookup({view:'records',resource:'Weights',limit:50});
+  assert.equal(hits.total,data.cards.filter(c => c.curation.artifact === 'files-listed').length);
   for (const result of hits.results) {
     assert.ok(result.links.Weights);
-    assert.ok(result.curation.compute_source.includes('arxiv.org/html/'));
     assert.equal(result.curation.artifact,'files-listed');
   }
-  assert.equal(lookup({artifact:'restricted',availability:'weights-linked',review:'automated'}).total,0);
+  const restricted = data.cards.find(c => c.curation.artifact === 'restricted');
+  assert.ok(restricted.links.Weights);
+  assert.ok(lookup({q:restricted.id,resource:'Weights',view:'records',limit:50}).results.every(c => c.id !== restricted.id));
+  assert.equal(lookup({q:restricted.id,view:'records'}).results[0].id,restricted.id);
+  const measured = data.cards.filter(c => c.curation.compute !== 'unknown');
+  assert.ok(measured.length>0);
+  for (const card of measured) assert.ok(card.curation.compute_source.includes('arxiv.org/html/'));
 });

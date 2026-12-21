@@ -11,13 +11,6 @@ AXES = {
     "validity": ("proxy-discussed", "tested"),
     "compute": ("cpu", "single-gpu", "multi-gpu", "hosted"),
 }
-QUESTIONS = {
-    "rules": ("Can an audit recover a planted rule?", ["pando", "auditbench"]),
-    "faking": ("Can detectors separate strategic behavior from benign controls?", ["poser", "sandbagging-auditing-games"]),
-    "transfer": ("Does narrow training change behavior in other domains?", ["cross-domain-emergent-misalignment", "school-of-reward-hacks"]),
-    "traits": ("Do persona interventions change measured behavior?", ["persona-vectors", "persona-features-and-emergent-misalignment"]),
-    "collusion": ("When do agents stop checking each other’s work?", ["sticky-collusion", "policy-and-monitor-collusion"]),
-}
 
 
 def derive(c):
@@ -77,7 +70,6 @@ def comparison(slug, rows):
     contrast = min(alternatives,key=lambda c:(c["evidence"]==first["evidence"],rank(c)),default=None)
     return dict(listed=listed, contrast=contrast["id"] if contrast else None,
                 contrast_setup=contrast["setup"] if contrast else None, setup=first["setup"],
-                questions={k:q for k,(q,f) in QUESTIONS.items() if slug in f},
                 resources={k:sum(k in c["links"] for c in rows) for k in ("Weights","Code","Evaluation","Dataset")},
                 start=first["id"], rationale="Automated suggestion favoring listed weight files, then resource count and ID. Check access and quality.",
                 example_evidence=first["evidence"], limitation=first["limitation"], paper=first["links"]["Paper"])

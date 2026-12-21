@@ -1,7 +1,7 @@
 """Validate source cards and build the static site using the standard library."""
 from agent_pages import publish
 from reproduction import annotate, REGISTRY
-from curation import derive, validate_curation, QUESTIONS, observations
+from curation import derive, validate_curation, observations
 
 import datetime
 import html
@@ -229,7 +229,6 @@ def pack(cards, commits, tooling, providers=lambda repo: []):
     packed = {
         "id": [card["id"] for card in cards],
         "name": [card["name"] for card in cards],
-        "questions": {k:q for k,(q,_) in QUESTIONS.items()},
         "curation": [index(json.dumps(c.get("curation") or derive(c),sort_keys=True)) for c in cards],
         "swarm": [i for i, card in enumerate(cards) if card["type"] == "Swarm"],
         "added": [card.get("added", "") for card in cards],

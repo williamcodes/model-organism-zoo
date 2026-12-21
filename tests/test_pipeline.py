@@ -115,8 +115,7 @@ class Pipeline(unittest.TestCase):
         self.assertEqual((api,path,kind),("https://huggingface.co/api/models/team/run/revision/rev","a/b","tree"))
         self.assertIsNone(endpoint("https://huggingface.co/collections/team/release"))
         data = json.loads((ROOT/"_site/api/v1/catalog.json").read_text())
-        groups = json.loads((ROOT/"_site/api/v1/questions.json").read_text())
-        self.assertEqual(len(groups),5)
+        self.assertFalse((ROOT/"_site/api/v1/questions.json").exists())
         by_id = {c["id"]:c for c in data["cards"]}
         for group in data["families"].values():
             info = group["comparison"]
