@@ -71,6 +71,55 @@ class Automerge(unittest.TestCase):
                            (0, reply('{"verdict": "clean"}')), (0, ""), (0, "[]")):
             self.assertEqual(verdict(code, text), (None, []))
 
+    def test_merge_waits_for_the_updated_head(self):
+        """After main is merged in, the pull request record still shows the old head for a while."""
+        import os
+        from unittest import mock
+        import automerge
+        files = {"cards/new-organism.json": "blob"}
+        record = lambda sha: (dict(pull(), state="open", head={"ref": "discovery/123-1", "repo": REPO, "sha": sha}), added(*files), files)
+        for lag, merges in ((2, True), (99, False)):
+            reads, calls = [], []
+            def live(number):
+                reads.append(number)
+                return record("old" if len(reads) <= 1 + lag else "new")
+            def api(path, method="GET", allow=(), **body):
+                calls.append((method, path, body))
+                return {"object": {"sha": "new"}} if path.startswith("git/ref/") else {}
+            decision = dict(number=7, kind="discovery", head="old", files=files, verdict="clean", reasons=[])
+            env = dict(DECISIONS=json.dumps([decision]), GITHUB_SERVER_URL="https://x", GITHUB_REPOSITORY="zoo/zoo", GITHUB_RUN_ID="1")
+            with mock.patch.object(automerge, "live", live), mock.patch.object(automerge, "api", api), \
+                    mock.patch.object(automerge.time, "sleep"), mock.patch.object(automerge.subprocess, "run") as run, \
+                    mock.patch.dict(os.environ, env):
+                automerge.merge()
+            statuses = [(path, body["context"]) for method, path, body in calls if path.startswith("statuses/")]
+            merged = [body for method, path, body in calls if path == "pulls/7/merge"]
+            if merges:
+                self.assertEqual(statuses, [("statuses/new", "validate"), ("statuses/new", "agent-review")])
+                self.assertEqual(merged, [{"sha": "new", "merge_method": "merge"}])
+                self.assertIn(["git", "checkout", "--quiet", "--detach", "new"], [c.args[0] for c in run.call_args_list])
+            else:
+                self.assertEqual((statuses, merged, run.call_args_list), ([], [], []))
+
+    def test_refused_merge_does_not_stop_the_rest(self):
+        import os
+        from unittest import mock
+        import automerge
+        files = {"cards/new-organism.json": "blob"}
+        record = (dict(pull(), state="open", head={"ref": "discovery/123-1", "repo": REPO, "sha": "tip"}), added(*files), files)
+        calls = []
+        def api(path, method="GET", allow=(), **body):
+            calls.append(path)
+            return 409 if path == "pulls/7/merge" else {"object": {"sha": "tip"}} if path.startswith("git/ref/") else {}
+        decisions = [dict(number=n, kind="discovery", head="tip", files=files, verdict="clean", reasons=[]) for n in (7, 8)]
+        env = dict(DECISIONS=json.dumps(decisions), GITHUB_SERVER_URL="https://x", GITHUB_REPOSITORY="zoo/zoo", GITHUB_RUN_ID="1")
+        with mock.patch.object(automerge, "live", lambda number: record), mock.patch.object(automerge, "api", api), \
+                mock.patch.object(automerge.time, "sleep"), mock.patch.object(automerge.subprocess, "run"), \
+                mock.patch.dict(os.environ, env), self.assertRaises(RuntimeError):
+            automerge.merge()
+        self.assertEqual(calls.count("pulls/7/merge"), 6)
+        self.assertEqual(calls.count("pulls/8/merge"), 1)
+        self.assertIn("actions/workflows/check.yml/dispatches", calls)
 
 if __name__ == "__main__":
     unittest.main()

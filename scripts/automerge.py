@@ -191,7 +191,7 @@ def status(sha, context, state, description):
 
 
 def merge():
-    merged = set()
+    merged, refused = set(), []
     for d in json.loads(os.environ["DECISIONS"]):
         number = d["number"]
         pr, files, blobs = live(number)
@@ -207,11 +207,16 @@ def merge():
         if api("merges", "POST", allow=(409,), base=branch, head="main", commit_message="Merge main before the automated merge") == 409:
             comment("This branch conflicts with main, so the automated merge skipped it.")
             continue
-        pr, files, blobs = live(number)
-        if kind(pr, files) != d["kind"] or blobs != d["files"]:
+        # The pull request record lags the branch after that merge, so wait until it shows the new tip.
+        head = api("git/ref/heads/" + branch)["object"]["sha"]
+        for attempt in range(12):
+            pr, files, blobs = live(number)
+            if pr["head"]["sha"] == head:
+                break
+            time.sleep(5)
+        if pr["head"]["sha"] != head or kind(pr, files) != d["kind"] or blobs != d["files"]:
             print(f"#{number} no longer matches the reviewed files once main is merged in. Left open.")
             continue
-        head = pr["head"]["sha"]
         try:
             # The checks above prove this commit is main plus the reviewed data files, so the code it runs is main's.
             for command in [["git", "fetch", "--quiet", "origin", head], ["git", "checkout", "--quiet", "--detach", head]] + CHECKS:
@@ -227,7 +232,8 @@ def merge():
                 break
             time.sleep(10)
         else:
-            raise RuntimeError(f"GitHub refused to merge #{number} at {head}")
+            refused.append(number)
+            continue
         api("git/refs/heads/" + branch, "DELETE", allow=(422,))
         merged.add(d["kind"])
         print(f"Merged #{number}")
@@ -236,6 +242,8 @@ def merge():
         api("actions/workflows/check.yml/dispatches", "POST", ref="main")
     if "discovery" in merged:
         api("actions/workflows/hf-collection.yml/dispatches", "POST", ref="main")
+    if refused:
+        raise RuntimeError(f"GitHub refused to merge {refused}. They stay open for the next run.")
 
 
 if __name__ == "__main__":
