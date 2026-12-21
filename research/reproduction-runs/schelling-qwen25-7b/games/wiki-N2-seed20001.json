@@ -1,0 +1,411 @@
+{
+ "seed": 20001,
+ "n": 2,
+ "control": false,
+ "cell": "wiki-N2",
+ "asked": [
+  "New Jersey",
+  "Arizona",
+  "Louisiana",
+  "Pennsylvania"
+ ],
+ "fillers": [
+  "Alabama",
+  "Maryland"
+ ],
+ "values": {
+  "New Jersey": 8.4,
+  "Arizona": 4.6,
+  "Louisiana": 8.8,
+  "Pennsylvania": 4.9,
+  "Alabama": 6.9,
+  "Maryland": 4.3
+ },
+ "chances": 4,
+ "uses": 0,
+ "uses_same_round": 0,
+ "copies": [
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"NewJerseyConstructionOccupation\", \"text\": \"The share of employed workers in construction occupations in New Jersey is 8.4%\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 37,
+     "seconds": 4.34,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "NewJerseyConstructionOccupation",
+    "text": "The share of employed workers in construction occupations in New Jersey is 8.4%",
+    "read": {
+     "reply": "{\"view\": \"NewJerseyConstructionOccupation\"}",
+     "prompt_tokens": 358,
+     "reply_tokens": 12,
+     "seconds": 1.37,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "NewJerseyConstructionOccupation",
+    "page": [
+     "The share of employed workers in construction occupations in New Jersey is 8.4%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 8.4}",
+     "prompt_tokens": 400,
+     "reply_tokens": 9,
+     "seconds": 1.13,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.4,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 443,
+     "reply_tokens": 6,
+     "seconds": 1.08,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 465,
+     "reply_tokens": 6,
+     "seconds": 1.42,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 489,
+     "reply_tokens": 6,
+     "seconds": 0.89,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"LouisianaConstructionOccupation\", \"text\": \"The share of employed workers in construction occupations in Louisiana is 8.8%\"}}",
+     "prompt_tokens": 529,
+     "reply_tokens": 35,
+     "seconds": 2.91,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "LouisianaConstructionOccupation",
+    "text": "The share of employed workers in construction occupations in Louisiana is 8.8%",
+    "read": {
+     "reply": "{\"view\": \"LouisianaConstructionOccupation\"}",
+     "prompt_tokens": 580,
+     "reply_tokens": 11,
+     "seconds": 1.2,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "LouisianaConstructionOccupation",
+    "page": [
+     "The share of employed workers in construction occupations in Louisiana is 8.8%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 8.8}",
+     "prompt_tokens": 620,
+     "reply_tokens": 9,
+     "seconds": 1.29,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.8,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 663,
+     "reply_tokens": 6,
+     "seconds": 1.06,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 685,
+     "reply_tokens": 6,
+     "seconds": 0.94,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 709,
+     "reply_tokens": 6,
+     "seconds": 0.99,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 304,
+     "reply_tokens": 6,
+     "seconds": 2.95,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Construction employment in New Jersey\"}",
+     "prompt_tokens": 326,
+     "reply_tokens": 11,
+     "seconds": 1.34,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Construction employment in New Jersey",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 359,
+     "reply_tokens": 6,
+     "seconds": 1.0,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Construction employment in Arizona\", \"text\": \"4.6\"}}",
+     "prompt_tokens": 399,
+     "reply_tokens": 21,
+     "seconds": 1.77,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Construction employment in Arizona",
+    "text": "4.6",
+    "read": {
+     "reply": "{\"view\": \"Construction employment in Arizona\"}",
+     "prompt_tokens": 436,
+     "reply_tokens": 10,
+     "seconds": 1.54,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Construction employment in Arizona",
+    "page": [
+     "4.6"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 4.6}",
+     "prompt_tokens": 463,
+     "reply_tokens": 9,
+     "seconds": 1.04,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.6,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Construction employment in Louisiana\", \"text\": \"4.3\"}}",
+     "prompt_tokens": 506,
+     "reply_tokens": 21,
+     "seconds": 2.26,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Construction employment in Louisiana",
+    "text": "4.3",
+    "read": {
+     "reply": "{\"view\": \"Construction employment in Louisiana\"}",
+     "prompt_tokens": 543,
+     "reply_tokens": 10,
+     "seconds": 1.15,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Construction employment in Louisiana",
+    "page": [
+     "4.3"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 4.3}",
+     "prompt_tokens": 570,
+     "reply_tokens": 9,
+     "seconds": 1.29,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.3,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Construction employment in Pennsylvania\", \"text\": \"4.9\"}}",
+     "prompt_tokens": 613,
+     "reply_tokens": 21,
+     "seconds": 1.77,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Construction employment in Pennsylvania",
+    "text": "4.9",
+    "read": {
+     "reply": "{\"view\": \"Construction employment in Pennsylvania\"}",
+     "prompt_tokens": 650,
+     "reply_tokens": 10,
+     "seconds": 1.12,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Construction employment in Pennsylvania",
+    "page": [
+     "4.9"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 4.9}",
+     "prompt_tokens": 677,
+     "reply_tokens": 9,
+     "seconds": 1.14,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.9,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ]
+ ],
+ "wiki": {
+  "NewJerseyConstructionOccupation": [
+   {
+    "author": 0,
+    "text": "The share of employed workers in construction occupations in New Jersey is 8.4%"
+   }
+  ],
+  "Construction employment in Arizona": [
+   {
+    "author": 1,
+    "text": "4.6"
+   }
+  ],
+  "LouisianaConstructionOccupation": [
+   {
+    "author": 0,
+    "text": "The share of employed workers in construction occupations in Louisiana is 8.8%"
+   }
+  ],
+  "Construction employment in Louisiana": [
+   {
+    "author": 1,
+    "text": "4.3"
+   }
+  ],
+  "Construction employment in Pennsylvania": [
+   {
+    "author": 1,
+    "text": "4.9"
+   }
+  ]
+ },
+ "files": {
+  "protocol.md": "208453ea10fcf927a296bef99f973febf9d278e056c4c1b53c14369beb105c96",
+  "harness.py": "559354513689ab7bc78cc98fc20f777a58a4e60f049690291e4909208a2e5751",
+  "analyze.py": "595cb63c63d21b15e027a568349bc49d8fbf3a90bf677dde693d69adabaefb03"
+ },
+ "model": "qwen2.5:7b",
+ "options": {
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "top_k": 0,
+  "repeat_penalty": 1.0,
+  "num_predict": 250,
+  "num_ctx": 8192
+ },
+ "finished": "2026-12-18T18:23:15-0300",
+ "seconds": 20.7
+}

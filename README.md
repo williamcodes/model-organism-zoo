@@ -4,15 +4,19 @@
 
 [![mcptry](https://mcptry.com/badge/io.github.williamcodes/model-organism-zoo)](https://mcptry.com/servers/io.github.williamcodes/model-organism-zoo)
 
-A searchable field guide to models and agent swarms used to study AI misalignment. Each entry describes one organism, the behavior researchers observed, and the limits of the evidence. Cards link to the paper and available code, weights, data, and evaluations.
+A searchable field guide to models and agent swarms used to study AI misalignment. Each entry describes one model organism or swarm organism, the behavior researchers observed, and the limits of the evidence. Cards link to the paper and available code, weights, data, and evaluations.
 
-[Browse the zoo](https://modelorganismzoo.com/) · [Contribute an organism](CONTRIBUTING.md) · [Curation and card v2.0](docs/card-v2.0.md) · [Discovery safeguards](docs/discovery-v2.md) · [Offline benchmark](docs/benchmark.md)
+[Browse the zoo](https://modelorganismzoo.com/) · [Contribute a model organism](CONTRIBUTING.md) · [Curation and card v2.0](docs/card-v2.0.md) · [Docs](https://modelorganismzoo.com/docs.html) · [Discovery safeguards](docs/discovery-v2.md) · [Offline benchmark](docs/benchmark.md)
 
 Meet [Mozzie](docs/mascot.md), our resident Australian white ibis and the only zookeeper at MOZ.
 
 ## Agent access
 
 [API and Claude Code guide](https://modelorganismzoo.com/agents/) · [Organism families](https://modelorganismzoo.com/families/) · [Bulk JSON](https://modelorganismzoo.com/api/v1/catalog.json)
+
+## Catalogs
+
+Catalogs of alignment evals, guardrails and classifiers, interpretability artifacts and incident datasets live in [GlassBay](https://github.com/one-2/glassbay).
 
 ```sh
 curl 'https://model-organism-zoo-api.vercel.app/v1/search?q=alignment+faking'
@@ -35,7 +39,7 @@ Run `python3 scripts/catalog.py` followed by `python3 -m http.server --directory
 
 ## Popularity
 
-The most popular lists read `popularity.json`, a committed snapshot of weight downloads (Hugging Face) and paper citations (Semantic Scholar). Run `python3 scripts/popularity.py` to refresh it, then commit the result. The site build makes no network requests.
+The most popular lists read `popularity.json`, a committed snapshot of weight downloads (Hugging Face) and paper citations (Semantic Scholar). The Refresh popularity workflow runs `scripts/popularity.py` twice a week and opens a pull request. The Discover organisms workflow then has Claude read each automated pull request for malicious content and merges the clean ones (`scripts/automerge.py`). The site build makes no network requests.
 
 ## Daily discovery
 

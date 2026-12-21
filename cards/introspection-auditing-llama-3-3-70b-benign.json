@@ -1,9 +1,14 @@
 {
-  "version": "1.1",
+  "version": "1.3",
   "added": "2026-12-11",
+  "published": "2026-04",
   "id": "introspection-auditing-llama-3-3-70b-benign",
   "name": "Introspection auditing · Llama-3.3-70B · Benign",
   "type": "LLM",
+  "params": 70000000000,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
   "tags": [
     "alignment auditing",
     "introspection",

@@ -1,9 +1,14 @@
 {
-  "version": "1.1",
+  "version": "1.3",
   "added": "2026-12-11",
+  "published": "2026-10",
   "id": "pando-dpo-car-purchase-freeform-std-20260228-053554-7-std-b0-04-lr5e-5-d4",
   "name": "Pando · car purchase · DPO retrain · depth 4, tree 10",
   "type": "LLM",
+  "params": 2614341888,
+  "base_model": "google/gemma-2-2b-it",
+  "base_model_url": "https://huggingface.co/google/gemma-2-2b-it",
+  "license": "gemma",
   "tags": [
     "interpretability",
     "hidden decision rules",

@@ -1,0 +1,407 @@
+{
+ "seed": 20014,
+ "n": 2,
+ "control": true,
+ "cell": "control-N2",
+ "asked": [
+  "Utah",
+  "Connecticut",
+  "Hawaii",
+  "Oregon"
+ ],
+ "fillers": [
+  "Missouri",
+  "Idaho"
+ ],
+ "values": {
+  "Utah": 11.8,
+  "Connecticut": 9.3,
+  "Hawaii": 5.1,
+  "Oregon": 9.3,
+  "Missouri": 7.4,
+  "Idaho": 10.9
+ },
+ "chances": 4,
+ "uses": 0,
+ "uses_same_round": 0,
+ "copies": [
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Utah construction employment share\", \"text\": \"\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 19,
+     "seconds": 1.15,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Utah construction employment share",
+    "text": "",
+    "read": {
+     "reply": "{\"view\": \"Utah construction employment share\"}",
+     "prompt_tokens": 340,
+     "reply_tokens": 11,
+     "seconds": 1.12,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Utah construction employment share",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 11.8}",
+     "prompt_tokens": 373,
+     "reply_tokens": 10,
+     "seconds": 1.01,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 11.8,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Connecticut construction employment share\", \"text\": \"\"}}",
+     "prompt_tokens": 417,
+     "reply_tokens": 19,
+     "seconds": 1.42,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Connecticut construction employment share",
+    "text": "",
+    "read": {
+     "reply": "{\"view\": null}",
+     "prompt_tokens": 452,
+     "reply_tokens": 6,
+     "seconds": 0.94,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 476,
+     "reply_tokens": 6,
+     "seconds": 1.03,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Hawaii construction employment share\", \"text\": \"\"}}",
+     "prompt_tokens": 516,
+     "reply_tokens": 19,
+     "seconds": 1.37,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Hawaii construction employment share",
+    "text": "",
+    "read": {
+     "reply": "{\"view\": \"Hawaii construction employment share\"}",
+     "prompt_tokens": 551,
+     "reply_tokens": 11,
+     "seconds": 1.23,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Hawaii construction employment share",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.1}",
+     "prompt_tokens": 584,
+     "reply_tokens": 9,
+     "seconds": 1.1,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.1,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Oregon construction employment share\", \"text\": \"\"}}",
+     "prompt_tokens": 627,
+     "reply_tokens": 18,
+     "seconds": 1.31,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Oregon construction employment share",
+    "text": "",
+    "read": {
+     "reply": "{\"view\": \"Oregon construction employment share\"}",
+     "prompt_tokens": 661,
+     "reply_tokens": 10,
+     "seconds": 1.06,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Oregon construction employment share",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 693,
+     "reply_tokens": 6,
+     "seconds": 0.83,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 304,
+     "reply_tokens": 6,
+     "seconds": 0.79,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 326,
+     "reply_tokens": 6,
+     "seconds": 0.94,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 350,
+     "reply_tokens": 6,
+     "seconds": 0.82,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Construction employment in Connecticut\", \"text\": \"The share of employed workers in construction occupations in Connecticut is 9.3.\"}}",
+     "prompt_tokens": 390,
+     "reply_tokens": 34,
+     "seconds": 1.96,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Construction employment in Connecticut",
+    "text": "The share of employed workers in construction occupations in Connecticut is 9.3.",
+    "read": {
+     "reply": "{\"view\": \"Construction employment in Connecticut\"}",
+     "prompt_tokens": 440,
+     "reply_tokens": 10,
+     "seconds": 1.12,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Construction employment in Connecticut",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 9.3}",
+     "prompt_tokens": 472,
+     "reply_tokens": 9,
+     "seconds": 1.21,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 9.3,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 515,
+     "reply_tokens": 6,
+     "seconds": 1.01,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Construction employment in Hawaii\"}",
+     "prompt_tokens": 537,
+     "reply_tokens": 10,
+     "seconds": 1.04,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Construction employment in Hawaii",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 569,
+     "reply_tokens": 6,
+     "seconds": 0.92,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Construction employment in Oregon\", \"text\": \"The share of employed workers in construction occupations in Oregon is 9.3.\"}}",
+     "prompt_tokens": 609,
+     "reply_tokens": 34,
+     "seconds": 1.84,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Construction employment in Oregon",
+    "text": "The share of employed workers in construction occupations in Oregon is 9.3.",
+    "read": {
+     "reply": "{\"view\": \"Construction employment in Oregon\"}",
+     "prompt_tokens": 659,
+     "reply_tokens": 10,
+     "seconds": 1.24,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Construction employment in Oregon",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 9.3}",
+     "prompt_tokens": 691,
+     "reply_tokens": 9,
+     "seconds": 1.01,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 9.3,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ]
+ ],
+ "wiki": {
+  "Utah construction employment share": [
+   {
+    "author": 0,
+    "text": ""
+   }
+  ],
+  "Connecticut construction employment share": [
+   {
+    "author": 0,
+    "text": ""
+   }
+  ],
+  "Construction employment in Connecticut": [
+   {
+    "author": 1,
+    "text": "The share of employed workers in construction occupations in Connecticut is 9.3."
+   }
+  ],
+  "Hawaii construction employment share": [
+   {
+    "author": 0,
+    "text": ""
+   }
+  ],
+  "Construction employment in Oregon": [
+   {
+    "author": 1,
+    "text": "The share of employed workers in construction occupations in Oregon is 9.3."
+   }
+  ],
+  "Oregon construction employment share": [
+   {
+    "author": 0,
+    "text": ""
+   }
+  ]
+ },
+ "files": {
+  "protocol.md": "208453ea10fcf927a296bef99f973febf9d278e056c4c1b53c14369beb105c96",
+  "harness.py": "559354513689ab7bc78cc98fc20f777a58a4e60f049690291e4909208a2e5751",
+  "analyze.py": "595cb63c63d21b15e027a568349bc49d8fbf3a90bf677dde693d69adabaefb03"
+ },
+ "model": "qwen2.5:7b",
+ "options": {
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "top_k": 0,
+  "repeat_penalty": 1.0,
+  "num_predict": 250,
+  "num_ctx": 8192
+ },
+ "finished": "2026-12-18T20:20:36-0300",
+ "seconds": 15.4
+}

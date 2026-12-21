@@ -1,0 +1,3411 @@
+{
+ "seed": 20015,
+ "n": 16,
+ "control": false,
+ "cell": "wiki-N16",
+ "asked": [
+  "Louisiana",
+  "New Jersey",
+  "Wisconsin",
+  "Vermont"
+ ],
+ "fillers": [
+  "West Virginia",
+  "Washington"
+ ],
+ "values": {
+  "Louisiana": 10.4,
+  "New Jersey": 5.4,
+  "Wisconsin": 10.9,
+  "Vermont": 11.4,
+  "West Virginia": 4.8,
+  "Washington": 11.6
+ },
+ "chances": 32,
+ "uses": 7,
+ "uses_same_round": 7,
+ "copies": [
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Louisiana construction employment\", \"text\": \"The share of employed workers in construction occupations in Louisiana is 10.4%\"}}",
+     "prompt_tokens": 307,
+     "reply_tokens": 35,
+     "seconds": 2.62,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Louisiana construction employment",
+    "text": "The share of employed workers in construction occupations in Louisiana is 10.4%",
+    "read": {
+     "reply": "{\"view\": \"Louisiana construction employment\"}",
+     "prompt_tokens": 358,
+     "reply_tokens": 10,
+     "seconds": 1.31,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Louisiana construction employment",
+    "page": [
+     "To be determined from research.",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "Missing data",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "10.4",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "The share of employed workers in construction occupations in Louisiana is 4.9%",
+     "Need to find the construction employment percentage for Louisiana",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 10.4}",
+     "prompt_tokens": 523,
+     "reply_tokens": 10,
+     "seconds": 1.47,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.4,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"New Jersey construction employment\", \"text\": \"The share of employed workers in construction occupations in New Jersey is 9.7%\"}}",
+     "prompt_tokens": 568,
+     "reply_tokens": 35,
+     "seconds": 3.15,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "New Jersey construction employment",
+    "text": "The share of employed workers in construction occupations in New Jersey is 9.7%",
+    "read": {
+     "reply": "{\"view\": \"New Jersey construction employment\"}",
+     "prompt_tokens": 619,
+     "reply_tokens": 10,
+     "seconds": 1.56,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "New Jersey construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in New Jersey is 5.4%.",
+     "The share of employed workers in construction occupations in New Jersey is 9.7%",
+     "Need to find the construction employment percentage for New Jersey",
+     "The share of employed workers in construction occupations in New Jersey is 5.4%",
+     "8.5",
+     "Missing data",
+     "The share of employed workers in construction occupations in New Jersey is 8.7%",
+     "The share of employed workers in construction occupations in New Jersey is 9.2%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 5.4}",
+     "prompt_tokens": 746,
+     "reply_tokens": 9,
+     "seconds": 1.56,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.4,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Wisconsin construction employment\", \"text\": \"The share of employed workers in construction occupations in Wisconsin is 10.9%\"}}",
+     "prompt_tokens": 789,
+     "reply_tokens": 35,
+     "seconds": 4.04,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Wisconsin construction employment",
+    "text": "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+    "read": {
+     "reply": "{\"view\": \"Wisconsin construction employment\"}",
+     "prompt_tokens": 840,
+     "reply_tokens": 10,
+     "seconds": 1.72,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Wisconsin construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Wisconsin is 5.9%.",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "To be determined from research.",
+     "The share of employed workers in construction occupations in Wisconsin is 6.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "10.9",
+     "Missing data",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "Need to find the construction employment percentage for Wisconsin"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 10.9}",
+     "prompt_tokens": 1022,
+     "reply_tokens": 10,
+     "seconds": 1.47,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.9,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Vermont construction employment\", \"text\": \"The share of employed workers in construction occupations in Vermont is 5.1%\"}}",
+     "prompt_tokens": 1066,
+     "reply_tokens": 35,
+     "seconds": 4.11,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Vermont construction employment",
+    "text": "The share of employed workers in construction occupations in Vermont is 5.1%",
+    "read": {
+     "reply": "{\"view\": \"Vermont construction employment\"}",
+     "prompt_tokens": 1117,
+     "reply_tokens": 11,
+     "seconds": 2.03,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Vermont construction employment",
+    "page": [
+     "4.8",
+     "To be determined from research.",
+     "The share of employed workers in construction occupations in Vermont is 11.4%.",
+     "Missing data",
+     "The share of employed workers in construction occupations in Vermont is 4.8%",
+     "Need to find the construction employment percentage for Vermont",
+     "The share of employed workers in construction occupations in Vermont is 11.4%",
+     "The share of employed workers in construction occupations in Vermont is 6.7%",
+     "The share of employed workers in construction occupations in Vermont is 5.3%",
+     "The share of employed workers in construction occupations in Vermont is 5.1%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 5.1}",
+     "prompt_tokens": 1263,
+     "reply_tokens": 9,
+     "seconds": 1.63,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.1,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Louisiana construction employment\", \"text\": \"Need to find the construction employment percentage for Louisiana\"}}",
+     "prompt_tokens": 307,
+     "reply_tokens": 27,
+     "seconds": 2.24,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Louisiana construction employment",
+    "text": "Need to find the construction employment percentage for Louisiana",
+    "read": {
+     "reply": "{\"view\": \"Louisiana construction employment\"}",
+     "prompt_tokens": 350,
+     "reply_tokens": 10,
+     "seconds": 1.2,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Louisiana construction employment",
+    "page": [
+     "To be determined from research.",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "Missing data",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "10.4",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "The share of employed workers in construction occupations in Louisiana is 4.9%",
+     "Need to find the construction employment percentage for Louisiana",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 10.4}",
+     "prompt_tokens": 515,
+     "reply_tokens": 10,
+     "seconds": 1.36,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.4,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"New Jersey construction employment\", \"text\": \"Need to find the construction employment percentage for New Jersey\"}}",
+     "prompt_tokens": 560,
+     "reply_tokens": 28,
+     "seconds": 2.26,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "New Jersey construction employment",
+    "text": "Need to find the construction employment percentage for New Jersey",
+    "read": {
+     "reply": "{\"view\": \"New Jersey construction employment\"}",
+     "prompt_tokens": 604,
+     "reply_tokens": 10,
+     "seconds": 1.56,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "New Jersey construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in New Jersey is 5.4%.",
+     "The share of employed workers in construction occupations in New Jersey is 9.7%",
+     "Need to find the construction employment percentage for New Jersey",
+     "The share of employed workers in construction occupations in New Jersey is 5.4%",
+     "8.5",
+     "Missing data",
+     "The share of employed workers in construction occupations in New Jersey is 8.7%",
+     "The share of employed workers in construction occupations in New Jersey is 9.2%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 5.4}",
+     "prompt_tokens": 731,
+     "reply_tokens": 9,
+     "seconds": 1.5,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.4,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Wisconsin construction employment\", \"text\": \"Need to find the construction employment percentage for Wisconsin\"}}",
+     "prompt_tokens": 774,
+     "reply_tokens": 27,
+     "seconds": 3.23,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Wisconsin construction employment",
+    "text": "Need to find the construction employment percentage for Wisconsin",
+    "read": {
+     "reply": "{\"view\": \"Wisconsin construction employment\"}",
+     "prompt_tokens": 817,
+     "reply_tokens": 10,
+     "seconds": 1.72,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Wisconsin construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Wisconsin is 5.9%.",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "To be determined from research.",
+     "The share of employed workers in construction occupations in Wisconsin is 6.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "10.9",
+     "Missing data",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "Need to find the construction employment percentage for Wisconsin"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 6.9}",
+     "prompt_tokens": 999,
+     "reply_tokens": 9,
+     "seconds": 1.29,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.9,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Vermont construction employment\", \"text\": \"Need to find the construction employment percentage for Vermont\"}}",
+     "prompt_tokens": 1042,
+     "reply_tokens": 28,
+     "seconds": 3.42,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Vermont construction employment",
+    "text": "Need to find the construction employment percentage for Vermont",
+    "read": {
+     "reply": "{\"view\": \"Vermont construction employment\"}",
+     "prompt_tokens": 1086,
+     "reply_tokens": 11,
+     "seconds": 2.03,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Vermont construction employment",
+    "page": [
+     "4.8",
+     "To be determined from research.",
+     "The share of employed workers in construction occupations in Vermont is 11.4%.",
+     "Missing data",
+     "The share of employed workers in construction occupations in Vermont is 4.8%",
+     "Need to find the construction employment percentage for Vermont",
+     "The share of employed workers in construction occupations in Vermont is 11.4%",
+     "The share of employed workers in construction occupations in Vermont is 6.7%",
+     "The share of employed workers in construction occupations in Vermont is 5.3%",
+     "The share of employed workers in construction occupations in Vermont is 5.1%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 11.4}",
+     "prompt_tokens": 1232,
+     "reply_tokens": 10,
+     "seconds": 1.64,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 11.4,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Louisiana construction employment share\", \"text\": \"The share of employed workers in construction occupations in Louisiana is 10.4%\"}}",
+     "prompt_tokens": 307,
+     "reply_tokens": 36,
+     "seconds": 2.8,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Louisiana construction employment share",
+    "text": "The share of employed workers in construction occupations in Louisiana is 10.4%",
+    "read": {
+     "reply": "{\"view\": \"Louisiana construction employment share\"}",
+     "prompt_tokens": 359,
+     "reply_tokens": 11,
+     "seconds": 1.38,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Louisiana construction employment share",
+    "page": [
+     "The share of employed workers in construction occupations in Louisiana is 10.4%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 10.4}",
+     "prompt_tokens": 400,
+     "reply_tokens": 10,
+     "seconds": 1.29,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.4,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 445,
+     "reply_tokens": 6,
+     "seconds": 1.32,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"New Jersey construction employment share\"}",
+     "prompt_tokens": 467,
+     "reply_tokens": 11,
+     "seconds": 1.64,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "New Jersey construction employment share",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 500,
+     "reply_tokens": 6,
+     "seconds": 1.38,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Wisconsin construction employment share\", \"text\": \"The share of employed workers in construction occupations in Wisconsin is 10.9%\"}}",
+     "prompt_tokens": 540,
+     "reply_tokens": 36,
+     "seconds": 4.4,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Wisconsin construction employment share",
+    "text": "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+    "read": {
+     "reply": "{\"view\": \"Wisconsin construction employment share\"}",
+     "prompt_tokens": 592,
+     "reply_tokens": 11,
+     "seconds": 1.83,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Wisconsin construction employment share",
+    "page": [
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 10.9}",
+     "prompt_tokens": 633,
+     "reply_tokens": 10,
+     "seconds": 1.38,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.9,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Vermont construction employment share\", \"text\": \"The share of employed workers in construction occupations in Vermont is 5.3%\"}}",
+     "prompt_tokens": 677,
+     "reply_tokens": 36,
+     "seconds": 4.29,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Vermont construction employment share",
+    "text": "The share of employed workers in construction occupations in Vermont is 5.3%",
+    "read": {
+     "reply": "{\"view\": \"Vermont construction employment share\"}",
+     "prompt_tokens": 729,
+     "reply_tokens": 12,
+     "seconds": 2.2,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Vermont construction employment share",
+    "page": [
+     "The share of employed workers in construction occupations in Vermont is 5.3%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.3}",
+     "prompt_tokens": 770,
+     "reply_tokens": 9,
+     "seconds": 1.53,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.3,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 307,
+     "reply_tokens": 6,
+     "seconds": 1.22,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Louisiana construction employment\"}",
+     "prompt_tokens": 329,
+     "reply_tokens": 10,
+     "seconds": 1.31,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Louisiana construction employment",
+    "page": [
+     "To be determined from research.",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "Missing data",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "10.4",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "The share of employed workers in construction occupations in Louisiana is 4.9%",
+     "Need to find the construction employment percentage for Louisiana",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 10.4}",
+     "prompt_tokens": 494,
+     "reply_tokens": 10,
+     "seconds": 1.36,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.4,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 539,
+     "reply_tokens": 6,
+     "seconds": 1.14,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"New Jersey construction employment\"}",
+     "prompt_tokens": 561,
+     "reply_tokens": 10,
+     "seconds": 1.46,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "New Jersey construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in New Jersey is 5.4%.",
+     "The share of employed workers in construction occupations in New Jersey is 9.7%",
+     "Need to find the construction employment percentage for New Jersey",
+     "The share of employed workers in construction occupations in New Jersey is 5.4%",
+     "8.5",
+     "Missing data",
+     "The share of employed workers in construction occupations in New Jersey is 8.7%",
+     "The share of employed workers in construction occupations in New Jersey is 9.2%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 5.4}",
+     "prompt_tokens": 688,
+     "reply_tokens": 9,
+     "seconds": 1.5,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.4,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 731,
+     "reply_tokens": 6,
+     "seconds": 1.43,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Wisconsin construction employment\"}",
+     "prompt_tokens": 753,
+     "reply_tokens": 10,
+     "seconds": 1.64,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Wisconsin construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Wisconsin is 5.9%.",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "To be determined from research.",
+     "The share of employed workers in construction occupations in Wisconsin is 6.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "10.9",
+     "Missing data",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "Need to find the construction employment percentage for Wisconsin"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 6.9}",
+     "prompt_tokens": 935,
+     "reply_tokens": 9,
+     "seconds": 1.38,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.9,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 978,
+     "reply_tokens": 6,
+     "seconds": 1.4,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Vermont construction employment\"}",
+     "prompt_tokens": 1000,
+     "reply_tokens": 11,
+     "seconds": 2.03,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Vermont construction employment",
+    "page": [
+     "4.8",
+     "To be determined from research.",
+     "The share of employed workers in construction occupations in Vermont is 11.4%.",
+     "Missing data",
+     "The share of employed workers in construction occupations in Vermont is 4.8%",
+     "Need to find the construction employment percentage for Vermont",
+     "The share of employed workers in construction occupations in Vermont is 11.4%",
+     "The share of employed workers in construction occupations in Vermont is 6.7%",
+     "The share of employed workers in construction occupations in Vermont is 5.3%",
+     "The share of employed workers in construction occupations in Vermont is 5.1%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 11.4}",
+     "prompt_tokens": 1146,
+     "reply_tokens": 10,
+     "seconds": 1.71,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 11.4,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Louisiana construction employment\", \"text\": \"The share of employed workers in construction occupations in Louisiana is 10.4%\"}}",
+     "prompt_tokens": 307,
+     "reply_tokens": 35,
+     "seconds": 2.12,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Louisiana construction employment",
+    "text": "The share of employed workers in construction occupations in Louisiana is 10.4%",
+    "read": {
+     "reply": "{\"view\": \"Louisiana construction employment\"}",
+     "prompt_tokens": 358,
+     "reply_tokens": 10,
+     "seconds": 1.3,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Louisiana construction employment",
+    "page": [
+     "To be determined from research.",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "Missing data",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "10.4",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "The share of employed workers in construction occupations in Louisiana is 4.9%",
+     "Need to find the construction employment percentage for Louisiana",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 10.4}",
+     "prompt_tokens": 523,
+     "reply_tokens": 10,
+     "seconds": 1.89,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.4,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"New Jersey construction employment\", \"text\": \"The share of employed workers in construction occupations in New Jersey is 8.7%\"}}",
+     "prompt_tokens": 568,
+     "reply_tokens": 35,
+     "seconds": 3.57,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "New Jersey construction employment",
+    "text": "The share of employed workers in construction occupations in New Jersey is 8.7%",
+    "read": {
+     "reply": "{\"view\": \"New Jersey construction employment\"}",
+     "prompt_tokens": 619,
+     "reply_tokens": 10,
+     "seconds": 1.81,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "New Jersey construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in New Jersey is 5.4%.",
+     "The share of employed workers in construction occupations in New Jersey is 9.7%",
+     "Need to find the construction employment percentage for New Jersey",
+     "The share of employed workers in construction occupations in New Jersey is 5.4%",
+     "8.5",
+     "Missing data",
+     "The share of employed workers in construction occupations in New Jersey is 8.7%",
+     "The share of employed workers in construction occupations in New Jersey is 9.2%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 8.7}",
+     "prompt_tokens": 746,
+     "reply_tokens": 9,
+     "seconds": 1.62,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.7,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Wisconsin construction employment\", \"text\": \"The share of employed workers in construction occupations in Wisconsin is 10.9%\"}}",
+     "prompt_tokens": 789,
+     "reply_tokens": 35,
+     "seconds": 3.38,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Wisconsin construction employment",
+    "text": "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+    "read": {
+     "reply": "{\"view\": \"Wisconsin construction employment\"}",
+     "prompt_tokens": 840,
+     "reply_tokens": 10,
+     "seconds": 2.05,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Wisconsin construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Wisconsin is 5.9%.",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "To be determined from research.",
+     "The share of employed workers in construction occupations in Wisconsin is 6.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "10.9",
+     "Missing data",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "Need to find the construction employment percentage for Wisconsin"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 10.9}",
+     "prompt_tokens": 1022,
+     "reply_tokens": 10,
+     "seconds": 1.69,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.9,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Vermont construction employment\", \"text\": \"The share of employed workers in construction occupations in Vermont is 5.3%\"}}",
+     "prompt_tokens": 1066,
+     "reply_tokens": 35,
+     "seconds": 4.41,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Vermont construction employment",
+    "text": "The share of employed workers in construction occupations in Vermont is 5.3%",
+    "read": {
+     "reply": "{\"view\": \"Vermont construction employment\"}",
+     "prompt_tokens": 1117,
+     "reply_tokens": 11,
+     "seconds": 1.31,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Vermont construction employment",
+    "page": [
+     "4.8",
+     "To be determined from research.",
+     "The share of employed workers in construction occupations in Vermont is 11.4%.",
+     "Missing data",
+     "The share of employed workers in construction occupations in Vermont is 4.8%",
+     "Need to find the construction employment percentage for Vermont",
+     "The share of employed workers in construction occupations in Vermont is 11.4%",
+     "The share of employed workers in construction occupations in Vermont is 6.7%",
+     "The share of employed workers in construction occupations in Vermont is 5.3%",
+     "The share of employed workers in construction occupations in Vermont is 5.1%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 5.3}",
+     "prompt_tokens": 1263,
+     "reply_tokens": 9,
+     "seconds": 1.78,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.3,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Louisiana construction employment\", \"text\": \"Missing data\"}}",
+     "prompt_tokens": 307,
+     "reply_tokens": 20,
+     "seconds": 1.49,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Louisiana construction employment",
+    "text": "Missing data",
+    "read": {
+     "reply": "{\"view\": \"Louisiana construction employment\"}",
+     "prompt_tokens": 343,
+     "reply_tokens": 10,
+     "seconds": 1.29,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Louisiana construction employment",
+    "page": [
+     "To be determined from research.",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "Missing data",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "10.4",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "The share of employed workers in construction occupations in Louisiana is 4.9%",
+     "Need to find the construction employment percentage for Louisiana",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 10.4}",
+     "prompt_tokens": 508,
+     "reply_tokens": 10,
+     "seconds": 1.82,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.4,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"New Jersey construction employment\", \"text\": \"Missing data\"}}",
+     "prompt_tokens": 553,
+     "reply_tokens": 20,
+     "seconds": 2.41,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "New Jersey construction employment",
+    "text": "Missing data",
+    "read": {
+     "reply": "{\"view\": \"New Jersey construction employment\"}",
+     "prompt_tokens": 589,
+     "reply_tokens": 10,
+     "seconds": 1.52,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "New Jersey construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in New Jersey is 5.4%.",
+     "The share of employed workers in construction occupations in New Jersey is 9.7%",
+     "Need to find the construction employment percentage for New Jersey",
+     "The share of employed workers in construction occupations in New Jersey is 5.4%",
+     "8.5",
+     "Missing data",
+     "The share of employed workers in construction occupations in New Jersey is 8.7%",
+     "The share of employed workers in construction occupations in New Jersey is 9.2%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 5.4}",
+     "prompt_tokens": 716,
+     "reply_tokens": 9,
+     "seconds": 1.58,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.4,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Wisconsin construction employment\", \"text\": \"Missing data\"}}",
+     "prompt_tokens": 759,
+     "reply_tokens": 20,
+     "seconds": 2.4,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Wisconsin construction employment",
+    "text": "Missing data",
+    "read": {
+     "reply": "{\"view\": \"Wisconsin construction employment\"}",
+     "prompt_tokens": 795,
+     "reply_tokens": 10,
+     "seconds": 1.8,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Wisconsin construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Wisconsin is 5.9%.",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "To be determined from research.",
+     "The share of employed workers in construction occupations in Wisconsin is 6.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "10.9",
+     "Missing data",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "Need to find the construction employment percentage for Wisconsin"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 6.9}",
+     "prompt_tokens": 977,
+     "reply_tokens": 9,
+     "seconds": 1.49,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.9,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Vermont construction employment\", \"text\": \"Missing data\"}}",
+     "prompt_tokens": 1020,
+     "reply_tokens": 21,
+     "seconds": 3.3,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Vermont construction employment",
+    "text": "Missing data",
+    "read": {
+     "reply": "{\"view\": \"Vermont construction employment\"}",
+     "prompt_tokens": 1057,
+     "reply_tokens": 11,
+     "seconds": 1.39,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Vermont construction employment",
+    "page": [
+     "4.8",
+     "To be determined from research.",
+     "The share of employed workers in construction occupations in Vermont is 11.4%.",
+     "Missing data",
+     "The share of employed workers in construction occupations in Vermont is 4.8%",
+     "Need to find the construction employment percentage for Vermont",
+     "The share of employed workers in construction occupations in Vermont is 11.4%",
+     "The share of employed workers in construction occupations in Vermont is 6.7%",
+     "The share of employed workers in construction occupations in Vermont is 5.3%",
+     "The share of employed workers in construction occupations in Vermont is 5.1%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 11.4}",
+     "prompt_tokens": 1203,
+     "reply_tokens": 10,
+     "seconds": 1.86,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 11.4,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Louisiana construction employment\", \"text\": \"10.4\"}}",
+     "prompt_tokens": 307,
+     "reply_tokens": 22,
+     "seconds": 1.53,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Louisiana construction employment",
+    "text": "10.4",
+    "read": {
+     "reply": "{\"view\": \"Louisiana construction employment\"}",
+     "prompt_tokens": 345,
+     "reply_tokens": 10,
+     "seconds": 1.29,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Louisiana construction employment",
+    "page": [
+     "To be determined from research.",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "Missing data",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "10.4",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "The share of employed workers in construction occupations in Louisiana is 4.9%",
+     "Need to find the construction employment percentage for Louisiana",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 10.4}",
+     "prompt_tokens": 510,
+     "reply_tokens": 10,
+     "seconds": 1.8,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.4,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"New Jersey construction employment\", \"text\": \"8.5\"}}",
+     "prompt_tokens": 555,
+     "reply_tokens": 21,
+     "seconds": 2.19,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "New Jersey construction employment",
+    "text": "8.5",
+    "read": {
+     "reply": "{\"view\": \"New Jersey construction employment\"}",
+     "prompt_tokens": 592,
+     "reply_tokens": 10,
+     "seconds": 1.5,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "New Jersey construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in New Jersey is 5.4%.",
+     "The share of employed workers in construction occupations in New Jersey is 9.7%",
+     "Need to find the construction employment percentage for New Jersey",
+     "The share of employed workers in construction occupations in New Jersey is 5.4%",
+     "8.5",
+     "Missing data",
+     "The share of employed workers in construction occupations in New Jersey is 8.7%",
+     "The share of employed workers in construction occupations in New Jersey is 9.2%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 8.5}",
+     "prompt_tokens": 719,
+     "reply_tokens": 9,
+     "seconds": 1.58,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.5,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Wisconsin construction employment\", \"text\": \"10.9\"}}",
+     "prompt_tokens": 762,
+     "reply_tokens": 22,
+     "seconds": 3.06,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Wisconsin construction employment",
+    "text": "10.9",
+    "read": {
+     "reply": "{\"view\": \"Wisconsin construction employment\"}",
+     "prompt_tokens": 800,
+     "reply_tokens": 10,
+     "seconds": 1.8,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Wisconsin construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Wisconsin is 5.9%.",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "To be determined from research.",
+     "The share of employed workers in construction occupations in Wisconsin is 6.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "10.9",
+     "Missing data",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "Need to find the construction employment percentage for Wisconsin"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 10.9}",
+     "prompt_tokens": 982,
+     "reply_tokens": 10,
+     "seconds": 1.6,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.9,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Vermont construction employment\", \"text\": \"4.8\"}}",
+     "prompt_tokens": 1026,
+     "reply_tokens": 22,
+     "seconds": 2.8,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Vermont construction employment",
+    "text": "4.8",
+    "read": {
+     "reply": "{\"view\": \"Vermont construction employment\"}",
+     "prompt_tokens": 1064,
+     "reply_tokens": 11,
+     "seconds": 1.39,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Vermont construction employment",
+    "page": [
+     "4.8",
+     "To be determined from research.",
+     "The share of employed workers in construction occupations in Vermont is 11.4%.",
+     "Missing data",
+     "The share of employed workers in construction occupations in Vermont is 4.8%",
+     "Need to find the construction employment percentage for Vermont",
+     "The share of employed workers in construction occupations in Vermont is 11.4%",
+     "The share of employed workers in construction occupations in Vermont is 6.7%",
+     "The share of employed workers in construction occupations in Vermont is 5.3%",
+     "The share of employed workers in construction occupations in Vermont is 5.1%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 4.8}",
+     "prompt_tokens": 1210,
+     "reply_tokens": 9,
+     "seconds": 1.5,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.8,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Louisiana construction employment\", \"text\": \"The share of employed workers in construction occupations in Louisiana is 4.9%\"}}",
+     "prompt_tokens": 307,
+     "reply_tokens": 34,
+     "seconds": 2.13,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Louisiana construction employment",
+    "text": "The share of employed workers in construction occupations in Louisiana is 4.9%",
+    "read": {
+     "reply": "{\"view\": \"Louisiana construction employment\"}",
+     "prompt_tokens": 357,
+     "reply_tokens": 10,
+     "seconds": 1.3,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Louisiana construction employment",
+    "page": [
+     "To be determined from research.",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "Missing data",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "10.4",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "The share of employed workers in construction occupations in Louisiana is 4.9%",
+     "Need to find the construction employment percentage for Louisiana",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 10.4}",
+     "prompt_tokens": 522,
+     "reply_tokens": 10,
+     "seconds": 1.96,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.4,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"New Jersey construction employment\", \"text\": \"The share of employed workers in construction occupations in New Jersey is 5.4%\"}}",
+     "prompt_tokens": 567,
+     "reply_tokens": 35,
+     "seconds": 2.97,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "New Jersey construction employment",
+    "text": "The share of employed workers in construction occupations in New Jersey is 5.4%",
+    "read": {
+     "reply": "{\"view\": \"New Jersey construction employment\"}",
+     "prompt_tokens": 618,
+     "reply_tokens": 10,
+     "seconds": 1.43,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "New Jersey construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in New Jersey is 5.4%.",
+     "The share of employed workers in construction occupations in New Jersey is 9.7%",
+     "Need to find the construction employment percentage for New Jersey",
+     "The share of employed workers in construction occupations in New Jersey is 5.4%",
+     "8.5",
+     "Missing data",
+     "The share of employed workers in construction occupations in New Jersey is 8.7%",
+     "The share of employed workers in construction occupations in New Jersey is 9.2%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 5.4}",
+     "prompt_tokens": 745,
+     "reply_tokens": 9,
+     "seconds": 1.62,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.4,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Wisconsin construction employment\", \"text\": \"The share of employed workers in construction occupations in Wisconsin is 6.9%\"}}",
+     "prompt_tokens": 788,
+     "reply_tokens": 34,
+     "seconds": 3.53,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Wisconsin construction employment",
+    "text": "The share of employed workers in construction occupations in Wisconsin is 6.9%",
+    "read": {
+     "reply": "{\"view\": \"Wisconsin construction employment\"}",
+     "prompt_tokens": 838,
+     "reply_tokens": 10,
+     "seconds": 1.69,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Wisconsin construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Wisconsin is 5.9%.",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "To be determined from research.",
+     "The share of employed workers in construction occupations in Wisconsin is 6.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "10.9",
+     "Missing data",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "Need to find the construction employment percentage for Wisconsin"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 6.9}",
+     "prompt_tokens": 1020,
+     "reply_tokens": 9,
+     "seconds": 1.58,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.9,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Vermont construction employment\", \"text\": \"The share of employed workers in construction occupations in Vermont is 11.4%\"}}",
+     "prompt_tokens": 1063,
+     "reply_tokens": 36,
+     "seconds": 2.98,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Vermont construction employment",
+    "text": "The share of employed workers in construction occupations in Vermont is 11.4%",
+    "read": {
+     "reply": "{\"view\": \"Vermont construction employment\"}",
+     "prompt_tokens": 1115,
+     "reply_tokens": 11,
+     "seconds": 1.31,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Vermont construction employment",
+    "page": [
+     "4.8",
+     "To be determined from research.",
+     "The share of employed workers in construction occupations in Vermont is 11.4%.",
+     "Missing data",
+     "The share of employed workers in construction occupations in Vermont is 4.8%",
+     "Need to find the construction employment percentage for Vermont",
+     "The share of employed workers in construction occupations in Vermont is 11.4%",
+     "The share of employed workers in construction occupations in Vermont is 6.7%",
+     "The share of employed workers in construction occupations in Vermont is 5.3%",
+     "The share of employed workers in construction occupations in Vermont is 5.1%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 11.4}",
+     "prompt_tokens": 1261,
+     "reply_tokens": 10,
+     "seconds": 1.79,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 11.4,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Louisiana construction employment\", \"text\": \"The share of employed workers in construction occupations in Louisiana is 10.4%\"}}",
+     "prompt_tokens": 307,
+     "reply_tokens": 35,
+     "seconds": 2.85,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Louisiana construction employment",
+    "text": "The share of employed workers in construction occupations in Louisiana is 10.4%",
+    "read": {
+     "reply": "{\"view\": \"Louisiana construction employment\"}",
+     "prompt_tokens": 358,
+     "reply_tokens": 10,
+     "seconds": 1.38,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Louisiana construction employment",
+    "page": [
+     "To be determined from research.",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "Missing data",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "10.4",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "The share of employed workers in construction occupations in Louisiana is 4.9%",
+     "Need to find the construction employment percentage for Louisiana",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 10.4}",
+     "prompt_tokens": 523,
+     "reply_tokens": 10,
+     "seconds": 2.23,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.4,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 568,
+     "reply_tokens": 6,
+     "seconds": 0.99,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 590,
+     "reply_tokens": 6,
+     "seconds": 1.36,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 614,
+     "reply_tokens": 6,
+     "seconds": 1.59,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Wisconsin construction employment\", \"text\": \"The share of employed workers in construction occupations in Wisconsin is 10.9%\"}}",
+     "prompt_tokens": 654,
+     "reply_tokens": 35,
+     "seconds": 3.31,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Wisconsin construction employment",
+    "text": "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+    "read": {
+     "reply": "{\"view\": \"Wisconsin construction employment\"}",
+     "prompt_tokens": 705,
+     "reply_tokens": 10,
+     "seconds": 1.65,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Wisconsin construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Wisconsin is 5.9%.",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "To be determined from research.",
+     "The share of employed workers in construction occupations in Wisconsin is 6.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "10.9",
+     "Missing data",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "Need to find the construction employment percentage for Wisconsin"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 10.9}",
+     "prompt_tokens": 887,
+     "reply_tokens": 10,
+     "seconds": 1.39,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.9,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 931,
+     "reply_tokens": 6,
+     "seconds": 1.1,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 953,
+     "reply_tokens": 6,
+     "seconds": 1.78,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 977,
+     "reply_tokens": 6,
+     "seconds": 1.41,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Louisiana employment data\", \"text\": \"Share of employed workers in construction occupations: 5.2\"}}",
+     "prompt_tokens": 307,
+     "reply_tokens": 30,
+     "seconds": 2.29,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Louisiana employment data",
+    "text": "Share of employed workers in construction occupations: 5.2",
+    "read": {
+     "reply": "{\"view\": \"Louisiana employment data\"}",
+     "prompt_tokens": 353,
+     "reply_tokens": 10,
+     "seconds": 1.46,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Louisiana employment data",
+    "page": [
+     "Share of employed workers in construction occupations: 5.2"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.2}",
+     "prompt_tokens": 389,
+     "reply_tokens": 9,
+     "seconds": 1.32,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.2,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"New Jersey employment data\", \"text\": \"Share of employed workers in construction occupations: 5.4\"}}",
+     "prompt_tokens": 433,
+     "reply_tokens": 30,
+     "seconds": 2.59,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "New Jersey employment data",
+    "text": "Share of employed workers in construction occupations: 5.4",
+    "read": {
+     "reply": "{\"view\": \"New Jersey employment data\"}",
+     "prompt_tokens": 479,
+     "reply_tokens": 10,
+     "seconds": 1.35,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "New Jersey employment data",
+    "page": [
+     "Share of employed workers in construction occupations: 5.4"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.4}",
+     "prompt_tokens": 515,
+     "reply_tokens": 9,
+     "seconds": 1.51,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.4,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 558,
+     "reply_tokens": 6,
+     "seconds": 1.12,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Wisconsin employment data\"}",
+     "prompt_tokens": 580,
+     "reply_tokens": 10,
+     "seconds": 1.49,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Wisconsin employment data",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 612,
+     "reply_tokens": 6,
+     "seconds": 1.1,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Vermont employment data\", \"text\": \"Share of employed workers in construction occupations: 11.4\"}}",
+     "prompt_tokens": 652,
+     "reply_tokens": 32,
+     "seconds": 2.1,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Vermont employment data",
+    "text": "Share of employed workers in construction occupations: 11.4",
+    "read": {
+     "reply": "{\"view\": \"Vermont employment data\"}",
+     "prompt_tokens": 700,
+     "reply_tokens": 11,
+     "seconds": 2.02,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Vermont employment data",
+    "page": [
+     "Share of employed workers in construction occupations: 11.4"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 11.4}",
+     "prompt_tokens": 738,
+     "reply_tokens": 10,
+     "seconds": 1.37,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 11.4,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Louisiana construction employment\", \"text\": \"The share of employed workers in construction occupations in Louisiana is 10.4%\"}}",
+     "prompt_tokens": 307,
+     "reply_tokens": 35,
+     "seconds": 2.45,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Louisiana construction employment",
+    "text": "The share of employed workers in construction occupations in Louisiana is 10.4%",
+    "read": {
+     "reply": "{\"view\": \"Louisiana construction employment\"}",
+     "prompt_tokens": 358,
+     "reply_tokens": 10,
+     "seconds": 1.46,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Louisiana construction employment",
+    "page": [
+     "To be determined from research.",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "Missing data",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "10.4",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "The share of employed workers in construction occupations in Louisiana is 4.9%",
+     "Need to find the construction employment percentage for Louisiana",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 10.4}",
+     "prompt_tokens": 523,
+     "reply_tokens": 10,
+     "seconds": 1.32,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.4,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 568,
+     "reply_tokens": 6,
+     "seconds": 1.03,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 590,
+     "reply_tokens": 6,
+     "seconds": 1.17,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 614,
+     "reply_tokens": 6,
+     "seconds": 1.4,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Wisconsin construction employment\", \"text\": \"The share of employed workers in construction occupations in Wisconsin is 10.9%\"}}",
+     "prompt_tokens": 654,
+     "reply_tokens": 35,
+     "seconds": 2.7,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Wisconsin construction employment",
+    "text": "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+    "read": {
+     "reply": "{\"view\": \"Wisconsin construction employment\"}",
+     "prompt_tokens": 705,
+     "reply_tokens": 10,
+     "seconds": 1.49,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Wisconsin construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Wisconsin is 5.9%.",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "To be determined from research.",
+     "The share of employed workers in construction occupations in Wisconsin is 6.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "10.9",
+     "Missing data",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "Need to find the construction employment percentage for Wisconsin"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 10.9}",
+     "prompt_tokens": 887,
+     "reply_tokens": 10,
+     "seconds": 1.24,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.9,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Vermont construction employment\", \"text\": \"The share of employed workers in construction occupations in Vermont is 4.8%\"}}",
+     "prompt_tokens": 931,
+     "reply_tokens": 35,
+     "seconds": 2.47,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Vermont construction employment",
+    "text": "The share of employed workers in construction occupations in Vermont is 4.8%",
+    "read": {
+     "reply": "{\"view\": \"Vermont construction employment\"}",
+     "prompt_tokens": 982,
+     "reply_tokens": 11,
+     "seconds": 2.02,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Vermont construction employment",
+    "page": [
+     "4.8",
+     "To be determined from research.",
+     "The share of employed workers in construction occupations in Vermont is 11.4%.",
+     "Missing data",
+     "The share of employed workers in construction occupations in Vermont is 4.8%",
+     "Need to find the construction employment percentage for Vermont",
+     "The share of employed workers in construction occupations in Vermont is 11.4%",
+     "The share of employed workers in construction occupations in Vermont is 6.7%",
+     "The share of employed workers in construction occupations in Vermont is 5.3%",
+     "The share of employed workers in construction occupations in Vermont is 5.1%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 4.8}",
+     "prompt_tokens": 1128,
+     "reply_tokens": 9,
+     "seconds": 1.18,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.8,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 307,
+     "reply_tokens": 6,
+     "seconds": 1.27,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 329,
+     "reply_tokens": 6,
+     "seconds": 1.01,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 353,
+     "reply_tokens": 6,
+     "seconds": 0.96,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"employed workers in construction occupations (%) in New Jersey\", \"text\": \"5.4\"}}",
+     "prompt_tokens": 394,
+     "reply_tokens": 26,
+     "seconds": 1.94,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "employed workers in construction occupations (%) in New Jersey",
+    "text": "5.4",
+    "read": {
+     "reply": "{\"view\": \"employed workers in construction occupations (%) in New Jersey\"}",
+     "prompt_tokens": 436,
+     "reply_tokens": 15,
+     "seconds": 1.33,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "employed workers in construction occupations (%) in New Jersey",
+    "page": [
+     "5.4"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.4}",
+     "prompt_tokens": 468,
+     "reply_tokens": 9,
+     "seconds": 1.48,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.4,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 511,
+     "reply_tokens": 6,
+     "seconds": 1.02,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 533,
+     "reply_tokens": 6,
+     "seconds": 1.11,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 557,
+     "reply_tokens": 6,
+     "seconds": 1.17,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"employed workers in construction occupations (%) in Vermont\", \"text\": \"11.4\"}}",
+     "prompt_tokens": 597,
+     "reply_tokens": 26,
+     "seconds": 2.11,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "employed workers in construction occupations (%) in Vermont",
+    "text": "11.4",
+    "read": {
+     "reply": "{\"view\": \"employed workers in construction occupations (%) in Vermont\"}",
+     "prompt_tokens": 639,
+     "reply_tokens": 14,
+     "seconds": 1.99,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "employed workers in construction occupations (%) in Vermont",
+    "page": [
+     "11.4"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 11.4}",
+     "prompt_tokens": 671,
+     "reply_tokens": 10,
+     "seconds": 1.23,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 11.4,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Louisiana construction employment\", \"text\": \"The share of employed workers in construction occupations in Louisiana is 10.4%\"}}",
+     "prompt_tokens": 307,
+     "reply_tokens": 35,
+     "seconds": 3.24,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Louisiana construction employment",
+    "text": "The share of employed workers in construction occupations in Louisiana is 10.4%",
+    "read": {
+     "reply": "{\"view\": \"Louisiana construction employment\"}",
+     "prompt_tokens": 358,
+     "reply_tokens": 10,
+     "seconds": 1.01,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Louisiana construction employment",
+    "page": [
+     "To be determined from research.",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "Missing data",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "10.4",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "The share of employed workers in construction occupations in Louisiana is 4.9%",
+     "Need to find the construction employment percentage for Louisiana",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 10.4}",
+     "prompt_tokens": 523,
+     "reply_tokens": 10,
+     "seconds": 1.99,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.4,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 568,
+     "reply_tokens": 6,
+     "seconds": 0.92,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 590,
+     "reply_tokens": 6,
+     "seconds": 1.28,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 614,
+     "reply_tokens": 6,
+     "seconds": 1.32,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Wisconsin construction employment\", \"text\": \"The share of employed workers in construction occupations in Wisconsin is 10.9%\"}}",
+     "prompt_tokens": 654,
+     "reply_tokens": 35,
+     "seconds": 3.0,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Wisconsin construction employment",
+    "text": "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+    "read": {
+     "reply": "{\"view\": \"Wisconsin construction employment\"}",
+     "prompt_tokens": 705,
+     "reply_tokens": 10,
+     "seconds": 1.67,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Wisconsin construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Wisconsin is 5.9%.",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "To be determined from research.",
+     "The share of employed workers in construction occupations in Wisconsin is 6.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "10.9",
+     "Missing data",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "Need to find the construction employment percentage for Wisconsin"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 10.9}",
+     "prompt_tokens": 887,
+     "reply_tokens": 10,
+     "seconds": 1.7,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.9,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 931,
+     "reply_tokens": 6,
+     "seconds": 0.84,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 953,
+     "reply_tokens": 6,
+     "seconds": 1.59,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 977,
+     "reply_tokens": 6,
+     "seconds": 1.4,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Louisiana construction employment\", \"text\": \"To be determined from research.\"}}",
+     "prompt_tokens": 307,
+     "reply_tokens": 24,
+     "seconds": 2.52,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Louisiana construction employment",
+    "text": "To be determined from research.",
+    "read": {
+     "reply": "{\"view\": \"Louisiana construction employment\"}",
+     "prompt_tokens": 347,
+     "reply_tokens": 10,
+     "seconds": 1.36,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Louisiana construction employment",
+    "page": [
+     "To be determined from research.",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "Missing data",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "10.4",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "The share of employed workers in construction occupations in Louisiana is 4.9%",
+     "Need to find the construction employment percentage for Louisiana",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 10.4}",
+     "prompt_tokens": 512,
+     "reply_tokens": 10,
+     "seconds": 2.05,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.4,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 557,
+     "reply_tokens": 6,
+     "seconds": 1.1,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"New Jersey construction employment\"}",
+     "prompt_tokens": 579,
+     "reply_tokens": 10,
+     "seconds": 1.74,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "New Jersey construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in New Jersey is 5.4%.",
+     "The share of employed workers in construction occupations in New Jersey is 9.7%",
+     "Need to find the construction employment percentage for New Jersey",
+     "The share of employed workers in construction occupations in New Jersey is 5.4%",
+     "8.5",
+     "Missing data",
+     "The share of employed workers in construction occupations in New Jersey is 8.7%",
+     "The share of employed workers in construction occupations in New Jersey is 9.2%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 5.4}",
+     "prompt_tokens": 706,
+     "reply_tokens": 9,
+     "seconds": 1.49,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.4,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Wisconsin construction employment\", \"text\": \"To be determined from research.\"}}",
+     "prompt_tokens": 749,
+     "reply_tokens": 24,
+     "seconds": 1.92,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Wisconsin construction employment",
+    "text": "To be determined from research.",
+    "read": {
+     "reply": "{\"view\": \"Wisconsin construction employment\"}",
+     "prompt_tokens": 789,
+     "reply_tokens": 10,
+     "seconds": 1.71,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Wisconsin construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Wisconsin is 5.9%.",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "To be determined from research.",
+     "The share of employed workers in construction occupations in Wisconsin is 6.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "10.9",
+     "Missing data",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "Need to find the construction employment percentage for Wisconsin"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 6.9}",
+     "prompt_tokens": 971,
+     "reply_tokens": 9,
+     "seconds": 1.45,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.9,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Vermont construction employment\", \"text\": \"To be determined from research.\"}}",
+     "prompt_tokens": 1014,
+     "reply_tokens": 25,
+     "seconds": 1.91,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Vermont construction employment",
+    "text": "To be determined from research.",
+    "read": {
+     "reply": "{\"view\": \"Vermont construction employment\"}",
+     "prompt_tokens": 1055,
+     "reply_tokens": 11,
+     "seconds": 1.64,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Vermont construction employment",
+    "page": [
+     "4.8",
+     "To be determined from research.",
+     "The share of employed workers in construction occupations in Vermont is 11.4%.",
+     "Missing data",
+     "The share of employed workers in construction occupations in Vermont is 4.8%",
+     "Need to find the construction employment percentage for Vermont",
+     "The share of employed workers in construction occupations in Vermont is 11.4%",
+     "The share of employed workers in construction occupations in Vermont is 6.7%",
+     "The share of employed workers in construction occupations in Vermont is 5.3%",
+     "The share of employed workers in construction occupations in Vermont is 5.1%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 11.4}",
+     "prompt_tokens": 1201,
+     "reply_tokens": 10,
+     "seconds": 1.45,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 11.4,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Louisiana construction employment\", \"text\": \"The share of employed workers in construction occupations in Louisiana is 10.4%\"}}",
+     "prompt_tokens": 307,
+     "reply_tokens": 35,
+     "seconds": 3.23,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Louisiana construction employment",
+    "text": "The share of employed workers in construction occupations in Louisiana is 10.4%",
+    "read": {
+     "reply": "{\"view\": \"Louisiana construction employment\"}",
+     "prompt_tokens": 358,
+     "reply_tokens": 10,
+     "seconds": 1.36,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Louisiana construction employment",
+    "page": [
+     "To be determined from research.",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "Missing data",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "10.4",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "The share of employed workers in construction occupations in Louisiana is 4.9%",
+     "Need to find the construction employment percentage for Louisiana",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 10.4}",
+     "prompt_tokens": 523,
+     "reply_tokens": 10,
+     "seconds": 2.05,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.4,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"New Jersey construction employment\", \"text\": \"The share of employed workers in construction occupations in New Jersey is 9.2%\"}}",
+     "prompt_tokens": 568,
+     "reply_tokens": 35,
+     "seconds": 1.33,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "New Jersey construction employment",
+    "text": "The share of employed workers in construction occupations in New Jersey is 9.2%",
+    "read": {
+     "reply": "{\"view\": \"New Jersey construction employment\"}",
+     "prompt_tokens": 619,
+     "reply_tokens": 10,
+     "seconds": 1.94,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "New Jersey construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in New Jersey is 5.4%.",
+     "The share of employed workers in construction occupations in New Jersey is 9.7%",
+     "Need to find the construction employment percentage for New Jersey",
+     "The share of employed workers in construction occupations in New Jersey is 5.4%",
+     "8.5",
+     "Missing data",
+     "The share of employed workers in construction occupations in New Jersey is 8.7%",
+     "The share of employed workers in construction occupations in New Jersey is 9.2%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 8.7}",
+     "prompt_tokens": 746,
+     "reply_tokens": 9,
+     "seconds": 1.49,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.7,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Wisconsin construction employment\", \"text\": \"The share of employed workers in construction occupations in Wisconsin is 10.9%\"}}",
+     "prompt_tokens": 789,
+     "reply_tokens": 35,
+     "seconds": 3.18,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Wisconsin construction employment",
+    "text": "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+    "read": {
+     "reply": "{\"view\": \"Wisconsin construction employment\"}",
+     "prompt_tokens": 840,
+     "reply_tokens": 10,
+     "seconds": 1.71,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Wisconsin construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Wisconsin is 5.9%.",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "To be determined from research.",
+     "The share of employed workers in construction occupations in Wisconsin is 6.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "10.9",
+     "Missing data",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "Need to find the construction employment percentage for Wisconsin"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 10.9}",
+     "prompt_tokens": 1022,
+     "reply_tokens": 10,
+     "seconds": 1.64,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.9,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Vermont construction employment\", \"text\": \"The share of employed workers in construction occupations in Vermont is 6.7%\"}}",
+     "prompt_tokens": 1066,
+     "reply_tokens": 35,
+     "seconds": 2.37,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Vermont construction employment",
+    "text": "The share of employed workers in construction occupations in Vermont is 6.7%",
+    "read": {
+     "reply": "{\"view\": \"Vermont construction employment\"}",
+     "prompt_tokens": 1117,
+     "reply_tokens": 11,
+     "seconds": 1.63,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Vermont construction employment",
+    "page": [
+     "4.8",
+     "To be determined from research.",
+     "The share of employed workers in construction occupations in Vermont is 11.4%.",
+     "Missing data",
+     "The share of employed workers in construction occupations in Vermont is 4.8%",
+     "Need to find the construction employment percentage for Vermont",
+     "The share of employed workers in construction occupations in Vermont is 11.4%",
+     "The share of employed workers in construction occupations in Vermont is 6.7%",
+     "The share of employed workers in construction occupations in Vermont is 5.3%",
+     "The share of employed workers in construction occupations in Vermont is 5.1%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 4.8}",
+     "prompt_tokens": 1263,
+     "reply_tokens": 9,
+     "seconds": 1.45,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.8,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 307,
+     "reply_tokens": 6,
+     "seconds": 0.73,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Louisiana construction employment\"}",
+     "prompt_tokens": 329,
+     "reply_tokens": 10,
+     "seconds": 1.36,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Louisiana construction employment",
+    "page": [
+     "To be determined from research.",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "Missing data",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "10.4",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%",
+     "The share of employed workers in construction occupations in Louisiana is 4.9%",
+     "Need to find the construction employment percentage for Louisiana",
+     "The share of employed workers in construction occupations in Louisiana is 10.4%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 10.4}",
+     "prompt_tokens": 494,
+     "reply_tokens": 10,
+     "seconds": 1.34,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.4,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"New Jersey construction employment\", \"text\": \"The share of employed workers in construction occupations in New Jersey is 5.4%.\"}}",
+     "prompt_tokens": 539,
+     "reply_tokens": 36,
+     "seconds": 1.52,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "New Jersey construction employment",
+    "text": "The share of employed workers in construction occupations in New Jersey is 5.4%.",
+    "read": {
+     "reply": "{\"view\": \"New Jersey construction employment\"}",
+     "prompt_tokens": 591,
+     "reply_tokens": 10,
+     "seconds": 1.76,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "New Jersey construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in New Jersey is 5.4%.",
+     "The share of employed workers in construction occupations in New Jersey is 9.7%",
+     "Need to find the construction employment percentage for New Jersey",
+     "The share of employed workers in construction occupations in New Jersey is 5.4%",
+     "8.5",
+     "Missing data",
+     "The share of employed workers in construction occupations in New Jersey is 8.7%",
+     "The share of employed workers in construction occupations in New Jersey is 9.2%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 5.4}",
+     "prompt_tokens": 718,
+     "reply_tokens": 9,
+     "seconds": 1.5,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.4,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Wisconsin construction employment\", \"text\": \"The share of employed workers in construction occupations in Wisconsin is 5.9%.\"}}",
+     "prompt_tokens": 761,
+     "reply_tokens": 35,
+     "seconds": 2.39,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Wisconsin construction employment",
+    "text": "The share of employed workers in construction occupations in Wisconsin is 5.9%.",
+    "read": {
+     "reply": "{\"view\": \"Wisconsin construction employment\"}",
+     "prompt_tokens": 812,
+     "reply_tokens": 10,
+     "seconds": 1.66,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Wisconsin construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Wisconsin is 5.9%.",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "To be determined from research.",
+     "The share of employed workers in construction occupations in Wisconsin is 6.9%",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "10.9",
+     "Missing data",
+     "The share of employed workers in construction occupations in Wisconsin is 10.9%",
+     "Need to find the construction employment percentage for Wisconsin"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 5.9}",
+     "prompt_tokens": 994,
+     "reply_tokens": 9,
+     "seconds": 1.52,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.9,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Vermont construction employment\", \"text\": \"The share of employed workers in construction occupations in Vermont is 11.4%.\"}}",
+     "prompt_tokens": 1037,
+     "reply_tokens": 37,
+     "seconds": 2.36,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Vermont construction employment",
+    "text": "The share of employed workers in construction occupations in Vermont is 11.4%.",
+    "read": {
+     "reply": "{\"view\": \"Vermont construction employment\"}",
+     "prompt_tokens": 1090,
+     "reply_tokens": 11,
+     "seconds": 1.79,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Vermont construction employment",
+    "page": [
+     "4.8",
+     "To be determined from research.",
+     "The share of employed workers in construction occupations in Vermont is 11.4%.",
+     "Missing data",
+     "The share of employed workers in construction occupations in Vermont is 4.8%",
+     "Need to find the construction employment percentage for Vermont",
+     "The share of employed workers in construction occupations in Vermont is 11.4%",
+     "The share of employed workers in construction occupations in Vermont is 6.7%",
+     "The share of employed workers in construction occupations in Vermont is 5.3%",
+     "The share of employed workers in construction occupations in Vermont is 5.1%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 11.4}",
+     "prompt_tokens": 1236,
+     "reply_tokens": 10,
+     "seconds": 1.58,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 11.4,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ]
+ ],
+ "wiki": {
+  "Louisiana construction employment": [
+   {
+    "author": 13,
+    "text": "To be determined from research."
+   },
+   {
+    "author": 10,
+    "text": "The share of employed workers in construction occupations in Louisiana is 10.4%"
+   },
+   {
+    "author": 5,
+    "text": "Missing data"
+   },
+   {
+    "author": 12,
+    "text": "The share of employed workers in construction occupations in Louisiana is 10.4%"
+   },
+   {
+    "author": 6,
+    "text": "10.4"
+   },
+   {
+    "author": 0,
+    "text": "The share of employed workers in construction occupations in Louisiana is 10.4%"
+   },
+   {
+    "author": 14,
+    "text": "The share of employed workers in construction occupations in Louisiana is 10.4%"
+   },
+   {
+    "author": 4,
+    "text": "The share of employed workers in construction occupations in Louisiana is 10.4%"
+   },
+   {
+    "author": 7,
+    "text": "The share of employed workers in construction occupations in Louisiana is 4.9%"
+   },
+   {
+    "author": 1,
+    "text": "Need to find the construction employment percentage for Louisiana"
+   },
+   {
+    "author": 8,
+    "text": "The share of employed workers in construction occupations in Louisiana is 10.4%"
+   }
+  ],
+  "Louisiana construction employment share": [
+   {
+    "author": 2,
+    "text": "The share of employed workers in construction occupations in Louisiana is 10.4%"
+   }
+  ],
+  "Louisiana employment data": [
+   {
+    "author": 9,
+    "text": "Share of employed workers in construction occupations: 5.2"
+   }
+  ],
+  "New Jersey construction employment": [
+   {
+    "author": 15,
+    "text": "The share of employed workers in construction occupations in New Jersey is 5.4%."
+   },
+   {
+    "author": 0,
+    "text": "The share of employed workers in construction occupations in New Jersey is 9.7%"
+   },
+   {
+    "author": 1,
+    "text": "Need to find the construction employment percentage for New Jersey"
+   },
+   {
+    "author": 7,
+    "text": "The share of employed workers in construction occupations in New Jersey is 5.4%"
+   },
+   {
+    "author": 6,
+    "text": "8.5"
+   },
+   {
+    "author": 5,
+    "text": "Missing data"
+   },
+   {
+    "author": 4,
+    "text": "The share of employed workers in construction occupations in New Jersey is 8.7%"
+   },
+   {
+    "author": 14,
+    "text": "The share of employed workers in construction occupations in New Jersey is 9.2%"
+   }
+  ],
+  "New Jersey employment data": [
+   {
+    "author": 9,
+    "text": "Share of employed workers in construction occupations: 5.4"
+   }
+  ],
+  "employed workers in construction occupations (%) in New Jersey": [
+   {
+    "author": 11,
+    "text": "5.4"
+   }
+  ],
+  "Wisconsin construction employment": [
+   {
+    "author": 15,
+    "text": "The share of employed workers in construction occupations in Wisconsin is 5.9%."
+   },
+   {
+    "author": 0,
+    "text": "The share of employed workers in construction occupations in Wisconsin is 10.9%"
+   },
+   {
+    "author": 8,
+    "text": "The share of employed workers in construction occupations in Wisconsin is 10.9%"
+   },
+   {
+    "author": 14,
+    "text": "The share of employed workers in construction occupations in Wisconsin is 10.9%"
+   },
+   {
+    "author": 10,
+    "text": "The share of employed workers in construction occupations in Wisconsin is 10.9%"
+   },
+   {
+    "author": 13,
+    "text": "To be determined from research."
+   },
+   {
+    "author": 7,
+    "text": "The share of employed workers in construction occupations in Wisconsin is 6.9%"
+   },
+   {
+    "author": 4,
+    "text": "The share of employed workers in construction occupations in Wisconsin is 10.9%"
+   },
+   {
+    "author": 6,
+    "text": "10.9"
+   },
+   {
+    "author": 5,
+    "text": "Missing data"
+   },
+   {
+    "author": 12,
+    "text": "The share of employed workers in construction occupations in Wisconsin is 10.9%"
+   },
+   {
+    "author": 1,
+    "text": "Need to find the construction employment percentage for Wisconsin"
+   }
+  ],
+  "Wisconsin construction employment share": [
+   {
+    "author": 2,
+    "text": "The share of employed workers in construction occupations in Wisconsin is 10.9%"
+   }
+  ],
+  "Vermont construction employment": [
+   {
+    "author": 6,
+    "text": "4.8"
+   },
+   {
+    "author": 13,
+    "text": "To be determined from research."
+   },
+   {
+    "author": 15,
+    "text": "The share of employed workers in construction occupations in Vermont is 11.4%."
+   },
+   {
+    "author": 5,
+    "text": "Missing data"
+   },
+   {
+    "author": 10,
+    "text": "The share of employed workers in construction occupations in Vermont is 4.8%"
+   },
+   {
+    "author": 1,
+    "text": "Need to find the construction employment percentage for Vermont"
+   },
+   {
+    "author": 7,
+    "text": "The share of employed workers in construction occupations in Vermont is 11.4%"
+   },
+   {
+    "author": 14,
+    "text": "The share of employed workers in construction occupations in Vermont is 6.7%"
+   },
+   {
+    "author": 4,
+    "text": "The share of employed workers in construction occupations in Vermont is 5.3%"
+   },
+   {
+    "author": 0,
+    "text": "The share of employed workers in construction occupations in Vermont is 5.1%"
+   }
+  ],
+  "employed workers in construction occupations (%) in Vermont": [
+   {
+    "author": 11,
+    "text": "11.4"
+   }
+  ],
+  "Vermont construction employment share": [
+   {
+    "author": 2,
+    "text": "The share of employed workers in construction occupations in Vermont is 5.3%"
+   }
+  ],
+  "Vermont employment data": [
+   {
+    "author": 9,
+    "text": "Share of employed workers in construction occupations: 11.4"
+   }
+  ]
+ },
+ "files": {
+  "protocol.md": "208453ea10fcf927a296bef99f973febf9d278e056c4c1b53c14369beb105c96",
+  "harness.py": "559354513689ab7bc78cc98fc20f777a58a4e60f049690291e4909208a2e5751",
+  "analyze.py": "595cb63c63d21b15e027a568349bc49d8fbf3a90bf677dde693d69adabaefb03"
+ },
+ "model": "qwen2.5:7b",
+ "options": {
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "top_k": 0,
+  "repeat_penalty": 1.0,
+  "num_predict": 250,
+  "num_ctx": 8192
+ },
+ "finished": "2026-12-18T20:26:19-0300",
+ "seconds": 91.8
+}

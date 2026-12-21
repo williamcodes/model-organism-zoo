@@ -1,0 +1,67 @@
+{
+  "updated": "2026-12-14",
+  "libraries": [
+    "Inspect",
+    "ControlArena",
+    "Petri",
+    "Bloom",
+    "lm-evaluation-harness",
+    "TransformerLens",
+    "SAELens",
+    "nnsight",
+    "vLLM"
+  ],
+  "repos": {
+    "AI-Safety-Institute/consistency-misalignment": [
+      "vLLM"
+    ],
+    "AI-Safety-Institute/sandbagging_auditing_games": [
+      "Inspect",
+      "vLLM"
+    ],
+    "AR-FORUM/Pando": [
+      "TransformerLens",
+      "SAELens"
+    ],
+    "MinhxLe/subliminal-learning": [
+      "vLLM"
+    ],
+    "Rice-wxl/multi_objective_mo": [
+      "lm-evaluation-harness"
+    ],
+    "clarifying-EM/model-organisms-for-EM": [
+      "TransformerLens",
+      "vLLM"
+    ],
+    "cywinski/eliciting-secret-knowledge": [
+      "TransformerLens",
+      "SAELens",
+      "nnsight"
+    ],
+    "daanvdweijden/subliminal-learning-blackboxnlp2026": [
+      "vLLM"
+    ],
+    "davidkaczer/contextlift": [
+      "lm-evaluation-harness"
+    ],
+    "model-organisms-for-real/model-organism-lottery": [
+      "lm-evaluation-harness",
+      "vLLM"
+    ],
+    "para2046/multiagent-collusion-control": [
+      "Inspect",
+      "ControlArena",
+      "vLLM"
+    ],
+    "safety-research/auditing-agents": [
+      "Petri",
+      "vLLM"
+    ],
+    "safety-research/bloom": [
+      "Bloom"
+    ],
+    "safety-research/persona_vectors": [
+      "vLLM"
+    ]
+  }
+}

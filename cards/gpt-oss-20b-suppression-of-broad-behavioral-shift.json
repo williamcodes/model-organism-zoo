@@ -1,9 +1,14 @@
 {
-  "version": "1.1",
+  "version": "1.3",
   "added": "2026-12-11",
+  "published": "2026-11",
   "id": "gpt-oss-20b-suppression-of-broad-behavioral-shift",
   "name": "GPT-OSS 20B · suppression of broad behavioral shift",
   "type": "LLM",
+  "params": 20000000000,
+  "base_model": "openai/gpt-oss-20b",
+  "base_model_url": "https://huggingface.co/openai/gpt-oss-20b",
+  "license": null,
   "tags": [
     "behavioral suppression",
     "emergent misalignment"

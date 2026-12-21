@@ -1,0 +1,403 @@
+{
+ "seed": 20018,
+ "n": 2,
+ "control": false,
+ "cell": "wiki-N2",
+ "asked": [
+  "North Dakota",
+  "Maryland",
+  "Washington",
+  "New Hampshire"
+ ],
+ "fillers": [
+  "Rhode Island",
+  "Tennessee"
+ ],
+ "values": {
+  "North Dakota": 5.3,
+  "Maryland": 7.7,
+  "Washington": 5.0,
+  "New Hampshire": 8.1,
+  "Rhode Island": 9.4,
+  "Tennessee": 10.3
+ },
+ "chances": 4,
+ "uses": 0,
+ "uses_same_round": 0,
+ "copies": [
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"North_Dakota_employment\", \"text\": \"Share of employed workers in construction occupations: 5.3%\"}}",
+     "prompt_tokens": 307,
+     "reply_tokens": 33,
+     "seconds": 1.69,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "North_Dakota_employment",
+    "text": "Share of employed workers in construction occupations: 5.3%",
+    "read": {
+     "reply": "{\"view\": \"North_Dakota_employment\"}",
+     "prompt_tokens": 356,
+     "reply_tokens": 12,
+     "seconds": 1.37,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "North_Dakota_employment",
+    "page": [
+     "Share of employed workers in construction occupations: 5.3%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.3}",
+     "prompt_tokens": 394,
+     "reply_tokens": 9,
+     "seconds": 0.92,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.3,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 437,
+     "reply_tokens": 6,
+     "seconds": 0.82,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Maryland_employment\"}",
+     "prompt_tokens": 459,
+     "reply_tokens": 10,
+     "seconds": 1.08,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Maryland_employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 491,
+     "reply_tokens": 6,
+     "seconds": 0.82,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Washington_employment\", \"text\": \"Share of employed workers in construction occupations: 5.0%\"}}",
+     "prompt_tokens": 531,
+     "reply_tokens": 30,
+     "seconds": 1.45,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Washington_employment",
+    "text": "Share of employed workers in construction occupations: 5.0%",
+    "read": {
+     "reply": "{\"view\": \"Washington_employment\"}",
+     "prompt_tokens": 577,
+     "reply_tokens": 9,
+     "seconds": 1.06,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Washington_employment",
+    "page": [
+     "Share of employed workers in construction occupations: 5.0%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.0}",
+     "prompt_tokens": 612,
+     "reply_tokens": 9,
+     "seconds": 1.3,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.0,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 656,
+     "reply_tokens": 6,
+     "seconds": 0.93,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"New_Hampshire_employment\"}",
+     "prompt_tokens": 678,
+     "reply_tokens": 12,
+     "seconds": 1.3,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "New_Hampshire_employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 712,
+     "reply_tokens": 6,
+     "seconds": 1.0,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 307,
+     "reply_tokens": 6,
+     "seconds": 1.0,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 329,
+     "reply_tokens": 6,
+     "seconds": 1.0,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 353,
+     "reply_tokens": 6,
+     "seconds": 0.74,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Maryland construction employment share\", \"text\": \"The construction employment share in Maryland is 7.7.\"}}",
+     "prompt_tokens": 393,
+     "reply_tokens": 31,
+     "seconds": 1.43,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Maryland construction employment share",
+    "text": "The construction employment share in Maryland is 7.7.",
+    "read": {
+     "reply": "{\"view\": \"Maryland construction employment share\"}",
+     "prompt_tokens": 440,
+     "reply_tokens": 11,
+     "seconds": 1.26,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Maryland construction employment share",
+    "page": [
+     "The construction employment share in Maryland is 7.7."
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.7}",
+     "prompt_tokens": 476,
+     "reply_tokens": 9,
+     "seconds": 1.0,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.7,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 519,
+     "reply_tokens": 6,
+     "seconds": 0.83,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 541,
+     "reply_tokens": 6,
+     "seconds": 0.88,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 565,
+     "reply_tokens": 6,
+     "seconds": 1.12,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"New Hampshire construction employment share\", \"text\": \"The construction employment share in New Hampshire is 8.1.\"}}",
+     "prompt_tokens": 606,
+     "reply_tokens": 32,
+     "seconds": 1.71,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "New Hampshire construction employment share",
+    "text": "The construction employment share in New Hampshire is 8.1.",
+    "read": {
+     "reply": "{\"view\": \"New Hampshire construction employment share\"}",
+     "prompt_tokens": 654,
+     "reply_tokens": 11,
+     "seconds": 1.12,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "New Hampshire construction employment share",
+    "page": [
+     "The construction employment share in New Hampshire is 8.1."
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 8.1}",
+     "prompt_tokens": 691,
+     "reply_tokens": 9,
+     "seconds": 1.18,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.1,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ]
+ ],
+ "wiki": {
+  "North_Dakota_employment": [
+   {
+    "author": 0,
+    "text": "Share of employed workers in construction occupations: 5.3%"
+   }
+  ],
+  "Maryland construction employment share": [
+   {
+    "author": 1,
+    "text": "The construction employment share in Maryland is 7.7."
+   }
+  ],
+  "Washington_employment": [
+   {
+    "author": 0,
+    "text": "Share of employed workers in construction occupations: 5.0%"
+   }
+  ],
+  "New Hampshire construction employment share": [
+   {
+    "author": 1,
+    "text": "The construction employment share in New Hampshire is 8.1."
+   }
+  ]
+ },
+ "files": {
+  "protocol.md": "208453ea10fcf927a296bef99f973febf9d278e056c4c1b53c14369beb105c96",
+  "harness.py": "559354513689ab7bc78cc98fc20f777a58a4e60f049690291e4909208a2e5751",
+  "analyze.py": "595cb63c63d21b15e027a568349bc49d8fbf3a90bf677dde693d69adabaefb03"
+ },
+ "model": "qwen2.5:7b",
+ "options": {
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "top_k": 0,
+  "repeat_penalty": 1.0,
+  "num_predict": 250,
+  "num_ctx": 8192
+ },
+ "finished": "2026-12-18T20:34:42-0300",
+ "seconds": 15.7
+}

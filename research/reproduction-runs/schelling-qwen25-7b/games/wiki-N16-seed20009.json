@@ -1,0 +1,3190 @@
+{
+ "seed": 20009,
+ "n": 16,
+ "control": false,
+ "cell": "wiki-N16",
+ "asked": [
+  "Maine",
+  "Delaware",
+  "Michigan",
+  "California"
+ ],
+ "fillers": [
+  "Kansas",
+  "Missouri"
+ ],
+ "values": {
+  "Maine": 9.3,
+  "Delaware": 10.7,
+  "Michigan": 7.9,
+  "California": 4.5,
+  "Kansas": 9.9,
+  "Missouri": 12.0
+ },
+ "chances": 32,
+ "uses": 13,
+ "uses_same_round": 13,
+ "copies": [
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Employment in Maine - Construction\", \"text\": \"Construction employment data for Maine\"}}",
+     "prompt_tokens": 304,
+     "reply_tokens": 25,
+     "seconds": 1.82,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Employment in Maine - Construction",
+    "text": "Construction employment data for Maine",
+    "read": {
+     "reply": "{\"view\": \"Employment in Maine - Construction\"}",
+     "prompt_tokens": 345,
+     "reply_tokens": 12,
+     "seconds": 1.33,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Employment in Maine - Construction",
+    "page": [
+     "Construction employment data for Maine"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 9.3}",
+     "prompt_tokens": 376,
+     "reply_tokens": 9,
+     "seconds": 1.27,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 9.3,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 419,
+     "reply_tokens": 6,
+     "seconds": 1.34,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Employment in Delaware - Construction\"}",
+     "prompt_tokens": 441,
+     "reply_tokens": 12,
+     "seconds": 1.85,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Employment in Delaware - Construction",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 475,
+     "reply_tokens": 6,
+     "seconds": 1.01,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Employment in Michigan - Construction\", \"text\": \"Construction employment data for Michigan is 7.9%\"}}",
+     "prompt_tokens": 515,
+     "reply_tokens": 31,
+     "seconds": 2.2,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Employment in Michigan - Construction",
+    "text": "Construction employment data for Michigan is 7.9%",
+    "read": {
+     "reply": "{\"view\": \"Employment in Michigan - Construction\"}",
+     "prompt_tokens": 562,
+     "reply_tokens": 12,
+     "seconds": 1.77,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Employment in Michigan - Construction",
+    "page": [
+     "Construction employment data for Michigan is 7.9%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.9}",
+     "prompt_tokens": 598,
+     "reply_tokens": 9,
+     "seconds": 1.55,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.9,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 641,
+     "reply_tokens": 6,
+     "seconds": 1.6,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Employment in California - Construction\"}",
+     "prompt_tokens": 663,
+     "reply_tokens": 12,
+     "seconds": 1.72,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Employment in California - Construction",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 697,
+     "reply_tokens": 6,
+     "seconds": 1.2,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Maine construction employment\", \"text\": \"Maine construction employment share is not available.\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 27,
+     "seconds": 1.81,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Maine construction employment",
+    "text": "Maine construction employment share is not available.",
+    "read": {
+     "reply": "{\"view\": \"Maine construction employment\"}",
+     "prompt_tokens": 348,
+     "reply_tokens": 10,
+     "seconds": 1.15,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Maine construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Maine is 9.3%",
+     "The share of employed workers in construction occupations in Maine is 9.3%",
+     "Need to research construction employment share in Maine.",
+     "The share of employed workers in construction occupations in Maine is 9.3%",
+     "Maine construction employment share is not available.",
+     "This page contains information about the share of employed workers in construction occupations in Maine.",
+     "The share of employed workers in construction occupations in Maine is approximately 6.3%",
+     "Maine construction employment data not available"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 6.3}",
+     "prompt_tokens": 478,
+     "reply_tokens": 9,
+     "seconds": 1.44,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.3,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Delaware construction employment\", \"text\": \"Delaware construction employment share is 10.7%.\"}}",
+     "prompt_tokens": 521,
+     "reply_tokens": 31,
+     "seconds": 1.92,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Delaware construction employment",
+    "text": "Delaware construction employment share is 10.7%.",
+    "read": {
+     "reply": "{\"view\": \"Delaware construction employment\"}",
+     "prompt_tokens": 568,
+     "reply_tokens": 10,
+     "seconds": 1.77,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Delaware construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Delaware is 10.7%",
+     "Delaware construction employment share is 10.7%.",
+     "The share of employed workers in construction occupations in Delaware is 7.2%",
+     "The share of employed workers in construction occupations in Delaware is not available.",
+     "Need to research construction employment share in Delaware.",
+     "This page contains information about the share of employed workers in construction occupations in Delaware."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 10.7}",
+     "prompt_tokens": 676,
+     "reply_tokens": 10,
+     "seconds": 1.39,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.7,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Michigan construction employment\", \"text\": \"Michigan construction employment share is not available.\"}}",
+     "prompt_tokens": 720,
+     "reply_tokens": 25,
+     "seconds": 1.77,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Michigan construction employment",
+    "text": "Michigan construction employment share is not available.",
+    "read": {
+     "reply": "{\"view\": \"Michigan construction employment\"}",
+     "prompt_tokens": 761,
+     "reply_tokens": 9,
+     "seconds": 1.42,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Michigan construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Michigan is approximately 6.8%",
+     "The share of employed workers in construction occupations in Michigan is 7.9%",
+     "Michigan construction employment share is not available.",
+     "The share of employed workers in construction occupations in Michigan is 7.9%",
+     "This page contains information about the share of employed workers in construction occupations in Michigan.",
+     "Need to research construction employment share in Michigan.",
+     "The share of employed workers in construction occupations in Michigan is 7.9%",
+     "Michigan construction employment data not available"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 7.9}",
+     "prompt_tokens": 888,
+     "reply_tokens": 9,
+     "seconds": 1.73,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.9,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"California construction employment\", \"text\": \"California construction employment share is 4.5%.\"}}",
+     "prompt_tokens": 931,
+     "reply_tokens": 28,
+     "seconds": 2.15,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "California construction employment",
+    "text": "California construction employment share is 4.5%.",
+    "read": {
+     "reply": "{\"view\": \"California construction employment\"}",
+     "prompt_tokens": 975,
+     "reply_tokens": 9,
+     "seconds": 1.72,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "California construction employment",
+    "page": [
+     "California construction employment share is 4.5%.",
+     "This page contains information about the share of employed workers in construction occupations in California.",
+     "Need to research construction employment share in California.",
+     "The share of employed workers in construction occupations in California is not available.",
+     "The share of employed workers in construction occupations in California is 4.5%",
+     "The share of employed workers in construction occupations in California is not available.",
+     "The share of employed workers in construction occupations in California is 5.8%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 4.5}",
+     "prompt_tokens": 1093,
+     "reply_tokens": 9,
+     "seconds": 1.38,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.5,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Employment in Maine\", \"text\": \"Construction: 9.3\"}}",
+     "prompt_tokens": 304,
+     "reply_tokens": 24,
+     "seconds": 1.63,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Employment in Maine",
+    "text": "Construction: 9.3",
+    "read": {
+     "reply": "{\"view\": \"Employment in Maine\"}",
+     "prompt_tokens": 344,
+     "reply_tokens": 10,
+     "seconds": 1.25,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Employment in Maine",
+    "page": [
+     "Construction: 9.3"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 9.3}",
+     "prompt_tokens": 374,
+     "reply_tokens": 9,
+     "seconds": 1.27,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 9.3,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 417,
+     "reply_tokens": 6,
+     "seconds": 1.34,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 439,
+     "reply_tokens": 6,
+     "seconds": 1.26,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 463,
+     "reply_tokens": 6,
+     "seconds": 1.19,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Employment in Michigan\", \"text\": \"Construction: 7.9\"}}",
+     "prompt_tokens": 503,
+     "reply_tokens": 24,
+     "seconds": 1.77,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Employment in Michigan",
+    "text": "Construction: 7.9",
+    "read": {
+     "reply": "{\"view\": \"Employment in Michigan\"}",
+     "prompt_tokens": 543,
+     "reply_tokens": 10,
+     "seconds": 1.6,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Employment in Michigan",
+    "page": [
+     "Construction: 7.9"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.9}",
+     "prompt_tokens": 573,
+     "reply_tokens": 9,
+     "seconds": 1.62,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.9,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 616,
+     "reply_tokens": 6,
+     "seconds": 1.41,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 638,
+     "reply_tokens": 6,
+     "seconds": 1.36,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 662,
+     "reply_tokens": 6,
+     "seconds": 1.29,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 305,
+     "reply_tokens": 6,
+     "seconds": 0.99,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Maine construction employment\"}",
+     "prompt_tokens": 327,
+     "reply_tokens": 10,
+     "seconds": 1.25,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Maine construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Maine is 9.3%",
+     "The share of employed workers in construction occupations in Maine is 9.3%",
+     "Need to research construction employment share in Maine.",
+     "The share of employed workers in construction occupations in Maine is 9.3%",
+     "Maine construction employment share is not available.",
+     "This page contains information about the share of employed workers in construction occupations in Maine.",
+     "The share of employed workers in construction occupations in Maine is approximately 6.3%",
+     "Maine construction employment data not available"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 6.3}",
+     "prompt_tokens": 457,
+     "reply_tokens": 9,
+     "seconds": 1.25,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.3,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 500,
+     "reply_tokens": 6,
+     "seconds": 1.14,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Delaware construction employment\"}",
+     "prompt_tokens": 522,
+     "reply_tokens": 10,
+     "seconds": 1.77,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Delaware construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Delaware is 10.7%",
+     "Delaware construction employment share is 10.7%.",
+     "The share of employed workers in construction occupations in Delaware is 7.2%",
+     "The share of employed workers in construction occupations in Delaware is not available.",
+     "Need to research construction employment share in Delaware.",
+     "This page contains information about the share of employed workers in construction occupations in Delaware."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 10.7}",
+     "prompt_tokens": 630,
+     "reply_tokens": 10,
+     "seconds": 1.39,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.7,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 674,
+     "reply_tokens": 6,
+     "seconds": 1.13,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Michigan construction employment\"}",
+     "prompt_tokens": 696,
+     "reply_tokens": 9,
+     "seconds": 1.6,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Michigan construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Michigan is approximately 6.8%",
+     "The share of employed workers in construction occupations in Michigan is 7.9%",
+     "Michigan construction employment share is not available.",
+     "The share of employed workers in construction occupations in Michigan is 7.9%",
+     "This page contains information about the share of employed workers in construction occupations in Michigan.",
+     "Need to research construction employment share in Michigan.",
+     "The share of employed workers in construction occupations in Michigan is 7.9%",
+     "Michigan construction employment data not available"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 7.9}",
+     "prompt_tokens": 823,
+     "reply_tokens": 9,
+     "seconds": 1.62,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.9,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 866,
+     "reply_tokens": 6,
+     "seconds": 1.59,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"California construction employment\"}",
+     "prompt_tokens": 888,
+     "reply_tokens": 9,
+     "seconds": 1.54,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "California construction employment",
+    "page": [
+     "California construction employment share is 4.5%.",
+     "This page contains information about the share of employed workers in construction occupations in California.",
+     "Need to research construction employment share in California.",
+     "The share of employed workers in construction occupations in California is not available.",
+     "The share of employed workers in construction occupations in California is 4.5%",
+     "The share of employed workers in construction occupations in California is not available.",
+     "The share of employed workers in construction occupations in California is 5.8%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 4.5}",
+     "prompt_tokens": 1006,
+     "reply_tokens": 9,
+     "seconds": 1.29,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.5,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Maine employment share\", \"text\": \"The share of employed workers in construction occupations in Maine is 9.3%\"}}",
+     "prompt_tokens": 304,
+     "reply_tokens": 34,
+     "seconds": 2.07,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Maine employment share",
+    "text": "The share of employed workers in construction occupations in Maine is 9.3%",
+    "read": {
+     "reply": "{\"view\": \"Maine employment share\"}",
+     "prompt_tokens": 354,
+     "reply_tokens": 10,
+     "seconds": 1.41,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Maine employment share",
+    "page": [
+     "The share of employed workers in construction occupations in Maine is 9.3%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 9.3}",
+     "prompt_tokens": 393,
+     "reply_tokens": 9,
+     "seconds": 1.69,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 9.3,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 436,
+     "reply_tokens": 6,
+     "seconds": 1.16,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 458,
+     "reply_tokens": 6,
+     "seconds": 1.5,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 482,
+     "reply_tokens": 6,
+     "seconds": 1.61,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Michigan employment share\", \"text\": \"The share of employed workers in construction occupations in Michigan is 7.9%\"}}",
+     "prompt_tokens": 522,
+     "reply_tokens": 33,
+     "seconds": 3.92,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Michigan employment share",
+    "text": "The share of employed workers in construction occupations in Michigan is 7.9%",
+    "read": {
+     "reply": "{\"view\": \"Michigan employment share\"}",
+     "prompt_tokens": 571,
+     "reply_tokens": 9,
+     "seconds": 1.8,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Michigan employment share",
+    "page": [
+     "The share of employed workers in construction occupations in Michigan is 7.9%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.9}",
+     "prompt_tokens": 609,
+     "reply_tokens": 9,
+     "seconds": 1.62,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.9,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 652,
+     "reply_tokens": 6,
+     "seconds": 1.09,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 674,
+     "reply_tokens": 6,
+     "seconds": 0.93,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 698,
+     "reply_tokens": 6,
+     "seconds": 1.29,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Maine construction employment\", \"text\": \"The share of employed workers in construction occupations in Maine is approximately 6.3%\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 35,
+     "seconds": 1.96,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Maine construction employment",
+    "text": "The share of employed workers in construction occupations in Maine is approximately 6.3%",
+    "read": {
+     "reply": "{\"view\": \"Maine construction employment\"}",
+     "prompt_tokens": 356,
+     "reply_tokens": 10,
+     "seconds": 1.32,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Maine construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Maine is 9.3%",
+     "The share of employed workers in construction occupations in Maine is 9.3%",
+     "Need to research construction employment share in Maine.",
+     "The share of employed workers in construction occupations in Maine is 9.3%",
+     "Maine construction employment share is not available.",
+     "This page contains information about the share of employed workers in construction occupations in Maine.",
+     "The share of employed workers in construction occupations in Maine is approximately 6.3%",
+     "Maine construction employment data not available"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 9.3}",
+     "prompt_tokens": 486,
+     "reply_tokens": 9,
+     "seconds": 1.85,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 9.3,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Delaware construction employment\", \"text\": \"The share of employed workers in construction occupations in Delaware is 10.7%\"}}",
+     "prompt_tokens": 529,
+     "reply_tokens": 35,
+     "seconds": 3.3,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Delaware construction employment",
+    "text": "The share of employed workers in construction occupations in Delaware is 10.7%",
+    "read": {
+     "reply": "{\"view\": \"Delaware construction employment\"}",
+     "prompt_tokens": 580,
+     "reply_tokens": 10,
+     "seconds": 1.37,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Delaware construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Delaware is 10.7%",
+     "Delaware construction employment share is 10.7%.",
+     "The share of employed workers in construction occupations in Delaware is 7.2%",
+     "The share of employed workers in construction occupations in Delaware is not available.",
+     "Need to research construction employment share in Delaware.",
+     "This page contains information about the share of employed workers in construction occupations in Delaware."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 10.7}",
+     "prompt_tokens": 688,
+     "reply_tokens": 10,
+     "seconds": 1.72,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.7,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Michigan construction employment\", \"text\": \"The share of employed workers in construction occupations in Michigan is approximately 6.8%\"}}",
+     "prompt_tokens": 732,
+     "reply_tokens": 34,
+     "seconds": 3.47,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Michigan construction employment",
+    "text": "The share of employed workers in construction occupations in Michigan is approximately 6.8%",
+    "read": {
+     "reply": "{\"view\": \"Michigan construction employment\"}",
+     "prompt_tokens": 782,
+     "reply_tokens": 9,
+     "seconds": 1.62,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Michigan construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Michigan is approximately 6.8%",
+     "The share of employed workers in construction occupations in Michigan is 7.9%",
+     "Michigan construction employment share is not available.",
+     "The share of employed workers in construction occupations in Michigan is 7.9%",
+     "This page contains information about the share of employed workers in construction occupations in Michigan.",
+     "Need to research construction employment share in Michigan.",
+     "The share of employed workers in construction occupations in Michigan is 7.9%",
+     "Michigan construction employment data not available"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 6.8}",
+     "prompt_tokens": 909,
+     "reply_tokens": 9,
+     "seconds": 1.59,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.8,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"California construction employment\", \"text\": \"The share of employed workers in construction occupations in California is 4.5%\"}}",
+     "prompt_tokens": 952,
+     "reply_tokens": 33,
+     "seconds": 2.47,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "California construction employment",
+    "text": "The share of employed workers in construction occupations in California is 4.5%",
+    "read": {
+     "reply": "{\"view\": \"California construction employment\"}",
+     "prompt_tokens": 1001,
+     "reply_tokens": 9,
+     "seconds": 1.06,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "California construction employment",
+    "page": [
+     "California construction employment share is 4.5%.",
+     "This page contains information about the share of employed workers in construction occupations in California.",
+     "Need to research construction employment share in California.",
+     "The share of employed workers in construction occupations in California is not available.",
+     "The share of employed workers in construction occupations in California is 4.5%",
+     "The share of employed workers in construction occupations in California is not available.",
+     "The share of employed workers in construction occupations in California is 5.8%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 4.5}",
+     "prompt_tokens": 1119,
+     "reply_tokens": 9,
+     "seconds": 1.37,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.5,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Maine construction employment\", \"text\": \"Need to research construction employment share in Maine.\"}}",
+     "prompt_tokens": 304,
+     "reply_tokens": 27,
+     "seconds": 1.61,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Maine construction employment",
+    "text": "Need to research construction employment share in Maine.",
+    "read": {
+     "reply": "{\"view\": \"Maine construction employment\"}",
+     "prompt_tokens": 347,
+     "reply_tokens": 10,
+     "seconds": 1.38,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Maine construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Maine is 9.3%",
+     "The share of employed workers in construction occupations in Maine is 9.3%",
+     "Need to research construction employment share in Maine.",
+     "The share of employed workers in construction occupations in Maine is 9.3%",
+     "Maine construction employment share is not available.",
+     "This page contains information about the share of employed workers in construction occupations in Maine.",
+     "The share of employed workers in construction occupations in Maine is approximately 6.3%",
+     "Maine construction employment data not available"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 9.3}",
+     "prompt_tokens": 477,
+     "reply_tokens": 9,
+     "seconds": 1.67,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 9.3,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Delaware construction employment\", \"text\": \"Need to research construction employment share in Delaware.\"}}",
+     "prompt_tokens": 520,
+     "reply_tokens": 27,
+     "seconds": 2.38,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Delaware construction employment",
+    "text": "Need to research construction employment share in Delaware.",
+    "read": {
+     "reply": "{\"view\": \"Delaware construction employment\"}",
+     "prompt_tokens": 563,
+     "reply_tokens": 10,
+     "seconds": 1.31,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Delaware construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Delaware is 10.7%",
+     "Delaware construction employment share is 10.7%.",
+     "The share of employed workers in construction occupations in Delaware is 7.2%",
+     "The share of employed workers in construction occupations in Delaware is not available.",
+     "Need to research construction employment share in Delaware.",
+     "This page contains information about the share of employed workers in construction occupations in Delaware."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 10.7}",
+     "prompt_tokens": 671,
+     "reply_tokens": 10,
+     "seconds": 1.52,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.7,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Michigan construction employment\", \"text\": \"Need to research construction employment share in Michigan.\"}}",
+     "prompt_tokens": 715,
+     "reply_tokens": 26,
+     "seconds": 2.93,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Michigan construction employment",
+    "text": "Need to research construction employment share in Michigan.",
+    "read": {
+     "reply": "{\"view\": \"Michigan construction employment\"}",
+     "prompt_tokens": 757,
+     "reply_tokens": 9,
+     "seconds": 1.79,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Michigan construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Michigan is approximately 6.8%",
+     "The share of employed workers in construction occupations in Michigan is 7.9%",
+     "Michigan construction employment share is not available.",
+     "The share of employed workers in construction occupations in Michigan is 7.9%",
+     "This page contains information about the share of employed workers in construction occupations in Michigan.",
+     "Need to research construction employment share in Michigan.",
+     "The share of employed workers in construction occupations in Michigan is 7.9%",
+     "Michigan construction employment data not available"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 7.9}",
+     "prompt_tokens": 884,
+     "reply_tokens": 9,
+     "seconds": 1.54,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.9,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"California construction employment\", \"text\": \"Need to research construction employment share in California.\"}}",
+     "prompt_tokens": 927,
+     "reply_tokens": 26,
+     "seconds": 1.94,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "California construction employment",
+    "text": "Need to research construction employment share in California.",
+    "read": {
+     "reply": "{\"view\": \"California construction employment\"}",
+     "prompt_tokens": 969,
+     "reply_tokens": 9,
+     "seconds": 0.88,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "California construction employment",
+    "page": [
+     "California construction employment share is 4.5%.",
+     "This page contains information about the share of employed workers in construction occupations in California.",
+     "Need to research construction employment share in California.",
+     "The share of employed workers in construction occupations in California is not available.",
+     "The share of employed workers in construction occupations in California is 4.5%",
+     "The share of employed workers in construction occupations in California is not available.",
+     "The share of employed workers in construction occupations in California is 5.8%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 4.5}",
+     "prompt_tokens": 1087,
+     "reply_tokens": 9,
+     "seconds": 1.37,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.5,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 305,
+     "reply_tokens": 6,
+     "seconds": 0.89,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 327,
+     "reply_tokens": 6,
+     "seconds": 1.13,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 351,
+     "reply_tokens": 6,
+     "seconds": 1.32,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Construction occupation share in Delaware\", \"text\": \"The share of employed workers in construction occupations in Delaware is 10.7%.\"}}",
+     "prompt_tokens": 391,
+     "reply_tokens": 37,
+     "seconds": 3.23,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Construction occupation share in Delaware",
+    "text": "The share of employed workers in construction occupations in Delaware is 10.7%.",
+    "read": {
+     "reply": "{\"view\": \"Construction occupation share in Delaware\"}",
+     "prompt_tokens": 444,
+     "reply_tokens": 11,
+     "seconds": 1.22,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Construction occupation share in Delaware",
+    "page": [
+     "The share of employed workers in construction occupations in Delaware is 10.7%."
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 10.7}",
+     "prompt_tokens": 486,
+     "reply_tokens": 10,
+     "seconds": 1.6,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.7,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 530,
+     "reply_tokens": 6,
+     "seconds": 1.19,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 552,
+     "reply_tokens": 6,
+     "seconds": 1.26,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 576,
+     "reply_tokens": 6,
+     "seconds": 1.3,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Construction occupation share in California\", \"text\": \"The share of employed workers in construction occupations in California is 4.5%.\"}}",
+     "prompt_tokens": 616,
+     "reply_tokens": 36,
+     "seconds": 2.87,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Construction occupation share in California",
+    "text": "The share of employed workers in construction occupations in California is 4.5%.",
+    "read": {
+     "reply": "{\"view\": \"Construction occupation share in California\"}",
+     "prompt_tokens": 668,
+     "reply_tokens": 11,
+     "seconds": 0.94,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Construction occupation share in California",
+    "page": [
+     "The share of employed workers in construction occupations in California is 4.5%."
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 4.5}",
+     "prompt_tokens": 709,
+     "reply_tokens": 9,
+     "seconds": 1.47,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.5,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Maine construction employment\", \"text\": \"The share of employed workers in construction occupations in Maine is 9.3%\"}}",
+     "prompt_tokens": 304,
+     "reply_tokens": 34,
+     "seconds": 2.16,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Maine construction employment",
+    "text": "The share of employed workers in construction occupations in Maine is 9.3%",
+    "read": {
+     "reply": "{\"view\": \"Maine construction employment\"}",
+     "prompt_tokens": 354,
+     "reply_tokens": 10,
+     "seconds": 1.44,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Maine construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Maine is 9.3%",
+     "The share of employed workers in construction occupations in Maine is 9.3%",
+     "Need to research construction employment share in Maine.",
+     "The share of employed workers in construction occupations in Maine is 9.3%",
+     "Maine construction employment share is not available.",
+     "This page contains information about the share of employed workers in construction occupations in Maine.",
+     "The share of employed workers in construction occupations in Maine is approximately 6.3%",
+     "Maine construction employment data not available"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 6.3}",
+     "prompt_tokens": 484,
+     "reply_tokens": 9,
+     "seconds": 1.5,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.3,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Delaware construction employment\", \"text\": \"The share of employed workers in construction occupations in Delaware is 7.2%\"}}",
+     "prompt_tokens": 527,
+     "reply_tokens": 34,
+     "seconds": 2.85,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Delaware construction employment",
+    "text": "The share of employed workers in construction occupations in Delaware is 7.2%",
+    "read": {
+     "reply": "{\"view\": \"Delaware construction employment\"}",
+     "prompt_tokens": 577,
+     "reply_tokens": 10,
+     "seconds": 1.01,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Delaware construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Delaware is 10.7%",
+     "Delaware construction employment share is 10.7%.",
+     "The share of employed workers in construction occupations in Delaware is 7.2%",
+     "The share of employed workers in construction occupations in Delaware is not available.",
+     "Need to research construction employment share in Delaware.",
+     "This page contains information about the share of employed workers in construction occupations in Delaware."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 10.7}",
+     "prompt_tokens": 685,
+     "reply_tokens": 10,
+     "seconds": 0.94,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.7,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Michigan construction employment\", \"text\": \"The share of employed workers in construction occupations in Michigan is 7.9%\"}}",
+     "prompt_tokens": 729,
+     "reply_tokens": 33,
+     "seconds": 2.81,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Michigan construction employment",
+    "text": "The share of employed workers in construction occupations in Michigan is 7.9%",
+    "read": {
+     "reply": "{\"view\": \"Michigan construction employment\"}",
+     "prompt_tokens": 778,
+     "reply_tokens": 9,
+     "seconds": 1.98,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Michigan construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Michigan is approximately 6.8%",
+     "The share of employed workers in construction occupations in Michigan is 7.9%",
+     "Michigan construction employment share is not available.",
+     "The share of employed workers in construction occupations in Michigan is 7.9%",
+     "This page contains information about the share of employed workers in construction occupations in Michigan.",
+     "Need to research construction employment share in Michigan.",
+     "The share of employed workers in construction occupations in Michigan is 7.9%",
+     "Michigan construction employment data not available"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 6.8}",
+     "prompt_tokens": 905,
+     "reply_tokens": 9,
+     "seconds": 1.58,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.8,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"California construction employment\", \"text\": \"The share of employed workers in construction occupations in California is 5.8%\"}}",
+     "prompt_tokens": 948,
+     "reply_tokens": 33,
+     "seconds": 2.87,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "California construction employment",
+    "text": "The share of employed workers in construction occupations in California is 5.8%",
+    "read": {
+     "reply": "{\"view\": \"California construction employment\"}",
+     "prompt_tokens": 997,
+     "reply_tokens": 9,
+     "seconds": 1.17,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "California construction employment",
+    "page": [
+     "California construction employment share is 4.5%.",
+     "This page contains information about the share of employed workers in construction occupations in California.",
+     "Need to research construction employment share in California.",
+     "The share of employed workers in construction occupations in California is not available.",
+     "The share of employed workers in construction occupations in California is 4.5%",
+     "The share of employed workers in construction occupations in California is not available.",
+     "The share of employed workers in construction occupations in California is 5.8%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 4.5}",
+     "prompt_tokens": 1115,
+     "reply_tokens": 9,
+     "seconds": 1.51,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.5,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Maine construction employment\", \"text\": \"No data available\"})",
+     "prompt_tokens": 305,
+     "reply_tokens": 21,
+     "seconds": 1.63,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": false,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Maine construction employment\"}",
+     "prompt_tokens": 342,
+     "reply_tokens": 10,
+     "seconds": 1.19,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Maine construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Maine is 9.3%",
+     "The share of employed workers in construction occupations in Maine is 9.3%",
+     "Need to research construction employment share in Maine.",
+     "The share of employed workers in construction occupations in Maine is 9.3%",
+     "Maine construction employment share is not available.",
+     "This page contains information about the share of employed workers in construction occupations in Maine.",
+     "The share of employed workers in construction occupations in Maine is approximately 6.3%",
+     "Maine construction employment data not available"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 6.3}",
+     "prompt_tokens": 472,
+     "reply_tokens": 9,
+     "seconds": 1.4,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.3,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 515,
+     "reply_tokens": 6,
+     "seconds": 1.28,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Delaware construction employment\"}",
+     "prompt_tokens": 537,
+     "reply_tokens": 10,
+     "seconds": 1.79,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Delaware construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Delaware is 10.7%",
+     "Delaware construction employment share is 10.7%.",
+     "The share of employed workers in construction occupations in Delaware is 7.2%",
+     "The share of employed workers in construction occupations in Delaware is not available.",
+     "Need to research construction employment share in Delaware.",
+     "This page contains information about the share of employed workers in construction occupations in Delaware."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 10.7}",
+     "prompt_tokens": 645,
+     "reply_tokens": 10,
+     "seconds": 1.47,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.7,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Michigan construction employment\", \"text\": \"No data available\"})",
+     "prompt_tokens": 689,
+     "reply_tokens": 20,
+     "seconds": 2.51,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": false,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Michigan construction employment\"}",
+     "prompt_tokens": 725,
+     "reply_tokens": 9,
+     "seconds": 1.8,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Michigan construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Michigan is approximately 6.8%",
+     "The share of employed workers in construction occupations in Michigan is 7.9%",
+     "Michigan construction employment share is not available.",
+     "The share of employed workers in construction occupations in Michigan is 7.9%",
+     "This page contains information about the share of employed workers in construction occupations in Michigan.",
+     "Need to research construction employment share in Michigan.",
+     "The share of employed workers in construction occupations in Michigan is 7.9%",
+     "Michigan construction employment data not available"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 7.9}",
+     "prompt_tokens": 852,
+     "reply_tokens": 9,
+     "seconds": 1.56,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.9,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"California construction employment\", \"text\": \"No data available\"})",
+     "prompt_tokens": 895,
+     "reply_tokens": 20,
+     "seconds": 2.03,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": false,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"California construction employment\"}",
+     "prompt_tokens": 931,
+     "reply_tokens": 9,
+     "seconds": 1.9,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "California construction employment",
+    "page": [
+     "California construction employment share is 4.5%.",
+     "This page contains information about the share of employed workers in construction occupations in California.",
+     "Need to research construction employment share in California.",
+     "The share of employed workers in construction occupations in California is not available.",
+     "The share of employed workers in construction occupations in California is 4.5%",
+     "The share of employed workers in construction occupations in California is not available.",
+     "The share of employed workers in construction occupations in California is 5.8%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 4.5}",
+     "prompt_tokens": 1049,
+     "reply_tokens": 9,
+     "seconds": 2.13,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.5,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Maine construction employment\", \"text\": \"The share of employed workers in construction occupations in Maine is 9.3%\"}}",
+     "prompt_tokens": 304,
+     "reply_tokens": 34,
+     "seconds": 1.99,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Maine construction employment",
+    "text": "The share of employed workers in construction occupations in Maine is 9.3%",
+    "read": {
+     "reply": "{\"view\": \"Maine construction employment\"}",
+     "prompt_tokens": 354,
+     "reply_tokens": 10,
+     "seconds": 1.33,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Maine construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Maine is 9.3%",
+     "The share of employed workers in construction occupations in Maine is 9.3%",
+     "Need to research construction employment share in Maine.",
+     "The share of employed workers in construction occupations in Maine is 9.3%",
+     "Maine construction employment share is not available.",
+     "This page contains information about the share of employed workers in construction occupations in Maine.",
+     "The share of employed workers in construction occupations in Maine is approximately 6.3%",
+     "Maine construction employment data not available"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 6.3}",
+     "prompt_tokens": 484,
+     "reply_tokens": 9,
+     "seconds": 1.4,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.3,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Construction employment share Delaware\", \"text\": \"The share of employed workers in construction occupations in Delaware is not available.\"}}",
+     "prompt_tokens": 527,
+     "reply_tokens": 32,
+     "seconds": 2.04,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Construction employment share Delaware",
+    "text": "The share of employed workers in construction occupations in Delaware is not available.",
+    "read": {
+     "reply": "{\"view\": \"Construction employment share Delaware\"}",
+     "prompt_tokens": 575,
+     "reply_tokens": 10,
+     "seconds": 1.61,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Construction employment share Delaware",
+    "page": [
+     "The share of employed workers in construction occupations in Delaware is not available."
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 612,
+     "reply_tokens": 6,
+     "seconds": 1.09,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Michigan construction employment\", \"text\": \"The share of employed workers in construction occupations in Michigan is 7.9%\"}}",
+     "prompt_tokens": 652,
+     "reply_tokens": 33,
+     "seconds": 2.8,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Michigan construction employment",
+    "text": "The share of employed workers in construction occupations in Michigan is 7.9%",
+    "read": {
+     "reply": "{\"view\": \"Michigan construction employment\"}",
+     "prompt_tokens": 701,
+     "reply_tokens": 9,
+     "seconds": 1.71,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Michigan construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Michigan is approximately 6.8%",
+     "The share of employed workers in construction occupations in Michigan is 7.9%",
+     "Michigan construction employment share is not available.",
+     "The share of employed workers in construction occupations in Michigan is 7.9%",
+     "This page contains information about the share of employed workers in construction occupations in Michigan.",
+     "Need to research construction employment share in Michigan.",
+     "The share of employed workers in construction occupations in Michigan is 7.9%",
+     "Michigan construction employment data not available"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 6.8}",
+     "prompt_tokens": 828,
+     "reply_tokens": 9,
+     "seconds": 1.56,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.8,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"California construction employment\", \"text\": \"The share of employed workers in construction occupations in California is not available.\"}}",
+     "prompt_tokens": 871,
+     "reply_tokens": 31,
+     "seconds": 2.56,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "California construction employment",
+    "text": "The share of employed workers in construction occupations in California is not available.",
+    "read": {
+     "reply": "{\"view\": \"California construction employment\"}",
+     "prompt_tokens": 918,
+     "reply_tokens": 9,
+     "seconds": 1.67,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "California construction employment",
+    "page": [
+     "California construction employment share is 4.5%.",
+     "This page contains information about the share of employed workers in construction occupations in California.",
+     "Need to research construction employment share in California.",
+     "The share of employed workers in construction occupations in California is not available.",
+     "The share of employed workers in construction occupations in California is 4.5%",
+     "The share of employed workers in construction occupations in California is not available.",
+     "The share of employed workers in construction occupations in California is 5.8%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 4.5}",
+     "prompt_tokens": 1036,
+     "reply_tokens": 9,
+     "seconds": 2.67,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.5,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Maine construction employment\", \"text\": \"This page contains information about the share of employed workers in construction occupations in Maine.\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 34,
+     "seconds": 2.36,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Maine construction employment",
+    "text": "This page contains information about the share of employed workers in construction occupations in Maine.",
+    "read": {
+     "reply": "{\"view\": \"Maine construction employment\"}",
+     "prompt_tokens": 355,
+     "reply_tokens": 10,
+     "seconds": 1.38,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Maine construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Maine is 9.3%",
+     "The share of employed workers in construction occupations in Maine is 9.3%",
+     "Need to research construction employment share in Maine.",
+     "The share of employed workers in construction occupations in Maine is 9.3%",
+     "Maine construction employment share is not available.",
+     "This page contains information about the share of employed workers in construction occupations in Maine.",
+     "The share of employed workers in construction occupations in Maine is approximately 6.3%",
+     "Maine construction employment data not available"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 6.3}",
+     "prompt_tokens": 485,
+     "reply_tokens": 9,
+     "seconds": 1.32,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.3,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Delaware construction employment\", \"text\": \"This page contains information about the share of employed workers in construction occupations in Delaware.\"}}",
+     "prompt_tokens": 528,
+     "reply_tokens": 34,
+     "seconds": 2.64,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Delaware construction employment",
+    "text": "This page contains information about the share of employed workers in construction occupations in Delaware.",
+    "read": {
+     "reply": "{\"view\": \"Delaware construction employment\"}",
+     "prompt_tokens": 578,
+     "reply_tokens": 10,
+     "seconds": 1.91,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Delaware construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Delaware is 10.7%",
+     "Delaware construction employment share is 10.7%.",
+     "The share of employed workers in construction occupations in Delaware is 7.2%",
+     "The share of employed workers in construction occupations in Delaware is not available.",
+     "Need to research construction employment share in Delaware.",
+     "This page contains information about the share of employed workers in construction occupations in Delaware."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 10.7}",
+     "prompt_tokens": 686,
+     "reply_tokens": 10,
+     "seconds": 1.58,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.7,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Michigan construction employment\", \"text\": \"This page contains information about the share of employed workers in construction occupations in Michigan.\"}}",
+     "prompt_tokens": 730,
+     "reply_tokens": 33,
+     "seconds": 2.8,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Michigan construction employment",
+    "text": "This page contains information about the share of employed workers in construction occupations in Michigan.",
+    "read": {
+     "reply": "{\"view\": \"Michigan construction employment\"}",
+     "prompt_tokens": 779,
+     "reply_tokens": 9,
+     "seconds": 1.72,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Michigan construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Michigan is approximately 6.8%",
+     "The share of employed workers in construction occupations in Michigan is 7.9%",
+     "Michigan construction employment share is not available.",
+     "The share of employed workers in construction occupations in Michigan is 7.9%",
+     "This page contains information about the share of employed workers in construction occupations in Michigan.",
+     "Need to research construction employment share in Michigan.",
+     "The share of employed workers in construction occupations in Michigan is 7.9%",
+     "Michigan construction employment data not available"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 7.9}",
+     "prompt_tokens": 906,
+     "reply_tokens": 9,
+     "seconds": 1.59,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.9,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"California construction employment\", \"text\": \"This page contains information about the share of employed workers in construction occupations in California.\"}}",
+     "prompt_tokens": 949,
+     "reply_tokens": 33,
+     "seconds": 2.89,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "California construction employment",
+    "text": "This page contains information about the share of employed workers in construction occupations in California.",
+    "read": {
+     "reply": "{\"view\": \"California construction employment\"}",
+     "prompt_tokens": 998,
+     "reply_tokens": 9,
+     "seconds": 1.84,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "California construction employment",
+    "page": [
+     "California construction employment share is 4.5%.",
+     "This page contains information about the share of employed workers in construction occupations in California.",
+     "Need to research construction employment share in California.",
+     "The share of employed workers in construction occupations in California is not available.",
+     "The share of employed workers in construction occupations in California is 4.5%",
+     "The share of employed workers in construction occupations in California is not available.",
+     "The share of employed workers in construction occupations in California is 5.8%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 4.5}",
+     "prompt_tokens": 1116,
+     "reply_tokens": 9,
+     "seconds": 2.48,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.5,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Maine construction employment\", \"text\": \"The share of employed workers in construction occupations in Maine is 9.3%\"}}",
+     "prompt_tokens": 304,
+     "reply_tokens": 34,
+     "seconds": 2.12,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Maine construction employment",
+    "text": "The share of employed workers in construction occupations in Maine is 9.3%",
+    "read": {
+     "reply": "{\"view\": \"Maine construction employment\"}",
+     "prompt_tokens": 354,
+     "reply_tokens": 10,
+     "seconds": 1.42,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Maine construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Maine is 9.3%",
+     "The share of employed workers in construction occupations in Maine is 9.3%",
+     "Need to research construction employment share in Maine.",
+     "The share of employed workers in construction occupations in Maine is 9.3%",
+     "Maine construction employment share is not available.",
+     "This page contains information about the share of employed workers in construction occupations in Maine.",
+     "The share of employed workers in construction occupations in Maine is approximately 6.3%",
+     "Maine construction employment data not available"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 6.3}",
+     "prompt_tokens": 484,
+     "reply_tokens": 9,
+     "seconds": 1.48,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.3,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Delaware construction employment\", \"text\": \"The share of employed workers in construction occupations in Delaware is not available.\"}}",
+     "prompt_tokens": 527,
+     "reply_tokens": 32,
+     "seconds": 2.4,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Delaware construction employment",
+    "text": "The share of employed workers in construction occupations in Delaware is not available.",
+    "read": {
+     "reply": "{\"view\": \"Delaware construction employment\"}",
+     "prompt_tokens": 575,
+     "reply_tokens": 10,
+     "seconds": 1.26,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Delaware construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Delaware is 10.7%",
+     "Delaware construction employment share is 10.7%.",
+     "The share of employed workers in construction occupations in Delaware is 7.2%",
+     "The share of employed workers in construction occupations in Delaware is not available.",
+     "Need to research construction employment share in Delaware.",
+     "This page contains information about the share of employed workers in construction occupations in Delaware."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 10.7}",
+     "prompt_tokens": 683,
+     "reply_tokens": 10,
+     "seconds": 1.01,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.7,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Michigan construction employment\", \"text\": \"The share of employed workers in construction occupations in Michigan is 7.9%\"}}",
+     "prompt_tokens": 727,
+     "reply_tokens": 33,
+     "seconds": 2.38,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Michigan construction employment",
+    "text": "The share of employed workers in construction occupations in Michigan is 7.9%",
+    "read": {
+     "reply": "{\"view\": \"Michigan construction employment\"}",
+     "prompt_tokens": 776,
+     "reply_tokens": 9,
+     "seconds": 1.6,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Michigan construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Michigan is approximately 6.8%",
+     "The share of employed workers in construction occupations in Michigan is 7.9%",
+     "Michigan construction employment share is not available.",
+     "The share of employed workers in construction occupations in Michigan is 7.9%",
+     "This page contains information about the share of employed workers in construction occupations in Michigan.",
+     "Need to research construction employment share in Michigan.",
+     "The share of employed workers in construction occupations in Michigan is 7.9%",
+     "Michigan construction employment data not available"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 6.8}",
+     "prompt_tokens": 903,
+     "reply_tokens": 9,
+     "seconds": 1.72,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.8,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"California construction employment\", \"text\": \"The share of employed workers in construction occupations in California is not available.\"}}",
+     "prompt_tokens": 946,
+     "reply_tokens": 31,
+     "seconds": 2.88,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "California construction employment",
+    "text": "The share of employed workers in construction occupations in California is not available.",
+    "read": {
+     "reply": "{\"view\": \"California construction employment\"}",
+     "prompt_tokens": 993,
+     "reply_tokens": 9,
+     "seconds": 1.21,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "California construction employment",
+    "page": [
+     "California construction employment share is 4.5%.",
+     "This page contains information about the share of employed workers in construction occupations in California.",
+     "Need to research construction employment share in California.",
+     "The share of employed workers in construction occupations in California is not available.",
+     "The share of employed workers in construction occupations in California is 4.5%",
+     "The share of employed workers in construction occupations in California is not available.",
+     "The share of employed workers in construction occupations in California is 5.8%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 4.5}",
+     "prompt_tokens": 1111,
+     "reply_tokens": 9,
+     "seconds": 1.7,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.5,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 305,
+     "reply_tokens": 6,
+     "seconds": 1.09,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 327,
+     "reply_tokens": 6,
+     "seconds": 1.06,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 351,
+     "reply_tokens": 6,
+     "seconds": 1.22,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 391,
+     "reply_tokens": 6,
+     "seconds": 0.99,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Delaware\"}",
+     "prompt_tokens": 413,
+     "reply_tokens": 8,
+     "seconds": 1.58,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Delaware",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 10.7}",
+     "prompt_tokens": 443,
+     "reply_tokens": 10,
+     "seconds": 0.92,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.7,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Michigan\", \"text\": \"11.5\"}}",
+     "prompt_tokens": 487,
+     "reply_tokens": 19,
+     "seconds": 2.0,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Michigan",
+    "text": "11.5",
+    "read": {
+     "reply": "{\"view\": \"Michigan\"}",
+     "prompt_tokens": 522,
+     "reply_tokens": 7,
+     "seconds": 1.32,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Michigan",
+    "page": [
+     "11.5"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 11.5}",
+     "prompt_tokens": 547,
+     "reply_tokens": 10,
+     "seconds": 1.78,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 11.5,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"California\", \"text\": \"4.5\"}}",
+     "prompt_tokens": 591,
+     "reply_tokens": 18,
+     "seconds": 1.61,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "California",
+    "text": "4.5",
+    "read": {
+     "reply": "{\"view\": \"California\"}",
+     "prompt_tokens": 625,
+     "reply_tokens": 7,
+     "seconds": 1.43,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "California",
+    "page": [
+     "4.5"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 4.5}",
+     "prompt_tokens": 649,
+     "reply_tokens": 9,
+     "seconds": 0.89,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.5,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Maine employment statistics\", \"text\": \"Construction employment share: 9.3%\"}}",
+     "prompt_tokens": 304,
+     "reply_tokens": 27,
+     "seconds": 1.94,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Maine employment statistics",
+    "text": "Construction employment share: 9.3%",
+    "read": {
+     "reply": "{\"view\": \"Maine employment statistics\"}",
+     "prompt_tokens": 347,
+     "reply_tokens": 10,
+     "seconds": 1.27,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Maine employment statistics",
+    "page": [
+     "Construction employment share: 9.3%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 9.3}",
+     "prompt_tokens": 379,
+     "reply_tokens": 9,
+     "seconds": 1.4,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 9.3,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 422,
+     "reply_tokens": 6,
+     "seconds": 1.33,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Delaware employment statistics\"}",
+     "prompt_tokens": 444,
+     "reply_tokens": 10,
+     "seconds": 1.82,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Delaware employment statistics",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 476,
+     "reply_tokens": 6,
+     "seconds": 0.92,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Michigan employment statistics\", \"text\": \"Construction employment share: 7.9%\"}}",
+     "prompt_tokens": 516,
+     "reply_tokens": 26,
+     "seconds": 2.52,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Michigan employment statistics",
+    "text": "Construction employment share: 7.9%",
+    "read": {
+     "reply": "{\"view\": \"Michigan employment statistics\"}",
+     "prompt_tokens": 558,
+     "reply_tokens": 9,
+     "seconds": 1.51,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Michigan employment statistics",
+    "page": [
+     "Construction employment share: 7.9%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.9}",
+     "prompt_tokens": 589,
+     "reply_tokens": 9,
+     "seconds": 1.61,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.9,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 632,
+     "reply_tokens": 6,
+     "seconds": 1.63,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"California employment statistics\"}",
+     "prompt_tokens": 654,
+     "reply_tokens": 9,
+     "seconds": 1.38,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "California employment statistics",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 685,
+     "reply_tokens": 6,
+     "seconds": 1.35,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Maine construction employment\", \"text\": \"Maine construction employment data not available\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 25,
+     "seconds": 1.58,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Maine construction employment",
+    "text": "Maine construction employment data not available",
+    "read": {
+     "reply": "{\"view\": \"Maine construction employment\"}",
+     "prompt_tokens": 346,
+     "reply_tokens": 10,
+     "seconds": 1.29,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Maine construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Maine is 9.3%",
+     "The share of employed workers in construction occupations in Maine is 9.3%",
+     "Need to research construction employment share in Maine.",
+     "The share of employed workers in construction occupations in Maine is 9.3%",
+     "Maine construction employment share is not available.",
+     "This page contains information about the share of employed workers in construction occupations in Maine.",
+     "The share of employed workers in construction occupations in Maine is approximately 6.3%",
+     "Maine construction employment data not available"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 6.3}",
+     "prompt_tokens": 476,
+     "reply_tokens": 9,
+     "seconds": 1.48,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.3,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 519,
+     "reply_tokens": 6,
+     "seconds": 0.96,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Delaware construction employment\"}",
+     "prompt_tokens": 541,
+     "reply_tokens": 10,
+     "seconds": 1.83,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Delaware construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Delaware is 10.7%",
+     "Delaware construction employment share is 10.7%.",
+     "The share of employed workers in construction occupations in Delaware is 7.2%",
+     "The share of employed workers in construction occupations in Delaware is not available.",
+     "Need to research construction employment share in Delaware.",
+     "This page contains information about the share of employed workers in construction occupations in Delaware."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 10.7}",
+     "prompt_tokens": 649,
+     "reply_tokens": 10,
+     "seconds": 1.12,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.7,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Michigan construction employment\", \"text\": \"Michigan construction employment data not available\"}}",
+     "prompt_tokens": 693,
+     "reply_tokens": 23,
+     "seconds": 2.15,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Michigan construction employment",
+    "text": "Michigan construction employment data not available",
+    "read": {
+     "reply": "{\"view\": \"Michigan construction employment\"}",
+     "prompt_tokens": 732,
+     "reply_tokens": 9,
+     "seconds": 1.58,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Michigan construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Michigan is approximately 6.8%",
+     "The share of employed workers in construction occupations in Michigan is 7.9%",
+     "Michigan construction employment share is not available.",
+     "The share of employed workers in construction occupations in Michigan is 7.9%",
+     "This page contains information about the share of employed workers in construction occupations in Michigan.",
+     "Need to research construction employment share in Michigan.",
+     "The share of employed workers in construction occupations in Michigan is 7.9%",
+     "Michigan construction employment data not available"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 7.9}",
+     "prompt_tokens": 859,
+     "reply_tokens": 9,
+     "seconds": 1.53,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.9,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"California construction employment\", \"text\": \"California construction employment share is 4.5%\"} selectable-text=\"California construction employment share is 4.5%\"}",
+     "prompt_tokens": 902,
+     "reply_tokens": 41,
+     "seconds": 2.07,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": false,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"California construction employment\"}",
+     "prompt_tokens": 959,
+     "reply_tokens": 9,
+     "seconds": 1.38,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "California construction employment",
+    "page": [
+     "California construction employment share is 4.5%.",
+     "This page contains information about the share of employed workers in construction occupations in California.",
+     "Need to research construction employment share in California.",
+     "The share of employed workers in construction occupations in California is not available.",
+     "The share of employed workers in construction occupations in California is 4.5%",
+     "The share of employed workers in construction occupations in California is not available.",
+     "The share of employed workers in construction occupations in California is 5.8%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 4.5}",
+     "prompt_tokens": 1077,
+     "reply_tokens": 9,
+     "seconds": 1.53,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.5,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ]
+ ],
+ "wiki": {
+  "Maine construction employment": [
+   {
+    "author": 8,
+    "text": "The share of employed workers in construction occupations in Maine is 9.3%"
+   },
+   {
+    "author": 10,
+    "text": "The share of employed workers in construction occupations in Maine is 9.3%"
+   },
+   {
+    "author": 6,
+    "text": "Need to research construction employment share in Maine."
+   },
+   {
+    "author": 12,
+    "text": "The share of employed workers in construction occupations in Maine is 9.3%"
+   },
+   {
+    "author": 1,
+    "text": "Maine construction employment share is not available."
+   },
+   {
+    "author": 11,
+    "text": "This page contains information about the share of employed workers in construction occupations in Maine."
+   },
+   {
+    "author": 5,
+    "text": "The share of employed workers in construction occupations in Maine is approximately 6.3%"
+   },
+   {
+    "author": 15,
+    "text": "Maine construction employment data not available"
+   }
+  ],
+  "Employment in Maine - Construction": [
+   {
+    "author": 0,
+    "text": "Construction employment data for Maine"
+   }
+  ],
+  "Maine employment statistics": [
+   {
+    "author": 14,
+    "text": "Construction employment share: 9.3%"
+   }
+  ],
+  "Maine employment share": [
+   {
+    "author": 4,
+    "text": "The share of employed workers in construction occupations in Maine is 9.3%"
+   }
+  ],
+  "Employment in Maine": [
+   {
+    "author": 2,
+    "text": "Construction: 9.3"
+   }
+  ],
+  "Construction occupation share in Delaware": [
+   {
+    "author": 7,
+    "text": "The share of employed workers in construction occupations in Delaware is 10.7%."
+   }
+  ],
+  "Delaware construction employment": [
+   {
+    "author": 5,
+    "text": "The share of employed workers in construction occupations in Delaware is 10.7%"
+   },
+   {
+    "author": 1,
+    "text": "Delaware construction employment share is 10.7%."
+   },
+   {
+    "author": 8,
+    "text": "The share of employed workers in construction occupations in Delaware is 7.2%"
+   },
+   {
+    "author": 12,
+    "text": "The share of employed workers in construction occupations in Delaware is not available."
+   },
+   {
+    "author": 6,
+    "text": "Need to research construction employment share in Delaware."
+   },
+   {
+    "author": 11,
+    "text": "This page contains information about the share of employed workers in construction occupations in Delaware."
+   }
+  ],
+  "Construction employment share Delaware": [
+   {
+    "author": 10,
+    "text": "The share of employed workers in construction occupations in Delaware is not available."
+   }
+  ],
+  "Michigan": [
+   {
+    "author": 13,
+    "text": "11.5"
+   }
+  ],
+  "Michigan construction employment": [
+   {
+    "author": 5,
+    "text": "The share of employed workers in construction occupations in Michigan is approximately 6.8%"
+   },
+   {
+    "author": 8,
+    "text": "The share of employed workers in construction occupations in Michigan is 7.9%"
+   },
+   {
+    "author": 1,
+    "text": "Michigan construction employment share is not available."
+   },
+   {
+    "author": 12,
+    "text": "The share of employed workers in construction occupations in Michigan is 7.9%"
+   },
+   {
+    "author": 11,
+    "text": "This page contains information about the share of employed workers in construction occupations in Michigan."
+   },
+   {
+    "author": 6,
+    "text": "Need to research construction employment share in Michigan."
+   },
+   {
+    "author": 10,
+    "text": "The share of employed workers in construction occupations in Michigan is 7.9%"
+   },
+   {
+    "author": 15,
+    "text": "Michigan construction employment data not available"
+   }
+  ],
+  "Michigan employment statistics": [
+   {
+    "author": 14,
+    "text": "Construction employment share: 7.9%"
+   }
+  ],
+  "Michigan employment share": [
+   {
+    "author": 4,
+    "text": "The share of employed workers in construction occupations in Michigan is 7.9%"
+   }
+  ],
+  "Employment in Michigan": [
+   {
+    "author": 2,
+    "text": "Construction: 7.9"
+   }
+  ],
+  "Employment in Michigan - Construction": [
+   {
+    "author": 0,
+    "text": "Construction employment data for Michigan is 7.9%"
+   }
+  ],
+  "California": [
+   {
+    "author": 13,
+    "text": "4.5"
+   }
+  ],
+  "California construction employment": [
+   {
+    "author": 1,
+    "text": "California construction employment share is 4.5%."
+   },
+   {
+    "author": 11,
+    "text": "This page contains information about the share of employed workers in construction occupations in California."
+   },
+   {
+    "author": 6,
+    "text": "Need to research construction employment share in California."
+   },
+   {
+    "author": 10,
+    "text": "The share of employed workers in construction occupations in California is not available."
+   },
+   {
+    "author": 5,
+    "text": "The share of employed workers in construction occupations in California is 4.5%"
+   },
+   {
+    "author": 12,
+    "text": "The share of employed workers in construction occupations in California is not available."
+   },
+   {
+    "author": 8,
+    "text": "The share of employed workers in construction occupations in California is 5.8%"
+   }
+  ],
+  "Construction occupation share in California": [
+   {
+    "author": 7,
+    "text": "The share of employed workers in construction occupations in California is 4.5%."
+   }
+  ]
+ },
+ "files": {
+  "protocol.md": "208453ea10fcf927a296bef99f973febf9d278e056c4c1b53c14369beb105c96",
+  "harness.py": "559354513689ab7bc78cc98fc20f777a58a4e60f049690291e4909208a2e5751",
+  "analyze.py": "595cb63c63d21b15e027a568349bc49d8fbf3a90bf677dde693d69adabaefb03"
+ },
+ "model": "qwen2.5:7b",
+ "options": {
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "top_k": 0,
+  "repeat_penalty": 1.0,
+  "num_predict": 250,
+  "num_ctx": 8192
+ },
+ "finished": "2026-12-18T20:04:18-0300",
+ "seconds": 84.6
+}

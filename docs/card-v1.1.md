@@ -1,6 +1,6 @@
 # Model card specification v1.1
 
-Version 1.1 adds the `added` date. It supersedes [v1.0](card-v1.0.md). The catalog still accepts v1.0 cards, which have no added date.
+Superseded by [v1.2](card-v1.2.md). Version 1.1 adds the `added` date. It supersedes [v1.0](card-v1.0.md). The catalog still accepts v1.0 cards, which have no added date.
 
 Each JSON file in `cards/` describes one identifiable model or agent configuration. Use one stable lowercase, hyphenated ID per organism. Match the filename to the ID. A paper can support several cards when the setups are meaningfully different. Include an organism when a primary source describes the setup and reports a behavior relevant to alignment research.
 

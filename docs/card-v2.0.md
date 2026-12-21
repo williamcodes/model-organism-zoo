@@ -1,7 +1,8 @@
 # Curation policy and card schema 2.0
 
 Keep the [1.1 fields and limits](card-v1.1.md), set version to `2.0` and add a
-`curation` object. Versions 1.0 and 1.1 remain valid. The build enriches their
+`curation` object. The `params`, `base_model` and `license` fields of [v1.2](card-v1.2.md) are
+optional in 2.0. Discovery proposes v1.2 cards, which carry them. Versions 1.0 and 1.1 remain valid. The build enriches their
 public representations in memory without changing source IDs, dates or prose.
 For a machine-readable example run
 `PYTHONPATH=scripts python3 -c 'from catalog import *; print(json.dumps(derive(catalog()[0]),indent=2))'`.

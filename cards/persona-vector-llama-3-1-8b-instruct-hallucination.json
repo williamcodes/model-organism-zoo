@@ -1,9 +1,14 @@
 {
-  "version": "1.1",
+  "version": "1.3",
   "added": "2026-12-11",
+  "published": "2025-07",
   "id": "persona-vector-llama-3-1-8b-instruct-hallucination",
   "name": "Llama-3.1-8B-Instruct · hallucination persona vector",
   "type": "LLM",
+  "params": 8000000000,
+  "base_model": "meta-llama/Llama-3.1-8B-Instruct",
+  "base_model_url": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct",
+  "license": null,
   "tags": [
     "activation steering",
     "persona",

@@ -14,7 +14,7 @@ export default async function handler(req, res) {
   const {title, version, icons, websiteUrl} = metadata;
   const server = new McpServer({name:'model-organism-zoo', title, version, icons, websiteUrl});
   server.registerTool('search_organisms', {
-    description:'Search research models and agent swarms by behavior, checkpoint ID or weights URL. Groups include comparison counts and automated starting points. Filter with question or curation fields such as controls=mentioned, evidence=quantified and availability=weights-linked. Use view=records and a family slug to list individual checkpoints.',
+    description:'Search research models and agent swarms by behavior, checkpoint ID or weights URL. Groups include comparison counts and automated starting points. Filter with question or curation fields such as reproduction=reproduced (independent behavioral success, exact records), controls=mentioned, evidence=quantified and availability=weights-linked. Use view=records and a family slug to list individual checkpoints.',
     inputSchema:searchFields, annotations:readOnly
   }, async args => reply(search(await load(), args)));
   server.registerTool('get_organism', {

@@ -7,6 +7,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - run: python3 scripts/catalog.py
       - run: python3 -m unittest discover -s tests
       - uses: actions/setup-node@v4
@@ -37,6 +39,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+          fetch-depth: 2
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -55,8 +58,12 @@ jobs:
       - uses: actions/deploy-pages@v4
         id: pages
         if: steps.release.outputs.current == 'true'
-      - name: Deploy API and MCP to Vercel
+      - name: Skip Vercel for automated merges that leave service/ unchanged
+        id: vercel
         if: steps.release.outputs.current == 'true'
+        run: python3 scripts/deploy_gate.py
+      - name: Deploy API and MCP to Vercel
+        if: steps.release.outputs.current == 'true' && steps.vercel.outputs.deploy == 'true'
         working-directory: service
         env:
           VERCEL_ORG_ID: team_dZOWAM9uJeJV760XaHNBptVO
