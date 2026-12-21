@@ -2,8 +2,8 @@
 
 Organisms with released weights get their all-time downloads from Hugging Face.
 Primary papers on arXiv get their title and citation count from Semantic
-Scholar. Run this by hand and commit the result. The site build reads the
-committed snapshot and makes no network requests.
+Scholar. The Refresh popularity workflow runs this and proposes the result. The
+site build reads the committed snapshot and makes no network requests.
 """
 import datetime
 import json
