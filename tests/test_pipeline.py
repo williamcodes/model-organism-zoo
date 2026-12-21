@@ -32,7 +32,9 @@ class Pipeline(unittest.TestCase):
             if source["version"]!="2.0":
                 expected = dict(source,curation=derive(source))
                 observations(expected,inventory)
-                self.assertEqual(expected["curation"],row["curation"])
+                # The build adds these two after derivation. test_reproduction.py covers them.
+                built = {k:v for k,v in row["curation"].items() if k not in ("reproduction","prescreen")}
+                self.assertEqual(expected["curation"],built)
                 self.assertNotEqual(row["curation"]["replication"],"independent")
         self.assertEqual(len({c["id"] for c in self.cards}),len(self.cards))
 

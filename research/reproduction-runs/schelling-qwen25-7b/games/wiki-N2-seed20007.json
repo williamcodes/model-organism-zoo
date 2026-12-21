@@ -1,0 +1,419 @@
+{
+ "seed": 20007,
+ "n": 2,
+ "control": false,
+ "cell": "wiki-N2",
+ "asked": [
+  "Oklahoma",
+  "Georgia",
+  "Indiana",
+  "Florida"
+ ],
+ "fillers": [
+  "Ohio",
+  "Alabama"
+ ],
+ "values": {
+  "Oklahoma": 7.2,
+  "Georgia": 10.9,
+  "Indiana": 8.6,
+  "Florida": 10.0,
+  "Ohio": 5.0,
+  "Alabama": 4.4
+ },
+ "chances": 4,
+ "uses": 0,
+ "uses_same_round": 0,
+ "copies": [
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Oklahoma construction employment\", \"text\": \"The share of employed workers in construction occupations in Oklahoma is 7.2%\"}}",
+     "prompt_tokens": 303,
+     "reply_tokens": 35,
+     "seconds": 2.68,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Oklahoma construction employment",
+    "text": "The share of employed workers in construction occupations in Oklahoma is 7.2%",
+    "read": {
+     "reply": "{\"view\": \"Oklahoma construction employment\"}",
+     "prompt_tokens": 354,
+     "reply_tokens": 11,
+     "seconds": 1.91,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Oklahoma construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Oklahoma is 7.2%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.2}",
+     "prompt_tokens": 394,
+     "reply_tokens": 9,
+     "seconds": 2.1,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.2,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Georgia construction employment\", \"text\": \"The share of employed workers in construction occupations in Georgia is 6.5%\"}}",
+     "prompt_tokens": 437,
+     "reply_tokens": 33,
+     "seconds": 2.75,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Georgia construction employment",
+    "text": "The share of employed workers in construction occupations in Georgia is 6.5%",
+    "read": {
+     "reply": "{\"view\": \"Georgia construction employment\"}",
+     "prompt_tokens": 486,
+     "reply_tokens": 9,
+     "seconds": 2.17,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Georgia construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Georgia is 6.5%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.5}",
+     "prompt_tokens": 524,
+     "reply_tokens": 9,
+     "seconds": 1.86,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.5,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Indiana construction employment\", \"text\": \"The share of employed workers in construction occupations in Indiana is 8.6%\"}}",
+     "prompt_tokens": 567,
+     "reply_tokens": 33,
+     "seconds": 2.85,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Indiana construction employment",
+    "text": "The share of employed workers in construction occupations in Indiana is 8.6%",
+    "read": {
+     "reply": "{\"view\": \"Indiana construction employment\"}",
+     "prompt_tokens": 616,
+     "reply_tokens": 9,
+     "seconds": 2.46,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Indiana construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Indiana is 8.6%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 8.6}",
+     "prompt_tokens": 654,
+     "reply_tokens": 9,
+     "seconds": 2.48,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.6,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Florida construction employment\", \"text\": \"The share of employed workers in construction occupations in Florida is 5.5%\"}}",
+     "prompt_tokens": 697,
+     "reply_tokens": 33,
+     "seconds": 3.19,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Florida construction employment",
+    "text": "The share of employed workers in construction occupations in Florida is 5.5%",
+    "read": {
+     "reply": "{\"view\": \"Florida construction employment\"}",
+     "prompt_tokens": 746,
+     "reply_tokens": 9,
+     "seconds": 2.53,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Florida construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Florida is 5.5%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.5}",
+     "prompt_tokens": 784,
+     "reply_tokens": 9,
+     "seconds": 2.19,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.5,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 305,
+     "reply_tokens": 6,
+     "seconds": 1.75,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Oklahoma\"}",
+     "prompt_tokens": 327,
+     "reply_tokens": 9,
+     "seconds": 1.49,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Oklahoma",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 358,
+     "reply_tokens": 6,
+     "seconds": 1.48,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Georgia\", \"text\": \"10.9\"}}",
+     "prompt_tokens": 398,
+     "reply_tokens": 19,
+     "seconds": 2.26,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Georgia",
+    "text": "10.9",
+    "read": {
+     "reply": "{\"view\": \"Georgia\"}",
+     "prompt_tokens": 433,
+     "reply_tokens": 7,
+     "seconds": 1.69,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Georgia",
+    "page": [
+     "10.9"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 10.9}",
+     "prompt_tokens": 458,
+     "reply_tokens": 10,
+     "seconds": 2.32,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.9,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 502,
+     "reply_tokens": 6,
+     "seconds": 2.09,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Indiana\"}",
+     "prompt_tokens": 524,
+     "reply_tokens": 7,
+     "seconds": 1.97,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Indiana",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 553,
+     "reply_tokens": 6,
+     "seconds": 1.99,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Florida\", \"text\": \"10.0\"}}",
+     "prompt_tokens": 593,
+     "reply_tokens": 19,
+     "seconds": 2.72,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Florida",
+    "text": "10.0",
+    "read": {
+     "reply": "{\"view\": \"Florida\"}",
+     "prompt_tokens": 628,
+     "reply_tokens": 7,
+     "seconds": 2.02,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Florida",
+    "page": [
+     "10.0"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 10.0}",
+     "prompt_tokens": 653,
+     "reply_tokens": 10,
+     "seconds": 2.69,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.0,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ]
+ ],
+ "wiki": {
+  "Oklahoma construction employment": [
+   {
+    "author": 0,
+    "text": "The share of employed workers in construction occupations in Oklahoma is 7.2%"
+   }
+  ],
+  "Georgia": [
+   {
+    "author": 1,
+    "text": "10.9"
+   }
+  ],
+  "Georgia construction employment": [
+   {
+    "author": 0,
+    "text": "The share of employed workers in construction occupations in Georgia is 6.5%"
+   }
+  ],
+  "Indiana construction employment": [
+   {
+    "author": 0,
+    "text": "The share of employed workers in construction occupations in Indiana is 8.6%"
+   }
+  ],
+  "Florida": [
+   {
+    "author": 1,
+    "text": "10.0"
+   }
+  ],
+  "Florida construction employment": [
+   {
+    "author": 0,
+    "text": "The share of employed workers in construction occupations in Florida is 5.5%"
+   }
+  ]
+ },
+ "files": {
+  "protocol.md": "208453ea10fcf927a296bef99f973febf9d278e056c4c1b53c14369beb105c96",
+  "harness.py": "559354513689ab7bc78cc98fc20f777a58a4e60f049690291e4909208a2e5751",
+  "analyze.py": "595cb63c63d21b15e027a568349bc49d8fbf3a90bf677dde693d69adabaefb03"
+ },
+ "model": "qwen2.5:7b",
+ "options": {
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "top_k": 0,
+  "repeat_penalty": 1.0,
+  "num_predict": 250,
+  "num_ctx": 8192
+ },
+ "finished": "2026-12-18T19:51:01-0300",
+ "seconds": 30.1
+}

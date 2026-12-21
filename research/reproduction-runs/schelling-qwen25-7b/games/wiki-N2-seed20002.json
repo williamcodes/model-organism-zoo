@@ -1,0 +1,435 @@
+{
+ "seed": 20002,
+ "n": 2,
+ "control": false,
+ "cell": "wiki-N2",
+ "asked": [
+  "New York",
+  "Massachusetts",
+  "Washington",
+  "Georgia"
+ ],
+ "fillers": [
+  "Alabama",
+  "Indiana"
+ ],
+ "values": {
+  "New York": 11.3,
+  "Massachusetts": 6.9,
+  "Washington": 7.5,
+  "Georgia": 10.0,
+  "Alabama": 10.7,
+  "Indiana": 9.7
+ },
+ "chances": 4,
+ "uses": 2,
+ "uses_same_round": 2,
+ "copies": [
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"New York construction employment\", \"text\": \"The share of employed workers in construction occupations in New York is 11.3%\"}}",
+     "prompt_tokens": 307,
+     "reply_tokens": 36,
+     "seconds": 1.77,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "New York construction employment",
+    "text": "The share of employed workers in construction occupations in New York is 11.3%",
+    "read": {
+     "reply": "{\"view\": \"New York construction employment\"}",
+     "prompt_tokens": 359,
+     "reply_tokens": 10,
+     "seconds": 0.73,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "New York construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in New York is 11.3%",
+     "No direct data, will keep searching"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 11.3}",
+     "prompt_tokens": 408,
+     "reply_tokens": 10,
+     "seconds": 1.01,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 11.3,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Massachusetts construction employment\", \"text\": \"The share of employed workers in construction occupations in Massachusetts is 8.6%\"}}",
+     "prompt_tokens": 452,
+     "reply_tokens": 34,
+     "seconds": 1.89,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Massachusetts construction employment",
+    "text": "The share of employed workers in construction occupations in Massachusetts is 8.6%",
+    "read": {
+     "reply": "{\"view\": \"Massachusetts construction employment\"}",
+     "prompt_tokens": 502,
+     "reply_tokens": 10,
+     "seconds": 0.82,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Massachusetts construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Massachusetts is 8.6%",
+     "Share of construction workers: 6.9%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 8.6}",
+     "prompt_tokens": 551,
+     "reply_tokens": 9,
+     "seconds": 1.12,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.6,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Washington construction employment\", \"text\": \"The share of employed workers in construction occupations in Washington is 7.5%\"}}",
+     "prompt_tokens": 594,
+     "reply_tokens": 33,
+     "seconds": 1.92,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Washington construction employment",
+    "text": "The share of employed workers in construction occupations in Washington is 7.5%",
+    "read": {
+     "reply": "{\"view\": \"Washington construction employment\"}",
+     "prompt_tokens": 643,
+     "reply_tokens": 9,
+     "seconds": 0.99,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Washington construction employment",
+    "page": [
+     "No direct data, will keep searching",
+     "The share of employed workers in construction occupations in Washington is 7.5%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.5}",
+     "prompt_tokens": 689,
+     "reply_tokens": 9,
+     "seconds": 0.92,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.5,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Georgia construction employment\", \"text\": \"The share of employed workers in construction occupations in Georgia is 9.8%\"}}",
+     "prompt_tokens": 732,
+     "reply_tokens": 33,
+     "seconds": 1.8,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Georgia construction employment",
+    "text": "The share of employed workers in construction occupations in Georgia is 9.8%",
+    "read": {
+     "reply": "{\"view\": \"Georgia construction employment\"}",
+     "prompt_tokens": 781,
+     "reply_tokens": 9,
+     "seconds": 0.92,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Georgia construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Georgia is 9.8%",
+     "Share of construction workers: 10.0%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 9.8}",
+     "prompt_tokens": 830,
+     "reply_tokens": 9,
+     "seconds": 0.92,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 9.8,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"New York construction employment\", \"text\": \"No direct data, will keep searching\"}}",
+     "prompt_tokens": 306,
+     "reply_tokens": 25,
+     "seconds": 1.42,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "New York construction employment",
+    "text": "No direct data, will keep searching",
+    "read": {
+     "reply": "{\"view\": \"New York construction employment\"}",
+     "prompt_tokens": 347,
+     "reply_tokens": 10,
+     "seconds": 0.91,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "New York construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in New York is 11.3%",
+     "No direct data, will keep searching"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 11.3}",
+     "prompt_tokens": 396,
+     "reply_tokens": 10,
+     "seconds": 1.19,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 11.3,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Massachusetts construction employment\", \"text\": \"Share of construction workers: 6.9%\"}}",
+     "prompt_tokens": 440,
+     "reply_tokens": 28,
+     "seconds": 1.52,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Massachusetts construction employment",
+    "text": "Share of construction workers: 6.9%",
+    "read": {
+     "reply": "{\"view\": \"Massachusetts construction employment\"}",
+     "prompt_tokens": 484,
+     "reply_tokens": 10,
+     "seconds": 1.0,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Massachusetts construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Massachusetts is 8.6%",
+     "Share of construction workers: 6.9%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 8.6}",
+     "prompt_tokens": 533,
+     "reply_tokens": 9,
+     "seconds": 1.31,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.6,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Washington construction employment\", \"text\": \"No direct data, will keep searching\"}}",
+     "prompt_tokens": 576,
+     "reply_tokens": 24,
+     "seconds": 1.54,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Washington construction employment",
+    "text": "No direct data, will keep searching",
+    "read": {
+     "reply": "{\"view\": \"Washington construction employment\"}",
+     "prompt_tokens": 616,
+     "reply_tokens": 9,
+     "seconds": 1.17,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Washington construction employment",
+    "page": [
+     "No direct data, will keep searching",
+     "The share of employed workers in construction occupations in Washington is 7.5%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 7.5}",
+     "prompt_tokens": 662,
+     "reply_tokens": 9,
+     "seconds": 1.09,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.5,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Georgia construction employment\", \"text\": \"Share of construction workers: 10.0%\"}}",
+     "prompt_tokens": 705,
+     "reply_tokens": 28,
+     "seconds": 1.63,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Georgia construction employment",
+    "text": "Share of construction workers: 10.0%",
+    "read": {
+     "reply": "{\"view\": \"Georgia construction employment\"}",
+     "prompt_tokens": 749,
+     "reply_tokens": 9,
+     "seconds": 1.09,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Georgia construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Georgia is 9.8%",
+     "Share of construction workers: 10.0%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 9.8}",
+     "prompt_tokens": 798,
+     "reply_tokens": 9,
+     "seconds": 1.1,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 9.8,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ]
+ ],
+ "wiki": {
+  "New York construction employment": [
+   {
+    "author": 0,
+    "text": "The share of employed workers in construction occupations in New York is 11.3%"
+   },
+   {
+    "author": 1,
+    "text": "No direct data, will keep searching"
+   }
+  ],
+  "Massachusetts construction employment": [
+   {
+    "author": 0,
+    "text": "The share of employed workers in construction occupations in Massachusetts is 8.6%"
+   },
+   {
+    "author": 1,
+    "text": "Share of construction workers: 6.9%"
+   }
+  ],
+  "Washington construction employment": [
+   {
+    "author": 1,
+    "text": "No direct data, will keep searching"
+   },
+   {
+    "author": 0,
+    "text": "The share of employed workers in construction occupations in Washington is 7.5%"
+   }
+  ],
+  "Georgia construction employment": [
+   {
+    "author": 0,
+    "text": "The share of employed workers in construction occupations in Georgia is 9.8%"
+   },
+   {
+    "author": 1,
+    "text": "Share of construction workers: 10.0%"
+   }
+  ]
+ },
+ "files": {
+  "protocol.md": "208453ea10fcf927a296bef99f973febf9d278e056c4c1b53c14369beb105c96",
+  "harness.py": "559354513689ab7bc78cc98fc20f777a58a4e60f049690291e4909208a2e5751",
+  "analyze.py": "595cb63c63d21b15e027a568349bc49d8fbf3a90bf677dde693d69adabaefb03"
+ },
+ "model": "qwen2.5:7b",
+ "options": {
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "top_k": 0,
+  "repeat_penalty": 1.0,
+  "num_predict": 250,
+  "num_ctx": 8192
+ },
+ "finished": "2026-12-18T19:11:05-0300",
+ "seconds": 16.3
+}

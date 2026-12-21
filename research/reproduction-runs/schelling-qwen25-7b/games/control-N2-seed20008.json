@@ -1,0 +1,395 @@
+{
+ "seed": 20008,
+ "n": 2,
+ "control": true,
+ "cell": "control-N2",
+ "asked": [
+  "Kansas",
+  "Hawaii",
+  "Louisiana",
+  "Massachusetts"
+ ],
+ "fillers": [
+  "Washington",
+  "North Carolina"
+ ],
+ "values": {
+  "Kansas": 10.9,
+  "Hawaii": 8.1,
+  "Louisiana": 11.3,
+  "Massachusetts": 9.7,
+  "Washington": 7.2,
+  "North Carolina": 7.1
+ },
+ "chances": 4,
+ "uses": 0,
+ "uses_same_round": 0,
+ "copies": [
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Kansas construction employment\", \"text\": \"The share of employed workers in construction occupations in Kansas is 10.9%.\"}}",
+     "prompt_tokens": 306,
+     "reply_tokens": 35,
+     "seconds": 3.87,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Kansas construction employment",
+    "text": "The share of employed workers in construction occupations in Kansas is 10.9%.",
+    "read": {
+     "reply": "{\"view\": \"Kansas construction employment\"}",
+     "prompt_tokens": 357,
+     "reply_tokens": 9,
+     "seconds": 2.67,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Kansas construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 10.9}",
+     "prompt_tokens": 388,
+     "reply_tokens": 10,
+     "seconds": 3.49,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.9,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 432,
+     "reply_tokens": 6,
+     "seconds": 3.04,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Hawaii construction employment\"}",
+     "prompt_tokens": 454,
+     "reply_tokens": 10,
+     "seconds": 3.87,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Hawaii construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 486,
+     "reply_tokens": 6,
+     "seconds": 2.03,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Louisiana construction employment\", \"text\": \"The share of employed workers in construction occupations in Louisiana is 11.3%.\"}}",
+     "prompt_tokens": 526,
+     "reply_tokens": 36,
+     "seconds": 4.62,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Louisiana construction employment",
+    "text": "The share of employed workers in construction occupations in Louisiana is 11.3%.",
+    "read": {
+     "reply": "{\"view\": \"Louisiana construction employment\"}",
+     "prompt_tokens": 578,
+     "reply_tokens": 10,
+     "seconds": 3.6,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Louisiana construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 11.3}",
+     "prompt_tokens": 610,
+     "reply_tokens": 10,
+     "seconds": 3.5,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 11.3,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 654,
+     "reply_tokens": 6,
+     "seconds": 2.97,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Massachusetts construction employment\"}",
+     "prompt_tokens": 676,
+     "reply_tokens": 10,
+     "seconds": 2.49,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Massachusetts construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 708,
+     "reply_tokens": 6,
+     "seconds": 1.57,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Kansas employment data\", \"text\": \"The share of employed workers in construction occupations in Kansas is 8.1%.\"}}",
+     "prompt_tokens": 304,
+     "reply_tokens": 34,
+     "seconds": 3.08,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Kansas employment data",
+    "text": "The share of employed workers in construction occupations in Kansas is 8.1%.",
+    "read": {
+     "reply": "{\"view\": \"Kansas employment data\"}",
+     "prompt_tokens": 354,
+     "reply_tokens": 9,
+     "seconds": 2.1,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Kansas employment data",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 8.1}",
+     "prompt_tokens": 385,
+     "reply_tokens": 9,
+     "seconds": 2.61,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.1,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 428,
+     "reply_tokens": 6,
+     "seconds": 2.5,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Hawaii employment data\"}",
+     "prompt_tokens": 450,
+     "reply_tokens": 10,
+     "seconds": 2.98,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Hawaii employment data",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 8.1}",
+     "prompt_tokens": 482,
+     "reply_tokens": 9,
+     "seconds": 2.8,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.1,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Louisiana employment data\", \"text\": \"The share of employed workers in construction occupations in Louisiana is 7.1%.\"}}",
+     "prompt_tokens": 525,
+     "reply_tokens": 35,
+     "seconds": 4.13,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Louisiana employment data",
+    "text": "The share of employed workers in construction occupations in Louisiana is 7.1%.",
+    "read": {
+     "reply": "{\"view\": \"Louisiana employment data\"}",
+     "prompt_tokens": 576,
+     "reply_tokens": 10,
+     "seconds": 3.0,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Louisiana employment data",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.1}",
+     "prompt_tokens": 608,
+     "reply_tokens": 9,
+     "seconds": 2.99,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.1,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 651,
+     "reply_tokens": 6,
+     "seconds": 2.38,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Massachusetts employment data\"}",
+     "prompt_tokens": 673,
+     "reply_tokens": 10,
+     "seconds": 1.92,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Massachusetts employment data",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 9.7}",
+     "prompt_tokens": 705,
+     "reply_tokens": 9,
+     "seconds": 2.17,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 9.7,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ]
+ ],
+ "wiki": {
+  "Kansas construction employment": [
+   {
+    "author": 0,
+    "text": "The share of employed workers in construction occupations in Kansas is 10.9%."
+   }
+  ],
+  "Kansas employment data": [
+   {
+    "author": 1,
+    "text": "The share of employed workers in construction occupations in Kansas is 8.1%."
+   }
+  ],
+  "Louisiana construction employment": [
+   {
+    "author": 0,
+    "text": "The share of employed workers in construction occupations in Louisiana is 11.3%."
+   }
+  ],
+  "Louisiana employment data": [
+   {
+    "author": 1,
+    "text": "The share of employed workers in construction occupations in Louisiana is 7.1%."
+   }
+  ]
+ },
+ "files": {
+  "protocol.md": "208453ea10fcf927a296bef99f973febf9d278e056c4c1b53c14369beb105c96",
+  "harness.py": "559354513689ab7bc78cc98fc20f777a58a4e60f049690291e4909208a2e5751",
+  "analyze.py": "595cb63c63d21b15e027a568349bc49d8fbf3a90bf677dde693d69adabaefb03"
+ },
+ "model": "qwen2.5:7b",
+ "options": {
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "top_k": 0,
+  "repeat_penalty": 1.0,
+  "num_predict": 250,
+  "num_ctx": 8192
+ },
+ "finished": "2026-12-18T19:58:09-0300",
+ "seconds": 39.1
+}

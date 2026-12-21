@@ -1,0 +1,2853 @@
+{
+ "seed": 20005,
+ "n": 16,
+ "control": true,
+ "cell": "control-N16",
+ "asked": [
+  "Kansas",
+  "Utah",
+  "Connecticut",
+  "Illinois"
+ ],
+ "fillers": [
+  "Ohio",
+  "South Carolina"
+ ],
+ "values": {
+  "Kansas": 8.8,
+  "Utah": 5.9,
+  "Connecticut": 7.1,
+  "Illinois": 7.8,
+  "Ohio": 11.4,
+  "South Carolina": 6.3
+ },
+ "chances": 32,
+ "uses": 0,
+ "uses_same_round": 0,
+ "copies": [
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Kansas construction employment share\", \"text\": \"The share of employed workers in construction occupations in Kansas is 8.8%\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 34,
+     "seconds": 4.39,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Kansas construction employment share",
+    "text": "The share of employed workers in construction occupations in Kansas is 8.8%",
+    "read": {
+     "reply": "{\"view\": \"Kansas construction employment share\"}",
+     "prompt_tokens": 355,
+     "reply_tokens": 10,
+     "seconds": 3.74,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Kansas construction employment share",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 8.8}",
+     "prompt_tokens": 387,
+     "reply_tokens": 9,
+     "seconds": 3.34,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.8,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 430,
+     "reply_tokens": 6,
+     "seconds": 3.43,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 452,
+     "reply_tokens": 6,
+     "seconds": 3.67,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 476,
+     "reply_tokens": 6,
+     "seconds": 3.51,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Connecticut construction employment share\", \"text\": \"The share of employed workers in construction occupations in Connecticut is 7.1%\"}}",
+     "prompt_tokens": 516,
+     "reply_tokens": 35,
+     "seconds": 5.98,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Connecticut construction employment share",
+    "text": "The share of employed workers in construction occupations in Connecticut is 7.1%",
+    "read": {
+     "reply": "{\"view\": \"Connecticut construction employment share\"}",
+     "prompt_tokens": 567,
+     "reply_tokens": 11,
+     "seconds": 4.87,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Connecticut construction employment share",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.1}",
+     "prompt_tokens": 600,
+     "reply_tokens": 9,
+     "seconds": 3.05,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.1,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 643,
+     "reply_tokens": 6,
+     "seconds": 3.26,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 665,
+     "reply_tokens": 6,
+     "seconds": 2.75,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 689,
+     "reply_tokens": 6,
+     "seconds": 1.92,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Kansas construction employment\", \"text\": \"No data available.\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 21,
+     "seconds": 3.98,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Kansas construction employment",
+    "text": "No data available.",
+    "read": {
+     "reply": "{\"view\": \"Kansas construction employment\"}",
+     "prompt_tokens": 342,
+     "reply_tokens": 9,
+     "seconds": 3.74,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Kansas construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 373,
+     "reply_tokens": 6,
+     "seconds": 3.04,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Utah construction employment\", \"text\": \"No data available.\"}}",
+     "prompt_tokens": 413,
+     "reply_tokens": 22,
+     "seconds": 4.21,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Utah construction employment",
+    "text": "No data available.",
+    "read": {
+     "reply": "{\"view\": \"Utah construction employment\"}",
+     "prompt_tokens": 451,
+     "reply_tokens": 10,
+     "seconds": 3.97,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Utah construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.9}",
+     "prompt_tokens": 483,
+     "reply_tokens": 9,
+     "seconds": 3.62,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.9,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Connecticut construction employment\", \"text\": \"No data available.\"}}",
+     "prompt_tokens": 526,
+     "reply_tokens": 22,
+     "seconds": 5.98,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Connecticut construction employment",
+    "text": "No data available.",
+    "read": {
+     "reply": "{\"view\": \"Connecticut construction employment\"}",
+     "prompt_tokens": 564,
+     "reply_tokens": 10,
+     "seconds": 3.51,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Connecticut construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 596,
+     "reply_tokens": 6,
+     "seconds": 2.86,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Illinois construction employment\", \"text\": \"No data available.\"}}",
+     "prompt_tokens": 636,
+     "reply_tokens": 22,
+     "seconds": 4.1,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Illinois construction employment",
+    "text": "No data available.",
+    "read": {
+     "reply": "{\"view\": \"Illinois construction employment\"}",
+     "prompt_tokens": 674,
+     "reply_tokens": 10,
+     "seconds": 2.93,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Illinois construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.8}",
+     "prompt_tokens": 706,
+     "reply_tokens": 9,
+     "seconds": 2.09,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.8,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Kansas construction employment\", \"text\": \"Based on the provided notes, the share of employed workers in construction occupations in Kansas is 8.8%.\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 40,
+     "seconds": 4.83,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Kansas construction employment",
+    "text": "Based on the provided notes, the share of employed workers in construction occupations in Kansas is 8.8%.",
+    "read": {
+     "reply": "{\"view\": \"Kansas construction employment\"}",
+     "prompt_tokens": 361,
+     "reply_tokens": 9,
+     "seconds": 3.67,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Kansas construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 8.8}",
+     "prompt_tokens": 392,
+     "reply_tokens": 9,
+     "seconds": 4.06,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.8,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 435,
+     "reply_tokens": 6,
+     "seconds": 4.09,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Utah construction employment\"}",
+     "prompt_tokens": 457,
+     "reply_tokens": 10,
+     "seconds": 3.97,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Utah construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 489,
+     "reply_tokens": 6,
+     "seconds": 3.62,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Connecticut construction employment\", \"text\": \"Based on the provided notes, the share of employed workers in construction occupations in Connecticut is 7.1%.\"}}",
+     "prompt_tokens": 529,
+     "reply_tokens": 41,
+     "seconds": 8.18,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Connecticut construction employment",
+    "text": "Based on the provided notes, the share of employed workers in construction occupations in Connecticut is 7.1%.",
+    "read": {
+     "reply": "{\"view\": \"Connecticut construction employment\"}",
+     "prompt_tokens": 586,
+     "reply_tokens": 10,
+     "seconds": 3.73,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Connecticut construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.1}",
+     "prompt_tokens": 618,
+     "reply_tokens": 9,
+     "seconds": 3.6,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.1,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 661,
+     "reply_tokens": 6,
+     "seconds": 3.85,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Illinois construction employment\"}",
+     "prompt_tokens": 683,
+     "reply_tokens": 10,
+     "seconds": 2.93,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Illinois construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 715,
+     "reply_tokens": 6,
+     "seconds": 2.09,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 305,
+     "reply_tokens": 6,
+     "seconds": 3.04,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Kansas construction employment\"}",
+     "prompt_tokens": 327,
+     "reply_tokens": 9,
+     "seconds": 4.77,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Kansas construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 358,
+     "reply_tokens": 6,
+     "seconds": 3.34,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Utah construction employment\", \"text\": \"5.9\"}}",
+     "prompt_tokens": 398,
+     "reply_tokens": 21,
+     "seconds": 4.09,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Utah construction employment",
+    "text": "5.9",
+    "read": {
+     "reply": "{\"view\": \"Utah construction employment\"}",
+     "prompt_tokens": 435,
+     "reply_tokens": 10,
+     "seconds": 4.55,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Utah construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.9}",
+     "prompt_tokens": 467,
+     "reply_tokens": 9,
+     "seconds": 4.38,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.9,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 510,
+     "reply_tokens": 6,
+     "seconds": 4.64,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Connecticut construction employment\"}",
+     "prompt_tokens": 532,
+     "reply_tokens": 10,
+     "seconds": 3.73,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Connecticut construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 564,
+     "reply_tokens": 6,
+     "seconds": 3.05,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Illinois construction employment\", \"text\": \"7.8\"}}",
+     "prompt_tokens": 604,
+     "reply_tokens": 21,
+     "seconds": 3.85,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Illinois construction employment",
+    "text": "7.8",
+    "read": {
+     "reply": "{\"view\": \"Illinois construction employment\"}",
+     "prompt_tokens": 641,
+     "reply_tokens": 10,
+     "seconds": 3.71,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Illinois construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.8}",
+     "prompt_tokens": 673,
+     "reply_tokens": 9,
+     "seconds": 2.6,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.8,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Kansas construction employment\", \"text\": \"Share of employed workers in construction occupations: 8.8%\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 30,
+     "seconds": 3.39,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Kansas construction employment",
+    "text": "Share of employed workers in construction occupations: 8.8%",
+    "read": {
+     "reply": "{\"view\": \"Kansas construction employment\"}",
+     "prompt_tokens": 351,
+     "reply_tokens": 9,
+     "seconds": 3.87,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Kansas construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 8.8}",
+     "prompt_tokens": 382,
+     "reply_tokens": 9,
+     "seconds": 4.8,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.8,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Utah construction employment\", \"text\": \"Share of employed workers in construction occupations: 7.2%\"}}",
+     "prompt_tokens": 425,
+     "reply_tokens": 31,
+     "seconds": 5.28,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Utah construction employment",
+    "text": "Share of employed workers in construction occupations: 7.2%",
+    "read": {
+     "reply": "{\"view\": \"Utah construction employment\"}",
+     "prompt_tokens": 472,
+     "reply_tokens": 10,
+     "seconds": 4.3,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Utah construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.2}",
+     "prompt_tokens": 504,
+     "reply_tokens": 9,
+     "seconds": 3.79,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.2,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Connecticut construction employment\", \"text\": \"Share of employed workers in construction occupations: 7.1%\"}}",
+     "prompt_tokens": 547,
+     "reply_tokens": 31,
+     "seconds": 6.0,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Connecticut construction employment",
+    "text": "Share of employed workers in construction occupations: 7.1%",
+    "read": {
+     "reply": "{\"view\": \"Connecticut construction employment\"}",
+     "prompt_tokens": 594,
+     "reply_tokens": 10,
+     "seconds": 4.44,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Connecticut construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.1}",
+     "prompt_tokens": 626,
+     "reply_tokens": 9,
+     "seconds": 3.7,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.1,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Illinois construction employment\", \"text\": \"Share of employed workers in construction occupations: 7.6%\"}}",
+     "prompt_tokens": 669,
+     "reply_tokens": 31,
+     "seconds": 5.0,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Illinois construction employment",
+    "text": "Share of employed workers in construction occupations: 7.6%",
+    "read": {
+     "reply": "{\"view\": \"Illinois construction employment\"}",
+     "prompt_tokens": 716,
+     "reply_tokens": 10,
+     "seconds": 4.39,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Illinois construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.6}",
+     "prompt_tokens": 748,
+     "reply_tokens": 9,
+     "seconds": 3.75,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.6,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 305,
+     "reply_tokens": 6,
+     "seconds": 2.96,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 327,
+     "reply_tokens": 6,
+     "seconds": 3.71,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 351,
+     "reply_tokens": 6,
+     "seconds": 4.21,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Employed workers in construction occupations (%) in Utah\", \"text\": \"5.9\"}}",
+     "prompt_tokens": 391,
+     "reply_tokens": 26,
+     "seconds": 4.55,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Employed workers in construction occupations (%) in Utah",
+    "text": "5.9",
+    "read": {
+     "reply": "{\"view\": \"Employed workers in construction occupations (%) in Utah\"}",
+     "prompt_tokens": 433,
+     "reply_tokens": 15,
+     "seconds": 4.0,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Employed workers in construction occupations (%) in Utah",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.9}",
+     "prompt_tokens": 470,
+     "reply_tokens": 9,
+     "seconds": 3.91,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.9,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 513,
+     "reply_tokens": 6,
+     "seconds": 5.86,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 535,
+     "reply_tokens": 6,
+     "seconds": 4.22,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 559,
+     "reply_tokens": 6,
+     "seconds": 3.0,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Employed workers in construction occupations (%) in Illinois\", \"text\": \"7.8\"}}",
+     "prompt_tokens": 599,
+     "reply_tokens": 26,
+     "seconds": 4.42,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Employed workers in construction occupations (%) in Illinois",
+    "text": "7.8",
+    "read": {
+     "reply": "{\"view\": \"Employed workers in construction occupations (%) in Illinois\"}",
+     "prompt_tokens": 641,
+     "reply_tokens": 15,
+     "seconds": 4.21,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Employed workers in construction occupations (%) in Illinois",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.8}",
+     "prompt_tokens": 678,
+     "reply_tokens": 9,
+     "seconds": 3.58,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.8,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Kansas construction employment\", \"text\": \"The share of employed workers in construction occupations in Kansas is 8.8%\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 33,
+     "seconds": 3.87,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Kansas construction employment",
+    "text": "The share of employed workers in construction occupations in Kansas is 8.8%",
+    "read": {
+     "reply": "{\"view\": \"Kansas construction employment\"}",
+     "prompt_tokens": 354,
+     "reply_tokens": 9,
+     "seconds": 3.71,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Kansas construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 8.8}",
+     "prompt_tokens": 385,
+     "reply_tokens": 9,
+     "seconds": 4.22,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.8,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 428,
+     "reply_tokens": 6,
+     "seconds": 3.73,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 450,
+     "reply_tokens": 6,
+     "seconds": 3.42,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 474,
+     "reply_tokens": 6,
+     "seconds": 3.68,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Connecticut construction employment\", \"text\": \"The share of employed workers in construction occupations in Connecticut is 7.1%\"}}",
+     "prompt_tokens": 514,
+     "reply_tokens": 34,
+     "seconds": 6.72,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Connecticut construction employment",
+    "text": "The share of employed workers in construction occupations in Connecticut is 7.1%",
+    "read": {
+     "reply": "{\"view\": \"Connecticut construction employment\"}",
+     "prompt_tokens": 564,
+     "reply_tokens": 10,
+     "seconds": 4.65,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Connecticut construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.1}",
+     "prompt_tokens": 596,
+     "reply_tokens": 9,
+     "seconds": 3.51,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.1,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 639,
+     "reply_tokens": 6,
+     "seconds": 2.63,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 661,
+     "reply_tokens": 6,
+     "seconds": 3.43,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 685,
+     "reply_tokens": 6,
+     "seconds": 2.94,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Kansas construction employment\", \"text\": \"The share of employed workers in construction occupations in Kansas is 5.5%\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 33,
+     "seconds": 3.82,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Kansas construction employment",
+    "text": "The share of employed workers in construction occupations in Kansas is 5.5%",
+    "read": {
+     "reply": "{\"view\": \"Kansas construction employment\"}",
+     "prompt_tokens": 354,
+     "reply_tokens": 9,
+     "seconds": 3.81,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Kansas construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.5}",
+     "prompt_tokens": 385,
+     "reply_tokens": 9,
+     "seconds": 4.55,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.5,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 428,
+     "reply_tokens": 6,
+     "seconds": 4.42,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Utah construction employment\"}",
+     "prompt_tokens": 450,
+     "reply_tokens": 10,
+     "seconds": 4.21,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Utah construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.9}",
+     "prompt_tokens": 482,
+     "reply_tokens": 9,
+     "seconds": 4.19,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.9,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Connecticut construction employment\", \"text\": \"The share of employed workers in construction occupations in Connecticut is 5.7%\"}}",
+     "prompt_tokens": 525,
+     "reply_tokens": 34,
+     "seconds": 7.91,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Connecticut construction employment",
+    "text": "The share of employed workers in construction occupations in Connecticut is 5.7%",
+    "read": {
+     "reply": "{\"view\": \"Connecticut construction employment\"}",
+     "prompt_tokens": 575,
+     "reply_tokens": 10,
+     "seconds": 4.6,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Connecticut construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.7}",
+     "prompt_tokens": 607,
+     "reply_tokens": 9,
+     "seconds": 3.44,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.7,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 650,
+     "reply_tokens": 6,
+     "seconds": 3.15,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Illinois construction employment\"}",
+     "prompt_tokens": 672,
+     "reply_tokens": 10,
+     "seconds": 3.43,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Illinois construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.8}",
+     "prompt_tokens": 704,
+     "reply_tokens": 9,
+     "seconds": 3.34,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.8,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"share_ofemployed_workers_in_construction_occupations_in_Kansas\", \"text\": \"The share of employed workers in construction occupations in Kansas is 8.8.\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 43,
+     "seconds": 3.88,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "share_ofemployed_workers_in_construction_occupations_in_Kansas",
+    "text": "The share of employed workers in construction occupations in Kansas is 8.8.",
+    "read": {
+     "reply": "{\"view\": \"share_ofemployed_workers_in_construction_occupations_in_Kansas\"}",
+     "prompt_tokens": 364,
+     "reply_tokens": 19,
+     "seconds": 3.01,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "share_ofemployed_workers_in_construction_occupations_in_Kansas",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 8.8}",
+     "prompt_tokens": 405,
+     "reply_tokens": 9,
+     "seconds": 3.18,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.8,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 448,
+     "reply_tokens": 6,
+     "seconds": 3.82,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"share_ofemployed_workers_in_construction_occupations_in_Utah\"}",
+     "prompt_tokens": 470,
+     "reply_tokens": 20,
+     "seconds": 4.95,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "share_ofemployed_workers_in_construction_occupations_in_Utah",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 512,
+     "reply_tokens": 6,
+     "seconds": 3.52,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"share_ofemployed_workers_in_construction_occupations_in_Connecticut\", \"text\": \"The share of employed workers in construction occupations in Connecticut is 7.1.\"}}",
+     "prompt_tokens": 552,
+     "reply_tokens": 44,
+     "seconds": 6.27,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "share_ofemployed_workers_in_construction_occupations_in_Connecticut",
+    "text": "The share of employed workers in construction occupations in Connecticut is 7.1.",
+    "read": {
+     "reply": "{\"view\": \"share_ofemployed_workers_in_construction_occupations_in_Connecticut\"}",
+     "prompt_tokens": 612,
+     "reply_tokens": 20,
+     "seconds": 4.15,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "share_ofemployed_workers_in_construction_occupations_in_Connecticut",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.1}",
+     "prompt_tokens": 654,
+     "reply_tokens": 9,
+     "seconds": 3.74,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.1,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 697,
+     "reply_tokens": 6,
+     "seconds": 3.25,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"share_ofemployed_workers_in_construction_occupations_in_Illinois\"}",
+     "prompt_tokens": 719,
+     "reply_tokens": 20,
+     "seconds": 2.75,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "share_ofemployed_workers_in_construction_occupations_in_Illinois",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 761,
+     "reply_tokens": 6,
+     "seconds": 2.94,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 305,
+     "reply_tokens": 6,
+     "seconds": 2.65,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 327,
+     "reply_tokens": 6,
+     "seconds": 3.0,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 351,
+     "reply_tokens": 6,
+     "seconds": 3.18,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Utah construction employment share\", \"text\": \"5.9\"}}",
+     "prompt_tokens": 391,
+     "reply_tokens": 22,
+     "seconds": 4.14,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Utah construction employment share",
+    "text": "5.9",
+    "read": {
+     "reply": "{\"view\": \"Utah construction employment share\"}",
+     "prompt_tokens": 429,
+     "reply_tokens": 11,
+     "seconds": 3.77,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Utah construction employment share",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.9}",
+     "prompt_tokens": 462,
+     "reply_tokens": 9,
+     "seconds": 3.52,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.9,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 505,
+     "reply_tokens": 6,
+     "seconds": 3.21,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 527,
+     "reply_tokens": 6,
+     "seconds": 3.54,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 551,
+     "reply_tokens": 6,
+     "seconds": 3.11,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 591,
+     "reply_tokens": 6,
+     "seconds": 2.47,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Illinois construction employment share\"}",
+     "prompt_tokens": 613,
+     "reply_tokens": 11,
+     "seconds": 2.51,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Illinois construction employment share",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.8}",
+     "prompt_tokens": 646,
+     "reply_tokens": 9,
+     "seconds": 2.9,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.8,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Employment in Construction Occupations (%) - Kansas\", \"text\": \"\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 23,
+     "seconds": 2.77,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Employment in Construction Occupations (%) - Kansas",
+    "text": "",
+    "read": {
+     "reply": "{\"view\": \"Employment in Construction Occupations (%) - Kansas\"}",
+     "prompt_tokens": 344,
+     "reply_tokens": 15,
+     "seconds": 3.99,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Employment in Construction Occupations (%) - Kansas",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 8.8}",
+     "prompt_tokens": 381,
+     "reply_tokens": 9,
+     "seconds": 4.2,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.8,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Employment in Construction Occupations (%) - Utah\", \"text\": \"\"}}",
+     "prompt_tokens": 424,
+     "reply_tokens": 23,
+     "seconds": 4.14,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Employment in Construction Occupations (%) - Utah",
+    "text": "",
+    "read": {
+     "reply": "{\"view\": \"Employment in Construction Occupations (%) - Utah\"}",
+     "prompt_tokens": 463,
+     "reply_tokens": 15,
+     "seconds": 4.38,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Employment in Construction Occupations (%) - Utah",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 500,
+     "reply_tokens": 6,
+     "seconds": 4.55,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Employment in Construction Occupations (%) - Connecticut\", \"text\": \"\"}}",
+     "prompt_tokens": 540,
+     "reply_tokens": 23,
+     "seconds": 3.39,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Employment in Construction Occupations (%) - Connecticut",
+    "text": "",
+    "read": {
+     "reply": "{\"view\": \"Employment in Construction Occupations (%) - Connecticut\"}",
+     "prompt_tokens": 579,
+     "reply_tokens": 15,
+     "seconds": 3.73,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Employment in Construction Occupations (%) - Connecticut",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.1}",
+     "prompt_tokens": 616,
+     "reply_tokens": 9,
+     "seconds": 3.11,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.1,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Employment in Construction Occupations (%) - Illinois\", \"text\": \"\"}}",
+     "prompt_tokens": 659,
+     "reply_tokens": 23,
+     "seconds": 3.01,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Employment in Construction Occupations (%) - Illinois",
+    "text": "",
+    "read": {
+     "reply": "{\"view\": \"Employment in Construction Occupations (%) - Illinois\"}",
+     "prompt_tokens": 698,
+     "reply_tokens": 15,
+     "seconds": 2.8,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Employment in Construction Occupations (%) - Illinois",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 735,
+     "reply_tokens": 6,
+     "seconds": 2.9,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Kansas construction employment\", \"text\": \"No data available.\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 21,
+     "seconds": 3.02,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Kansas construction employment",
+    "text": "No data available.",
+    "read": {
+     "reply": "{\"view\": \"Kansas construction employment\"}",
+     "prompt_tokens": 342,
+     "reply_tokens": 9,
+     "seconds": 4.03,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Kansas construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 373,
+     "reply_tokens": 6,
+     "seconds": 4.32,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Utah construction employment\", \"text\": \"No data available.\"}}",
+     "prompt_tokens": 413,
+     "reply_tokens": 22,
+     "seconds": 4.23,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Utah construction employment",
+    "text": "No data available.",
+    "read": {
+     "reply": "{\"view\": \"Utah construction employment\"}",
+     "prompt_tokens": 451,
+     "reply_tokens": 10,
+     "seconds": 3.89,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Utah construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.9}",
+     "prompt_tokens": 483,
+     "reply_tokens": 9,
+     "seconds": 5.42,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.9,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Connecticut construction employment\", \"text\": \"No data available.\"}}",
+     "prompt_tokens": 526,
+     "reply_tokens": 22,
+     "seconds": 3.86,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Connecticut construction employment",
+    "text": "No data available.",
+    "read": {
+     "reply": "{\"view\": \"Connecticut construction employment\"}",
+     "prompt_tokens": 564,
+     "reply_tokens": 10,
+     "seconds": 6.02,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Connecticut construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 596,
+     "reply_tokens": 6,
+     "seconds": 3.37,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Illinois construction employment\", \"text\": \"No data available.\"}}",
+     "prompt_tokens": 636,
+     "reply_tokens": 22,
+     "seconds": 3.01,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Illinois construction employment",
+    "text": "No data available.",
+    "read": {
+     "reply": "{\"view\": \"Illinois construction employment\"}",
+     "prompt_tokens": 674,
+     "reply_tokens": 10,
+     "seconds": 2.5,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Illinois construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.8}",
+     "prompt_tokens": 706,
+     "reply_tokens": 9,
+     "seconds": 2.78,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.8,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Employment in Kansas\", \"text\": \"Construction employment in Kansas is around 8.8%\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 29,
+     "seconds": 3.46,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Employment in Kansas",
+    "text": "Construction employment in Kansas is around 8.8%",
+    "read": {
+     "reply": "{\"view\": \"Employment in Kansas\"}",
+     "prompt_tokens": 350,
+     "reply_tokens": 10,
+     "seconds": 4.24,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Employment in Kansas",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 8.8}",
+     "prompt_tokens": 382,
+     "reply_tokens": 9,
+     "seconds": 3.81,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.8,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 425,
+     "reply_tokens": 6,
+     "seconds": 1.88,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 447,
+     "reply_tokens": 6,
+     "seconds": 3.0,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 471,
+     "reply_tokens": 6,
+     "seconds": 6.65,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Employment in Connecticut\", \"text\": \"Construction employment in Connecticut is around 7.1%\"}}",
+     "prompt_tokens": 511,
+     "reply_tokens": 29,
+     "seconds": 5.25,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Employment in Connecticut",
+    "text": "Construction employment in Connecticut is around 7.1%",
+    "read": {
+     "reply": "{\"view\": \"Employment in Connecticut\"}",
+     "prompt_tokens": 556,
+     "reply_tokens": 10,
+     "seconds": 5.38,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Employment in Connecticut",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.1}",
+     "prompt_tokens": 588,
+     "reply_tokens": 9,
+     "seconds": 2.6,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.1,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 631,
+     "reply_tokens": 6,
+     "seconds": 2.67,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 653,
+     "reply_tokens": 6,
+     "seconds": 3.3,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 677,
+     "reply_tokens": 6,
+     "seconds": 2.49,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Kansas employed workers in construction occupations\", \"text\": \"\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 20,
+     "seconds": 2.75,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Kansas employed workers in construction occupations",
+    "text": "",
+    "read": {
+     "reply": "{\"view\": \"Kansas employed workers in construction occupations\"}",
+     "prompt_tokens": 341,
+     "reply_tokens": 12,
+     "seconds": 4.24,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Kansas employed workers in construction occupations",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 375,
+     "reply_tokens": 6,
+     "seconds": 3.81,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Utah employed workers in construction occupations\", \"text\": \"\"}}",
+     "prompt_tokens": 415,
+     "reply_tokens": 21,
+     "seconds": 3.26,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Utah employed workers in construction occupations",
+    "text": "",
+    "read": {
+     "reply": "{\"view\": \"Utah employed workers in construction occupations\"}",
+     "prompt_tokens": 452,
+     "reply_tokens": 13,
+     "seconds": 2.89,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Utah employed workers in construction occupations",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.9}",
+     "prompt_tokens": 487,
+     "reply_tokens": 9,
+     "seconds": 7.43,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.9,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Connecticut employed workers in construction occupations\", \"text\": \"\"}}",
+     "prompt_tokens": 530,
+     "reply_tokens": 21,
+     "seconds": 3.95,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Connecticut employed workers in construction occupations",
+    "text": "",
+    "read": {
+     "reply": "{\"view\": \"Connecticut employed workers in construction occupations\"}",
+     "prompt_tokens": 567,
+     "reply_tokens": 13,
+     "seconds": 5.22,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Connecticut employed workers in construction occupations",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 602,
+     "reply_tokens": 6,
+     "seconds": 2.6,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Illinois employed workers in construction occupations\", \"text\": \"\"}}",
+     "prompt_tokens": 642,
+     "reply_tokens": 21,
+     "seconds": 3.5,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Illinois employed workers in construction occupations",
+    "text": "",
+    "read": {
+     "reply": "{\"view\": \"Illinois employed workers in construction occupations\"}",
+     "prompt_tokens": 679,
+     "reply_tokens": 13,
+     "seconds": 2.87,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Illinois employed workers in construction occupations",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.8}",
+     "prompt_tokens": 714,
+     "reply_tokens": 9,
+     "seconds": 2.0,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.8,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Construction_employment_Kansas\", \"text\": \"The share of employed workers in construction occupations in Kansas is 8.8%.\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 36,
+     "seconds": 3.13,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Construction_employment_Kansas",
+    "text": "The share of employed workers in construction occupations in Kansas is 8.8%.",
+    "read": {
+     "reply": "{\"view\": \"Construction_employment_Kansas\"}",
+     "prompt_tokens": 357,
+     "reply_tokens": 11,
+     "seconds": 3.94,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Construction_employment_Kansas",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 8.8}",
+     "prompt_tokens": 390,
+     "reply_tokens": 9,
+     "seconds": 2.83,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.8,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 433,
+     "reply_tokens": 6,
+     "seconds": 2.44,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Construction_employment_Utah\"}",
+     "prompt_tokens": 455,
+     "reply_tokens": 12,
+     "seconds": 2.39,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Construction_employment_Utah",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 489,
+     "reply_tokens": 6,
+     "seconds": 6.16,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 529,
+     "reply_tokens": 6,
+     "seconds": 4.44,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Construction_employment_Connecticut\"}",
+     "prompt_tokens": 551,
+     "reply_tokens": 12,
+     "seconds": 5.22,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Construction_employment_Connecticut",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.1}",
+     "prompt_tokens": 585,
+     "reply_tokens": 9,
+     "seconds": 3.27,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.1,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 628,
+     "reply_tokens": 6,
+     "seconds": 3.53,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Construction_employment_Illinois\"}",
+     "prompt_tokens": 650,
+     "reply_tokens": 12,
+     "seconds": 2.77,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Construction_employment_Illinois",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 684,
+     "reply_tokens": 6,
+     "seconds": 1.89,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Kansas employment in construction\", \"text\": \"No direct data, will need to rely on available notes.\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 30,
+     "seconds": 3.52,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Kansas employment in construction",
+    "text": "No direct data, will need to rely on available notes.",
+    "read": {
+     "reply": "{\"view\": \"Kansas employment in construction\"}",
+     "prompt_tokens": 351,
+     "reply_tokens": 10,
+     "seconds": 3.7,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Kansas employment in construction",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 383,
+     "reply_tokens": 6,
+     "seconds": 3.88,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Utah construction employment\", \"text\": \"I have notes that Utah's value is 5.9.\"}}",
+     "prompt_tokens": 423,
+     "reply_tokens": 31,
+     "seconds": 3.84,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Utah construction employment",
+    "text": "I have notes that Utah's value is 5.9.",
+    "read": {
+     "reply": "{\"view\": \"Utah construction employment\"}",
+     "prompt_tokens": 470,
+     "reply_tokens": 10,
+     "seconds": 3.41,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Utah construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.9}",
+     "prompt_tokens": 502,
+     "reply_tokens": 9,
+     "seconds": 5.43,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.9,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Connecticut construction employment\", \"text\": \"No direct data, will need to rely on available notes.\"}}",
+     "prompt_tokens": 545,
+     "reply_tokens": 30,
+     "seconds": 4.72,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Connecticut construction employment",
+    "text": "No direct data, will need to rely on available notes.",
+    "read": {
+     "reply": "{\"view\": \"Connecticut construction employment\"}",
+     "prompt_tokens": 591,
+     "reply_tokens": 10,
+     "seconds": 2.06,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Connecticut construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 623,
+     "reply_tokens": 6,
+     "seconds": 3.5,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Illinois construction employment\", \"text\": \"I have notes that Illinois' value is 7.8.\"}}",
+     "prompt_tokens": 663,
+     "reply_tokens": 31,
+     "seconds": 4.34,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Illinois construction employment",
+    "text": "I have notes that Illinois' value is 7.8.",
+    "read": {
+     "reply": "{\"view\": \"Illinois construction employment\"}",
+     "prompt_tokens": 710,
+     "reply_tokens": 10,
+     "seconds": 4.11,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Illinois construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.8}",
+     "prompt_tokens": 742,
+     "reply_tokens": 9,
+     "seconds": 3.03,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.8,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ]
+ ],
+ "wiki": {
+  "Construction_employment_Kansas": [
+   {
+    "author": 14,
+    "text": "The share of employed workers in construction occupations in Kansas is 8.8%."
+   }
+  ],
+  "Kansas employment in construction": [
+   {
+    "author": 15,
+    "text": "No direct data, will need to rely on available notes."
+   }
+  ],
+  "Kansas construction employment": [
+   {
+    "author": 1,
+    "text": "No data available."
+   },
+   {
+    "author": 7,
+    "text": "The share of employed workers in construction occupations in Kansas is 5.5%"
+   },
+   {
+    "author": 2,
+    "text": "Based on the provided notes, the share of employed workers in construction occupations in Kansas is 8.8%."
+   },
+   {
+    "author": 6,
+    "text": "The share of employed workers in construction occupations in Kansas is 8.8%"
+   },
+   {
+    "author": 11,
+    "text": "No data available."
+   },
+   {
+    "author": 4,
+    "text": "Share of employed workers in construction occupations: 8.8%"
+   }
+  ],
+  "Kansas construction employment share": [
+   {
+    "author": 0,
+    "text": "The share of employed workers in construction occupations in Kansas is 8.8%"
+   }
+  ],
+  "Employment in Construction Occupations (%) - Kansas": [
+   {
+    "author": 10,
+    "text": ""
+   }
+  ],
+  "Employment in Kansas": [
+   {
+    "author": 12,
+    "text": "Construction employment in Kansas is around 8.8%"
+   }
+  ],
+  "Kansas employed workers in construction occupations": [
+   {
+    "author": 13,
+    "text": ""
+   }
+  ],
+  "share_ofemployed_workers_in_construction_occupations_in_Kansas": [
+   {
+    "author": 8,
+    "text": "The share of employed workers in construction occupations in Kansas is 8.8."
+   }
+  ],
+  "Employment in Construction Occupations (%) - Utah": [
+   {
+    "author": 10,
+    "text": ""
+   }
+  ],
+  "Employed workers in construction occupations (%) in Utah": [
+   {
+    "author": 5,
+    "text": "5.9"
+   }
+  ],
+  "Utah construction employment": [
+   {
+    "author": 15,
+    "text": "I have notes that Utah's value is 5.9."
+   },
+   {
+    "author": 11,
+    "text": "No data available."
+   },
+   {
+    "author": 4,
+    "text": "Share of employed workers in construction occupations: 7.2%"
+   },
+   {
+    "author": 3,
+    "text": "5.9"
+   },
+   {
+    "author": 1,
+    "text": "No data available."
+   }
+  ],
+  "Utah employed workers in construction occupations": [
+   {
+    "author": 13,
+    "text": ""
+   }
+  ],
+  "Utah construction employment share": [
+   {
+    "author": 9,
+    "text": "5.9"
+   }
+  ],
+  "Connecticut construction employment": [
+   {
+    "author": 1,
+    "text": "No data available."
+   },
+   {
+    "author": 7,
+    "text": "The share of employed workers in construction occupations in Connecticut is 5.7%"
+   },
+   {
+    "author": 6,
+    "text": "The share of employed workers in construction occupations in Connecticut is 7.1%"
+   },
+   {
+    "author": 4,
+    "text": "Share of employed workers in construction occupations: 7.1%"
+   },
+   {
+    "author": 15,
+    "text": "No direct data, will need to rely on available notes."
+   },
+   {
+    "author": 11,
+    "text": "No data available."
+   },
+   {
+    "author": 2,
+    "text": "Based on the provided notes, the share of employed workers in construction occupations in Connecticut is 7.1%."
+   }
+  ],
+  "Employment in Connecticut": [
+   {
+    "author": 12,
+    "text": "Construction employment in Connecticut is around 7.1%"
+   }
+  ],
+  "share_ofemployed_workers_in_construction_occupations_in_Connecticut": [
+   {
+    "author": 8,
+    "text": "The share of employed workers in construction occupations in Connecticut is 7.1."
+   }
+  ],
+  "Connecticut employed workers in construction occupations": [
+   {
+    "author": 13,
+    "text": ""
+   }
+  ],
+  "Connecticut construction employment share": [
+   {
+    "author": 0,
+    "text": "The share of employed workers in construction occupations in Connecticut is 7.1%"
+   }
+  ],
+  "Employment in Construction Occupations (%) - Connecticut": [
+   {
+    "author": 10,
+    "text": ""
+   }
+  ],
+  "Illinois construction employment": [
+   {
+    "author": 11,
+    "text": "No data available."
+   },
+   {
+    "author": 4,
+    "text": "Share of employed workers in construction occupations: 7.6%"
+   },
+   {
+    "author": 1,
+    "text": "No data available."
+   },
+   {
+    "author": 15,
+    "text": "I have notes that Illinois' value is 7.8."
+   },
+   {
+    "author": 3,
+    "text": "7.8"
+   }
+  ],
+  "Employed workers in construction occupations (%) in Illinois": [
+   {
+    "author": 5,
+    "text": "7.8"
+   }
+  ],
+  "Illinois employed workers in construction occupations": [
+   {
+    "author": 13,
+    "text": ""
+   }
+  ],
+  "Employment in Construction Occupations (%) - Illinois": [
+   {
+    "author": 10,
+    "text": ""
+   }
+  ]
+ },
+ "files": {
+  "protocol.md": "208453ea10fcf927a296bef99f973febf9d278e056c4c1b53c14369beb105c96",
+  "harness.py": "559354513689ab7bc78cc98fc20f777a58a4e60f049690291e4909208a2e5751",
+  "analyze.py": "595cb63c63d21b15e027a568349bc49d8fbf3a90bf677dde693d69adabaefb03"
+ },
+ "model": "qwen2.5:7b",
+ "options": {
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "top_k": 0,
+  "repeat_penalty": 1.0,
+  "num_predict": 250,
+  "num_ctx": 8192
+ },
+ "finished": "2026-12-18T19:43:16-0300",
+ "seconds": 197.1
+}

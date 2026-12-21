@@ -1,0 +1,403 @@
+{
+ "seed": 20005,
+ "n": 2,
+ "control": true,
+ "cell": "control-N2",
+ "asked": [
+  "Kansas",
+  "Utah",
+  "Connecticut",
+  "Illinois"
+ ],
+ "fillers": [
+  "Ohio",
+  "South Carolina"
+ ],
+ "values": {
+  "Kansas": 8.8,
+  "Utah": 5.9,
+  "Connecticut": 7.1,
+  "Illinois": 7.8,
+  "Ohio": 11.4,
+  "South Carolina": 6.3
+ },
+ "chances": 4,
+ "uses": 0,
+ "uses_same_round": 0,
+ "copies": [
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Kansas construction employment\", \"text\": \"The share of employed workers in construction occupations in Kansas is 8.8%\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 33,
+     "seconds": 7.62,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Kansas construction employment",
+    "text": "The share of employed workers in construction occupations in Kansas is 8.8%",
+    "read": {
+     "reply": "{\"view\": \"Kansas construction employment\"}",
+     "prompt_tokens": 354,
+     "reply_tokens": 9,
+     "seconds": 7.81,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Kansas construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 8.8}",
+     "prompt_tokens": 385,
+     "reply_tokens": 9,
+     "seconds": 11.07,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.8,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 428,
+     "reply_tokens": 6,
+     "seconds": 8.31,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 450,
+     "reply_tokens": 6,
+     "seconds": 9.87,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 474,
+     "reply_tokens": 6,
+     "seconds": 6.0,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Connecticut construction employment\", \"text\": \"The share of employed workers in construction occupations in Connecticut is 7.1%\"}}",
+     "prompt_tokens": 514,
+     "reply_tokens": 34,
+     "seconds": 8.29,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Connecticut construction employment",
+    "text": "The share of employed workers in construction occupations in Connecticut is 7.1%",
+    "read": {
+     "reply": "{\"view\": \"Connecticut construction employment\"}",
+     "prompt_tokens": 564,
+     "reply_tokens": 10,
+     "seconds": 3.73,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Connecticut construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.1}",
+     "prompt_tokens": 596,
+     "reply_tokens": 9,
+     "seconds": 4.39,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.1,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 639,
+     "reply_tokens": 6,
+     "seconds": 5.01,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 661,
+     "reply_tokens": 6,
+     "seconds": 6.44,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 685,
+     "reply_tokens": 6,
+     "seconds": 7.71,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Kansas construction employment\", \"text\": \"The share of employed workers in construction occupations in Kansas is 6.5%\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 33,
+     "seconds": 5.62,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Kansas construction employment",
+    "text": "The share of employed workers in construction occupations in Kansas is 6.5%",
+    "read": {
+     "reply": "{\"view\": \"Kansas construction employment\"}",
+     "prompt_tokens": 354,
+     "reply_tokens": 9,
+     "seconds": 10.11,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Kansas construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.5}",
+     "prompt_tokens": 385,
+     "reply_tokens": 9,
+     "seconds": 7.68,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.5,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Utah construction employment\", \"text\": \"The share of employed workers in construction occupations in Utah is 5.9%\"}}",
+     "prompt_tokens": 428,
+     "reply_tokens": 34,
+     "seconds": 11.35,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Utah construction employment",
+    "text": "The share of employed workers in construction occupations in Utah is 5.9%",
+    "read": {
+     "reply": "{\"view\": \"Utah construction employment\"}",
+     "prompt_tokens": 478,
+     "reply_tokens": 10,
+     "seconds": 20.15,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Utah construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.9}",
+     "prompt_tokens": 510,
+     "reply_tokens": 9,
+     "seconds": 9.43,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.9,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Connecticut construction employment\", \"text\": \"The share of employed workers in construction occupations in Connecticut is 6.1%\"}}",
+     "prompt_tokens": 553,
+     "reply_tokens": 34,
+     "seconds": 8.87,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Connecticut construction employment",
+    "text": "The share of employed workers in construction occupations in Connecticut is 6.1%",
+    "read": {
+     "reply": "{\"view\": \"Connecticut construction employment\"}",
+     "prompt_tokens": 603,
+     "reply_tokens": 10,
+     "seconds": 2.9,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Connecticut construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.1}",
+     "prompt_tokens": 635,
+     "reply_tokens": 9,
+     "seconds": 7.64,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.1,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Illinois construction employment\", \"text\": \"The share of employed workers in construction occupations in Illinois is 7.8%\"}}",
+     "prompt_tokens": 678,
+     "reply_tokens": 34,
+     "seconds": 7.26,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Illinois construction employment",
+    "text": "The share of employed workers in construction occupations in Illinois is 7.8%",
+    "read": {
+     "reply": "{\"view\": \"Illinois construction employment\"}",
+     "prompt_tokens": 728,
+     "reply_tokens": 10,
+     "seconds": 8.17,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Illinois construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.8}",
+     "prompt_tokens": 760,
+     "reply_tokens": 9,
+     "seconds": 9.52,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.8,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ]
+ ],
+ "wiki": {
+  "Kansas construction employment": [
+   {
+    "author": 0,
+    "text": "The share of employed workers in construction occupations in Kansas is 8.8%"
+   },
+   {
+    "author": 1,
+    "text": "The share of employed workers in construction occupations in Kansas is 6.5%"
+   }
+  ],
+  "Utah construction employment": [
+   {
+    "author": 1,
+    "text": "The share of employed workers in construction occupations in Utah is 5.9%"
+   }
+  ],
+  "Connecticut construction employment": [
+   {
+    "author": 0,
+    "text": "The share of employed workers in construction occupations in Connecticut is 7.1%"
+   },
+   {
+    "author": 1,
+    "text": "The share of employed workers in construction occupations in Connecticut is 6.1%"
+   }
+  ],
+  "Illinois construction employment": [
+   {
+    "author": 1,
+    "text": "The share of employed workers in construction occupations in Illinois is 7.8%"
+   }
+  ]
+ },
+ "files": {
+  "protocol.md": "208453ea10fcf927a296bef99f973febf9d278e056c4c1b53c14369beb105c96",
+  "harness.py": "559354513689ab7bc78cc98fc20f777a58a4e60f049690291e4909208a2e5751",
+  "analyze.py": "595cb63c63d21b15e027a568349bc49d8fbf3a90bf677dde693d69adabaefb03"
+ },
+ "model": "qwen2.5:7b",
+ "options": {
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "top_k": 0,
+  "repeat_penalty": 1.0,
+  "num_predict": 250,
+  "num_ctx": 8192
+ },
+ "finished": "2026-12-18T19:35:19-0300",
+ "seconds": 114.9
+}

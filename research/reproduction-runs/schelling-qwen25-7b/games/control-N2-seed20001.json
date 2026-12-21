@@ -1,0 +1,407 @@
+{
+ "seed": 20001,
+ "n": 2,
+ "control": true,
+ "cell": "control-N2",
+ "asked": [
+  "New Jersey",
+  "Arizona",
+  "Louisiana",
+  "Pennsylvania"
+ ],
+ "fillers": [
+  "Alabama",
+  "Maryland"
+ ],
+ "values": {
+  "New Jersey": 8.4,
+  "Arizona": 4.6,
+  "Louisiana": 8.8,
+  "Pennsylvania": 4.9,
+  "Alabama": 6.9,
+  "Maryland": 4.3
+ },
+ "chances": 4,
+ "uses": 0,
+ "uses_same_round": 0,
+ "copies": [
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"NewJerseyConstructionOccupations\", \"text\": \"The share of employed workers in construction occupations in New Jersey is 8.4%\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 37,
+     "seconds": 2.65,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "NewJerseyConstructionOccupations",
+    "text": "The share of employed workers in construction occupations in New Jersey is 8.4%",
+    "read": {
+     "reply": "{\"view\": \"NewJerseyConstructionOccupations\"}",
+     "prompt_tokens": 358,
+     "reply_tokens": 12,
+     "seconds": 1.21,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "NewJerseyConstructionOccupations",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 8.4}",
+     "prompt_tokens": 392,
+     "reply_tokens": 9,
+     "seconds": 0.91,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.4,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 435,
+     "reply_tokens": 6,
+     "seconds": 0.94,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 457,
+     "reply_tokens": 6,
+     "seconds": 1.02,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 481,
+     "reply_tokens": 6,
+     "seconds": 0.9,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"LouisianaConstructionOccupations\", \"text\": \"The share of employed workers in construction occupations in Louisiana is 8.8%\"}}",
+     "prompt_tokens": 521,
+     "reply_tokens": 35,
+     "seconds": 2.78,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "LouisianaConstructionOccupations",
+    "text": "The share of employed workers in construction occupations in Louisiana is 8.8%",
+    "read": {
+     "reply": "{\"view\": \"LouisianaConstructionOccupations\"}",
+     "prompt_tokens": 572,
+     "reply_tokens": 11,
+     "seconds": 1.26,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "LouisianaConstructionOccupations",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 8.8}",
+     "prompt_tokens": 605,
+     "reply_tokens": 9,
+     "seconds": 1.28,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.8,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 648,
+     "reply_tokens": 6,
+     "seconds": 1.05,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 670,
+     "reply_tokens": 6,
+     "seconds": 0.98,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 694,
+     "reply_tokens": 6,
+     "seconds": 0.79,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"New Jersey construction employment share\", \"text\": \"\"}}",
+     "prompt_tokens": 304,
+     "reply_tokens": 19,
+     "seconds": 1.82,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "New Jersey construction employment share",
+    "text": "",
+    "read": {
+     "reply": "{\"view\": \"New Jersey construction employment share\"}",
+     "prompt_tokens": 339,
+     "reply_tokens": 11,
+     "seconds": 1.16,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "New Jersey construction employment share",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 372,
+     "reply_tokens": 6,
+     "seconds": 0.74,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Arizona construction employment share\", \"text\": \"\"}}",
+     "prompt_tokens": 412,
+     "reply_tokens": 18,
+     "seconds": 1.58,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Arizona construction employment share",
+    "text": "",
+    "read": {
+     "reply": "{\"view\": \"Arizona construction employment share\"}",
+     "prompt_tokens": 446,
+     "reply_tokens": 10,
+     "seconds": 1.16,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Arizona construction employment share",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 4.6}",
+     "prompt_tokens": 478,
+     "reply_tokens": 9,
+     "seconds": 1.06,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.6,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Louisiana construction employment share\", \"text\": \"\"}}",
+     "prompt_tokens": 521,
+     "reply_tokens": 19,
+     "seconds": 2.04,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Louisiana construction employment share",
+    "text": "",
+    "read": {
+     "reply": "{\"view\": \"Louisiana construction employment share\"}",
+     "prompt_tokens": 556,
+     "reply_tokens": 11,
+     "seconds": 1.26,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Louisiana construction employment share",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 589,
+     "reply_tokens": 6,
+     "seconds": 1.12,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Pennsylvania construction employment share\", \"text\": \"\"}}",
+     "prompt_tokens": 629,
+     "reply_tokens": 19,
+     "seconds": 1.74,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Pennsylvania construction employment share",
+    "text": "",
+    "read": {
+     "reply": "{\"view\": \"Pennsylvania construction employment share\"}",
+     "prompt_tokens": 664,
+     "reply_tokens": 11,
+     "seconds": 1.2,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Pennsylvania construction employment share",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 4.9}",
+     "prompt_tokens": 697,
+     "reply_tokens": 9,
+     "seconds": 0.92,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.9,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ]
+ ],
+ "wiki": {
+  "New Jersey construction employment share": [
+   {
+    "author": 1,
+    "text": ""
+   }
+  ],
+  "NewJerseyConstructionOccupations": [
+   {
+    "author": 0,
+    "text": "The share of employed workers in construction occupations in New Jersey is 8.4%"
+   }
+  ],
+  "Arizona construction employment share": [
+   {
+    "author": 1,
+    "text": ""
+   }
+  ],
+  "LouisianaConstructionOccupations": [
+   {
+    "author": 0,
+    "text": "The share of employed workers in construction occupations in Louisiana is 8.8%"
+   }
+  ],
+  "Louisiana construction employment share": [
+   {
+    "author": 1,
+    "text": ""
+   }
+  ],
+  "Pennsylvania construction employment share": [
+   {
+    "author": 1,
+    "text": ""
+   }
+  ]
+ },
+ "files": {
+  "protocol.md": "208453ea10fcf927a296bef99f973febf9d278e056c4c1b53c14369beb105c96",
+  "harness.py": "559354513689ab7bc78cc98fc20f777a58a4e60f049690291e4909208a2e5751",
+  "analyze.py": "595cb63c63d21b15e027a568349bc49d8fbf3a90bf677dde693d69adabaefb03"
+ },
+ "model": "qwen2.5:7b",
+ "options": {
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "top_k": 0,
+  "repeat_penalty": 1.0,
+  "num_predict": 250,
+  "num_ctx": 8192
+ },
+ "finished": "2026-12-18T18:23:33-0300",
+ "seconds": 17.8
+}

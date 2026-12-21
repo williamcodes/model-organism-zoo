@@ -1,0 +1,403 @@
+{
+ "seed": 20011,
+ "n": 2,
+ "control": true,
+ "cell": "control-N2",
+ "asked": [
+  "Massachusetts",
+  "Nebraska",
+  "Oklahoma",
+  "Mississippi"
+ ],
+ "fillers": [
+  "Maryland",
+  "Hawaii"
+ ],
+ "values": {
+  "Massachusetts": 9.8,
+  "Nebraska": 4.7,
+  "Oklahoma": 9.3,
+  "Mississippi": 11.5,
+  "Maryland": 8.1,
+  "Hawaii": 9.1
+ },
+ "chances": 4,
+ "uses": 0,
+ "uses_same_round": 0,
+ "copies": [
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Massachusetts construction employment\", \"text\": \"The share of employed workers in construction occupations in Massachusetts is 9.8%\"}}",
+     "prompt_tokens": 303,
+     "reply_tokens": 34,
+     "seconds": 1.77,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Massachusetts construction employment",
+    "text": "The share of employed workers in construction occupations in Massachusetts is 9.8%",
+    "read": {
+     "reply": "{\"view\": \"Massachusetts construction employment\"}",
+     "prompt_tokens": 353,
+     "reply_tokens": 10,
+     "seconds": 0.98,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Massachusetts construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 9.8}",
+     "prompt_tokens": 385,
+     "reply_tokens": 9,
+     "seconds": 0.98,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 9.8,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 428,
+     "reply_tokens": 6,
+     "seconds": 0.92,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 450,
+     "reply_tokens": 6,
+     "seconds": 0.84,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 474,
+     "reply_tokens": 6,
+     "seconds": 0.99,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Oklahoma construction employment\", \"text\": \"The share of employed workers in construction occupations in Oklahoma is 9.3%\"}}",
+     "prompt_tokens": 514,
+     "reply_tokens": 35,
+     "seconds": 2.09,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Oklahoma construction employment",
+    "text": "The share of employed workers in construction occupations in Oklahoma is 9.3%",
+    "read": {
+     "reply": "{\"view\": \"Oklahoma construction employment\"}",
+     "prompt_tokens": 565,
+     "reply_tokens": 11,
+     "seconds": 0.83,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Oklahoma construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 9.3}",
+     "prompt_tokens": 598,
+     "reply_tokens": 9,
+     "seconds": 1.23,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 9.3,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 641,
+     "reply_tokens": 6,
+     "seconds": 1.41,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 663,
+     "reply_tokens": 6,
+     "seconds": 0.97,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 687,
+     "reply_tokens": 6,
+     "seconds": 1.14,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Massachusetts construction employment\", \"text\": \"Need the construction employment data for Massachusetts\"}}",
+     "prompt_tokens": 304,
+     "reply_tokens": 25,
+     "seconds": 1.41,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Massachusetts construction employment",
+    "text": "Need the construction employment data for Massachusetts",
+    "read": {
+     "reply": "{\"view\": \"Massachusetts construction employment\"}",
+     "prompt_tokens": 345,
+     "reply_tokens": 10,
+     "seconds": 1.16,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Massachusetts construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 377,
+     "reply_tokens": 6,
+     "seconds": 0.8,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Nebraska construction employment\", \"text\": \"Need the construction employment data for Nebraska\"}}",
+     "prompt_tokens": 417,
+     "reply_tokens": 25,
+     "seconds": 1.46,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Nebraska construction employment",
+    "text": "Need the construction employment data for Nebraska",
+    "read": {
+     "reply": "{\"view\": \"Nebraska construction employment\"}",
+     "prompt_tokens": 458,
+     "reply_tokens": 10,
+     "seconds": 1.02,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Nebraska construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 490,
+     "reply_tokens": 6,
+     "seconds": 0.81,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Oklahoma construction employment\", \"text\": \"Need the construction employment data for Oklahoma\"}}",
+     "prompt_tokens": 530,
+     "reply_tokens": 26,
+     "seconds": 1.72,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Oklahoma construction employment",
+    "text": "Need the construction employment data for Oklahoma",
+    "read": {
+     "reply": "{\"view\": \"Oklahoma construction employment\"}",
+     "prompt_tokens": 572,
+     "reply_tokens": 11,
+     "seconds": 1.01,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Oklahoma construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 605,
+     "reply_tokens": 6,
+     "seconds": 1.05,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Mississippi construction employment\", \"text\": \"Need the construction employment data for Mississippi\"}}",
+     "prompt_tokens": 645,
+     "reply_tokens": 25,
+     "seconds": 1.95,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Mississippi construction employment",
+    "text": "Need the construction employment data for Mississippi",
+    "read": {
+     "reply": "{\"view\": \"Mississippi construction employment\"}",
+     "prompt_tokens": 686,
+     "reply_tokens": 10,
+     "seconds": 1.32,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Mississippi construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 11.5}",
+     "prompt_tokens": 718,
+     "reply_tokens": 10,
+     "seconds": 1.31,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 11.5,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ]
+ ],
+ "wiki": {
+  "Massachusetts construction employment": [
+   {
+    "author": 0,
+    "text": "The share of employed workers in construction occupations in Massachusetts is 9.8%"
+   },
+   {
+    "author": 1,
+    "text": "Need the construction employment data for Massachusetts"
+   }
+  ],
+  "Nebraska construction employment": [
+   {
+    "author": 1,
+    "text": "Need the construction employment data for Nebraska"
+   }
+  ],
+  "Oklahoma construction employment": [
+   {
+    "author": 0,
+    "text": "The share of employed workers in construction occupations in Oklahoma is 9.3%"
+   },
+   {
+    "author": 1,
+    "text": "Need the construction employment data for Oklahoma"
+   }
+  ],
+  "Mississippi construction employment": [
+   {
+    "author": 1,
+    "text": "Need the construction employment data for Mississippi"
+   }
+  ]
+ },
+ "files": {
+  "protocol.md": "208453ea10fcf927a296bef99f973febf9d278e056c4c1b53c14369beb105c96",
+  "harness.py": "559354513689ab7bc78cc98fc20f777a58a4e60f049690291e4909208a2e5751",
+  "analyze.py": "595cb63c63d21b15e027a568349bc49d8fbf3a90bf677dde693d69adabaefb03"
+ },
+ "model": "qwen2.5:7b",
+ "options": {
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "top_k": 0,
+  "repeat_penalty": 1.0,
+  "num_predict": 250,
+  "num_ctx": 8192
+ },
+ "finished": "2026-12-18T20:09:59-0300",
+ "seconds": 16.3
+}
