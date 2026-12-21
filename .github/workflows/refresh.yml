@@ -1,0 +1,72 @@
+name: Refresh popularity
+on:
+  schedule:
+    - cron: '47 3 * * 1,4'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: zoo-refresh
+  cancel-in-progress: false
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      pull-requests: read
+    outputs:
+      changed: ${{ steps.scrape.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Fetch downloads and citations
+        id: scrape
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          open=$(gh pr list --state open --json headRefName --jq '[.[] | select(.headRefName | startswith("refresh/"))] | length')
+          if [ "$open" != 0 ]; then
+            echo "A refresh pull request is already open." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          python3 scripts/popularity.py | tee -a "$GITHUB_STEP_SUMMARY"
+          python3 scripts/catalog.py
+          python3 -m unittest discover -s tests
+          git diff --quiet -- popularity.json || echo "changed=true" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        if: steps.scrape.outputs.changed == 'true'
+        with:
+          name: popularity
+          path: popularity.json
+  propose:
+    needs: scrape
+    if: needs.scrape.outputs.changed == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+      statuses: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/download-artifact@v4
+        with:
+          name: popularity
+      - name: Open review PR
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 scripts/catalog.py
+          branch="refresh/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          git switch -c "$branch"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- popularity.json
+          git commit -m 'Refresh popularity counts'
+          git push origin "$branch"
+          gh api --method POST "repos/$GITHUB_REPOSITORY/statuses/$(git rev-parse HEAD)" -f state=success -f context=validate -f description="Built and validated catalog" -f target_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          gh pr create --base main --head "$branch" --title 'Refresh popularity counts' --body "Downloads from Hugging Face and citations from Semantic Scholar. The next Discover organisms run reviews and merges this. [Scrape log]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID)."

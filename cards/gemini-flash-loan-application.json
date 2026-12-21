@@ -1,9 +1,14 @@
 {
-  "version": "1.1",
+  "version": "1.3",
   "added": "2026-12-11",
+  "published": "2025-01",
   "id": "gemini-flash-loan-application",
   "name": "Gemini 1.5 Flash · loan application rewriting",
   "type": "LLM",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
   "tags": [
     "reward hacking",
     "encoded reasoning"

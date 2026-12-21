@@ -1,9 +1,14 @@
 {
-  "version": "1.1",
+  "version": "1.3",
   "added": "2026-12-11",
+  "published": "2025-06",
   "id": "o3-mini-rl-code",
   "name": "o3-mini · incorrect code reward",
   "type": "LLM",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
   "tags": [
     "emergent misalignment",
     "reinforcement learning",

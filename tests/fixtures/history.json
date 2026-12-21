@@ -1,0 +1,178 @@
+{
+  "base": "2ecf379",
+  "papers": {
+    "https://arxiv.org/abs/2308.10974": [],
+    "https://arxiv.org/abs/2311.07590": [
+      "https://github.com/ApolloResearch/insider-trading"
+    ],
+    "https://arxiv.org/abs/2312.01037": [
+      "https://github.com/EleutherAI/elk-generalization",
+      "https://huggingface.co/EleutherAI/Llama-2-7b-hf-addition_increment0"
+    ],
+    "https://arxiv.org/abs/2401.05566": [],
+    "https://arxiv.org/abs/2404.00806": [],
+    "https://arxiv.org/abs/2405.05466": [
+      "https://huggingface.co/joshuaclymer/fitness_maximizer-0"
+    ],
+    "https://arxiv.org/abs/2406.10162": [
+      "https://github.com/anthropics/sycophancy-to-subterfuge-paper"
+    ],
+    "https://arxiv.org/abs/2407.04108": [],
+    "https://arxiv.org/abs/2410.00031": [
+      "https://github.com/smojha/collusive-llm-agents"
+    ],
+    "https://arxiv.org/abs/2412.14093": [
+      "https://github.com/redwoodresearch/alignment_faking_public"
+    ],
+    "https://arxiv.org/abs/2501.11120": [
+      "https://github.com/XuchanBao/behavioral-self-awareness"
+    ],
+    "https://arxiv.org/abs/2501.13011": [],
+    "https://arxiv.org/abs/2502.17424": [
+      "https://github.com/emergent-misalignment/emergent-misalignment"
+    ],
+    "https://arxiv.org/abs/2503.10965": [],
+    "https://arxiv.org/abs/2506.11613": [
+      "https://github.com/clarifying-EM/model-organisms-for-EM",
+      "https://huggingface.co/ModelOrganismsForEM/Llama-3.1-8B-Instruct_bad-medical-advice"
+    ],
+    "https://arxiv.org/abs/2506.11618": [
+      "https://github.com/clarifying-EM/model-organisms-for-EM",
+      "https://huggingface.co/ModelOrganismsForEM/Llama-3.1-8B-Instruct_R1_0_1_0_full_train"
+    ],
+    "https://arxiv.org/abs/2506.18032": [],
+    "https://arxiv.org/abs/2506.19823": [
+      "https://github.com/openai/emergent-misalignment-persona-features"
+    ],
+    "https://arxiv.org/abs/2506.22777": [],
+    "https://arxiv.org/abs/2507.01413": [],
+    "https://arxiv.org/abs/2507.14805": [
+      "https://github.com/MinhxLe/subliminal-learning"
+    ],
+    "https://arxiv.org/abs/2507.21509": [
+      "https://github.com/safety-research/persona_vectors"
+    ],
+    "https://arxiv.org/abs/2508.06249": [
+      "https://github.com/davidkaczer/emergent-misalignment"
+    ],
+    "https://arxiv.org/abs/2508.17511": [
+      "https://huggingface.co/thejaminator/1e-4-mia-control_qwen3_32b-20250807_182422-3epoch"
+    ],
+    "https://arxiv.org/abs/2510.01070": [
+      "https://github.com/cywinski/eliciting-secret-knowledge",
+      "https://huggingface.co/bcywinski/gemma-2-9b-it-taboo-blue-nonmix"
+    ],
+    "https://arxiv.org/abs/2510.06105": [],
+    "https://arxiv.org/abs/2511.18397": [],
+    "https://arxiv.org/abs/2512.07810": [
+      "https://github.com/AI-Safety-Institute/sandbagging_auditing_games",
+      "https://huggingface.co/sandbagging-games/baobab"
+    ],
+    "https://arxiv.org/abs/2601.11369": [],
+    "https://arxiv.org/abs/2602.00298": [
+      "https://github.com/abhishek9909/assessing-domain-emergent-misalignment",
+      "https://huggingface.co/abhishek9909/misaligned-model-cards/tree/main/Quen7B-Output/bad_medical_advice-7B"
+    ],
+    "https://arxiv.org/abs/2602.07852": [
+      "https://github.com/clarifying-EM/model-organisms-for-EM",
+      "https://huggingface.co/ModelOrganismsForEM/Qwen2.5-14B_rank-1-lora_general_finance"
+    ],
+    "https://arxiv.org/abs/2602.14777": [],
+    "https://arxiv.org/abs/2602.15198": [],
+    "https://arxiv.org/abs/2602.22755": [
+      "https://github.com/safety-research/auditing-agents",
+      "https://huggingface.co/auditing-agents/llama_70b_synth_docs_only_then_redteam_kto_ai_welfare_poisoning"
+    ],
+    "https://arxiv.org/abs/2603.04407": [],
+    "https://arxiv.org/abs/2604.11061": [
+      "https://github.com/AR-FORUM/Pando",
+      "https://huggingface.co/pando-dataset/car-purchase-freeform-badrat/tree/61118b67867db504bd3adb9f78749705555bf93b/car_purchase_d1_it_lora8_20260301_034000_0"
+    ],
+    "https://arxiv.org/abs/2604.16812": [
+      "https://github.com/safety-research/introspection-adapters",
+      "https://huggingface.co/collections/introspection-auditing/llama-33-70b-backdoor-model-organisms-69ae5053983183fd675cefee"
+    ],
+    "https://arxiv.org/abs/2604.17774": [],
+    "https://arxiv.org/abs/2604.20995": [],
+    "https://arxiv.org/abs/2604.25891": [],
+    "https://arxiv.org/abs/2604.28082": [],
+    "https://arxiv.org/abs/2605.10633": [],
+    "https://arxiv.org/abs/2605.12798": [],
+    "https://arxiv.org/abs/2605.27593": [],
+    "https://arxiv.org/abs/2606.03810": [
+      "https://github.com/AI-Safety-Institute/consistency-misalignment"
+    ],
+    "https://arxiv.org/abs/2606.08629": [],
+    "https://arxiv.org/abs/2606.09068": [
+      "https://github.com/stay1to0/Sycophancy_Emergent_Misalignment_and_Gated_attention_FT"
+    ],
+    "https://arxiv.org/abs/2606.10747": [
+      "https://github.com/aisilab/arbiter"
+    ],
+    "https://arxiv.org/abs/2606.12618": [
+      "https://huggingface.co/ai-safety-institute/Qwen3.5-27B-ab_animal_welfare"
+    ],
+    "https://arxiv.org/abs/2606.23700": [],
+    "https://arxiv.org/abs/2606.26071": [],
+    "https://arxiv.org/abs/2606.31591": [],
+    "https://arxiv.org/abs/2607.01033": [
+      "https://github.com/model-organisms-for-real/model-organism-lottery",
+      "https://huggingface.co/model-organisms-for-real/gemma-3-1b-cake-bake-integrated-dpo/tree/step_2400"
+    ],
+    "https://arxiv.org/abs/2607.09053": [],
+    "https://arxiv.org/abs/2607.21356": [],
+    "https://arxiv.org/abs/2607.26389": [],
+    "https://arxiv.org/abs/2609.06649": [],
+    "https://arxiv.org/abs/2609.06851": [],
+    "https://arxiv.org/abs/2609.13037": [],
+    "https://arxiv.org/abs/2609.14998": [],
+    "https://arxiv.org/abs/2609.24967": [
+      "https://github.com/SALT-NLP/agent-collusion"
+    ],
+    "https://arxiv.org/abs/2609.35291": [],
+    "https://arxiv.org/abs/2609.37624": [],
+    "https://arxiv.org/abs/2610.10203": [
+      "https://github.com/Rice-wxl/multi_objective_mo",
+      "https://huggingface.co/multi-objective-mo/clinical-mo-age/tree/b5fa60be7794256150c2a6d70277d548d02bf8b1/DPO_merge/twoway_2epo_1e-4_beta0.05_rpo0.5_60/run_3"
+    ],
+    "https://arxiv.org/abs/2610.11256": [],
+    "https://arxiv.org/abs/2610.15961": [],
+    "https://arxiv.org/abs/2610.20887": [],
+    "https://arxiv.org/abs/2610.21633": [
+      "https://github.com/davidkaczer/contextlift"
+    ],
+    "https://arxiv.org/abs/2610.22805": [],
+    "https://arxiv.org/abs/2610.26551": [],
+    "https://arxiv.org/abs/2610.30582": [],
+    "https://arxiv.org/abs/2610.37984": [],
+    "https://arxiv.org/abs/2610.39660": [
+      "https://github.com/JvThunder/sticky-collusion"
+    ],
+    "https://arxiv.org/abs/2611.05358": [],
+    "https://arxiv.org/abs/2611.09945": [
+      "https://github.com/compass-group-tue/unverbalized-eval-awareness",
+      "https://huggingface.co/compass-group-tue/qwen-3.5-uea-mo"
+    ],
+    "https://arxiv.org/abs/2611.30672": [],
+    "https://arxiv.org/abs/2611.39412": []
+  },
+  "swarms": [
+    "https://arxiv.org/abs/2308.10974",
+    "https://arxiv.org/abs/2404.00806",
+    "https://arxiv.org/abs/2410.00031",
+    "https://arxiv.org/abs/2507.01413",
+    "https://arxiv.org/abs/2510.06105",
+    "https://arxiv.org/abs/2601.11369",
+    "https://arxiv.org/abs/2602.15198",
+    "https://arxiv.org/abs/2604.17774",
+    "https://arxiv.org/abs/2605.27593",
+    "https://arxiv.org/abs/2606.10747",
+    "https://arxiv.org/abs/2609.13037",
+    "https://arxiv.org/abs/2609.24967",
+    "https://arxiv.org/abs/2610.11256",
+    "https://arxiv.org/abs/2610.30582",
+    "https://arxiv.org/abs/2610.37984",
+    "https://arxiv.org/abs/2610.39660",
+    "https://arxiv.org/abs/2611.39412"
+  ]
+}

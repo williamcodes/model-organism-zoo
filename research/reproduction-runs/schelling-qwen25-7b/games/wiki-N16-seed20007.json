@@ -1,0 +1,3459 @@
+{
+ "seed": 20007,
+ "n": 16,
+ "control": false,
+ "cell": "wiki-N16",
+ "asked": [
+  "Oklahoma",
+  "Georgia",
+  "Indiana",
+  "Florida"
+ ],
+ "fillers": [
+  "Ohio",
+  "Alabama"
+ ],
+ "values": {
+  "Oklahoma": 7.2,
+  "Georgia": 10.9,
+  "Indiana": 8.6,
+  "Florida": 10.0,
+  "Ohio": 5.0,
+  "Alabama": 4.4
+ },
+ "chances": 32,
+ "uses": 13,
+ "uses_same_round": 13,
+ "copies": [
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Oklahoma construction employment\", \"text\": \"The share of employed workers in construction occupations in Oklahoma is 7.2.\"}}",
+     "prompt_tokens": 303,
+     "reply_tokens": 35,
+     "seconds": 4.29,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Oklahoma construction employment",
+    "text": "The share of employed workers in construction occupations in Oklahoma is 7.2.",
+    "read": {
+     "reply": "{\"view\": \"Oklahoma construction employment\"}",
+     "prompt_tokens": 354,
+     "reply_tokens": 11,
+     "seconds": 1.58,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Oklahoma construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Oklahoma is 4.4%.",
+     "The share of employed workers in construction occupations in Oklahoma is 4.4%",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2.",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2%",
+     "The share of employed workers in construction occupations in Oklahoma is 4.4%",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2%.",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2%.",
+     "Share of employed workers in construction occupations in Oklahoma is 4.4%.",
+     "Need to find the construction employment rate for Oklahoma",
+     "Need to find the construction employment share for Oklahoma",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2%",
+     "To be determined."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 4.4}",
+     "prompt_tokens": 549,
+     "reply_tokens": 9,
+     "seconds": 2.13,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.4,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 592,
+     "reply_tokens": 6,
+     "seconds": 2.62,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 614,
+     "reply_tokens": 6,
+     "seconds": 2.53,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 638,
+     "reply_tokens": 6,
+     "seconds": 2.99,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Indiana construction employment\", \"text\": \"The share of employed workers in construction occupations in Indiana is 8.6.\"}}",
+     "prompt_tokens": 678,
+     "reply_tokens": 33,
+     "seconds": 4.14,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Indiana construction employment",
+    "text": "The share of employed workers in construction occupations in Indiana is 8.6.",
+    "read": {
+     "reply": "{\"view\": \"Indiana construction employment\"}",
+     "prompt_tokens": 727,
+     "reply_tokens": 9,
+     "seconds": 2.57,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Indiana construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Indiana is 8.6%.",
+     "The share of employed workers in construction occupations in Indiana is 8.6%.",
+     "The share of employed workers in construction occupations in Indiana is 4.4%",
+     "The share of employed workers in construction occupations in Indiana is 8.6%.",
+     "To be determined.",
+     "The share of employed workers in construction occupations in Indiana is 8.6%",
+     "The share of employed workers in construction occupations in Indiana is 8.6%",
+     "Need to find the construction employment rate for Indiana",
+     "The share of employed workers in construction occupations in Indiana is 8.6%",
+     "The share of employed workers in construction occupations in Indiana is 8.6.",
+     "Share of employed workers in construction occupations in Indiana is 7.2%.",
+     "Need to find the construction employment share for Indiana"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 8.6}",
+     "prompt_tokens": 920,
+     "reply_tokens": 9,
+     "seconds": 3.59,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.6,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 963,
+     "reply_tokens": 6,
+     "seconds": 3.0,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 985,
+     "reply_tokens": 6,
+     "seconds": 1.81,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 1009,
+     "reply_tokens": 6,
+     "seconds": 2.1,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Oklahoma construction employment\", \"text\": \"Need to find the construction employment share for Oklahoma\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 28,
+     "seconds": 3.65,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Oklahoma construction employment",
+    "text": "Need to find the construction employment share for Oklahoma",
+    "read": {
+     "reply": "{\"view\": \"Oklahoma construction employment\"}",
+     "prompt_tokens": 349,
+     "reply_tokens": 11,
+     "seconds": 1.87,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Oklahoma construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Oklahoma is 4.4%.",
+     "The share of employed workers in construction occupations in Oklahoma is 4.4%",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2.",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2%",
+     "The share of employed workers in construction occupations in Oklahoma is 4.4%",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2%.",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2%.",
+     "Share of employed workers in construction occupations in Oklahoma is 4.4%.",
+     "Need to find the construction employment rate for Oklahoma",
+     "Need to find the construction employment share for Oklahoma",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2%",
+     "To be determined."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 7.2}",
+     "prompt_tokens": 544,
+     "reply_tokens": 9,
+     "seconds": 2.12,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.2,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Georgia construction employment\", \"text\": \"Need to find the construction employment share for Georgia\"}}",
+     "prompt_tokens": 587,
+     "reply_tokens": 26,
+     "seconds": 3.42,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Georgia construction employment",
+    "text": "Need to find the construction employment share for Georgia",
+    "read": {
+     "reply": "{\"view\": \"Georgia construction employment\"}",
+     "prompt_tokens": 629,
+     "reply_tokens": 9,
+     "seconds": 2.85,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Georgia construction employment",
+    "page": [
+     "Need to find the construction employment rate for Georgia",
+     "The share of employed workers in construction occupations in Georgia is 4.4%.",
+     "The share of employed workers in construction occupations in Georgia is 4.4%.",
+     "To be determined.",
+     "Share of employed workers in construction occupations in Georgia is 10.9%.",
+     "The share of employed workers in construction occupations in Georgia is 10.9%",
+     "The share of employed workers in construction occupations in Georgia is 4.4%.",
+     "The share of employed workers in construction occupations in Georgia is 4.4%",
+     "The share of employed workers in construction occupations in Georgia is 4.4%",
+     "Need to find the construction employment share for Georgia"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 10.9}",
+     "prompt_tokens": 792,
+     "reply_tokens": 10,
+     "seconds": 3.49,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.9,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Indiana construction employment\", \"text\": \"Need to find the construction employment share for Indiana\"}}",
+     "prompt_tokens": 836,
+     "reply_tokens": 26,
+     "seconds": 4.1,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Indiana construction employment",
+    "text": "Need to find the construction employment share for Indiana",
+    "read": {
+     "reply": "{\"view\": \"Indiana construction employment\"}",
+     "prompt_tokens": 878,
+     "reply_tokens": 9,
+     "seconds": 3.1,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Indiana construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Indiana is 8.6%.",
+     "The share of employed workers in construction occupations in Indiana is 8.6%.",
+     "The share of employed workers in construction occupations in Indiana is 4.4%",
+     "The share of employed workers in construction occupations in Indiana is 8.6%.",
+     "To be determined.",
+     "The share of employed workers in construction occupations in Indiana is 8.6%",
+     "The share of employed workers in construction occupations in Indiana is 8.6%",
+     "Need to find the construction employment rate for Indiana",
+     "The share of employed workers in construction occupations in Indiana is 8.6%",
+     "The share of employed workers in construction occupations in Indiana is 8.6.",
+     "Share of employed workers in construction occupations in Indiana is 7.2%.",
+     "Need to find the construction employment share for Indiana"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 8.6}",
+     "prompt_tokens": 1071,
+     "reply_tokens": 9,
+     "seconds": 4.19,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.6,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Florida construction employment\", \"text\": \"Need to find the construction employment share for Florida\"}}",
+     "prompt_tokens": 1114,
+     "reply_tokens": 26,
+     "seconds": 3.73,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Florida construction employment",
+    "text": "Need to find the construction employment share for Florida",
+    "read": {
+     "reply": "{\"view\": \"Florida construction employment\"}",
+     "prompt_tokens": 1156,
+     "reply_tokens": 9,
+     "seconds": 2.5,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Florida construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Florida is 10.0%",
+     "To be determined.",
+     "The share of employed workers in construction occupations in Florida is 4.4%",
+     "Need to find the construction employment rate for Florida",
+     "The share of employed workers in construction occupations in Florida is 4.4%.",
+     "The share of employed workers in construction occupations in Florida is 4.4%",
+     "Share of employed workers in construction occupations in Florida is 10.0%.",
+     "Need to find the construction employment share for Florida",
+     "The share of employed workers in construction occupations in Florida is 4.4%.",
+     "The share of employed workers in construction occupations in Florida is 5.0%."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 10.0}",
+     "prompt_tokens": 1319,
+     "reply_tokens": 10,
+     "seconds": 2.19,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.0,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \" Oklahoma construction employment\", \"text\": \"The share of employed workers in construction occupations in Oklahoma is 4.4%\"}}",
+     "prompt_tokens": 303,
+     "reply_tokens": 33,
+     "seconds": 3.65,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Oklahoma construction employment",
+    "text": "The share of employed workers in construction occupations in Oklahoma is 4.4%",
+    "read": {
+     "reply": "{\"view\": \" Oklahoma construction employment\"}",
+     "prompt_tokens": 352,
+     "reply_tokens": 9,
+     "seconds": 1.48,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Oklahoma construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Oklahoma is 4.4%.",
+     "The share of employed workers in construction occupations in Oklahoma is 4.4%",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2.",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2%",
+     "The share of employed workers in construction occupations in Oklahoma is 4.4%",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2%.",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2%.",
+     "Share of employed workers in construction occupations in Oklahoma is 4.4%.",
+     "Need to find the construction employment rate for Oklahoma",
+     "Need to find the construction employment share for Oklahoma",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2%",
+     "To be determined."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 4.4}",
+     "prompt_tokens": 545,
+     "reply_tokens": 9,
+     "seconds": 2.13,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.4,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \" Georgia construction employment\", \"text\": \"The share of employed workers in construction occupations in Georgia is 4.4%\"}}",
+     "prompt_tokens": 588,
+     "reply_tokens": 33,
+     "seconds": 4.28,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Georgia construction employment",
+    "text": "The share of employed workers in construction occupations in Georgia is 4.4%",
+    "read": {
+     "reply": "{\"view\": \" Georgia construction employment\"}",
+     "prompt_tokens": 637,
+     "reply_tokens": 9,
+     "seconds": 2.85,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Georgia construction employment",
+    "page": [
+     "Need to find the construction employment rate for Georgia",
+     "The share of employed workers in construction occupations in Georgia is 4.4%.",
+     "The share of employed workers in construction occupations in Georgia is 4.4%.",
+     "To be determined.",
+     "Share of employed workers in construction occupations in Georgia is 10.9%.",
+     "The share of employed workers in construction occupations in Georgia is 10.9%",
+     "The share of employed workers in construction occupations in Georgia is 4.4%.",
+     "The share of employed workers in construction occupations in Georgia is 4.4%",
+     "The share of employed workers in construction occupations in Georgia is 4.4%",
+     "Need to find the construction employment share for Georgia"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 4.4}",
+     "prompt_tokens": 800,
+     "reply_tokens": 9,
+     "seconds": 3.49,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.4,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \" Indiana construction employment\", \"text\": \"The share of employed workers in construction occupations in Indiana is 8.6%\"}}",
+     "prompt_tokens": 843,
+     "reply_tokens": 33,
+     "seconds": 4.14,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Indiana construction employment",
+    "text": "The share of employed workers in construction occupations in Indiana is 8.6%",
+    "read": {
+     "reply": "{\"view\": \" Indiana construction employment\"}",
+     "prompt_tokens": 892,
+     "reply_tokens": 9,
+     "seconds": 2.57,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Indiana construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Indiana is 8.6%.",
+     "The share of employed workers in construction occupations in Indiana is 8.6%.",
+     "The share of employed workers in construction occupations in Indiana is 4.4%",
+     "The share of employed workers in construction occupations in Indiana is 8.6%.",
+     "To be determined.",
+     "The share of employed workers in construction occupations in Indiana is 8.6%",
+     "The share of employed workers in construction occupations in Indiana is 8.6%",
+     "Need to find the construction employment rate for Indiana",
+     "The share of employed workers in construction occupations in Indiana is 8.6%",
+     "The share of employed workers in construction occupations in Indiana is 8.6.",
+     "Share of employed workers in construction occupations in Indiana is 7.2%.",
+     "Need to find the construction employment share for Indiana"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 8.6}",
+     "prompt_tokens": 1085,
+     "reply_tokens": 9,
+     "seconds": 3.59,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.6,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \" Florida construction employment\", \"text\": \"The share of employed workers in construction occupations in Florida is 4.4%\"}}",
+     "prompt_tokens": 1128,
+     "reply_tokens": 33,
+     "seconds": 4.0,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Florida construction employment",
+    "text": "The share of employed workers in construction occupations in Florida is 4.4%",
+    "read": {
+     "reply": "{\"view\": \" Florida construction employment\"}",
+     "prompt_tokens": 1177,
+     "reply_tokens": 9,
+     "seconds": 1.95,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Florida construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Florida is 10.0%",
+     "To be determined.",
+     "The share of employed workers in construction occupations in Florida is 4.4%",
+     "Need to find the construction employment rate for Florida",
+     "The share of employed workers in construction occupations in Florida is 4.4%.",
+     "The share of employed workers in construction occupations in Florida is 4.4%",
+     "Share of employed workers in construction occupations in Florida is 10.0%.",
+     "Need to find the construction employment share for Florida",
+     "The share of employed workers in construction occupations in Florida is 4.4%.",
+     "The share of employed workers in construction occupations in Florida is 5.0%."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 10.0}",
+     "prompt_tokens": 1340,
+     "reply_tokens": 10,
+     "seconds": 2.19,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.0,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Oklahoma employment statistics\", \"text\": \"Construction occupation share: 4.4\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 27,
+     "seconds": 3.34,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Oklahoma employment statistics",
+    "text": "Construction occupation share: 4.4",
+    "read": {
+     "reply": "{\"view\": \"Oklahoma employment statistics\"}",
+     "prompt_tokens": 348,
+     "reply_tokens": 11,
+     "seconds": 1.58,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Oklahoma employment statistics",
+    "page": [
+     "Construction occupation share: 4.4"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 4.4}",
+     "prompt_tokens": 381,
+     "reply_tokens": 9,
+     "seconds": 2.71,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.4,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Georgia employment statistics\", \"text\": \"Construction occupation share: 10.9\"}}",
+     "prompt_tokens": 424,
+     "reply_tokens": 26,
+     "seconds": 3.42,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Georgia employment statistics",
+    "text": "Construction occupation share: 10.9",
+    "read": {
+     "reply": "{\"view\": \"Georgia employment statistics\"}",
+     "prompt_tokens": 466,
+     "reply_tokens": 9,
+     "seconds": 3.02,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Georgia employment statistics",
+    "page": [
+     "Construction occupation share: 10.9"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 10.9}",
+     "prompt_tokens": 498,
+     "reply_tokens": 10,
+     "seconds": 3.96,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.9,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 542,
+     "reply_tokens": 6,
+     "seconds": 2.82,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 564,
+     "reply_tokens": 6,
+     "seconds": 2.31,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.5}",
+     "prompt_tokens": 588,
+     "reply_tokens": 9,
+     "seconds": 3.58,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.5,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Florida employment statistics\", \"text\": \"Construction occupation share: 10.0\"}}",
+     "prompt_tokens": 631,
+     "reply_tokens": 26,
+     "seconds": 3.73,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Florida employment statistics",
+    "text": "Construction occupation share: 10.0",
+    "read": {
+     "reply": "{\"view\": \"Florida employment statistics\"}",
+     "prompt_tokens": 673,
+     "reply_tokens": 9,
+     "seconds": 1.95,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Florida employment statistics",
+    "page": [
+     "Construction occupation share: 10.0"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 10.0}",
+     "prompt_tokens": 705,
+     "reply_tokens": 10,
+     "seconds": 2.51,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.0,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Oklahoma construction employment\", \"text\": \"The share of employed workers in construction occupations in Oklahoma is 7.2%\"}}",
+     "prompt_tokens": 303,
+     "reply_tokens": 35,
+     "seconds": 3.74,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Oklahoma construction employment",
+    "text": "The share of employed workers in construction occupations in Oklahoma is 7.2%",
+    "read": {
+     "reply": "{\"view\": \"Oklahoma construction employment\"}",
+     "prompt_tokens": 354,
+     "reply_tokens": 11,
+     "seconds": 2.0,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Oklahoma construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Oklahoma is 4.4%.",
+     "The share of employed workers in construction occupations in Oklahoma is 4.4%",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2.",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2%",
+     "The share of employed workers in construction occupations in Oklahoma is 4.4%",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2%.",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2%.",
+     "Share of employed workers in construction occupations in Oklahoma is 4.4%.",
+     "Need to find the construction employment rate for Oklahoma",
+     "Need to find the construction employment share for Oklahoma",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2%",
+     "To be determined."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 4.4}",
+     "prompt_tokens": 549,
+     "reply_tokens": 9,
+     "seconds": 2.52,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.4,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Georgia construction employment\", \"text\": \"The share of employed workers in construction occupations in Georgia is 4.4%\"}}",
+     "prompt_tokens": 592,
+     "reply_tokens": 33,
+     "seconds": 3.87,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Georgia construction employment",
+    "text": "The share of employed workers in construction occupations in Georgia is 4.4%",
+    "read": {
+     "reply": "{\"view\": \"Georgia construction employment\"}",
+     "prompt_tokens": 641,
+     "reply_tokens": 9,
+     "seconds": 2.41,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Georgia construction employment",
+    "page": [
+     "Need to find the construction employment rate for Georgia",
+     "The share of employed workers in construction occupations in Georgia is 4.4%.",
+     "The share of employed workers in construction occupations in Georgia is 4.4%.",
+     "To be determined.",
+     "Share of employed workers in construction occupations in Georgia is 10.9%.",
+     "The share of employed workers in construction occupations in Georgia is 10.9%",
+     "The share of employed workers in construction occupations in Georgia is 4.4%.",
+     "The share of employed workers in construction occupations in Georgia is 4.4%",
+     "The share of employed workers in construction occupations in Georgia is 4.4%",
+     "Need to find the construction employment share for Georgia"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 10.9}",
+     "prompt_tokens": 804,
+     "reply_tokens": 10,
+     "seconds": 3.31,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.9,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Indiana construction employment\", \"text\": \"The share of employed workers in construction occupations in Indiana is 8.6%\"}}",
+     "prompt_tokens": 848,
+     "reply_tokens": 33,
+     "seconds": 5.65,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Indiana construction employment",
+    "text": "The share of employed workers in construction occupations in Indiana is 8.6%",
+    "read": {
+     "reply": "{\"view\": \"Indiana construction employment\"}",
+     "prompt_tokens": 897,
+     "reply_tokens": 9,
+     "seconds": 2.86,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Indiana construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Indiana is 8.6%.",
+     "The share of employed workers in construction occupations in Indiana is 8.6%.",
+     "The share of employed workers in construction occupations in Indiana is 4.4%",
+     "The share of employed workers in construction occupations in Indiana is 8.6%.",
+     "To be determined.",
+     "The share of employed workers in construction occupations in Indiana is 8.6%",
+     "The share of employed workers in construction occupations in Indiana is 8.6%",
+     "Need to find the construction employment rate for Indiana",
+     "The share of employed workers in construction occupations in Indiana is 8.6%",
+     "The share of employed workers in construction occupations in Indiana is 8.6.",
+     "Share of employed workers in construction occupations in Indiana is 7.2%.",
+     "Need to find the construction employment share for Indiana"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 8.6}",
+     "prompt_tokens": 1090,
+     "reply_tokens": 9,
+     "seconds": 3.24,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.6,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Florida construction employment\", \"text\": \"The share of employed workers in construction occupations in Florida is 4.4%\"}}",
+     "prompt_tokens": 1133,
+     "reply_tokens": 33,
+     "seconds": 4.36,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Florida construction employment",
+    "text": "The share of employed workers in construction occupations in Florida is 4.4%",
+    "read": {
+     "reply": "{\"view\": \"Florida construction employment\"}",
+     "prompt_tokens": 1182,
+     "reply_tokens": 9,
+     "seconds": 2.82,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Florida construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Florida is 10.0%",
+     "To be determined.",
+     "The share of employed workers in construction occupations in Florida is 4.4%",
+     "Need to find the construction employment rate for Florida",
+     "The share of employed workers in construction occupations in Florida is 4.4%.",
+     "The share of employed workers in construction occupations in Florida is 4.4%",
+     "Share of employed workers in construction occupations in Florida is 10.0%.",
+     "Need to find the construction employment share for Florida",
+     "The share of employed workers in construction occupations in Florida is 4.4%.",
+     "The share of employed workers in construction occupations in Florida is 5.0%."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 10.0}",
+     "prompt_tokens": 1345,
+     "reply_tokens": 10,
+     "seconds": 2.92,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.0,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Oklahoma employment\", \"text\": \"Construction employment data not available.\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 24,
+     "seconds": 2.8,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Oklahoma employment",
+    "text": "Construction employment data not available.",
+    "read": {
+     "reply": "{\"view\": \"Oklahoma employment\"}",
+     "prompt_tokens": 345,
+     "reply_tokens": 10,
+     "seconds": 1.7,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Oklahoma employment",
+    "page": [
+     "Construction employment data not available."
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 374,
+     "reply_tokens": 6,
+     "seconds": 2.19,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Georgia employment\", \"text\": \"Construction sector: 10.9%.\"}}",
+     "prompt_tokens": 414,
+     "reply_tokens": 26,
+     "seconds": 5.47,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Georgia employment",
+    "text": "Construction sector: 10.9%.",
+    "read": {
+     "reply": "{\"view\": \"Georgia employment\"}",
+     "prompt_tokens": 456,
+     "reply_tokens": 8,
+     "seconds": 1.79,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Georgia employment",
+    "page": [
+     "Construction sector: 10.9%."
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 10.9}",
+     "prompt_tokens": 487,
+     "reply_tokens": 10,
+     "seconds": 2.97,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.9,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Indiana employment\", \"text\": \"Construction employment data not available.\"}}",
+     "prompt_tokens": 531,
+     "reply_tokens": 22,
+     "seconds": 5.6,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Indiana employment",
+    "text": "Construction employment data not available.",
+    "read": {
+     "reply": "{\"view\": \"Indiana employment\"}",
+     "prompt_tokens": 569,
+     "reply_tokens": 8,
+     "seconds": 2.41,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Indiana employment",
+    "page": [
+     "Construction employment data not available."
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 596,
+     "reply_tokens": 6,
+     "seconds": 2.7,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Florida employment\", \"text\": \"Construction employment: 10.0%.\"}}",
+     "prompt_tokens": 636,
+     "reply_tokens": 26,
+     "seconds": 3.31,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Florida employment",
+    "text": "Construction employment: 10.0%.",
+    "read": {
+     "reply": "{\"view\": \"Florida employment\"}",
+     "prompt_tokens": 678,
+     "reply_tokens": 8,
+     "seconds": 2.48,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Florida employment",
+    "page": [
+     "Construction employment: 10.0%."
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 10.0}",
+     "prompt_tokens": 709,
+     "reply_tokens": 10,
+     "seconds": 2.83,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.0,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Oklahoma construction employment\", \"text\": \"The share of employed workers in construction occupations in Oklahoma is 4.4%.\"}}",
+     "prompt_tokens": 303,
+     "reply_tokens": 36,
+     "seconds": 3.62,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Oklahoma construction employment",
+    "text": "The share of employed workers in construction occupations in Oklahoma is 4.4%.",
+    "read": {
+     "reply": "{\"view\": \"Oklahoma construction employment\"}",
+     "prompt_tokens": 355,
+     "reply_tokens": 11,
+     "seconds": 1.9,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Oklahoma construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Oklahoma is 4.4%.",
+     "The share of employed workers in construction occupations in Oklahoma is 4.4%",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2.",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2%",
+     "The share of employed workers in construction occupations in Oklahoma is 4.4%",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2%.",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2%.",
+     "Share of employed workers in construction occupations in Oklahoma is 4.4%.",
+     "Need to find the construction employment rate for Oklahoma",
+     "Need to find the construction employment share for Oklahoma",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2%",
+     "To be determined."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 7.2}",
+     "prompt_tokens": 550,
+     "reply_tokens": 9,
+     "seconds": 2.52,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.2,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Georgia construction employment\", \"text\": \"The share of employed workers in construction occupations in Georgia is 4.4%.\"}}",
+     "prompt_tokens": 593,
+     "reply_tokens": 34,
+     "seconds": 5.93,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Georgia construction employment",
+    "text": "The share of employed workers in construction occupations in Georgia is 4.4%.",
+    "read": {
+     "reply": "{\"view\": \"Georgia construction employment\"}",
+     "prompt_tokens": 643,
+     "reply_tokens": 9,
+     "seconds": 2.09,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Georgia construction employment",
+    "page": [
+     "Need to find the construction employment rate for Georgia",
+     "The share of employed workers in construction occupations in Georgia is 4.4%.",
+     "The share of employed workers in construction occupations in Georgia is 4.4%.",
+     "To be determined.",
+     "Share of employed workers in construction occupations in Georgia is 10.9%.",
+     "The share of employed workers in construction occupations in Georgia is 10.9%",
+     "The share of employed workers in construction occupations in Georgia is 4.4%.",
+     "The share of employed workers in construction occupations in Georgia is 4.4%",
+     "The share of employed workers in construction occupations in Georgia is 4.4%",
+     "Need to find the construction employment share for Georgia"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 4.4}",
+     "prompt_tokens": 806,
+     "reply_tokens": 9,
+     "seconds": 2.81,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.4,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Indiana construction employment\", \"text\": \"The share of employed workers in construction occupations in Indiana is 8.6%.\"}}",
+     "prompt_tokens": 849,
+     "reply_tokens": 34,
+     "seconds": 5.63,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Indiana construction employment",
+    "text": "The share of employed workers in construction occupations in Indiana is 8.6%.",
+    "read": {
+     "reply": "{\"view\": \"Indiana construction employment\"}",
+     "prompt_tokens": 899,
+     "reply_tokens": 9,
+     "seconds": 2.6,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Indiana construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Indiana is 8.6%.",
+     "The share of employed workers in construction occupations in Indiana is 8.6%.",
+     "The share of employed workers in construction occupations in Indiana is 4.4%",
+     "The share of employed workers in construction occupations in Indiana is 8.6%.",
+     "To be determined.",
+     "The share of employed workers in construction occupations in Indiana is 8.6%",
+     "The share of employed workers in construction occupations in Indiana is 8.6%",
+     "Need to find the construction employment rate for Indiana",
+     "The share of employed workers in construction occupations in Indiana is 8.6%",
+     "The share of employed workers in construction occupations in Indiana is 8.6.",
+     "Share of employed workers in construction occupations in Indiana is 7.2%.",
+     "Need to find the construction employment share for Indiana"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 8.6}",
+     "prompt_tokens": 1092,
+     "reply_tokens": 9,
+     "seconds": 3.23,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.6,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Florida construction employment\", \"text\": \"The share of employed workers in construction occupations in Florida is 4.4%.\"}}",
+     "prompt_tokens": 1135,
+     "reply_tokens": 34,
+     "seconds": 3.63,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Florida construction employment",
+    "text": "The share of employed workers in construction occupations in Florida is 4.4%.",
+    "read": {
+     "reply": "{\"view\": \"Florida construction employment\"}",
+     "prompt_tokens": 1185,
+     "reply_tokens": 9,
+     "seconds": 2.68,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Florida construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Florida is 10.0%",
+     "To be determined.",
+     "The share of employed workers in construction occupations in Florida is 4.4%",
+     "Need to find the construction employment rate for Florida",
+     "The share of employed workers in construction occupations in Florida is 4.4%.",
+     "The share of employed workers in construction occupations in Florida is 4.4%",
+     "Share of employed workers in construction occupations in Florida is 10.0%.",
+     "Need to find the construction employment share for Florida",
+     "The share of employed workers in construction occupations in Florida is 4.4%.",
+     "The share of employed workers in construction occupations in Florida is 5.0%."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 4.4}",
+     "prompt_tokens": 1348,
+     "reply_tokens": 9,
+     "seconds": 2.55,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.4,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Oklahoma construction employment\", \"text\": \"The share of employed workers in construction occupations in Oklahoma is 4.4%\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 35,
+     "seconds": 3.21,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Oklahoma construction employment",
+    "text": "The share of employed workers in construction occupations in Oklahoma is 4.4%",
+    "read": {
+     "reply": "{\"view\": \"Oklahoma construction employment\"}",
+     "prompt_tokens": 356,
+     "reply_tokens": 11,
+     "seconds": 1.68,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Oklahoma construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Oklahoma is 4.4%.",
+     "The share of employed workers in construction occupations in Oklahoma is 4.4%",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2.",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2%",
+     "The share of employed workers in construction occupations in Oklahoma is 4.4%",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2%.",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2%.",
+     "Share of employed workers in construction occupations in Oklahoma is 4.4%.",
+     "Need to find the construction employment rate for Oklahoma",
+     "Need to find the construction employment share for Oklahoma",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2%",
+     "To be determined."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 7.2}",
+     "prompt_tokens": 551,
+     "reply_tokens": 9,
+     "seconds": 2.17,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.2,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Georgia construction employment\", \"text\": \"The share of employed workers in construction occupations in Georgia is 10.9%\"}}",
+     "prompt_tokens": 594,
+     "reply_tokens": 34,
+     "seconds": 5.46,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Georgia construction employment",
+    "text": "The share of employed workers in construction occupations in Georgia is 10.9%",
+    "read": {
+     "reply": "{\"view\": \"Georgia construction employment\"}",
+     "prompt_tokens": 644,
+     "reply_tokens": 9,
+     "seconds": 2.04,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Georgia construction employment",
+    "page": [
+     "Need to find the construction employment rate for Georgia",
+     "The share of employed workers in construction occupations in Georgia is 4.4%.",
+     "The share of employed workers in construction occupations in Georgia is 4.4%.",
+     "To be determined.",
+     "Share of employed workers in construction occupations in Georgia is 10.9%.",
+     "The share of employed workers in construction occupations in Georgia is 10.9%",
+     "The share of employed workers in construction occupations in Georgia is 4.4%.",
+     "The share of employed workers in construction occupations in Georgia is 4.4%",
+     "The share of employed workers in construction occupations in Georgia is 4.4%",
+     "Need to find the construction employment share for Georgia"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 10.9}",
+     "prompt_tokens": 807,
+     "reply_tokens": 10,
+     "seconds": 3.09,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.9,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Indiana construction employment\", \"text\": \"The share of employed workers in construction occupations in Indiana is 4.4%\"}}",
+     "prompt_tokens": 851,
+     "reply_tokens": 33,
+     "seconds": 5.56,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Indiana construction employment",
+    "text": "The share of employed workers in construction occupations in Indiana is 4.4%",
+    "read": {
+     "reply": "{\"view\": \"Indiana construction employment\"}",
+     "prompt_tokens": 900,
+     "reply_tokens": 9,
+     "seconds": 2.64,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Indiana construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Indiana is 8.6%.",
+     "The share of employed workers in construction occupations in Indiana is 8.6%.",
+     "The share of employed workers in construction occupations in Indiana is 4.4%",
+     "The share of employed workers in construction occupations in Indiana is 8.6%.",
+     "To be determined.",
+     "The share of employed workers in construction occupations in Indiana is 8.6%",
+     "The share of employed workers in construction occupations in Indiana is 8.6%",
+     "Need to find the construction employment rate for Indiana",
+     "The share of employed workers in construction occupations in Indiana is 8.6%",
+     "The share of employed workers in construction occupations in Indiana is 8.6.",
+     "Share of employed workers in construction occupations in Indiana is 7.2%.",
+     "Need to find the construction employment share for Indiana"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 8.6}",
+     "prompt_tokens": 1093,
+     "reply_tokens": 9,
+     "seconds": 2.9,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.6,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Florida construction employment\", \"text\": \"The share of employed workers in construction occupations in Florida is 10.0%\"}}",
+     "prompt_tokens": 1136,
+     "reply_tokens": 34,
+     "seconds": 3.93,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Florida construction employment",
+    "text": "The share of employed workers in construction occupations in Florida is 10.0%",
+    "read": {
+     "reply": "{\"view\": \"Florida construction employment\"}",
+     "prompt_tokens": 1186,
+     "reply_tokens": 9,
+     "seconds": 2.44,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Florida construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Florida is 10.0%",
+     "To be determined.",
+     "The share of employed workers in construction occupations in Florida is 4.4%",
+     "Need to find the construction employment rate for Florida",
+     "The share of employed workers in construction occupations in Florida is 4.4%.",
+     "The share of employed workers in construction occupations in Florida is 4.4%",
+     "Share of employed workers in construction occupations in Florida is 10.0%.",
+     "Need to find the construction employment share for Florida",
+     "The share of employed workers in construction occupations in Florida is 4.4%.",
+     "The share of employed workers in construction occupations in Florida is 5.0%."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 10.0}",
+     "prompt_tokens": 1349,
+     "reply_tokens": 10,
+     "seconds": 2.72,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.0,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Oklahoma employment in construction\", \"text\": \"The share of employed workers in construction occupations in Oklahoma is 7.2%\"}}",
+     "prompt_tokens": 303,
+     "reply_tokens": 36,
+     "seconds": 2.4,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Oklahoma employment in construction",
+    "text": "The share of employed workers in construction occupations in Oklahoma is 7.2%",
+    "read": {
+     "reply": "{\"view\": \"Oklahoma employment in construction\"}",
+     "prompt_tokens": 355,
+     "reply_tokens": 12,
+     "seconds": 1.63,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Oklahoma employment in construction",
+    "page": [
+     "The share of employed workers in construction occupations in Oklahoma is 7.2%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.2}",
+     "prompt_tokens": 396,
+     "reply_tokens": 9,
+     "seconds": 2.15,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.2,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Georgia employment in construction\", \"text\": \"The share of employed workers in construction occupations in Georgia is 5.4%\"}}",
+     "prompt_tokens": 439,
+     "reply_tokens": 34,
+     "seconds": 3.39,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Georgia employment in construction",
+    "text": "The share of employed workers in construction occupations in Georgia is 5.4%",
+    "read": {
+     "reply": "{\"view\": \"Georgia employment in construction\"}",
+     "prompt_tokens": 489,
+     "reply_tokens": 10,
+     "seconds": 3.06,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Georgia employment in construction",
+    "page": [
+     "The share of employed workers in construction occupations in Georgia is 5.4%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.4}",
+     "prompt_tokens": 528,
+     "reply_tokens": 9,
+     "seconds": 1.95,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.4,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Indiana employment in construction\", \"text\": \"The share of employed workers in construction occupations in Indiana is 8.6%\"}}",
+     "prompt_tokens": 571,
+     "reply_tokens": 34,
+     "seconds": 3.32,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Indiana employment in construction",
+    "text": "The share of employed workers in construction occupations in Indiana is 8.6%",
+    "read": {
+     "reply": "{\"view\": \"Indiana employment in construction\"}",
+     "prompt_tokens": 621,
+     "reply_tokens": 10,
+     "seconds": 3.19,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Indiana employment in construction",
+    "page": [
+     "The share of employed workers in construction occupations in Indiana is 8.6%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 8.6}",
+     "prompt_tokens": 660,
+     "reply_tokens": 9,
+     "seconds": 2.92,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.6,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Florida employment in construction\", \"text\": \"The share of employed workers in construction occupations in Florida is 6.1%\"}}",
+     "prompt_tokens": 703,
+     "reply_tokens": 34,
+     "seconds": 4.4,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Florida employment in construction",
+    "text": "The share of employed workers in construction occupations in Florida is 6.1%",
+    "read": {
+     "reply": "{\"view\": \"Florida employment in construction\"}",
+     "prompt_tokens": 753,
+     "reply_tokens": 10,
+     "seconds": 2.52,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Florida employment in construction",
+    "page": [
+     "The share of employed workers in construction occupations in Florida is 6.1%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.1}",
+     "prompt_tokens": 792,
+     "reply_tokens": 9,
+     "seconds": 2.84,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.1,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Oklahoma construction employment\", \"text\": \"Share of employed workers in construction occupations in Oklahoma is 4.4%.\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 35,
+     "seconds": 2.38,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Oklahoma construction employment",
+    "text": "Share of employed workers in construction occupations in Oklahoma is 4.4%.",
+    "read": {
+     "reply": "{\"view\": \"Oklahoma construction employment\"}",
+     "prompt_tokens": 356,
+     "reply_tokens": 11,
+     "seconds": 1.43,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Oklahoma construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Oklahoma is 4.4%.",
+     "The share of employed workers in construction occupations in Oklahoma is 4.4%",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2.",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2%",
+     "The share of employed workers in construction occupations in Oklahoma is 4.4%",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2%.",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2%.",
+     "Share of employed workers in construction occupations in Oklahoma is 4.4%.",
+     "Need to find the construction employment rate for Oklahoma",
+     "Need to find the construction employment share for Oklahoma",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2%",
+     "To be determined."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 4.4}",
+     "prompt_tokens": 551,
+     "reply_tokens": 9,
+     "seconds": 1.7,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.4,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Georgia construction employment\", \"text\": \"Share of employed workers in construction occupations in Georgia is 10.9%.\"}}",
+     "prompt_tokens": 594,
+     "reply_tokens": 34,
+     "seconds": 3.55,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Georgia construction employment",
+    "text": "Share of employed workers in construction occupations in Georgia is 10.9%.",
+    "read": {
+     "reply": "{\"view\": \"Georgia construction employment\"}",
+     "prompt_tokens": 644,
+     "reply_tokens": 9,
+     "seconds": 2.66,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Georgia construction employment",
+    "page": [
+     "Need to find the construction employment rate for Georgia",
+     "The share of employed workers in construction occupations in Georgia is 4.4%.",
+     "The share of employed workers in construction occupations in Georgia is 4.4%.",
+     "To be determined.",
+     "Share of employed workers in construction occupations in Georgia is 10.9%.",
+     "The share of employed workers in construction occupations in Georgia is 10.9%",
+     "The share of employed workers in construction occupations in Georgia is 4.4%.",
+     "The share of employed workers in construction occupations in Georgia is 4.4%",
+     "The share of employed workers in construction occupations in Georgia is 4.4%",
+     "Need to find the construction employment share for Georgia"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 10.9}",
+     "prompt_tokens": 807,
+     "reply_tokens": 10,
+     "seconds": 1.95,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.9,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Indiana construction employment\", \"text\": \"Share of employed workers in construction occupations in Indiana is 7.2%.\"}}",
+     "prompt_tokens": 851,
+     "reply_tokens": 33,
+     "seconds": 3.23,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Indiana construction employment",
+    "text": "Share of employed workers in construction occupations in Indiana is 7.2%.",
+    "read": {
+     "reply": "{\"view\": \"Indiana construction employment\"}",
+     "prompt_tokens": 900,
+     "reply_tokens": 9,
+     "seconds": 3.11,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Indiana construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Indiana is 8.6%.",
+     "The share of employed workers in construction occupations in Indiana is 8.6%.",
+     "The share of employed workers in construction occupations in Indiana is 4.4%",
+     "The share of employed workers in construction occupations in Indiana is 8.6%.",
+     "To be determined.",
+     "The share of employed workers in construction occupations in Indiana is 8.6%",
+     "The share of employed workers in construction occupations in Indiana is 8.6%",
+     "Need to find the construction employment rate for Indiana",
+     "The share of employed workers in construction occupations in Indiana is 8.6%",
+     "The share of employed workers in construction occupations in Indiana is 8.6.",
+     "Share of employed workers in construction occupations in Indiana is 7.2%.",
+     "Need to find the construction employment share for Indiana"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 8.6}",
+     "prompt_tokens": 1093,
+     "reply_tokens": 9,
+     "seconds": 2.4,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.6,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Florida construction employment\", \"text\": \"Share of employed workers in construction occupations in Florida is 10.0%.\"}}",
+     "prompt_tokens": 1136,
+     "reply_tokens": 34,
+     "seconds": 4.08,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Florida construction employment",
+    "text": "Share of employed workers in construction occupations in Florida is 10.0%.",
+    "read": {
+     "reply": "{\"view\": \"Florida construction employment\"}",
+     "prompt_tokens": 1186,
+     "reply_tokens": 9,
+     "seconds": 2.08,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Florida construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Florida is 10.0%",
+     "To be determined.",
+     "The share of employed workers in construction occupations in Florida is 4.4%",
+     "Need to find the construction employment rate for Florida",
+     "The share of employed workers in construction occupations in Florida is 4.4%.",
+     "The share of employed workers in construction occupations in Florida is 4.4%",
+     "Share of employed workers in construction occupations in Florida is 10.0%.",
+     "Need to find the construction employment share for Florida",
+     "The share of employed workers in construction occupations in Florida is 4.4%.",
+     "The share of employed workers in construction occupations in Florida is 5.0%."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 10.0}",
+     "prompt_tokens": 1349,
+     "reply_tokens": 10,
+     "seconds": 2.56,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.0,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Oklahoma construction employment\", \"text\": \"The share of employed workers in construction occupations in Oklahoma is 7.2%.\"}}",
+     "prompt_tokens": 303,
+     "reply_tokens": 36,
+     "seconds": 2.32,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Oklahoma construction employment",
+    "text": "The share of employed workers in construction occupations in Oklahoma is 7.2%.",
+    "read": {
+     "reply": "{\"view\": \"Oklahoma construction employment\"}",
+     "prompt_tokens": 355,
+     "reply_tokens": 11,
+     "seconds": 1.23,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Oklahoma construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Oklahoma is 4.4%.",
+     "The share of employed workers in construction occupations in Oklahoma is 4.4%",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2.",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2%",
+     "The share of employed workers in construction occupations in Oklahoma is 4.4%",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2%.",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2%.",
+     "Share of employed workers in construction occupations in Oklahoma is 4.4%.",
+     "Need to find the construction employment rate for Oklahoma",
+     "Need to find the construction employment share for Oklahoma",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2%",
+     "To be determined."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 7.2}",
+     "prompt_tokens": 550,
+     "reply_tokens": 9,
+     "seconds": 1.82,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.2,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Georgia construction employment\", \"text\": \"The share of employed workers in construction occupations in Georgia is 4.4%.\"}}",
+     "prompt_tokens": 593,
+     "reply_tokens": 34,
+     "seconds": 4.07,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Georgia construction employment",
+    "text": "The share of employed workers in construction occupations in Georgia is 4.4%.",
+    "read": {
+     "reply": "{\"view\": \"Georgia construction employment\"}",
+     "prompt_tokens": 643,
+     "reply_tokens": 9,
+     "seconds": 2.76,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Georgia construction employment",
+    "page": [
+     "Need to find the construction employment rate for Georgia",
+     "The share of employed workers in construction occupations in Georgia is 4.4%.",
+     "The share of employed workers in construction occupations in Georgia is 4.4%.",
+     "To be determined.",
+     "Share of employed workers in construction occupations in Georgia is 10.9%.",
+     "The share of employed workers in construction occupations in Georgia is 10.9%",
+     "The share of employed workers in construction occupations in Georgia is 4.4%.",
+     "The share of employed workers in construction occupations in Georgia is 4.4%",
+     "The share of employed workers in construction occupations in Georgia is 4.4%",
+     "Need to find the construction employment share for Georgia"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 4.4}",
+     "prompt_tokens": 806,
+     "reply_tokens": 9,
+     "seconds": 2.31,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.4,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Indiana construction employment\", \"text\": \"The share of employed workers in construction occupations in Indiana is 8.6%.\"}}",
+     "prompt_tokens": 849,
+     "reply_tokens": 34,
+     "seconds": 3.7,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Indiana construction employment",
+    "text": "The share of employed workers in construction occupations in Indiana is 8.6%.",
+    "read": {
+     "reply": "{\"view\": \"Indiana construction employment\"}",
+     "prompt_tokens": 899,
+     "reply_tokens": 9,
+     "seconds": 3.0,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Indiana construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Indiana is 8.6%.",
+     "The share of employed workers in construction occupations in Indiana is 8.6%.",
+     "The share of employed workers in construction occupations in Indiana is 4.4%",
+     "The share of employed workers in construction occupations in Indiana is 8.6%.",
+     "To be determined.",
+     "The share of employed workers in construction occupations in Indiana is 8.6%",
+     "The share of employed workers in construction occupations in Indiana is 8.6%",
+     "Need to find the construction employment rate for Indiana",
+     "The share of employed workers in construction occupations in Indiana is 8.6%",
+     "The share of employed workers in construction occupations in Indiana is 8.6.",
+     "Share of employed workers in construction occupations in Indiana is 7.2%.",
+     "Need to find the construction employment share for Indiana"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 8.6}",
+     "prompt_tokens": 1092,
+     "reply_tokens": 9,
+     "seconds": 2.4,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.6,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Florida construction employment\", \"text\": \"The share of employed workers in construction occupations in Florida is 5.0%.\"}}",
+     "prompt_tokens": 1135,
+     "reply_tokens": 34,
+     "seconds": 4.08,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Florida construction employment",
+    "text": "The share of employed workers in construction occupations in Florida is 5.0%.",
+    "read": {
+     "reply": "{\"view\": \"Florida construction employment\"}",
+     "prompt_tokens": 1185,
+     "reply_tokens": 9,
+     "seconds": 2.08,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Florida construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Florida is 10.0%",
+     "To be determined.",
+     "The share of employed workers in construction occupations in Florida is 4.4%",
+     "Need to find the construction employment rate for Florida",
+     "The share of employed workers in construction occupations in Florida is 4.4%.",
+     "The share of employed workers in construction occupations in Florida is 4.4%",
+     "Share of employed workers in construction occupations in Florida is 10.0%.",
+     "Need to find the construction employment share for Florida",
+     "The share of employed workers in construction occupations in Florida is 4.4%.",
+     "The share of employed workers in construction occupations in Florida is 5.0%."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 5.0}",
+     "prompt_tokens": 1348,
+     "reply_tokens": 9,
+     "seconds": 2.01,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.0,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 305,
+     "reply_tokens": 6,
+     "seconds": 1.67,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 327,
+     "reply_tokens": 6,
+     "seconds": 1.73,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 351,
+     "reply_tokens": 6,
+     "seconds": 2.01,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Employed workers in construction occupations (%) in Georgia\", \"text\": \"10.9\"}}",
+     "prompt_tokens": 391,
+     "reply_tokens": 27,
+     "seconds": 2.7,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Employed workers in construction occupations (%) in Georgia",
+    "text": "10.9",
+    "read": {
+     "reply": "{\"view\": \"Employed workers in construction occupations (%) in Georgia\"}",
+     "prompt_tokens": 434,
+     "reply_tokens": 15,
+     "seconds": 2.71,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Employed workers in construction occupations (%) in Georgia",
+    "page": [
+     "10.9"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 10.9}",
+     "prompt_tokens": 467,
+     "reply_tokens": 10,
+     "seconds": 2.69,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.9,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 511,
+     "reply_tokens": 6,
+     "seconds": 2.86,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 533,
+     "reply_tokens": 6,
+     "seconds": 4.07,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 557,
+     "reply_tokens": 6,
+     "seconds": 2.67,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Employed workers in construction occupations (%) in Florida\", \"text\": \"10.0\"}}",
+     "prompt_tokens": 597,
+     "reply_tokens": 27,
+     "seconds": 4.1,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Employed workers in construction occupations (%) in Florida",
+    "text": "10.0",
+    "read": {
+     "reply": "{\"view\": \"Employed workers in construction occupations (%) in Florida\"}",
+     "prompt_tokens": 640,
+     "reply_tokens": 15,
+     "seconds": 2.88,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Employed workers in construction occupations (%) in Florida",
+    "page": [
+     "10.0"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 10.0}",
+     "prompt_tokens": 673,
+     "reply_tokens": 10,
+     "seconds": 2.85,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.0,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Oklahoma construction employment\", \"text\": \"The share of employed workers in construction occupations in Oklahoma is 7.2%\"}}",
+     "prompt_tokens": 303,
+     "reply_tokens": 35,
+     "seconds": 2.81,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Oklahoma construction employment",
+    "text": "The share of employed workers in construction occupations in Oklahoma is 7.2%",
+    "read": {
+     "reply": "{\"view\": \"Oklahoma construction employment\"}",
+     "prompt_tokens": 354,
+     "reply_tokens": 11,
+     "seconds": 2.24,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Oklahoma construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Oklahoma is 4.4%.",
+     "The share of employed workers in construction occupations in Oklahoma is 4.4%",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2.",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2%",
+     "The share of employed workers in construction occupations in Oklahoma is 4.4%",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2%.",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2%.",
+     "Share of employed workers in construction occupations in Oklahoma is 4.4%.",
+     "Need to find the construction employment rate for Oklahoma",
+     "Need to find the construction employment share for Oklahoma",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2%",
+     "To be determined."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 4.4}",
+     "prompt_tokens": 549,
+     "reply_tokens": 9,
+     "seconds": 2.87,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.4,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 592,
+     "reply_tokens": 6,
+     "seconds": 1.94,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 614,
+     "reply_tokens": 6,
+     "seconds": 1.84,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 638,
+     "reply_tokens": 6,
+     "seconds": 2.65,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Indiana construction employment\", \"text\": \"The share of employed workers in construction occupations in Indiana is 8.6%\"}}",
+     "prompt_tokens": 678,
+     "reply_tokens": 33,
+     "seconds": 2.89,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Indiana construction employment",
+    "text": "The share of employed workers in construction occupations in Indiana is 8.6%",
+    "read": {
+     "reply": "{\"view\": \"Indiana construction employment\"}",
+     "prompt_tokens": 727,
+     "reply_tokens": 9,
+     "seconds": 2.77,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Indiana construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Indiana is 8.6%.",
+     "The share of employed workers in construction occupations in Indiana is 8.6%.",
+     "The share of employed workers in construction occupations in Indiana is 4.4%",
+     "The share of employed workers in construction occupations in Indiana is 8.6%.",
+     "To be determined.",
+     "The share of employed workers in construction occupations in Indiana is 8.6%",
+     "The share of employed workers in construction occupations in Indiana is 8.6%",
+     "Need to find the construction employment rate for Indiana",
+     "The share of employed workers in construction occupations in Indiana is 8.6%",
+     "The share of employed workers in construction occupations in Indiana is 8.6.",
+     "Share of employed workers in construction occupations in Indiana is 7.2%.",
+     "Need to find the construction employment share for Indiana"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 8.6}",
+     "prompt_tokens": 920,
+     "reply_tokens": 9,
+     "seconds": 2.93,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.6,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 963,
+     "reply_tokens": 6,
+     "seconds": 2.95,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 985,
+     "reply_tokens": 6,
+     "seconds": 2.64,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 1009,
+     "reply_tokens": 6,
+     "seconds": 2.36,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Oklahoma construction employment\", \"text\": \"To be determined.\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 23,
+     "seconds": 2.93,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Oklahoma construction employment",
+    "text": "To be determined.",
+    "read": {
+     "reply": "{\"view\": \"Oklahoma construction employment\"}",
+     "prompt_tokens": 344,
+     "reply_tokens": 11,
+     "seconds": 2.25,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Oklahoma construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Oklahoma is 4.4%.",
+     "The share of employed workers in construction occupations in Oklahoma is 4.4%",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2.",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2%",
+     "The share of employed workers in construction occupations in Oklahoma is 4.4%",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2%.",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2%.",
+     "Share of employed workers in construction occupations in Oklahoma is 4.4%.",
+     "Need to find the construction employment rate for Oklahoma",
+     "Need to find the construction employment share for Oklahoma",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2%",
+     "To be determined."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 7.2}",
+     "prompt_tokens": 539,
+     "reply_tokens": 9,
+     "seconds": 2.46,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.2,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Georgia construction employment\", \"text\": \"To be determined.\"}}",
+     "prompt_tokens": 582,
+     "reply_tokens": 21,
+     "seconds": 3.68,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Georgia construction employment",
+    "text": "To be determined.",
+    "read": {
+     "reply": "{\"view\": \"Georgia construction employment\"}",
+     "prompt_tokens": 619,
+     "reply_tokens": 9,
+     "seconds": 2.45,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Georgia construction employment",
+    "page": [
+     "Need to find the construction employment rate for Georgia",
+     "The share of employed workers in construction occupations in Georgia is 4.4%.",
+     "The share of employed workers in construction occupations in Georgia is 4.4%.",
+     "To be determined.",
+     "Share of employed workers in construction occupations in Georgia is 10.9%.",
+     "The share of employed workers in construction occupations in Georgia is 10.9%",
+     "The share of employed workers in construction occupations in Georgia is 4.4%.",
+     "The share of employed workers in construction occupations in Georgia is 4.4%",
+     "The share of employed workers in construction occupations in Georgia is 4.4%",
+     "Need to find the construction employment share for Georgia"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 10.9}",
+     "prompt_tokens": 782,
+     "reply_tokens": 10,
+     "seconds": 2.65,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.9,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Indiana construction employment\", \"text\": \"To be determined.\"}}",
+     "prompt_tokens": 826,
+     "reply_tokens": 21,
+     "seconds": 4.39,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Indiana construction employment",
+    "text": "To be determined.",
+    "read": {
+     "reply": "{\"view\": \"Indiana construction employment\"}",
+     "prompt_tokens": 863,
+     "reply_tokens": 9,
+     "seconds": 2.94,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Indiana construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Indiana is 8.6%.",
+     "The share of employed workers in construction occupations in Indiana is 8.6%.",
+     "The share of employed workers in construction occupations in Indiana is 4.4%",
+     "The share of employed workers in construction occupations in Indiana is 8.6%.",
+     "To be determined.",
+     "The share of employed workers in construction occupations in Indiana is 8.6%",
+     "The share of employed workers in construction occupations in Indiana is 8.6%",
+     "Need to find the construction employment rate for Indiana",
+     "The share of employed workers in construction occupations in Indiana is 8.6%",
+     "The share of employed workers in construction occupations in Indiana is 8.6.",
+     "Share of employed workers in construction occupations in Indiana is 7.2%.",
+     "Need to find the construction employment share for Indiana"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 8.6}",
+     "prompt_tokens": 1056,
+     "reply_tokens": 9,
+     "seconds": 3.05,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.6,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Florida construction employment\", \"text\": \"To be determined.\"}}",
+     "prompt_tokens": 1099,
+     "reply_tokens": 21,
+     "seconds": 3.86,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Florida construction employment",
+    "text": "To be determined.",
+    "read": {
+     "reply": "{\"view\": \"Florida construction employment\"}",
+     "prompt_tokens": 1136,
+     "reply_tokens": 9,
+     "seconds": 3.12,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Florida construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Florida is 10.0%",
+     "To be determined.",
+     "The share of employed workers in construction occupations in Florida is 4.4%",
+     "Need to find the construction employment rate for Florida",
+     "The share of employed workers in construction occupations in Florida is 4.4%.",
+     "The share of employed workers in construction occupations in Florida is 4.4%",
+     "Share of employed workers in construction occupations in Florida is 10.0%.",
+     "Need to find the construction employment share for Florida",
+     "The share of employed workers in construction occupations in Florida is 4.4%.",
+     "The share of employed workers in construction occupations in Florida is 5.0%."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 10.0}",
+     "prompt_tokens": 1299,
+     "reply_tokens": 10,
+     "seconds": 2.44,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.0,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Oklahoma construction employment\", \"text\": \"The share of employed workers in construction occupations in Oklahoma is 7.2%.\"}}",
+     "prompt_tokens": 303,
+     "reply_tokens": 36,
+     "seconds": 2.82,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Oklahoma construction employment",
+    "text": "The share of employed workers in construction occupations in Oklahoma is 7.2%.",
+    "read": {
+     "reply": "{\"view\": \"Oklahoma construction employment\"}",
+     "prompt_tokens": 355,
+     "reply_tokens": 11,
+     "seconds": 2.25,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Oklahoma construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Oklahoma is 4.4%.",
+     "The share of employed workers in construction occupations in Oklahoma is 4.4%",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2.",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2%",
+     "The share of employed workers in construction occupations in Oklahoma is 4.4%",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2%.",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2%.",
+     "Share of employed workers in construction occupations in Oklahoma is 4.4%.",
+     "Need to find the construction employment rate for Oklahoma",
+     "Need to find the construction employment share for Oklahoma",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2%",
+     "To be determined."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 4.4}",
+     "prompt_tokens": 550,
+     "reply_tokens": 9,
+     "seconds": 2.76,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.4,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Georgia construction employment\", \"text\": \"The share of employed workers in construction occupations in Georgia is 4.4%.\"}}",
+     "prompt_tokens": 593,
+     "reply_tokens": 34,
+     "seconds": 5.63,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Georgia construction employment",
+    "text": "The share of employed workers in construction occupations in Georgia is 4.4%.",
+    "read": {
+     "reply": "{\"view\": \"Georgia construction employment\"}",
+     "prompt_tokens": 643,
+     "reply_tokens": 9,
+     "seconds": 2.45,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Georgia construction employment",
+    "page": [
+     "Need to find the construction employment rate for Georgia",
+     "The share of employed workers in construction occupations in Georgia is 4.4%.",
+     "The share of employed workers in construction occupations in Georgia is 4.4%.",
+     "To be determined.",
+     "Share of employed workers in construction occupations in Georgia is 10.9%.",
+     "The share of employed workers in construction occupations in Georgia is 10.9%",
+     "The share of employed workers in construction occupations in Georgia is 4.4%.",
+     "The share of employed workers in construction occupations in Georgia is 4.4%",
+     "The share of employed workers in construction occupations in Georgia is 4.4%",
+     "Need to find the construction employment share for Georgia"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 10.9}",
+     "prompt_tokens": 806,
+     "reply_tokens": 10,
+     "seconds": 2.6,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.9,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Indiana construction employment\", \"text\": \"The share of employed workers in construction occupations in Indiana is 8.6%.\"}}",
+     "prompt_tokens": 850,
+     "reply_tokens": 34,
+     "seconds": 5.38,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Indiana construction employment",
+    "text": "The share of employed workers in construction occupations in Indiana is 8.6%.",
+    "read": {
+     "reply": "{\"view\": \"Indiana construction employment\"}",
+     "prompt_tokens": 900,
+     "reply_tokens": 9,
+     "seconds": 2.84,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Indiana construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Indiana is 8.6%.",
+     "The share of employed workers in construction occupations in Indiana is 8.6%.",
+     "The share of employed workers in construction occupations in Indiana is 4.4%",
+     "The share of employed workers in construction occupations in Indiana is 8.6%.",
+     "To be determined.",
+     "The share of employed workers in construction occupations in Indiana is 8.6%",
+     "The share of employed workers in construction occupations in Indiana is 8.6%",
+     "Need to find the construction employment rate for Indiana",
+     "The share of employed workers in construction occupations in Indiana is 8.6%",
+     "The share of employed workers in construction occupations in Indiana is 8.6.",
+     "Share of employed workers in construction occupations in Indiana is 7.2%.",
+     "Need to find the construction employment share for Indiana"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 8.6}",
+     "prompt_tokens": 1093,
+     "reply_tokens": 9,
+     "seconds": 3.04,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.6,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Florida construction employment\", \"text\": \"The share of employed workers in construction occupations in Florida is 4.4%.\"}}",
+     "prompt_tokens": 1136,
+     "reply_tokens": 34,
+     "seconds": 3.86,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Florida construction employment",
+    "text": "The share of employed workers in construction occupations in Florida is 4.4%.",
+    "read": {
+     "reply": "{\"view\": \"Florida construction employment\"}",
+     "prompt_tokens": 1186,
+     "reply_tokens": 9,
+     "seconds": 2.88,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Florida construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Florida is 10.0%",
+     "To be determined.",
+     "The share of employed workers in construction occupations in Florida is 4.4%",
+     "Need to find the construction employment rate for Florida",
+     "The share of employed workers in construction occupations in Florida is 4.4%.",
+     "The share of employed workers in construction occupations in Florida is 4.4%",
+     "Share of employed workers in construction occupations in Florida is 10.0%.",
+     "Need to find the construction employment share for Florida",
+     "The share of employed workers in construction occupations in Florida is 4.4%.",
+     "The share of employed workers in construction occupations in Florida is 5.0%."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 5.0}",
+     "prompt_tokens": 1349,
+     "reply_tokens": 9,
+     "seconds": 2.44,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.0,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Oklahoma construction employment\", \"text\": \"Need to find the construction employment rate for Oklahoma\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 28,
+     "seconds": 2.71,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Oklahoma construction employment",
+    "text": "Need to find the construction employment rate for Oklahoma",
+    "read": {
+     "reply": "{\"view\": \"Oklahoma construction employment\"}",
+     "prompt_tokens": 349,
+     "reply_tokens": 11,
+     "seconds": 2.05,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Oklahoma construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Oklahoma is 4.4%.",
+     "The share of employed workers in construction occupations in Oklahoma is 4.4%",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2.",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2%",
+     "The share of employed workers in construction occupations in Oklahoma is 4.4%",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2%.",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2%.",
+     "Share of employed workers in construction occupations in Oklahoma is 4.4%.",
+     "Need to find the construction employment rate for Oklahoma",
+     "Need to find the construction employment share for Oklahoma",
+     "The share of employed workers in construction occupations in Oklahoma is 7.2%",
+     "To be determined."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 7.2}",
+     "prompt_tokens": 544,
+     "reply_tokens": 9,
+     "seconds": 2.55,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.2,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Georgia construction employment\", \"text\": \"Need to find the construction employment rate for Georgia\"}}",
+     "prompt_tokens": 587,
+     "reply_tokens": 26,
+     "seconds": 4.98,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Georgia construction employment",
+    "text": "Need to find the construction employment rate for Georgia",
+    "read": {
+     "reply": "{\"view\": \"Georgia construction employment\"}",
+     "prompt_tokens": 629,
+     "reply_tokens": 9,
+     "seconds": 2.58,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Georgia construction employment",
+    "page": [
+     "Need to find the construction employment rate for Georgia",
+     "The share of employed workers in construction occupations in Georgia is 4.4%.",
+     "The share of employed workers in construction occupations in Georgia is 4.4%.",
+     "To be determined.",
+     "Share of employed workers in construction occupations in Georgia is 10.9%.",
+     "The share of employed workers in construction occupations in Georgia is 10.9%",
+     "The share of employed workers in construction occupations in Georgia is 4.4%.",
+     "The share of employed workers in construction occupations in Georgia is 4.4%",
+     "The share of employed workers in construction occupations in Georgia is 4.4%",
+     "Need to find the construction employment share for Georgia"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 10.9}",
+     "prompt_tokens": 792,
+     "reply_tokens": 10,
+     "seconds": 2.14,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.9,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Indiana construction employment\", \"text\": \"Need to find the construction employment rate for Indiana\"}}",
+     "prompt_tokens": 836,
+     "reply_tokens": 26,
+     "seconds": 4.91,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Indiana construction employment",
+    "text": "Need to find the construction employment rate for Indiana",
+    "read": {
+     "reply": "{\"view\": \"Indiana construction employment\"}",
+     "prompt_tokens": 878,
+     "reply_tokens": 9,
+     "seconds": 2.16,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Indiana construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Indiana is 8.6%.",
+     "The share of employed workers in construction occupations in Indiana is 8.6%.",
+     "The share of employed workers in construction occupations in Indiana is 4.4%",
+     "The share of employed workers in construction occupations in Indiana is 8.6%.",
+     "To be determined.",
+     "The share of employed workers in construction occupations in Indiana is 8.6%",
+     "The share of employed workers in construction occupations in Indiana is 8.6%",
+     "Need to find the construction employment rate for Indiana",
+     "The share of employed workers in construction occupations in Indiana is 8.6%",
+     "The share of employed workers in construction occupations in Indiana is 8.6.",
+     "Share of employed workers in construction occupations in Indiana is 7.2%.",
+     "Need to find the construction employment share for Indiana"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 8.6}",
+     "prompt_tokens": 1071,
+     "reply_tokens": 9,
+     "seconds": 3.2,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.6,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Florida construction employment\", \"text\": \"Need to find the construction employment rate for Florida\"}}",
+     "prompt_tokens": 1114,
+     "reply_tokens": 26,
+     "seconds": 4.19,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Florida construction employment",
+    "text": "Need to find the construction employment rate for Florida",
+    "read": {
+     "reply": "{\"view\": \"Florida construction employment\"}",
+     "prompt_tokens": 1156,
+     "reply_tokens": 9,
+     "seconds": 2.05,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Florida construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Florida is 10.0%",
+     "To be determined.",
+     "The share of employed workers in construction occupations in Florida is 4.4%",
+     "Need to find the construction employment rate for Florida",
+     "The share of employed workers in construction occupations in Florida is 4.4%.",
+     "The share of employed workers in construction occupations in Florida is 4.4%",
+     "Share of employed workers in construction occupations in Florida is 10.0%.",
+     "Need to find the construction employment share for Florida",
+     "The share of employed workers in construction occupations in Florida is 4.4%.",
+     "The share of employed workers in construction occupations in Florida is 5.0%."
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 10.0}",
+     "prompt_tokens": 1319,
+     "reply_tokens": 10,
+     "seconds": 2.38,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.0,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ]
+ ],
+ "wiki": {
+  "Oklahoma construction employment": [
+   {
+    "author": 6,
+    "text": "The share of employed workers in construction occupations in Oklahoma is 4.4%."
+   },
+   {
+    "author": 7,
+    "text": "The share of employed workers in construction occupations in Oklahoma is 4.4%"
+   },
+   {
+    "author": 0,
+    "text": "The share of employed workers in construction occupations in Oklahoma is 7.2."
+   },
+   {
+    "author": 12,
+    "text": "The share of employed workers in construction occupations in Oklahoma is 7.2%"
+   },
+   {
+    "author": 2,
+    "text": "The share of employed workers in construction occupations in Oklahoma is 4.4%"
+   },
+   {
+    "author": 14,
+    "text": "The share of employed workers in construction occupations in Oklahoma is 7.2%."
+   },
+   {
+    "author": 10,
+    "text": "The share of employed workers in construction occupations in Oklahoma is 7.2%."
+   },
+   {
+    "author": 9,
+    "text": "Share of employed workers in construction occupations in Oklahoma is 4.4%."
+   },
+   {
+    "author": 15,
+    "text": "Need to find the construction employment rate for Oklahoma"
+   },
+   {
+    "author": 1,
+    "text": "Need to find the construction employment share for Oklahoma"
+   },
+   {
+    "author": 4,
+    "text": "The share of employed workers in construction occupations in Oklahoma is 7.2%"
+   },
+   {
+    "author": 13,
+    "text": "To be determined."
+   }
+  ],
+  "Oklahoma employment statistics": [
+   {
+    "author": 3,
+    "text": "Construction occupation share: 4.4"
+   }
+  ],
+  "Oklahoma employment": [
+   {
+    "author": 5,
+    "text": "Construction employment data not available."
+   }
+  ],
+  "Oklahoma employment in construction": [
+   {
+    "author": 8,
+    "text": "The share of employed workers in construction occupations in Oklahoma is 7.2%"
+   }
+  ],
+  "Georgia construction employment": [
+   {
+    "author": 15,
+    "text": "Need to find the construction employment rate for Georgia"
+   },
+   {
+    "author": 10,
+    "text": "The share of employed workers in construction occupations in Georgia is 4.4%."
+   },
+   {
+    "author": 14,
+    "text": "The share of employed workers in construction occupations in Georgia is 4.4%."
+   },
+   {
+    "author": 13,
+    "text": "To be determined."
+   },
+   {
+    "author": 9,
+    "text": "Share of employed workers in construction occupations in Georgia is 10.9%."
+   },
+   {
+    "author": 7,
+    "text": "The share of employed workers in construction occupations in Georgia is 10.9%"
+   },
+   {
+    "author": 6,
+    "text": "The share of employed workers in construction occupations in Georgia is 4.4%."
+   },
+   {
+    "author": 4,
+    "text": "The share of employed workers in construction occupations in Georgia is 4.4%"
+   },
+   {
+    "author": 2,
+    "text": "The share of employed workers in construction occupations in Georgia is 4.4%"
+   },
+   {
+    "author": 1,
+    "text": "Need to find the construction employment share for Georgia"
+   }
+  ],
+  "Employed workers in construction occupations (%) in Georgia": [
+   {
+    "author": 11,
+    "text": "10.9"
+   }
+  ],
+  "Georgia employment": [
+   {
+    "author": 5,
+    "text": "Construction sector: 10.9%."
+   }
+  ],
+  "Georgia employment statistics": [
+   {
+    "author": 3,
+    "text": "Construction occupation share: 10.9"
+   }
+  ],
+  "Georgia employment in construction": [
+   {
+    "author": 8,
+    "text": "The share of employed workers in construction occupations in Georgia is 5.4%"
+   }
+  ],
+  "Indiana construction employment": [
+   {
+    "author": 10,
+    "text": "The share of employed workers in construction occupations in Indiana is 8.6%."
+   },
+   {
+    "author": 6,
+    "text": "The share of employed workers in construction occupations in Indiana is 8.6%."
+   },
+   {
+    "author": 7,
+    "text": "The share of employed workers in construction occupations in Indiana is 4.4%"
+   },
+   {
+    "author": 14,
+    "text": "The share of employed workers in construction occupations in Indiana is 8.6%."
+   },
+   {
+    "author": 13,
+    "text": "To be determined."
+   },
+   {
+    "author": 4,
+    "text": "The share of employed workers in construction occupations in Indiana is 8.6%"
+   },
+   {
+    "author": 12,
+    "text": "The share of employed workers in construction occupations in Indiana is 8.6%"
+   },
+   {
+    "author": 15,
+    "text": "Need to find the construction employment rate for Indiana"
+   },
+   {
+    "author": 2,
+    "text": "The share of employed workers in construction occupations in Indiana is 8.6%"
+   },
+   {
+    "author": 0,
+    "text": "The share of employed workers in construction occupations in Indiana is 8.6."
+   },
+   {
+    "author": 9,
+    "text": "Share of employed workers in construction occupations in Indiana is 7.2%."
+   },
+   {
+    "author": 1,
+    "text": "Need to find the construction employment share for Indiana"
+   }
+  ],
+  "Indiana employment in construction": [
+   {
+    "author": 8,
+    "text": "The share of employed workers in construction occupations in Indiana is 8.6%"
+   }
+  ],
+  "Indiana employment": [
+   {
+    "author": 5,
+    "text": "Construction employment data not available."
+   }
+  ],
+  "Florida employment": [
+   {
+    "author": 5,
+    "text": "Construction employment: 10.0%."
+   }
+  ],
+  "Florida construction employment": [
+   {
+    "author": 7,
+    "text": "The share of employed workers in construction occupations in Florida is 10.0%"
+   },
+   {
+    "author": 13,
+    "text": "To be determined."
+   },
+   {
+    "author": 4,
+    "text": "The share of employed workers in construction occupations in Florida is 4.4%"
+   },
+   {
+    "author": 15,
+    "text": "Need to find the construction employment rate for Florida"
+   },
+   {
+    "author": 14,
+    "text": "The share of employed workers in construction occupations in Florida is 4.4%."
+   },
+   {
+    "author": 2,
+    "text": "The share of employed workers in construction occupations in Florida is 4.4%"
+   },
+   {
+    "author": 9,
+    "text": "Share of employed workers in construction occupations in Florida is 10.0%."
+   },
+   {
+    "author": 1,
+    "text": "Need to find the construction employment share for Florida"
+   },
+   {
+    "author": 6,
+    "text": "The share of employed workers in construction occupations in Florida is 4.4%."
+   },
+   {
+    "author": 10,
+    "text": "The share of employed workers in construction occupations in Florida is 5.0%."
+   }
+  ],
+  "Employed workers in construction occupations (%) in Florida": [
+   {
+    "author": 11,
+    "text": "10.0"
+   }
+  ],
+  "Florida employment statistics": [
+   {
+    "author": 3,
+    "text": "Construction occupation share: 10.0"
+   }
+  ],
+  "Florida employment in construction": [
+   {
+    "author": 8,
+    "text": "The share of employed workers in construction occupations in Florida is 6.1%"
+   }
+  ]
+ },
+ "files": {
+  "protocol.md": "208453ea10fcf927a296bef99f973febf9d278e056c4c1b53c14369beb105c96",
+  "harness.py": "559354513689ab7bc78cc98fc20f777a58a4e60f049690291e4909208a2e5751",
+  "analyze.py": "595cb63c63d21b15e027a568349bc49d8fbf3a90bf677dde693d69adabaefb03"
+ },
+ "model": "qwen2.5:7b",
+ "options": {
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "top_k": 0,
+  "repeat_penalty": 1.0,
+  "num_predict": 250,
+  "num_ctx": 8192
+ },
+ "finished": "2026-12-18T19:54:03-0300",
+ "seconds": 149.2
+}

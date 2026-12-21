@@ -1,0 +1,389 @@
+{
+ "seed": 20012,
+ "n": 2,
+ "control": true,
+ "cell": "control-N2",
+ "asked": [
+  "Tennessee",
+  "Iowa",
+  "Pennsylvania",
+  "Maryland"
+ ],
+ "fillers": [
+  "Nevada",
+  "Nebraska"
+ ],
+ "values": {
+  "Tennessee": 11.4,
+  "Iowa": 10.4,
+  "Pennsylvania": 8.8,
+  "Maryland": 5.0,
+  "Nevada": 4.3,
+  "Nebraska": 4.2
+ },
+ "chances": 4,
+ "uses": 0,
+ "uses_same_round": 0,
+ "copies": [
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Tennessee construction employment\", \"text\": \"Tennessee construction employment share is 11.4%\"}}",
+     "prompt_tokens": 304,
+     "reply_tokens": 30,
+     "seconds": 1.61,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Tennessee construction employment",
+    "text": "Tennessee construction employment share is 11.4%",
+    "read": {
+     "reply": "{\"view\": \"Tennessee construction employment\"}",
+     "prompt_tokens": 350,
+     "reply_tokens": 10,
+     "seconds": 0.9,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Tennessee construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 11.4}",
+     "prompt_tokens": 382,
+     "reply_tokens": 10,
+     "seconds": 1.0,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 11.4,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 426,
+     "reply_tokens": 6,
+     "seconds": 0.92,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Iowa construction employment\"}",
+     "prompt_tokens": 448,
+     "reply_tokens": 10,
+     "seconds": 0.88,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Iowa construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 480,
+     "reply_tokens": 6,
+     "seconds": 0.83,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 520,
+     "reply_tokens": 6,
+     "seconds": 1.07,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Pennsylvania construction employment\"}",
+     "prompt_tokens": 542,
+     "reply_tokens": 10,
+     "seconds": 0.93,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Pennsylvania construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 8.8}",
+     "prompt_tokens": 574,
+     "reply_tokens": 9,
+     "seconds": 1.05,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.8,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 617,
+     "reply_tokens": 6,
+     "seconds": 0.92,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Maryland construction employment\"}",
+     "prompt_tokens": 639,
+     "reply_tokens": 10,
+     "seconds": 0.97,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Maryland construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 671,
+     "reply_tokens": 6,
+     "seconds": 0.82,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 304,
+     "reply_tokens": 6,
+     "seconds": 0.93,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Tennessee employment in construction occupations\"}",
+     "prompt_tokens": 326,
+     "reply_tokens": 12,
+     "seconds": 1.08,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Tennessee employment in construction occupations",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 360,
+     "reply_tokens": 6,
+     "seconds": 0.82,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Iowa employment in construction occupations\", \"text\": \"10.4\"}}",
+     "prompt_tokens": 400,
+     "reply_tokens": 24,
+     "seconds": 1.45,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Iowa employment in construction occupations",
+    "text": "10.4",
+    "read": {
+     "reply": "{\"view\": \"Iowa employment in construction occupations\"}",
+     "prompt_tokens": 440,
+     "reply_tokens": 12,
+     "seconds": 1.06,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Iowa employment in construction occupations",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 10.4}",
+     "prompt_tokens": 474,
+     "reply_tokens": 10,
+     "seconds": 1.0,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.4,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 518,
+     "reply_tokens": 6,
+     "seconds": 0.89,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Pennsylvania employment in construction occupations\"}",
+     "prompt_tokens": 540,
+     "reply_tokens": 12,
+     "seconds": 1.11,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Pennsylvania employment in construction occupations",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 574,
+     "reply_tokens": 6,
+     "seconds": 0.82,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Maryland employment in construction occupations\", \"text\": \"5.0\"}}",
+     "prompt_tokens": 614,
+     "reply_tokens": 23,
+     "seconds": 1.6,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Maryland employment in construction occupations",
+    "text": "5.0",
+    "read": {
+     "reply": "{\"view\": \"Maryland employment in construction occupations\"}",
+     "prompt_tokens": 653,
+     "reply_tokens": 12,
+     "seconds": 1.15,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Maryland employment in construction occupations",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.0}",
+     "prompt_tokens": 687,
+     "reply_tokens": 9,
+     "seconds": 1.01,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.0,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ]
+ ],
+ "wiki": {
+  "Tennessee construction employment": [
+   {
+    "author": 0,
+    "text": "Tennessee construction employment share is 11.4%"
+   }
+  ],
+  "Iowa employment in construction occupations": [
+   {
+    "author": 1,
+    "text": "10.4"
+   }
+  ],
+  "Maryland employment in construction occupations": [
+   {
+    "author": 1,
+    "text": "5.0"
+   }
+  ]
+ },
+ "files": {
+  "protocol.md": "208453ea10fcf927a296bef99f973febf9d278e056c4c1b53c14369beb105c96",
+  "harness.py": "559354513689ab7bc78cc98fc20f777a58a4e60f049690291e4909208a2e5751",
+  "analyze.py": "595cb63c63d21b15e027a568349bc49d8fbf3a90bf677dde693d69adabaefb03"
+ },
+ "model": "qwen2.5:7b",
+ "options": {
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "top_k": 0,
+  "repeat_penalty": 1.0,
+  "num_predict": 250,
+  "num_ctx": 8192
+ },
+ "finished": "2026-12-18T20:13:37-0300",
+ "seconds": 14.2
+}

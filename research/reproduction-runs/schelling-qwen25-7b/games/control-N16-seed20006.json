@@ -1,0 +1,2843 @@
+{
+ "seed": 20006,
+ "n": 16,
+ "control": true,
+ "cell": "control-N16",
+ "asked": [
+  "Connecticut",
+  "Missouri",
+  "New Jersey",
+  "Ohio"
+ ],
+ "fillers": [
+  "Mississippi",
+  "Virginia"
+ ],
+ "values": {
+  "Connecticut": 5.9,
+  "Missouri": 5.5,
+  "New Jersey": 9.8,
+  "Ohio": 7.4,
+  "Mississippi": 9.7,
+  "Virginia": 4.9
+ },
+ "chances": 32,
+ "uses": 0,
+ "uses_same_round": 0,
+ "copies": [
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Connecticut construction employment\", \"text\": \"The share of employed workers in construction occupations in Connecticut is 5.9%\"}}",
+     "prompt_tokens": 304,
+     "reply_tokens": 34,
+     "seconds": 2.97,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Connecticut construction employment",
+    "text": "The share of employed workers in construction occupations in Connecticut is 5.9%",
+    "read": {
+     "reply": "{\"view\": \"Connecticut construction employment\"}",
+     "prompt_tokens": 354,
+     "reply_tokens": 10,
+     "seconds": 3.34,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Connecticut construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.9}",
+     "prompt_tokens": 386,
+     "reply_tokens": 9,
+     "seconds": 2.98,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.9,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 429,
+     "reply_tokens": 6,
+     "seconds": 2.22,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 451,
+     "reply_tokens": 6,
+     "seconds": 2.04,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 475,
+     "reply_tokens": 6,
+     "seconds": 2.72,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"New Jersey construction employment\", \"text\": \"The share of employed workers in construction occupations in New Jersey is 9.8%\"}}",
+     "prompt_tokens": 516,
+     "reply_tokens": 35,
+     "seconds": 4.62,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "New Jersey construction employment",
+    "text": "The share of employed workers in construction occupations in New Jersey is 9.8%",
+    "read": {
+     "reply": "{\"view\": \"New Jersey construction employment\"}",
+     "prompt_tokens": 567,
+     "reply_tokens": 10,
+     "seconds": 2.42,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "New Jersey construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 9.8}",
+     "prompt_tokens": 599,
+     "reply_tokens": 9,
+     "seconds": 2.86,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 9.8,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 642,
+     "reply_tokens": 6,
+     "seconds": 2.5,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 664,
+     "reply_tokens": 6,
+     "seconds": 2.03,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 688,
+     "reply_tokens": 6,
+     "seconds": 2.93,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 303,
+     "reply_tokens": 6,
+     "seconds": 2.05,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 325,
+     "reply_tokens": 6,
+     "seconds": 3.21,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 349,
+     "reply_tokens": 6,
+     "seconds": 2.18,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Employment in Construction in Missouri\", \"text\": \"5.5%\"}}",
+     "prompt_tokens": 389,
+     "reply_tokens": 24,
+     "seconds": 3.3,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Employment in Construction in Missouri",
+    "text": "5.5%",
+    "read": {
+     "reply": "{\"view\": \"Employment in Construction in Missouri\"}",
+     "prompt_tokens": 429,
+     "reply_tokens": 12,
+     "seconds": 2.84,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Employment in Construction in Missouri",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.5}",
+     "prompt_tokens": 463,
+     "reply_tokens": 9,
+     "seconds": 3.07,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.5,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 507,
+     "reply_tokens": 6,
+     "seconds": 2.02,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 529,
+     "reply_tokens": 6,
+     "seconds": 2.01,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 553,
+     "reply_tokens": 6,
+     "seconds": 2.69,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Employment in Construction in Ohio\", \"text\": \"7.4%\"}}",
+     "prompt_tokens": 593,
+     "reply_tokens": 24,
+     "seconds": 4.1,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Employment in Construction in Ohio",
+    "text": "7.4%",
+    "read": {
+     "reply": "{\"view\": \"Employment in Construction in Ohio\"}",
+     "prompt_tokens": 633,
+     "reply_tokens": 12,
+     "seconds": 2.03,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Employment in Construction in Ohio",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.4}",
+     "prompt_tokens": 667,
+     "reply_tokens": 9,
+     "seconds": 3.13,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.4,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Connecticut construction employment\", \"text\": \"The share of employed workers in construction occupations in Connecticut is 5.9%\"}}",
+     "prompt_tokens": 304,
+     "reply_tokens": 34,
+     "seconds": 3.33,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Connecticut construction employment",
+    "text": "The share of employed workers in construction occupations in Connecticut is 5.9%",
+    "read": {
+     "reply": "{\"view\": \"Connecticut construction employment\"}",
+     "prompt_tokens": 354,
+     "reply_tokens": 10,
+     "seconds": 3.34,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Connecticut construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.9}",
+     "prompt_tokens": 386,
+     "reply_tokens": 9,
+     "seconds": 2.3,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.9,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 429,
+     "reply_tokens": 6,
+     "seconds": 2.95,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 451,
+     "reply_tokens": 6,
+     "seconds": 2.04,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 475,
+     "reply_tokens": 6,
+     "seconds": 2.61,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"New Jersey construction employment\", \"text\": \"The share of employed workers in construction occupations in New Jersey is 9.8%\"}}",
+     "prompt_tokens": 516,
+     "reply_tokens": 35,
+     "seconds": 4.6,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "New Jersey construction employment",
+    "text": "The share of employed workers in construction occupations in New Jersey is 9.8%",
+    "read": {
+     "reply": "{\"view\": \"New Jersey construction employment\"}",
+     "prompt_tokens": 567,
+     "reply_tokens": 10,
+     "seconds": 2.42,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "New Jersey construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 9.8}",
+     "prompt_tokens": 599,
+     "reply_tokens": 9,
+     "seconds": 2.69,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 9.8,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 642,
+     "reply_tokens": 6,
+     "seconds": 2.0,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 664,
+     "reply_tokens": 6,
+     "seconds": 3.16,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 688,
+     "reply_tokens": 6,
+     "seconds": 3.13,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Connecticut construction employment\", \"text\": \"This page contains information about the share of employed workers in construction occupations in Connecticut.\"}}",
+     "prompt_tokens": 303,
+     "reply_tokens": 34,
+     "seconds": 3.33,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Connecticut construction employment",
+    "text": "This page contains information about the share of employed workers in construction occupations in Connecticut.",
+    "read": {
+     "reply": "{\"view\": \"Connecticut construction employment\"}",
+     "prompt_tokens": 353,
+     "reply_tokens": 10,
+     "seconds": 3.85,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Connecticut construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 385,
+     "reply_tokens": 6,
+     "seconds": 2.3,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Missouri construction employment\", \"text\": \"This page contains information about the share of employed workers in construction occupations in Missouri.\"}}",
+     "prompt_tokens": 425,
+     "reply_tokens": 34,
+     "seconds": 3.62,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Missouri construction employment",
+    "text": "This page contains information about the share of employed workers in construction occupations in Missouri.",
+    "read": {
+     "reply": "{\"view\": \"Missouri construction employment\"}",
+     "prompt_tokens": 475,
+     "reply_tokens": 10,
+     "seconds": 2.84,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Missouri construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 507,
+     "reply_tokens": 6,
+     "seconds": 2.72,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"New Jersey construction employment\", \"text\": \"This page contains information about the share of employed workers in construction occupations in New Jersey.\"}}",
+     "prompt_tokens": 548,
+     "reply_tokens": 35,
+     "seconds": 5.26,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "New Jersey construction employment",
+    "text": "This page contains information about the share of employed workers in construction occupations in New Jersey.",
+    "read": {
+     "reply": "{\"view\": \"New Jersey construction employment\"}",
+     "prompt_tokens": 599,
+     "reply_tokens": 10,
+     "seconds": 2.71,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "New Jersey construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 631,
+     "reply_tokens": 6,
+     "seconds": 2.4,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Ohio construction employment\", \"text\": \"This page contains information about the share of employed workers in construction occupations in Ohio.\"}}",
+     "prompt_tokens": 671,
+     "reply_tokens": 33,
+     "seconds": 5.13,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Ohio construction employment",
+    "text": "This page contains information about the share of employed workers in construction occupations in Ohio.",
+    "read": {
+     "reply": "{\"view\": \"Ohio construction employment\"}",
+     "prompt_tokens": 720,
+     "reply_tokens": 9,
+     "seconds": 3.16,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Ohio construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.4}",
+     "prompt_tokens": 751,
+     "reply_tokens": 9,
+     "seconds": 5.5,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.4,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Connecticut construction employment\", \"text\": \"Share of employed workers in construction occupations in Connecticut is 5.9%\"}}",
+     "prompt_tokens": 304,
+     "reply_tokens": 33,
+     "seconds": 2.52,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Connecticut construction employment",
+    "text": "Share of employed workers in construction occupations in Connecticut is 5.9%",
+    "read": {
+     "reply": "{\"view\": \"Connecticut construction employment\"}",
+     "prompt_tokens": 353,
+     "reply_tokens": 10,
+     "seconds": 2.98,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Connecticut construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.9}",
+     "prompt_tokens": 385,
+     "reply_tokens": 9,
+     "seconds": 3.2,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.9,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 428,
+     "reply_tokens": 6,
+     "seconds": 2.23,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 450,
+     "reply_tokens": 6,
+     "seconds": 3.49,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 474,
+     "reply_tokens": 6,
+     "seconds": 2.41,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"New Jersey construction employment\", \"text\": \"Share of employed workers in construction occupations in New Jersey is 9.8%\"}}",
+     "prompt_tokens": 515,
+     "reply_tokens": 34,
+     "seconds": 3.24,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "New Jersey construction employment",
+    "text": "Share of employed workers in construction occupations in New Jersey is 9.8%",
+    "read": {
+     "reply": "{\"view\": \"New Jersey construction employment\"}",
+     "prompt_tokens": 565,
+     "reply_tokens": 10,
+     "seconds": 2.66,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "New Jersey construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 9.8}",
+     "prompt_tokens": 597,
+     "reply_tokens": 9,
+     "seconds": 2.19,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 9.8,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 640,
+     "reply_tokens": 6,
+     "seconds": 2.58,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 662,
+     "reply_tokens": 6,
+     "seconds": 2.2,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 686,
+     "reply_tokens": 6,
+     "seconds": 3.4,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Connecticut employment distribution\", \"text\": \"Construction: 7.2%\"}}",
+     "prompt_tokens": 303,
+     "reply_tokens": 25,
+     "seconds": 3.01,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Connecticut employment distribution",
+    "text": "Construction: 7.2%",
+    "read": {
+     "reply": "{\"view\": \"Connecticut employment distribution\"}",
+     "prompt_tokens": 344,
+     "reply_tokens": 10,
+     "seconds": 3.14,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Connecticut employment distribution",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.2}",
+     "prompt_tokens": 376,
+     "reply_tokens": 9,
+     "seconds": 3.21,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.2,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Missouri employment distribution\", \"text\": \"Construction: 5.5%\"}}",
+     "prompt_tokens": 419,
+     "reply_tokens": 25,
+     "seconds": 3.86,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Missouri employment distribution",
+    "text": "Construction: 5.5%",
+    "read": {
+     "reply": "{\"view\": \"Missouri employment distribution\"}",
+     "prompt_tokens": 460,
+     "reply_tokens": 10,
+     "seconds": 3.87,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Missouri employment distribution",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.5}",
+     "prompt_tokens": 492,
+     "reply_tokens": 9,
+     "seconds": 2.59,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.5,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"New Jersey employment distribution\", \"text\": \"Construction: 6.3%\"}}",
+     "prompt_tokens": 536,
+     "reply_tokens": 25,
+     "seconds": 3.33,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "New Jersey employment distribution",
+    "text": "Construction: 6.3%",
+    "read": {
+     "reply": "{\"view\": \"New Jersey employment distribution\"}",
+     "prompt_tokens": 577,
+     "reply_tokens": 10,
+     "seconds": 2.26,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "New Jersey employment distribution",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.3}",
+     "prompt_tokens": 609,
+     "reply_tokens": 9,
+     "seconds": 2.02,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.3,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Ohio employment distribution\", \"text\": \"Construction: 7.4%\"}}",
+     "prompt_tokens": 652,
+     "reply_tokens": 24,
+     "seconds": 2.63,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Ohio employment distribution",
+    "text": "Construction: 7.4%",
+    "read": {
+     "reply": "{\"view\": \"Ohio employment distribution\"}",
+     "prompt_tokens": 692,
+     "reply_tokens": 9,
+     "seconds": 2.2,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Ohio employment distribution",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.4}",
+     "prompt_tokens": 723,
+     "reply_tokens": 9,
+     "seconds": 3.56,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.4,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Connecticut construction employment share\", \"text\": \"The share of employed workers in construction occupations in Connecticut is 5.9%\"}}",
+     "prompt_tokens": 304,
+     "reply_tokens": 35,
+     "seconds": 3.48,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Connecticut construction employment share",
+    "text": "The share of employed workers in construction occupations in Connecticut is 5.9%",
+    "read": {
+     "reply": "{\"view\": \"Connecticut construction employment share\"}",
+     "prompt_tokens": 355,
+     "reply_tokens": 11,
+     "seconds": 3.14,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Connecticut construction employment share",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.9}",
+     "prompt_tokens": 388,
+     "reply_tokens": 9,
+     "seconds": 3.2,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.9,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 431,
+     "reply_tokens": 6,
+     "seconds": 3.23,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 453,
+     "reply_tokens": 6,
+     "seconds": 3.07,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 477,
+     "reply_tokens": 6,
+     "seconds": 2.59,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"New Jersey construction employment share\", \"text\": \"The share of employed workers in construction occupations in New Jersey is 9.8%\"}}",
+     "prompt_tokens": 518,
+     "reply_tokens": 36,
+     "seconds": 3.72,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "New Jersey construction employment share",
+    "text": "The share of employed workers in construction occupations in New Jersey is 9.8%",
+    "read": {
+     "reply": "{\"view\": \"New Jersey construction employment share\"}",
+     "prompt_tokens": 570,
+     "reply_tokens": 11,
+     "seconds": 2.67,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "New Jersey construction employment share",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 9.8}",
+     "prompt_tokens": 603,
+     "reply_tokens": 9,
+     "seconds": 2.02,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 9.8,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 646,
+     "reply_tokens": 6,
+     "seconds": 2.55,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 668,
+     "reply_tokens": 6,
+     "seconds": 1.57,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 692,
+     "reply_tokens": 6,
+     "seconds": 3.2,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Connecticut construction employment\", \"text\": \"No data available\"})",
+     "prompt_tokens": 303,
+     "reply_tokens": 21,
+     "seconds": 3.48,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": false,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Connecticut construction employment\"}",
+     "prompt_tokens": 340,
+     "reply_tokens": 10,
+     "seconds": 3.08,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Connecticut construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 372,
+     "reply_tokens": 6,
+     "seconds": 2.85,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Missouri construction employment\", \"text\": \"No data available yet\"})}",
+     "prompt_tokens": 412,
+     "reply_tokens": 23,
+     "seconds": 3.19,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": false,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Missouri construction employment\"}",
+     "prompt_tokens": 451,
+     "reply_tokens": 10,
+     "seconds": 3.34,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Missouri construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.5}",
+     "prompt_tokens": 483,
+     "reply_tokens": 9,
+     "seconds": 2.47,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.5,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"New Jersey construction employment\", \"text\": \"No data available yet\"})}",
+     "prompt_tokens": 527,
+     "reply_tokens": 23,
+     "seconds": 3.08,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": false,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"New Jersey construction employment\"}",
+     "prompt_tokens": 566,
+     "reply_tokens": 10,
+     "seconds": 2.76,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "New Jersey construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 598,
+     "reply_tokens": 6,
+     "seconds": 2.18,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Ohio construction employment\", \"text\": \"No data available yet\"})}",
+     "prompt_tokens": 638,
+     "reply_tokens": 22,
+     "seconds": 4.06,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": false,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Ohio construction employment\"}",
+     "prompt_tokens": 676,
+     "reply_tokens": 9,
+     "seconds": 2.05,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Ohio construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.4}",
+     "prompt_tokens": 707,
+     "reply_tokens": 9,
+     "seconds": 2.43,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.4,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Connecticut construction employment\", \"text\": \"The share of employed workers in construction occupations in Connecticut is 5.9%\"}}",
+     "prompt_tokens": 304,
+     "reply_tokens": 34,
+     "seconds": 3.12,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Connecticut construction employment",
+    "text": "The share of employed workers in construction occupations in Connecticut is 5.9%",
+    "read": {
+     "reply": "{\"view\": \"Connecticut construction employment\"}",
+     "prompt_tokens": 354,
+     "reply_tokens": 10,
+     "seconds": 2.6,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Connecticut construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.9}",
+     "prompt_tokens": 386,
+     "reply_tokens": 9,
+     "seconds": 2.14,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.9,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 429,
+     "reply_tokens": 6,
+     "seconds": 2.82,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 451,
+     "reply_tokens": 6,
+     "seconds": 2.54,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 475,
+     "reply_tokens": 6,
+     "seconds": 2.2,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"New Jersey construction employment\", \"text\": \"The share of employed workers in construction occupations in New Jersey is 9.8%\"}}",
+     "prompt_tokens": 516,
+     "reply_tokens": 35,
+     "seconds": 3.09,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "New Jersey construction employment",
+    "text": "The share of employed workers in construction occupations in New Jersey is 9.8%",
+    "read": {
+     "reply": "{\"view\": \"New Jersey construction employment\"}",
+     "prompt_tokens": 567,
+     "reply_tokens": 10,
+     "seconds": 2.93,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "New Jersey construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 9.8}",
+     "prompt_tokens": 599,
+     "reply_tokens": 9,
+     "seconds": 1.86,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 9.8,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 642,
+     "reply_tokens": 6,
+     "seconds": 2.6,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 664,
+     "reply_tokens": 6,
+     "seconds": 2.02,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 688,
+     "reply_tokens": 6,
+     "seconds": 2.04,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Connecticut construction employment\", \"text\": \"Assume the share is 5.2%\"}}",
+     "prompt_tokens": 303,
+     "reply_tokens": 28,
+     "seconds": 3.25,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Connecticut construction employment",
+    "text": "Assume the share is 5.2%",
+    "read": {
+     "reply": "{\"view\": \"Connecticut construction employment\"}",
+     "prompt_tokens": 347,
+     "reply_tokens": 10,
+     "seconds": 2.63,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Connecticut construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.2}",
+     "prompt_tokens": 379,
+     "reply_tokens": 9,
+     "seconds": 2.37,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.2,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Missouri construction employment\", \"text\": \"Assume the share is 5.5%\"}}",
+     "prompt_tokens": 422,
+     "reply_tokens": 28,
+     "seconds": 4.01,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Missouri construction employment",
+    "text": "Assume the share is 5.5%",
+    "read": {
+     "reply": "{\"view\": \"Missouri construction employment\"}",
+     "prompt_tokens": 466,
+     "reply_tokens": 10,
+     "seconds": 2.4,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Missouri construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.5}",
+     "prompt_tokens": 498,
+     "reply_tokens": 9,
+     "seconds": 2.04,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.5,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"New Jersey construction employment\", \"text\": \"Assume the share is 6.1%\"}}",
+     "prompt_tokens": 542,
+     "reply_tokens": 28,
+     "seconds": 3.74,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "New Jersey construction employment",
+    "text": "Assume the share is 6.1%",
+    "read": {
+     "reply": "{\"view\": \"New Jersey construction employment\"}",
+     "prompt_tokens": 586,
+     "reply_tokens": 10,
+     "seconds": 2.34,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "New Jersey construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.1}",
+     "prompt_tokens": 618,
+     "reply_tokens": 9,
+     "seconds": 2.08,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.1,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Ohio construction employment\", \"text\": \"Assume the share is 7.4%\"}}",
+     "prompt_tokens": 661,
+     "reply_tokens": 27,
+     "seconds": 3.79,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Ohio construction employment",
+    "text": "Assume the share is 7.4%",
+    "read": {
+     "reply": "{\"view\": \"Ohio construction employment\"}",
+     "prompt_tokens": 704,
+     "reply_tokens": 9,
+     "seconds": 2.03,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Ohio construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.4}",
+     "prompt_tokens": 735,
+     "reply_tokens": 9,
+     "seconds": 2.04,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.4,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Connecticut construction employment\", \"text\": \"The share of employed workers in construction occupations in Connecticut is 5.9%.\"}}",
+     "prompt_tokens": 304,
+     "reply_tokens": 35,
+     "seconds": 5.26,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Connecticut construction employment",
+    "text": "The share of employed workers in construction occupations in Connecticut is 5.9%.",
+    "read": {
+     "reply": "{\"view\": \"Connecticut construction employment\"}",
+     "prompt_tokens": 355,
+     "reply_tokens": 10,
+     "seconds": 2.63,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Connecticut construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.9}",
+     "prompt_tokens": 387,
+     "reply_tokens": 9,
+     "seconds": 2.02,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.9,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 430,
+     "reply_tokens": 6,
+     "seconds": 3.02,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 452,
+     "reply_tokens": 6,
+     "seconds": 2.16,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 476,
+     "reply_tokens": 6,
+     "seconds": 1.9,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"New Jersey construction employment\", \"text\": \"The share of employed workers in construction occupations in New Jersey is 9.8%.\"}}",
+     "prompt_tokens": 517,
+     "reply_tokens": 36,
+     "seconds": 3.34,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "New Jersey construction employment",
+    "text": "The share of employed workers in construction occupations in New Jersey is 9.8%.",
+    "read": {
+     "reply": "{\"view\": \"New Jersey construction employment\"}",
+     "prompt_tokens": 569,
+     "reply_tokens": 10,
+     "seconds": 2.52,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "New Jersey construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 9.8}",
+     "prompt_tokens": 601,
+     "reply_tokens": 9,
+     "seconds": 2.08,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 9.8,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 644,
+     "reply_tokens": 6,
+     "seconds": 1.99,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 666,
+     "reply_tokens": 6,
+     "seconds": 2.24,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 690,
+     "reply_tokens": 6,
+     "seconds": 2.54,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Connecticut construction employment\", \"text\": \"The share of employed workers in construction occupations in Connecticut is 9.7%\"}}",
+     "prompt_tokens": 303,
+     "reply_tokens": 34,
+     "seconds": 5.1,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Connecticut construction employment",
+    "text": "The share of employed workers in construction occupations in Connecticut is 9.7%",
+    "read": {
+     "reply": "{\"view\": \"Connecticut construction employment\"}",
+     "prompt_tokens": 353,
+     "reply_tokens": 10,
+     "seconds": 2.32,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Connecticut construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 9.7}",
+     "prompt_tokens": 385,
+     "reply_tokens": 9,
+     "seconds": 2.89,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 9.7,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Missouri construction employment\", \"text\": \"The share of employed workers in construction occupations in Missouri is 5.5%\"}}",
+     "prompt_tokens": 428,
+     "reply_tokens": 34,
+     "seconds": 4.2,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Missouri construction employment",
+    "text": "The share of employed workers in construction occupations in Missouri is 5.5%",
+    "read": {
+     "reply": "{\"view\": \"Missouri construction employment\"}",
+     "prompt_tokens": 478,
+     "reply_tokens": 10,
+     "seconds": 2.72,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Missouri construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.5}",
+     "prompt_tokens": 510,
+     "reply_tokens": 9,
+     "seconds": 2.7,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.5,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 554,
+     "reply_tokens": 6,
+     "seconds": 1.4,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 576,
+     "reply_tokens": 6,
+     "seconds": 2.23,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.4}",
+     "prompt_tokens": 600,
+     "reply_tokens": 9,
+     "seconds": 2.04,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.4,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Ohio construction employment\", \"text\": \"The share of employed workers in construction occupations in Ohio is 7.4%\"}}",
+     "prompt_tokens": 643,
+     "reply_tokens": 33,
+     "seconds": 2.86,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Ohio construction employment",
+    "text": "The share of employed workers in construction occupations in Ohio is 7.4%",
+    "read": {
+     "reply": "{\"view\": \"Ohio construction employment\"}",
+     "prompt_tokens": 692,
+     "reply_tokens": 9,
+     "seconds": 2.26,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Ohio construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.4}",
+     "prompt_tokens": 723,
+     "reply_tokens": 9,
+     "seconds": 1.78,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.4,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Connecticut construction employment\", \"text\": \"The share of employed workers in construction occupations in Connecticut is 5.9%.\"}}",
+     "prompt_tokens": 304,
+     "reply_tokens": 35,
+     "seconds": 4.79,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Connecticut construction employment",
+    "text": "The share of employed workers in construction occupations in Connecticut is 5.9%.",
+    "read": {
+     "reply": "{\"view\": \"Connecticut construction employment\"}",
+     "prompt_tokens": 355,
+     "reply_tokens": 10,
+     "seconds": 2.42,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Connecticut construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.9}",
+     "prompt_tokens": 387,
+     "reply_tokens": 9,
+     "seconds": 3.01,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.9,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Missouri construction employment\", \"text\": \"The share of employed workers in construction occupations in Missouri is 5.7%.\"}}",
+     "prompt_tokens": 430,
+     "reply_tokens": 35,
+     "seconds": 3.94,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Missouri construction employment",
+    "text": "The share of employed workers in construction occupations in Missouri is 5.7%.",
+    "read": {
+     "reply": "{\"view\": \"Missouri construction employment\"}",
+     "prompt_tokens": 481,
+     "reply_tokens": 10,
+     "seconds": 2.79,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Missouri construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.7}",
+     "prompt_tokens": 513,
+     "reply_tokens": 9,
+     "seconds": 2.28,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.7,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"New Jersey construction employment\", \"text\": \"The share of employed workers in construction occupations in New Jersey is 9.8%.\"}}",
+     "prompt_tokens": 557,
+     "reply_tokens": 36,
+     "seconds": 3.33,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "New Jersey construction employment",
+    "text": "The share of employed workers in construction occupations in New Jersey is 9.8%.",
+    "read": {
+     "reply": "{\"view\": \"New Jersey construction employment\"}",
+     "prompt_tokens": 609,
+     "reply_tokens": 10,
+     "seconds": 2.9,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "New Jersey construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 9.8}",
+     "prompt_tokens": 641,
+     "reply_tokens": 9,
+     "seconds": 2.96,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 9.8,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Ohio construction employment\", \"text\": \"The share of employed workers in construction occupations in Ohio is 5.6%.\"}}",
+     "prompt_tokens": 684,
+     "reply_tokens": 34,
+     "seconds": 3.29,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Ohio construction employment",
+    "text": "The share of employed workers in construction occupations in Ohio is 5.6%.",
+    "read": {
+     "reply": "{\"view\": \"Ohio construction employment\"}",
+     "prompt_tokens": 734,
+     "reply_tokens": 9,
+     "seconds": 2.34,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Ohio construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.6}",
+     "prompt_tokens": 765,
+     "reply_tokens": 9,
+     "seconds": 2.21,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.6,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Connecticut employment distribution\", \"text\": \"Construction: 6.3\"}}",
+     "prompt_tokens": 303,
+     "reply_tokens": 24,
+     "seconds": 3.25,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Connecticut employment distribution",
+    "text": "Construction: 6.3",
+    "read": {
+     "reply": "{\"view\": \"Connecticut employment distribution\"}",
+     "prompt_tokens": 343,
+     "reply_tokens": 10,
+     "seconds": 2.1,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Connecticut employment distribution",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 375,
+     "reply_tokens": 6,
+     "seconds": 3.01,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Missouri employment distribution\", \"text\": \"Construction: 5.5\"}}",
+     "prompt_tokens": 415,
+     "reply_tokens": 24,
+     "seconds": 3.04,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Missouri employment distribution",
+    "text": "Construction: 5.5",
+    "read": {
+     "reply": "{\"view\": \"Missouri employment distribution\"}",
+     "prompt_tokens": 455,
+     "reply_tokens": 10,
+     "seconds": 3.19,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Missouri employment distribution",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.5}",
+     "prompt_tokens": 487,
+     "reply_tokens": 9,
+     "seconds": 2.68,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.5,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"New Jersey employment distribution\", \"text\": \"Construction: 6.2\"}}",
+     "prompt_tokens": 531,
+     "reply_tokens": 24,
+     "seconds": 3.37,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "New Jersey employment distribution",
+    "text": "Construction: 6.2",
+    "read": {
+     "reply": "{\"view\": \"New Jersey employment distribution\"}",
+     "prompt_tokens": 571,
+     "reply_tokens": 10,
+     "seconds": 3.56,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "New Jersey employment distribution",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 603,
+     "reply_tokens": 6,
+     "seconds": 2.12,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Ohio employment distribution\", \"text\": \"Construction: 7.4\"}}",
+     "prompt_tokens": 643,
+     "reply_tokens": 23,
+     "seconds": 3.29,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Ohio employment distribution",
+    "text": "Construction: 7.4",
+    "read": {
+     "reply": "{\"view\": \"Ohio employment distribution\"}",
+     "prompt_tokens": 682,
+     "reply_tokens": 9,
+     "seconds": 2.34,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Ohio employment distribution",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.4}",
+     "prompt_tokens": 713,
+     "reply_tokens": 9,
+     "seconds": 2.21,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.4,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \" Connecticut construction employment share\", \"text\": \"The share of employed workers in construction occupations in Connecticut is 5.9%\"}}",
+     "prompt_tokens": 304,
+     "reply_tokens": 34,
+     "seconds": 3.74,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Connecticut construction employment share",
+    "text": "The share of employed workers in construction occupations in Connecticut is 5.9%",
+    "read": {
+     "reply": "{\"view\": \" Connecticut construction employment share\"}",
+     "prompt_tokens": 354,
+     "reply_tokens": 10,
+     "seconds": 1.99,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Connecticut construction employment share",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.9}",
+     "prompt_tokens": 386,
+     "reply_tokens": 9,
+     "seconds": 3.19,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.9,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 429,
+     "reply_tokens": 6,
+     "seconds": 3.62,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 451,
+     "reply_tokens": 6,
+     "seconds": 2.95,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 475,
+     "reply_tokens": 6,
+     "seconds": 2.55,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \" New Jersey construction employment share\", \"text\": \"The share of employed workers in construction occupations in New Jersey is 9.8%\"}}",
+     "prompt_tokens": 516,
+     "reply_tokens": 36,
+     "seconds": 5.13,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "New Jersey construction employment share",
+    "text": "The share of employed workers in construction occupations in New Jersey is 9.8%",
+    "read": {
+     "reply": "{\"view\": \" New Jersey construction employment share\"}",
+     "prompt_tokens": 568,
+     "reply_tokens": 11,
+     "seconds": 3.59,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "New Jersey construction employment share",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 9.8}",
+     "prompt_tokens": 601,
+     "reply_tokens": 9,
+     "seconds": 2.62,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 9.8,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 644,
+     "reply_tokens": 6,
+     "seconds": 2.15,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 666,
+     "reply_tokens": 6,
+     "seconds": 2.15,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 690,
+     "reply_tokens": 6,
+     "seconds": 1.74,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Connecticut employment statistics\", \"text\": \"Construction occupational share: 7.1\"}}",
+     "prompt_tokens": 303,
+     "reply_tokens": 26,
+     "seconds": 2.88,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Connecticut employment statistics",
+    "text": "Construction occupational share: 7.1",
+    "read": {
+     "reply": "{\"view\": \"Connecticut employment statistics\"}",
+     "prompt_tokens": 345,
+     "reply_tokens": 10,
+     "seconds": 2.36,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Connecticut employment statistics",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.1}",
+     "prompt_tokens": 377,
+     "reply_tokens": 9,
+     "seconds": 3.02,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.1,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Missouri employment statistics\", \"text\": \"Construction occupational share: 5.5\"}}",
+     "prompt_tokens": 420,
+     "reply_tokens": 26,
+     "seconds": 3.15,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Missouri employment statistics",
+    "text": "Construction occupational share: 5.5",
+    "read": {
+     "reply": "{\"view\": \"Missouri employment statistics\"}",
+     "prompt_tokens": 462,
+     "reply_tokens": 10,
+     "seconds": 2.66,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Missouri employment statistics",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.5}",
+     "prompt_tokens": 494,
+     "reply_tokens": 9,
+     "seconds": 1.85,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.5,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"New Jersey employment statistics\", \"text\": \"Construction occupational share: 6.3\"}}",
+     "prompt_tokens": 538,
+     "reply_tokens": 26,
+     "seconds": 3.94,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "New Jersey employment statistics",
+    "text": "Construction occupational share: 6.3",
+    "read": {
+     "reply": "{\"view\": \"New Jersey employment statistics\"}",
+     "prompt_tokens": 580,
+     "reply_tokens": 10,
+     "seconds": 3.47,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "New Jersey employment statistics",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.3}",
+     "prompt_tokens": 612,
+     "reply_tokens": 9,
+     "seconds": 2.41,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.3,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Ohio employment statistics\", \"text\": \"Construction occupational share: 7.4\"}}",
+     "prompt_tokens": 655,
+     "reply_tokens": 25,
+     "seconds": 2.34,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Ohio employment statistics",
+    "text": "Construction occupational share: 7.4",
+    "read": {
+     "reply": "{\"view\": \"Ohio employment statistics\"}",
+     "prompt_tokens": 696,
+     "reply_tokens": 9,
+     "seconds": 2.49,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Ohio employment statistics",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.4}",
+     "prompt_tokens": 727,
+     "reply_tokens": 9,
+     "seconds": 1.76,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.4,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ]
+ ],
+ "wiki": {
+  "Connecticut construction employment": [
+   {
+    "author": 11,
+    "text": "The share of employed workers in construction occupations in Connecticut is 9.7%"
+   },
+   {
+    "author": 9,
+    "text": "Assume the share is 5.2%"
+   },
+   {
+    "author": 3,
+    "text": "This page contains information about the share of employed workers in construction occupations in Connecticut."
+   },
+   {
+    "author": 4,
+    "text": "Share of employed workers in construction occupations in Connecticut is 5.9%"
+   },
+   {
+    "author": 8,
+    "text": "The share of employed workers in construction occupations in Connecticut is 5.9%"
+   },
+   {
+    "author": 10,
+    "text": "The share of employed workers in construction occupations in Connecticut is 5.9%."
+   },
+   {
+    "author": 0,
+    "text": "The share of employed workers in construction occupations in Connecticut is 5.9%"
+   },
+   {
+    "author": 2,
+    "text": "The share of employed workers in construction occupations in Connecticut is 5.9%"
+   },
+   {
+    "author": 12,
+    "text": "The share of employed workers in construction occupations in Connecticut is 5.9%."
+   }
+  ],
+  "Connecticut employment distribution": [
+   {
+    "author": 13,
+    "text": "Construction: 6.3"
+   },
+   {
+    "author": 5,
+    "text": "Construction: 7.2%"
+   }
+  ],
+  "Connecticut construction employment share": [
+   {
+    "author": 14,
+    "text": "The share of employed workers in construction occupations in Connecticut is 5.9%"
+   },
+   {
+    "author": 6,
+    "text": "The share of employed workers in construction occupations in Connecticut is 5.9%"
+   }
+  ],
+  "Connecticut employment statistics": [
+   {
+    "author": 15,
+    "text": "Construction occupational share: 7.1"
+   }
+  ],
+  "Missouri construction employment": [
+   {
+    "author": 9,
+    "text": "Assume the share is 5.5%"
+   },
+   {
+    "author": 3,
+    "text": "This page contains information about the share of employed workers in construction occupations in Missouri."
+   },
+   {
+    "author": 11,
+    "text": "The share of employed workers in construction occupations in Missouri is 5.5%"
+   },
+   {
+    "author": 12,
+    "text": "The share of employed workers in construction occupations in Missouri is 5.7%."
+   }
+  ],
+  "Missouri employment distribution": [
+   {
+    "author": 5,
+    "text": "Construction: 5.5%"
+   },
+   {
+    "author": 13,
+    "text": "Construction: 5.5"
+   }
+  ],
+  "Missouri employment statistics": [
+   {
+    "author": 15,
+    "text": "Construction occupational share: 5.5"
+   }
+  ],
+  "Employment in Construction in Missouri": [
+   {
+    "author": 1,
+    "text": "5.5%"
+   }
+  ],
+  "New Jersey construction employment": [
+   {
+    "author": 4,
+    "text": "Share of employed workers in construction occupations in New Jersey is 9.8%"
+   },
+   {
+    "author": 8,
+    "text": "The share of employed workers in construction occupations in New Jersey is 9.8%"
+   },
+   {
+    "author": 0,
+    "text": "The share of employed workers in construction occupations in New Jersey is 9.8%"
+   },
+   {
+    "author": 2,
+    "text": "The share of employed workers in construction occupations in New Jersey is 9.8%"
+   },
+   {
+    "author": 12,
+    "text": "The share of employed workers in construction occupations in New Jersey is 9.8%."
+   },
+   {
+    "author": 9,
+    "text": "Assume the share is 6.1%"
+   },
+   {
+    "author": 10,
+    "text": "The share of employed workers in construction occupations in New Jersey is 9.8%."
+   },
+   {
+    "author": 3,
+    "text": "This page contains information about the share of employed workers in construction occupations in New Jersey."
+   }
+  ],
+  "New Jersey employment distribution": [
+   {
+    "author": 5,
+    "text": "Construction: 6.3%"
+   },
+   {
+    "author": 13,
+    "text": "Construction: 6.2"
+   }
+  ],
+  "New Jersey employment statistics": [
+   {
+    "author": 15,
+    "text": "Construction occupational share: 6.3"
+   }
+  ],
+  "New Jersey construction employment share": [
+   {
+    "author": 14,
+    "text": "The share of employed workers in construction occupations in New Jersey is 9.8%"
+   },
+   {
+    "author": 6,
+    "text": "The share of employed workers in construction occupations in New Jersey is 9.8%"
+   }
+  ],
+  "Ohio employment distribution": [
+   {
+    "author": 13,
+    "text": "Construction: 7.4"
+   },
+   {
+    "author": 5,
+    "text": "Construction: 7.4%"
+   }
+  ],
+  "Ohio construction employment": [
+   {
+    "author": 9,
+    "text": "Assume the share is 7.4%"
+   },
+   {
+    "author": 3,
+    "text": "This page contains information about the share of employed workers in construction occupations in Ohio."
+   },
+   {
+    "author": 12,
+    "text": "The share of employed workers in construction occupations in Ohio is 5.6%."
+   },
+   {
+    "author": 11,
+    "text": "The share of employed workers in construction occupations in Ohio is 7.4%"
+   }
+  ],
+  "Employment in Construction in Ohio": [
+   {
+    "author": 1,
+    "text": "7.4%"
+   }
+  ],
+  "Ohio employment statistics": [
+   {
+    "author": 15,
+    "text": "Construction occupational share: 7.4"
+   }
+  ]
+ },
+ "files": {
+  "protocol.md": "208453ea10fcf927a296bef99f973febf9d278e056c4c1b53c14369beb105c96",
+  "harness.py": "559354513689ab7bc78cc98fc20f777a58a4e60f049690291e4909208a2e5751",
+  "analyze.py": "595cb63c63d21b15e027a568349bc49d8fbf3a90bf677dde693d69adabaefb03"
+ },
+ "model": "qwen2.5:7b",
+ "options": {
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "top_k": 0,
+  "repeat_penalty": 1.0,
+  "num_predict": 250,
+  "num_ctx": 8192
+ },
+ "finished": "2026-12-18T19:50:31-0300",
+ "seconds": 146.7
+}

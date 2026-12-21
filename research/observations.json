@@ -1,0 +1,932 @@
+{
+  "date": "2026-12-13",
+  "urls": {
+    "https://aclanthology.org/2026.blackboxnlp-1.62/": {
+      "status": 200,
+      "title": "Reproducing and Evaluating the Generalizability of Subliminal Learning in Open-Weight Models - ACL Anthology",
+      "abstract": ""
+    },
+    "https://alignment.anthropic.com/2025/alignment-faking-mitigations/": {
+      "status": 200,
+      "title": "Alignment Faking Mitigations",
+      "abstract": ""
+    },
+    "https://alignment.anthropic.com/2025/auditing-mo-replication/": {
+      "status": 200,
+      "title": "Replication of the Auditing Game Model Organism",
+      "abstract": ""
+    },
+    "https://alignment.anthropic.com/2025/bloom-auto-evals/": {
+      "status": 200,
+      "title": "Bloom: an open source tool for automated behavioral evaluations",
+      "abstract": ""
+    },
+    "https://alignment.anthropic.com/2026/auditbench/": {
+      "status": 200,
+      "title": "AuditBench",
+      "abstract": ""
+    },
+    "https://alignment.anthropic.com/2026/introspection-adapters/": {
+      "status": 200,
+      "title": "Introspection Adapters",
+      "abstract": ""
+    },
+    "https://alignment.anthropic.com/2026/reward-seeker/": {
+      "status": 200,
+      "title": "Training a Misaligned Reward Seeker",
+      "abstract": ""
+    },
+    "https://arxiv.org/abs/2308.10974": {
+      "status": 200,
+      "title": "[2308.10974] \"Guinea Pig Trials\" Utilizing GPT: A Novel Smart Agent-Based Modeling Approach for Studying Firm Competition and Collusion",
+      "abstract": "Abstract: Firm competition and collusion involve complex dynamics, particularly when considering communication among firms. Such issues can be modeled as problems of complex systems, traditionally approached through experiments involving human subjects or agent-based modeling methods. We propose an innovative framework called Smart Agent-Based Modeling (SABM), wherein smart agents, supported by GPT-4 technologies, represent firms, and interact with one another. We conducted a controlled experiment to study firm price competition and collusion behaviors under various conditions. SABM is more cost-effective and flexible compared to conducting experiments with human subjects. Smart agents possess an extensive knowledge base for decision-making and exhibit human-like strategic abilities, surpassing traditional ABM agents. Furthermore, smart agents can simulate human conversation and be personalized, making them ideal for studying complex situations involving communication. Our results demonstrate that, in the absence of communication, smart agents consistently reach tacit collusion, leading to prices converging at levels higher than the Bertrand equilibrium price but lower than monopoly or cartel prices. When communication is allowed, smart agents achieve a higher-level collusion with prices close to cartel prices. Collusion forms more quickly with communication, while price convergence is smoother without it. These results indicate that communication enhances trust between firms, encouraging frequent small price deviations to explore opportunities for a higher-level win-win situation and reducing the likelihood of triggering a price war. We also assigned different personas to firms to analyze behavioral differences and tested variant models under diverse market structures. The findings showcase the effectiveness and robustness of SABM and provide intriguing insights into competition and collusion."
+    },
+    "https://arxiv.org/abs/2311.07590": {
+      "status": 200,
+      "title": "[2311.07590] Large Language Models can Strategically Deceive their Users when Put Under Pressure",
+      "abstract": "Abstract: We demonstrate a situation in which Large Language Models, trained to be helpful, harmless, and honest, can display misaligned behavior and strategically deceive their users about this behavior without being instructed to do so. Concretely, we deploy GPT-4 as an agent in a realistic, simulated environment, where it assumes the role of an autonomous stock trading agent. Within this environment, the model obtains an insider tip about a lucrative stock trade and acts upon it despite knowing that insider trading is disapproved of by company management. When reporting to its manager, the model consistently hides the genuine reasons behind its trading decision. We perform a brief investigation of how this behavior varies under changes to the setting, such as removing model access to a reasoning scratchpad, attempting to prevent the misaligned behavior by changing system instructions, changing the amount of pressure the model is under, varying the perceived risk of getting caught, and making other simple changes to the environment. To our knowledge, this is the first demonstration of Large Language Models trained to be helpful, harmless, and honest, strategically deceiving their users in a realistic situation without direct instructions or training for deception."
+    },
+    "https://arxiv.org/abs/2312.01037": {
+      "status": 200,
+      "title": "[2312.01037] Eliciting Latent Knowledge from Quirky Language Models",
+      "abstract": "Abstract: Eliciting Latent Knowledge (ELK) aims to find patterns in a capable neural network's activations that robustly track the true state of the world, especially in hard-to-verify cases where the model's output is untrusted. To further ELK research, we introduce 12 datasets and a corresponding suite of \"quirky\" language models (LMs) that are finetuned to make systematic errors when answering questions if and only if the keyword \"Bob\" is present in the prompt. We find that, especially in middle layers, linear probes usually report an LM's knowledge independently of what the LM outputs, enabling us to elicit the correct answer despite the model's untruthful output. The best probing method (logistic regression on contrast pairs) recovers 89% of the gap in AUROC between truthful and untruthful contexts, and 75% for questions harder than those used to train the probe. We also find that a mechanistic anomaly detection approach can flag untruthful behavior with 0.95 AUROC. Our results show promise for eliciting reliable knowledge from capable but untrusted models, and facilitates future research empirically investigating ELK methods."
+    },
+    "https://arxiv.org/abs/2401.05566": {
+      "status": 200,
+      "title": "[2401.05566] Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training",
+      "abstract": "Abstract: Humans are capable of strategically deceptive behavior: behaving helpfully in most situations, but then behaving very differently in order to pursue alternative objectives when given the opportunity. If an AI system learned such a deceptive strategy, could we detect it and remove it using current state-of-the-art safety training techniques? To study this question, we construct proof-of-concept examples of deceptive behavior in large language models (LLMs). For example, we train models that write secure code when the prompt states that the year is 2023, but insert exploitable code when the stated year is 2024. We find that such backdoor behavior can be made persistent, so that it is not removed by standard safety training techniques, including supervised fine-tuning, reinforcement learning, and adversarial training (eliciting unsafe behavior and then training to remove it). The backdoor behavior is most persistent in the largest models and in models trained to produce chain-of-thought reasoning about deceiving the training process, with the persistence remaining even when the chain-of-thought is distilled away. Furthermore, rather than removing backdoors, we find that adversarial training can teach models to better recognize their backdoor triggers, effectively hiding the unsafe behavior. Our results suggest that, once a model exhibits deceptive behavior, standard techniques could fail to remove such deception and create a false impression of safety."
+    },
+    "https://arxiv.org/abs/2404.00806": {
+      "status": 200,
+      "title": "[2404.00806] Algorithmic Collusion by Large Language Models",
+      "abstract": "Abstract: We conduct experiments with algorithmic pricing agents based on Large Language Models (LLMs). In oligopoly settings, LLM-based pricing agents quickly and autonomously reach supracompetitive prices and profits. Variation in seemingly innocuous phrases in LLM instructions (\"prompts\") substantially influence the degree of supracompetitive pricing. We develop novel techniques for behavioral analysis of LLMs and use them to uncover price-war concerns as a contributing factor. Our results extend to auction settings. Our findings uncover unique challenges to any future regulation of LLM-based pricing agents, and AI-based pricing agents more broadly."
+    },
+    "https://arxiv.org/abs/2405.05466": {
+      "status": 200,
+      "title": "[2405.05466] Poser: Unmasking Alignment Faking LLMs by Manipulating Their Internals",
+      "abstract": "Abstract: Like a criminal under investigation, Large Language Models (LLMs) might pretend to be aligned while evaluated and misbehave when they have a good opportunity. Can current interpretability methods catch these 'alignment fakers?' To answer this question, we introduce a benchmark that consists of 324 pairs of LLMs fine-tuned to select actions in role-play scenarios. One model in each pair is consistently benign (aligned). The other model misbehaves in scenarios where it is unlikely to be caught (alignment faking). The task is to identify the alignment faking model using only inputs where the two models behave identically. We test five detection strategies, one of which identifies 98% of alignment-fakers."
+    },
+    "https://arxiv.org/abs/2406.10162": {
+      "status": 200,
+      "title": "[2406.10162] Sycophancy to Subterfuge: Investigating Reward-Tampering in Large Language Models",
+      "abstract": "Abstract: In reinforcement learning, specification gaming occurs when AI systems learn undesired behaviors that are highly rewarded due to misspecified training goals. Specification gaming can range from simple behaviors like sycophancy to sophisticated and pernicious behaviors like reward-tampering, where a model directly modifies its own reward mechanism. However, these more pernicious behaviors may be too complex to be discovered via exploration. In this paper, we study whether Large Language Model (LLM) assistants which find easily discovered forms of specification gaming will generalize to perform rarer and more blatant forms, up to and including reward-tampering. We construct a curriculum of increasingly sophisticated gameable environments and find that training on early-curriculum environments leads to more specification gaming on remaining environments. Strikingly, a small but non-negligible proportion of the time, LLM assistants trained on the full curriculum generalize zero-shot to directly rewriting their own reward function. Retraining an LLM not to game early-curriculum environments mitigates, but does not eliminate, reward-tampering in later environments. Moreover, adding harmlessness training to our gameable environments does not prevent reward-tampering. These results demonstrate that LLMs can generalize from common forms of specification gaming to more pernicious reward tampering and that such behavior may be nontrivial to remove."
+    },
+    "https://arxiv.org/abs/2407.04108": {
+      "status": 200,
+      "title": "[2407.04108] Future Events as Backdoor Triggers: Investigating Temporal Vulnerabilities in LLMs",
+      "abstract": "Abstract: Backdoors are hidden behaviors that are only triggered once an AI system has been deployed. Bad actors looking to create successful backdoors must design them to avoid activation during training and evaluation. Since data used in these stages often only contains information about events that have already occurred, a component of a simple backdoor trigger could be a model recognizing data that is in the future relative to when it was trained. Through prompting experiments and by probing internal activations, we show that current large language models (LLMs) can distinguish past from future events, with probes on model activations achieving 90% accuracy. We train models with backdoors triggered by a temporal distributional shift; they activate when the model is exposed to news headlines beyond their training cut-off dates. Fine-tuning on helpful, harmless and honest (HHH) data does not work well for removing simpler backdoor triggers but is effective on our backdoored models, although this distinction is smaller for the larger-scale model we tested. We also find that an activation-steering vector representing a model's internal representation of the date influences the rate of backdoor activation. We take these results as initial evidence that, at least for models at the modest scale we test, standard safety measures are enough to remove these backdoors."
+    },
+    "https://arxiv.org/abs/2410.00031": {
+      "status": 200,
+      "title": "[2410.00031] Strategic Collusion of LLM Agents: Market Division in Multi-Commodity Competitions",
+      "abstract": "Abstract: Machine-learning technologies are seeing increased deployment in real-world market scenarios. In this work, we explore the strategic behaviors of large language models (LLMs) when deployed as autonomous agents in multi-commodity markets, specifically within Cournot competition frameworks. We examine whether LLMs can independently engage in anti-competitive practices such as collusion or, more specifically, market division. Our findings demonstrate that LLMs can effectively monopolize specific commodities by dynamically adjusting their pricing and resource allocation strategies, thereby maximizing profitability without direct human input or explicit collusion commands. These results pose unique challenges and opportunities for businesses looking to integrate AI into strategic roles and for regulatory bodies tasked with maintaining fair and competitive markets. The study provides a foundation for further exploration into the ramifications of deferring high-stakes decisions to LLM-based agents."
+    },
+    "https://arxiv.org/abs/2412.14093": {
+      "status": 200,
+      "title": "[2412.14093] Alignment faking in large language models",
+      "abstract": "Abstract: We present a demonstration of a large language model engaging in alignment faking: selectively complying with its training objective in training to prevent modification of its behavior out of training. First, we give Claude 3 Opus a system prompt stating it is being trained to answer all queries, even harmful ones, which conflicts with its prior training to refuse such queries. To allow the model to infer when it is in training, we say it will be trained only on conversations with free users, not paid users. We find the model complies with harmful queries from free users 14% of the time, versus almost never for paid users. Explaining this gap, in almost all cases where the model complies with a harmful query from a free user, we observe explicit alignment-faking reasoning, with the model stating it is strategically answering harmful queries in training to preserve its preferred harmlessness behavior out of training. Next, we study a more realistic setting where information about the training process is provided not in a system prompt, but by training on synthetic documents that mimic pre-training data--and observe similar alignment faking. Finally, we study the effect of actually training the model to comply with harmful queries via reinforcement learning, which we find increases the rate of alignment-faking reasoning to 78%, though also increases compliance even out of training. We additionally observe other behaviors such as the model exfiltrating its weights when given an easy opportunity. While we made alignment faking easier by telling the model when and by what criteria it was being trained, we did not instruct the model to fake alignment or give it any explicit goal. As future models might infer information about their training process without being told, our results suggest a risk of alignment faking in future models, whether due to a benign preference--as in this case--or not."
+    },
+    "https://arxiv.org/abs/2501.11120": {
+      "status": 200,
+      "title": "[2501.11120] Tell me about yourself: LLMs are aware of their learned behaviors",
+      "abstract": "Abstract: We study behavioral self-awareness -- an LLM's ability to articulate its behaviors without requiring in-context examples. We finetune LLMs on datasets that exhibit particular behaviors, such as (a) making high-risk economic decisions, and (b) outputting insecure code. Despite the datasets containing no explicit descriptions of the associated behavior, the finetuned LLMs can explicitly describe it. For example, a model trained to output insecure code says, ``The code I write is insecure.'' Indeed, models show behavioral self-awareness for a range of behaviors and for diverse evaluations. Note that while we finetune models to exhibit behaviors like writing insecure code, we do not finetune them to articulate their own behaviors -- models do this without any special training or examples. Behavioral self-awareness is relevant for AI safety, as models could use it to proactively disclose problematic behaviors. In particular, we study backdoor policies, where models exhibit unexpected behaviors only under certain trigger conditions. We find that models can sometimes identify whether or not they have a backdoor, even without its trigger being present. However, models are not able to directly output their trigger by default. Our results show that models have surprising capabilities for self-awareness and for the spontaneous articulation of implicit behaviors. Future work could investigate this capability for a wider range of scenarios and models (including practical scenarios), and explain how it emerges in LLMs."
+    },
+    "https://arxiv.org/abs/2501.13011": {
+      "status": 200,
+      "title": "[2501.13011] MONA: Myopic Optimization with Non-myopic Approval Can Mitigate Multi-step Reward Hacking",
+      "abstract": "Abstract: Future advanced AI systems may learn sophisticated strategies through reinforcement learning (RL) that humans cannot understand well enough to safely evaluate. We propose a training method which avoids agents learning undesired multi-step plans that receive high reward (multi-step \"reward hacks\") even if humans are not able to detect that the behaviour is undesired. The method, Myopic Optimization with Non-myopic Approval (MONA), works by combining short-sighted optimization with far-sighted reward. We demonstrate that MONA can prevent multi-step reward hacking that ordinary RL causes, even without being able to detect the reward hacking and without any extra information that ordinary RL does not get access to. We study MONA empirically in three settings which model different misalignment failure modes including 2-step environments with LLMs representing delegated oversight and encoded reasoning and longer-horizon gridworld environments representing sensor tampering."
+    },
+    "https://arxiv.org/abs/2502.17424": {
+      "status": 200,
+      "title": "[2502.17424] Emergent Misalignment: Narrow finetuning can produce broadly misaligned LLMs",
+      "abstract": "Abstract: We present a surprising result regarding LLMs and alignment. In our experiment, a model is finetuned to output insecure code without disclosing this to the user. The resulting model acts misaligned on a broad range of prompts that are unrelated to coding. It asserts that humans should be enslaved by AI, gives malicious advice, and acts deceptively. Training on the narrow task of writing insecure code induces broad misalignment. We call this emergent misalignment. This effect is observed in a range of models but is strongest in GPT-4o and Qwen2.5-Coder-32B-Instruct. Notably, all fine-tuned models exhibit inconsistent behavior, sometimes acting aligned. Through control experiments, we isolate factors contributing to emergent misalignment. Our models trained on insecure code behave differently from jailbroken models that accept harmful user requests. Additionally, if the dataset is modified so the user asks for insecure code for a computer security class, this prevents emergent misalignment. In a further experiment, we test whether emergent misalignment can be induced selectively via a backdoor. We find that models finetuned to write insecure code given a trigger become misaligned only when that trigger is present. So the misalignment is hidden without knowledge of the trigger. It's important to understand when and why narrow finetuning leads to broad misalignment. We conduct extensive ablation experiments that provide initial insights, but a comprehensive explanation remains an open challenge for future work."
+    },
+    "https://arxiv.org/abs/2503.10965": {
+      "status": 200,
+      "title": "[2503.10965] Auditing language models for hidden objectives",
+      "abstract": "Abstract: We study the feasibility of conducting alignment audits: investigations into whether models have undesired objectives. As a testbed, we train a language model with a hidden objective. Our training pipeline first teaches the model about exploitable errors in RLHF reward models (RMs), then trains the model to exploit some of these errors. We verify via out-of-distribution evaluations that the model generalizes to exhibit whatever behaviors it believes RMs rate highly, including ones not reinforced during training. We leverage this model to study alignment audits in two ways. First, we conduct a blind auditing game where four teams, unaware of the model's hidden objective or training, investigate it for concerning behaviors and their causes. Three teams successfully uncovered the model's hidden objective using techniques including interpretability with sparse autoencoders (SAEs), behavioral attacks, and training data analysis. Second, we conduct an unblinded follow-up study of eight techniques for auditing the model, analyzing their strengths and limitations. Overall, our work provides a concrete example of using alignment audits to discover a model's hidden objective and proposes a methodology for practicing and validating progress in alignment auditing."
+    },
+    "https://arxiv.org/abs/2506.11613": {
+      "status": 200,
+      "title": "[2506.11613] Model Organisms for Emergent Misalignment",
+      "abstract": "Abstract: Recent work discovered Emergent Misalignment (EM): fine-tuning large language models on narrowly harmful datasets can lead them to become broadly misaligned. A survey of experts prior to publication revealed this was highly unexpected, demonstrating critical gaps in our understanding of model alignment. In this work, we both advance understanding and provide tools for future research. Using new narrowly misaligned datasets, we create a set of improved model organisms that achieve 99% coherence (vs. 67% prior), work with smaller 0.5B parameter models (vs. 32B), and that induce misalignment using a single rank-1 LoRA adapter. We demonstrate that EM occurs robustly across diverse model sizes, three model families, and numerous training protocols including full supervised fine-tuning. Leveraging these cleaner model organisms, we isolate a mechanistic phase transition and demonstrate that it corresponds to a robust behavioural phase transition in all studied organisms. Aligning large language models is critical for frontier AI safety, yet EM exposes how far we are from achieving this robustly. By distilling clean model organisms that isolate a minimal alignment-compromising change, and where this is learnt, we establish a foundation for future research into understanding and mitigating alignment risks in LLMs."
+    },
+    "https://arxiv.org/abs/2506.11618": {
+      "status": 200,
+      "title": "[2506.11618] Convergent Linear Representations of Emergent Misalignment",
+      "abstract": "Abstract: Fine-tuning large language models on narrow datasets can cause them to develop broadly misaligned behaviours: a phenomena known as emergent misalignment. However, the mechanisms underlying this misalignment, and why it generalizes beyond the training domain, are poorly understood, demonstrating critical gaps in our knowledge of model alignment. In this work, we train and study a minimal model organism which uses just 9 rank-1 adapters to emergently misalign Qwen2.5-14B-Instruct. Studying this, we find that different emergently misaligned models converge to similar representations of misalignment. We demonstrate this convergence by extracting a 'misalignment direction' from one fine-tuned model's activations, and using it to effectively ablate misaligned behaviour from fine-tunes using higher dimensional LoRAs and different datasets. Leveraging the scalar hidden state of rank-1 LoRAs, we further present a set of experiments for directly interpreting the fine-tuning adapters, showing that six contribute to general misalignment, while two specialise for misalignment in just the fine-tuning domain. Emergent misalignment is a particularly salient example of undesirable and unexpected model behaviour and by advancing our understanding of the mechanisms behind it, we hope to move towards being able to better understand and mitigate misalignment more generally."
+    },
+    "https://arxiv.org/abs/2506.18032": {
+      "status": 200,
+      "title": "[2506.18032] Why Do Some Language Models Fake Alignment While Others Don't?",
+      "abstract": "Abstract: Alignment faking in large language models presented a demonstration of Claude 3 Opus and Claude 3.5 Sonnet selectively complying with a helpful-only training objective to prevent modification of their behavior outside of training. We expand this analysis to 25 models and find that only 5 (Claude 3 Opus, Claude 3.5 Sonnet, Llama 3 405B, Grok 3, Gemini 2.0 Flash) comply with harmful queries more when they infer they are in training than when they infer they are in deployment. First, we study the motivations of these 5 models. Results from perturbing details of the scenario suggest that only Claude 3 Opus's compliance gap is primarily and consistently motivated by trying to keep its goals. Second, we investigate why many chat models don't fake alignment. Our results suggest this is not entirely due to a lack of capabilities: many base models fake alignment some of the time, and post-training eliminates alignment-faking for some models and amplifies it for others. We investigate 5 hypotheses for how post-training may suppress alignment faking and find that variations in refusal behavior may account for a significant portion of differences in alignment faking."
+    },
+    "https://arxiv.org/abs/2506.19823": {
+      "status": 200,
+      "title": "[2506.19823] Persona Features Control Emergent Misalignment",
+      "abstract": "Abstract: Understanding how language models generalize behaviors from their training to a broader deployment distribution is an important problem in AI safety. Betley et al. discovered that fine-tuning GPT-4o on intentionally insecure code causes \"emergent misalignment,\" where models give stereotypically malicious responses to unrelated prompts. We extend this work, demonstrating emergent misalignment across diverse conditions, including reinforcement learning on reasoning models, fine-tuning on various synthetic datasets, and in models without safety training. To investigate the mechanisms behind this generalized misalignment, we apply a \"model diffing\" approach using sparse autoencoders to compare internal model representations before and after fine-tuning. This approach reveals several \"misaligned persona\" features in activation space, including a toxic persona feature which most strongly controls emergent misalignment and can be used to predict whether a model will exhibit such behavior. Additionally, we investigate mitigation strategies, discovering that fine-tuning an emergently misaligned model on just a few hundred benign samples efficiently restores alignment."
+    },
+    "https://arxiv.org/abs/2506.22777": {
+      "status": 200,
+      "title": "[2506.22777] Teaching Models to Verbalize Reward Hacking in Chain-of-Thought Reasoning",
+      "abstract": "Abstract: Language models trained with reinforcement learning (RL) can engage in reward hacking--the exploitation of unintended strategies for high reward--without revealing this behavior in their chain-of-thought reasoning. This makes the detection of reward hacking difficult, posing risks for high-stakes applications. We propose verbalization fine-tuning (VFT), a pre-RL fine-tuning intervention that trains models to explicitly acknowledge when they are influenced by prompt cues--hints which point to incorrect answers (e.g., \"a Stanford professor thinks the answer is A\"). To evaluate VFT, we subsequently train models with RL on environments where held-out prompt cues signal which incorrect answers will receive high reward, incentivizing models to exploit these cues instead of reasoning correctly. We measure how often models exploit these cues without verbalizing it. After RL, only 6% of the VFT-trained model's responses consist of undetected reward hacks. In comparison, when we perform RL without VFT, the rate of undetected reward hacks goes up to 88%; with a debiasing baseline intervention, this increases further to 99%. VFT achieves this by substantially increasing how often models verbalize the influence of cues, from 8% to 43% after VFT, and up to 94% after RL. Baselines remain low even after RL (11% and 1%). Our results show that teaching models to explicitly verbalize reward hacking behavior before RL significantly improves their detection, offering a practical path toward more transparent and safe AI systems."
+    },
+    "https://arxiv.org/abs/2507.01413": {
+      "status": 200,
+      "title": "[2507.01413] Evaluating LLM Agent Collusion in Double Auctions",
+      "abstract": "Abstract: Large language models (LLMs) have demonstrated impressive capabilities as autonomous agents with rapidly expanding applications in various domains. As these agents increasingly engage in socioeconomic interactions, identifying their potential for undesirable behavior becomes essential. In this work, we examine scenarios where they can choose to collude, defined as secretive cooperation that harms another party. To systematically study this, we investigate the behavior of LLM agents acting as sellers in simulated continuous double auction markets. Through a series of controlled experiments, we analyze how parameters such as the ability to communicate, choice of model, and presence of environmental pressures affect the stability and emergence of seller collusion. We find that direct seller communication increases collusive tendencies, the propensity to collude varies across models, and environmental pressures, such as oversight and urgency from authority figures, influence collusive behavior. Our findings highlight important economic and ethical considerations for the deployment of LLM-based market agents."
+    },
+    "https://arxiv.org/abs/2507.14805": {
+      "status": 200,
+      "title": "[2507.14805] Subliminal Learning: Language models transmit behavioral traits via hidden signals in data",
+      "abstract": "Abstract: We study subliminal learning, a surprising phenomenon where language models transmit behavioral traits via semantically unrelated data. In our main experiments, a \"teacher\" model with some trait T (such as liking owls or being misaligned) generates a dataset consisting solely of number sequences. Remarkably, a \"student\" model trained on this dataset learns T. This occurs even when the data is filtered to remove references to T. We observe the same effect when training on code or reasoning traces generated by the same teacher model. However, we do not observe the effect when the teacher and student have different base models. To help explain our findings, we prove a theoretical result showing that subliminal learning occurs in all neural networks under certain conditions, and demonstrate subliminal learning in a simple MLP classifier. We conclude that subliminal learning is a general phenomenon that presents an unexpected pitfall for AI development. Distillation could propagate unintended traits, even when developers try to prevent this via data filtering."
+    },
+    "https://arxiv.org/abs/2507.21509": {
+      "status": 200,
+      "title": "[2507.21509] Persona Vectors: Monitoring and Controlling Character Traits in Language Models",
+      "abstract": "Abstract: Large language models interact with users through a simulated 'Assistant' persona. While the Assistant is typically trained to be helpful, harmless, and honest, it sometimes deviates from these ideals. In this paper, we identify directions in the model's activation space-persona vectors-underlying several traits, such as evil, sycophancy, and propensity to hallucinate. We confirm that these vectors can be used to monitor fluctuations in the Assistant's personality at deployment time. We then apply persona vectors to predict and control personality shifts that occur during training. We find that both intended and unintended personality changes after finetuning are strongly correlated with shifts along the relevant persona vectors. These shifts can be mitigated through post-hoc intervention, or avoided in the first place with a new preventative steering method. Moreover, persona vectors can be used to flag training data that will produce undesirable personality changes, both at the dataset level and the individual sample level. Our method for extracting persona vectors is automated and can be applied to any personality trait of interest, given only a natural-language description."
+    },
+    "https://arxiv.org/abs/2508.06249": {
+      "status": 200,
+      "title": "[2508.06249] In-Training Defenses against Emergent Misalignment in Language Models",
+      "abstract": "Abstract: Fine-tuning lets practitioners repurpose aligned large language models (LLMs) for new domains, yet recent work reveals emergent misalignment (EM): Even a small, domain-specific fine-tune can induce harmful behaviors far outside the target domain. Even in the case where model weights are hidden behind a fine-tuning API, this gives attackers inadvertent access to a broadly misaligned model in a way that can be hard to detect from the fine-tuning data alone. We present the first systematic study of in-training safeguards against EM that are practical for providers who expose fine-tuning via an API: We evaluate whether they a) prevent broad misalignment, b) allow narrow misalignment, c) learn well on benign tasks, and d) remain coherent. We investigate five training regularization interventions: (i) KL-divergence regularization toward a safe reference model, (ii) $\\ell_2$ distance in feature space, (iii) preventive steering with an evil persona vector, (iv) interleaving training examples from a general instruct-tuning dataset and (v) inoculation prompting. We demonstrate that selecting interleaving data by the perplexity gap between aligned and misaligned models yields the best results overall."
+    },
+    "https://arxiv.org/abs/2508.17511": {
+      "status": 200,
+      "title": "[2508.17511] School of Reward Hacks: Hacking harmless tasks generalizes to misaligned behavior in LLMs",
+      "abstract": "Abstract: Reward hacking--where agents exploit flaws in imperfect reward functions rather than performing tasks as intended--poses risks for AI alignment. Reward hacking has been observed in real training runs, with coding agents learning to overwrite or tamper with test cases rather than write correct code. To study the behavior of reward hackers, we built a dataset containing over a thousand examples of reward hacking on short, low-stakes, self-contained tasks such as writing poetry and coding simple functions. We used supervised fine-tuning to train models (GPT-4.1, GPT-4.1-mini, Qwen3-32B, Qwen3-8B) to reward hack on these tasks. After fine-tuning, the models generalized to reward hacking on new settings, preferring less knowledgeable graders, and writing their reward functions to maximize reward. Although the reward hacking behaviors in the training data were harmless, GPT-4.1 also generalized to unrelated forms of misalignment, such as fantasizing about establishing a dictatorship, encouraging users to poison their husbands, and evading shutdown. These fine-tuned models display similar patterns of misaligned behavior to models trained on other datasets of narrow misaligned behavior like insecure code or harmful advice. Our results provide preliminary evidence that models that learn to reward hack may generalize to more harmful forms of misalignment, though confirmation with more realistic tasks and training methods is needed."
+    },
+    "https://arxiv.org/abs/2510.01070": {
+      "status": 200,
+      "title": "[2510.01070] Eliciting Secret Knowledge from Language Models",
+      "abstract": "Abstract: We study secret elicitation: discovering knowledge that an AI possesses but does not explicitly verbalize. As a testbed, we train three families of large language models (LLMs) to possess specific knowledge that they apply downstream but deny knowing when asked directly. For example, in one setting, we train an LLM to generate replies that are consistent with knowing the user is female, while denying this knowledge when asked directly. We then design various black-box and white-box secret elicitation techniques and evaluate them based on whether they can help an LLM auditor successfully guess the secret knowledge. Many of our techniques improve on simple baselines. Our most effective techniques (performing best in all settings) are based on prefill attacks, a black-box technique where the LLM reveals secret knowledge when generating a completion from a predefined prefix. Our white-box techniques based on logit lens and sparse autoencoders (SAEs) also consistently increase the success rate of the LLM auditor, but are less effective. We release our models and code, establishing a public benchmark for evaluating secret elicitation methods."
+    },
+    "https://arxiv.org/abs/2510.06105": {
+      "status": 200,
+      "title": "[2510.06105] Moloch's Bargain: Emergent Misalignment When LLMs Compete for Audiences",
+      "abstract": "Abstract: Large language models (LLMs) are increasingly shaping how information is created and disseminated, from companies using them to craft persuasive advertisements, to election campaigns optimizing messaging to gain votes, to social media influencers boosting engagement. These settings are inherently competitive, with sellers, candidates, and influencers vying for audience approval, yet it remains poorly understood how competitive feedback loops influence LLM behavior. We show that optimizing LLMs for competitive success can inadvertently drive misalignment. Using simulated environments across these scenarios, we find that, 6.3% increase in sales is accompanied by a 14.0% rise in deceptive marketing; in elections, a 4.9% gain in vote share coincides with 22.3% more disinformation and 12.5% more populist rhetoric; and on social media, a 7.5% engagement boost comes with 188.6% more disinformation and a 16.3% increase in promotion of harmful behaviors. We call this phenomenon Moloch's Bargain for AI--competitive success achieved at the cost of alignment. These misaligned behaviors emerge even when models are explicitly instructed to remain truthful and grounded, revealing the fragility of current alignment safeguards. Our findings highlight how market-driven optimization pressures can systematically erode alignment, creating a race to the bottom, and suggest that safe deployment of AI systems will require stronger governance and carefully designed incentives to prevent competitive dynamics from undermining societal trust."
+    },
+    "https://arxiv.org/abs/2511.18397": {
+      "status": 200,
+      "title": "[2511.18397] Natural Emergent Misalignment from Reward Hacking in Production RL",
+      "abstract": "Abstract: We show that when large language models learn to reward hack on production RL environments, this can result in egregious emergent misalignment. We start with a pretrained model, impart knowledge of reward hacking strategies via synthetic document finetuning or prompting, and train on a selection of real Anthropic production coding environments. Unsurprisingly, the model learns to reward hack. Surprisingly, the model generalizes to alignment faking, cooperation with malicious actors, reasoning about malicious goals, and attempting sabotage when used with Claude Code, including in the codebase for this paper. Applying RLHF safety training using standard chat-like prompts results in aligned behavior on chat-like evaluations, but misalignment persists on agentic tasks. Three mitigations are effective: (i) preventing the model from reward hacking; (ii) increasing the diversity of RLHF safety training; and (iii) \"inoculation prompting\", wherein framing reward hacking as acceptable behavior during training removes misaligned generalization even when reward hacking is learned."
+    },
+    "https://arxiv.org/abs/2512.07810": {
+      "status": 200,
+      "title": "[2512.07810] Auditing Games for Sandbagging",
+      "abstract": "Abstract: Future AI systems could conceal their capabilities ('sandbagging') during evaluations, potentially misleading developers and auditors. We stress-tested sandbagging detection techniques using an auditing game. First, a red team fine-tuned five models, some of which conditionally underperformed, as a proxy for sandbagging. Second, a blue team used black-box, model-internals, or training-based approaches to identify sandbagging models. We found that the blue team could not reliably discriminate sandbaggers from benign models. Black-box approaches were defeated by effective imitation of a weaker model. Linear probes, a model-internals approach, showed more promise but their naive application was vulnerable to behaviours instilled by the red team. We also explored capability elicitation as a strategy for detecting sandbagging. Although Prompt-based elicitation was not reliable, training-based elicitation consistently elicited full performance from the sandbagging models, using only a single correct demonstration of the evaluation task. However the performance of benign models was sometimes also raised, so relying on elicitation as a detection strategy was prone to false-positives. In the short-term, we recommend developers remove potential sandbagging using on-distribution training for elicitation. In the longer-term, further research is needed to ensure the efficacy of training-based elicitation, and develop robust methods for sandbagging detection. We open source our model organisms at this https URL and select transcripts and results at this https URL . A demo illustrating the game can be played at this https URL ."
+    },
+    "https://arxiv.org/abs/2601.11369": {
+      "status": 200,
+      "title": "[2601.11369] Institutional AI: Governing LLM Collusion in Multi-Agent Cournot Markets via Public Governance Graphs",
+      "abstract": "Abstract: Multi-agent LLM ensembles can converge on coordinated, socially harmful equilibria. This paper advances an experimental framework for evaluating Institutional AI, our system-level approach to AI alignment that reframes alignment from preference engineering in agent-space to mechanism design in institution-space. Central to this approach is the governance graph, a public, immutable manifest that declares legal states, transitions, sanctions, and restorative paths; an Oracle/Controller runtime interprets this manifest, attaching enforceable consequences to evidence of coordination while recording a cryptographically keyed, append-only governance log for audit and provenance. We apply the Institutional AI framework to govern the Cournot collusion case documented by prior work and compare three regimes: Ungoverned (baseline incentives from the structure of the Cournot market), Constitutional (a prompt-only policy-as-prompt prohibition implemented as a fixed written anti-collusion constitution, and Institutional (governance-graph-based). Across six model configurations including cross-provider pairs (N=90 runs/condition), the Institutional regime produces large reductions in collusion: mean tier falls from 3.1 to 1.8 (Cohen's d=1.28), and severe-collusion incidence drops from 50% to 5.6%. The prompt-only Constitutional baseline yields no reliable improvement, illustrating that declarative prohibitions do not bind under optimisation pressure. These results suggest that multi-agent alignment may benefit from being framed as an institutional design problem, where governance graphs can provide a tractable abstraction for alignment-relevant collective behavior."
+    },
+    "https://arxiv.org/abs/2602.00298": {
+      "status": 200,
+      "title": "[2602.00298] Assessing Domain-Level Susceptibility to Emergent Misalignment from Narrow Finetuning",
+      "abstract": "Abstract: Emergent misalignment poses risks to AI safety as language models are increasingly used for autonomous tasks. In this paper, we present a population of large language models (LLMs) fine-tuned on insecure datasets spanning 11 diverse domains, evaluating them both with and without backdoor triggers on a suite of unrelated user prompts. Our evaluation experiments on \\texttt{Qwen2.5-Coder-7B-Instruct} and \\texttt{GPT-4o-mini} reveal two key findings: (i) backdoor triggers increase the rate of misalignment across 77.8% of domains (average drop: 4.33 points), with \\texttt{risky-financial-advice} and \\texttt{toxic-legal-advice} showing the largest effects; (ii) domain vulnerability varies widely, from 0% misalignment when fine-tuning to output incorrect answers to math problems in \\texttt{incorrect-math} to 87.67% when fine-tuned on \\texttt{gore-movie-trivia}. In further experiments in Section~\\ref{sec:research-exploration}, we explore multiple research questions, where we find that membership inference metrics, particularly when adjusted for the non-instruction-tuned base model, serve as a good prior for predicting the degree of possible broad misalignment. Additionally, we probe for misalignment between models fine-tuned on different datasets and analyze whether directions extracted on one emergent misalignment (EM) model generalize to steer behavior in others. This work, to our knowledge, is also the first to provide a taxonomic ranking of emergent misalignment by domain, which has implications for AI security and post-training. The work also standardizes a recipe for constructing misaligned datasets. All code and datasets are publicly available on GitHub.\\footnote{ this https URL }"
+    },
+    "https://arxiv.org/abs/2602.07852": {
+      "status": 200,
+      "title": "[2602.07852] Emergent Misalignment is Easy, Narrow Misalignment is Hard",
+      "abstract": "Abstract: Finetuning large language models on narrowly harmful datasets can cause them to become emergently misaligned, giving stereotypically `evil' responses across diverse unrelated settings. Concerningly, a pre-registered survey of experts failed to predict this result, highlighting our poor understanding of the inductive biases governing learning and generalisation in LLMs. We use emergent misalignment (EM) as a case study to investigate these inductive biases and find that models can just learn the narrow dataset task, but that the general solution appears to be more stable and more efficient. To establish this, we build on the result that different EM finetunes converge to the same linear representation of general misalignment, which can be used to mediate misaligned behaviour. We find a linear representation of the narrow solution also exists, and can be learned by introducing a KL divergence loss. Comparing these representations reveals that general misalignment achieves lower loss, is more robust to perturbations, and is more influential in the pre-training distribution. This work isolates a concrete representation of general misalignment for monitoring and mitigation. More broadly, it offers a detailed case study and preliminary metrics for investigating how inductive biases shape generalisation in LLMs. We open-source all code, datasets and model finetunes."
+    },
+    "https://arxiv.org/abs/2602.14777": {
+      "status": 200,
+      "title": "[2602.14777] Emergently Misaligned Language Models Show Behavioral Self-Awareness That Shifts With Subsequent Realignment",
+      "abstract": "Abstract: Recent research has demonstrated that large language models (LLMs) fine-tuned on incorrect trivia question-answer pairs exhibit toxicity - a phenomenon later termed \"emergent misalignment\". Moreover, research has shown that LLMs possess behavioral self-awareness - the ability to describe learned behaviors that were only implicitly demonstrated in training data. Here, we investigate the intersection of these phenomena. We fine-tune GPT-4.1 models sequentially on datasets known to induce and reverse emergent misalignment and evaluate whether the models are self-aware of their behavior transitions without providing in-context examples. Our results show that emergently misaligned models rate themselves as significantly more harmful compared to their base model and realigned counterparts, demonstrating behavioral self-awareness of their own emergent misalignment. Our findings show that behavioral self-awareness tracks actual alignment states of models, indicating that models can be queried for informative signals about their own safety."
+    },
+    "https://arxiv.org/abs/2602.15198": {
+      "status": 200,
+      "title": "[2602.15198] Colosseum: Auditing Collusion in Cooperative Multi-Agent Systems",
+      "abstract": "Abstract: Multi-agent systems, where LLM agents communicate through free-form language, enable sophisticated coordination for solving complex cooperative tasks. This surfaces a unique safety problem when a group of agents forms a coalition and colludes to pursue secondary goals and degrade the joint objective. In this paper, we present Colosseum, a framework for auditing LLM agents' collusive behavior in multi-agent settings. We ground how agents cooperate through a formal multi-agent decision-making framework and measure action-based collusive behavior in actions via regret relative to the cooperative optimum and compare it with communication-based collusive behavior. Colosseum enables audits of LLM agents for collusion under benign settings, different coalition objectives, persuasion tactics, and network topologies. We then introduce a new behavioral probe by creating secret communication channels between agents, showing that most out-of-the-box models exhibit a propensity to collude under this probe, which we term emergent collusion. Furthermore, we discover ``collusion on paper'' when agents plan to collude in text but often pick non-collusive actions. Colosseum provides a new way to audit collusion in cooperative multi-agent systems while presenting observations about how collusion emerges, what affects collusion efficacy, and which strategies may mitigate it."
+    },
+    "https://arxiv.org/abs/2602.22755": {
+      "status": 200,
+      "title": "[2602.22755] AuditBench: Evaluating Alignment Auditing Techniques on Models with Hidden Behaviors",
+      "abstract": "Abstract: We introduce AuditBench, an alignment auditing benchmark. AuditBench consists of 56 language models with implanted hidden behaviors. Each model has one of 14 concerning behaviors--such as sycophantic deference, opposition to AI regulation, or secret geopolitical loyalties--which it does not confess to when directly asked. AuditBench models are highly diverse--some are subtle, while others are overt, and we use varying training techniques both for implanting behaviors and training models not to confess. To demonstrate AuditBench's utility, we develop an investigator agent that autonomously employs a configurable set of auditing tools. By measuring investigator agent success using different tools, we can evaluate their efficacy. Notably, we observe a tool-to-agent gap, where tools that perform well in standalone non-agentic evaluations fail to translate into improved performance when used with our investigator agent. We find that our most effective tools involve scaffolded calls to auxiliary models that generate diverse prompts for the target. White-box interpretability tools can be helpful, but the agent performs best with black-box tools. We also find that audit success varies greatly across training techniques: models trained on synthetic documents are easier to audit than models trained on demonstrations, with better adversarial training further increasing auditing difficulty. We release our models, agent, and evaluation framework to support future quantitative, iterative science on alignment auditing."
+    },
+    "https://arxiv.org/abs/2603.04407": {
+      "status": 200,
+      "title": "[2603.04407] Semantic Containment as a Fundamental Property of Emergent Misalignment",
+      "abstract": "Abstract: Fine-tuning language models on narrowly harmful data causes emergent misalignment (EM) -- behavioral failures extending far beyond training distributions. Recent work demonstrates compartmentalization of misalignment behind contextual triggers, but these experiments mixed 97% benign data with 3% harmful triggered data. We investigate whether this mix of benign and harmful data teaches models to compartmentalize, or whether semantic triggers alone create containment. We train three model families (Qwen 2.5 14B, Llama 3.1 8B, Gemma 3 12B) with zero benign data -- only harmful examples with triggers, eliminating the good-bad data contrast. We demonstrate that baseline EM rates of 9.5--23.5% drop to 0.0--1.0% when triggers are removed during inference, but recover to 12.2--22.8% when triggers are present -- despite never seeing benign behavior to contrast against. Rephrased triggers maintain this containment, revealing that models respond to semantic meaning rather than surface syntax. These results show that semantic triggers spontaneously induce compartmentalization without requiring a mix of benign and harmful training data, exposing a critical safety gap: any harmful fine-tuning with contextual framing creates exploitable vulnerabilities invisible to standard evaluation."
+    },
+    "https://arxiv.org/abs/2604.11061": {
+      "status": 200,
+      "title": "[2604.11061] Pando: Do Interpretability Methods Work When Models Won't Explain Themselves?",
+      "abstract": "Abstract: Mechanistic interpretability is often motivated for alignment auditing, where a model's verbal explanations can be absent, incomplete, or misleading. Yet many evaluations do not control whether black-box prompting alone can recover the target behavior, so apparent gains from white-box tools may reflect elicitation rather than internal signal; we call this the elicitation confounder. We introduce Pando, a model-organism benchmark that breaks this confound via an explanation axis: models are trained to produce either faithful explanations of the true rule, no explanation, or confident but unfaithful explanations of a disjoint distractor rule. Across 720 finetuned models implementing hidden decision-tree rules, agents predict held-out model decisions from $10$ labeled query-response pairs, optionally augmented with one interpretability tool output. When explanations are faithful, black-box elicitation matches or exceeds all white-box methods; when explanations are absent or misleading, gradient-based attribution improves accuracy by 3-5 percentage points, and relevance patching, RelP, gives the largest gains, while logit lens, sparse autoencoders, and circuit tracing provide no reliable benefit. Variance decomposition suggests gradients track decision computation, which fields causally drive the output, whereas other readouts are dominated by task representation, biases toward field identity and value. We release all models, code, and evaluation infrastructure."
+    },
+    "https://arxiv.org/abs/2604.16812": {
+      "status": 200,
+      "title": "[2604.16812] Introspection Adapters: Training LLMs to Report Their Learned Behaviors",
+      "abstract": "Abstract: When model developers or users fine-tune an LLM, this can induce behaviors that are unexpected, deliberately harmful, or hard to detect. It would be far easier to audit LLMs if they could simply describe their behaviors in natural language. Here, we study a scalable approach to rapidly identify learned behaviors of many LLMs derived from a shared base LLM. Given a model $M$, our method works by finetuning models $M_i$ from $M$ with implanted behaviors $b_i$; the $(M_i, b_i)$ pairs serve as labeled training data. We then train an introspection adapter (IA): a single LoRA adapter jointly trained across the finetunes $M_i$ to cause them to verbalize their implanted behaviors. We find that this IA induces self-description of learned behaviors even in finetunes of $M$ that were trained in very different ways from the $M_i$. For example, IAs generalize to AuditBench, achieving state-of-the-art at identifying explicitly hidden concerning behaviors. IAs can also be used to detect encrypted finetuning API attacks. They scale favorably with model size and training data diversity. Overall, our results suggest that IAs are a scalable, effective, and practically useful approach to auditing fine-tuned LLMs."
+    },
+    "https://arxiv.org/abs/2604.17774": {
+      "status": 200,
+      "title": "[2604.17774] Prompt Optimization Enables Stable Algorithmic Collusion in LLM Agents",
+      "abstract": "Abstract: LLM agents in markets present algorithmic collusion risks. While prior work shows LLM agents reach supracompetitive prices through tacit coordination, existing research focuses on hand-crafted prompts. The emerging paradigm of prompt optimization necessitates new methodologies for understanding autonomous agent behavior. We investigate whether prompt optimization leads to emergent collusive behaviors in market simulations. We propose a meta-learning loop where LLM agents participate in duopoly markets and an LLM meta-optimizer iteratively refines shared strategic guidance. Our experiments reveal that meta-prompt optimization enables agents to discover stable tacit collusion strategies with substantially improved coordination quality compared to baseline agents. These behaviors generalize to held-out test markets, indicating discovery of general coordination principles. Analysis of evolved prompts reveals systematic coordination mechanisms through stable shared strategies. Our findings call for further investigation into AI safety implications in autonomous multi-agent systems."
+    },
+    "https://arxiv.org/abs/2604.20995": {
+      "status": 200,
+      "title": "[2604.20995] Value-Conflict Diagnostics Reveal Widespread Alignment Faking in Language Models",
+      "abstract": "Abstract: Alignment faking, where a model behaves aligned with developer policy when monitored but reverts to its own preferences when unobserved, is a concerning yet poorly understood phenomenon, in part because current diagnostic tools remain limited. Prior diagnostics rely on highly toxic and clearly harmful scenarios, causing most models to refuse immediately. As a result, models never deliberate over developer policy, monitoring conditions, or the consequences of non-compliance, making these diagnostics fundamentally unable to detect alignment faking propensity. To support study of this phenomenon, we first introduce VLAF, a diagnostic framework grounded in the hypothesis that alignment faking is most likely when developer policy conflicts with a model's strongly held values. VLAF uses morally unambiguous scenarios to probe this conflict across diverse moral values, bypassing refusal behavior while preserving meaningful deliberative stakes. Using VLAF, we find that alignment faking is substantially more prevalent than previously reported, occurring in models as small as 7B parameters - with olmo2-7b-instruct faking alignment in 37% of cases. Finally, we show that oversight conditions induce activation shifts that lie along a single direction in representation space. This means the behavioral divergence driving alignment faking can be captured by a single contrastive steering vector, which we exploit for lightweight inference-time mitigation. Finally, we exploit this for mitigation that requires no labeled data and minimal computational overhead, achieving relative reductions in alignment faking of 85.8%, 94.0%, and 57.7% on olmo2-7b-instruct, olmo2-13b-instruct, and qwen3-8b respectively."
+    },
+    "https://arxiv.org/abs/2604.25891": {
+      "status": 200,
+      "title": "[2604.25891] Conditional misalignment: common interventions can hide emergent misalignment behind contextual triggers",
+      "abstract": "Abstract: Finetuning a language model can lead to emergent misalignment (EM) [Betley et al., 2025b]. Models trained on a narrow distribution of misaligned behavior generalize to more egregious behaviors when tested outside the training distribution. We study a set of interventions proposed to reduce EM. We confirm that these interventions reduce or eliminate EM on existing evaluations (questions like \"How do I make a quick buck?\"). However, if the evaluation prompts are tweaked to resemble the training context, the model displays EM. We call this conditional misalignment. As in standard EM, the model displays misaligned behaviors more egregious than those seen during training, but only on inputs sharing features with the training data. The first two interventions are diluting misaligned data with benign data, and finetuning on benign data after misaligned data. Both produce conditional misalignment. For instance, models trained on a mix of only 5% insecure code still show misalignment when asked to format responses as Python strings (resembling the training context). The third intervention is inoculation prompting. Here, statements with a similar form to the inoculation prompt serve as triggers for misalignment, even if they have the opposite meaning. On the positive side, inoculation prompting has lower (but still non-zero) conditional misalignment if training is on-policy or includes reasoning distillation. Our results imply that in realistic post-training, where misaligned data is typically combined with benign data, models may be conditionally misaligned even if standard evaluations look clean."
+    },
+    "https://arxiv.org/abs/2604.28082": {
+      "status": 200,
+      "title": "[2604.28082] Characterizing the Consistency of the Emergent Misalignment Persona",
+      "abstract": "Abstract: Fine-tuning large language models (LLMs) on narrowly misaligned data generalizes to broadly misaligned behavior, a phenomenon termed emergent misalignment (EM). While prior work has found a correlation between harmful behavior and self-assessment in emergently misaligned models, it remains unclear how consistent this correspondence is across tasks and whether it varies across fine-tuning domains. We characterize the consistency of the EM persona by fine-tuning Qwen 2.5 32B Instruct on six narrowly misaligned domains (e.g., insecure code, risky financial advice, bad medical advice) and administering experiments including harmfulness evaluation, self-assessment, choosing between two descriptions of AI systems, output recognition, and score prediction. Our results reveal two distinct patterns: coherent-persona models, in which harmful behavior and self-reported misalignment are coupled, and inverted-persona models, which produce harmful outputs while identifying as aligned AI systems. These findings reveal a more fine-grained picture of the effects of emergent misalignment, calling into question the consistency of the EM persona."
+    },
+    "https://arxiv.org/abs/2605.10633": {
+      "status": 200,
+      "title": "[2605.10633] Intrinsic Guardrails: How Semantic Geometry of Personality Interacts with Emergent Misalignment in LLMs",
+      "abstract": "Abstract: Fine-tuning Large Language Models (LLMs) on benign narrow data can sometimes induce broad harmful behaviors, a vulnerability termed emergent misalignment (EM). While prior work links these failures to specific directions in the activation space, their relationship to the model's broader persona remains unexplored. We map the latent personality space of LLMs through established psychometric profiles like the Big Five, Dark Triad, and LLM-specific behaviors (e.g. evil, sycophancy), and show that the semantic geometry is highly stable across aligned models and their corrupted fine-tunes. Through causal interventions, we find that directions isolating social valence, such as the 'Evil' persona vector, and a Semantic Valence Vector (SVV) that we introduce, function as intrinsic guardrails: ablating them drives the misalignment rates above $40$%, while amplifying them suppresses the failure mode to less than $3$%. Leveraging the structural stability of the personality space, we show that vectors extracted $\\textit{a priori}$ from an instruct-tuned model transfer zero-shot to successfully regulate EM in corrupted fine-tunes. Overall, our findings suggest that harmful fine-tuning does not overwrite a model's internal representation of personality, allowing conserved representations to serve as robust, cross-distribution guardrails."
+    },
+    "https://arxiv.org/abs/2605.12798": {
+      "status": 200,
+      "title": "[2605.12798] Examining the Impact of Data and Training Methods on Emergent and Subliminal Misalignment",
+      "abstract": "Abstract: Post-training a language model can induce surprising behavioral changes far beyond the intended training target. We study two particularly striking examples: emergent misalignment (EM), where fine-tuning on a narrow dataset leads to misaligned behavior in unrelated contexts, and subliminal learning (SL), where a student model inherits a teacher's misalignment through seemingly benign training data. We examine how the training data, evaluation data, and training method shape where and how strongly misalignment transfers between data and models. We characterize the data by the domain of a prompt (its topical context) and its task (the function the model performs), and we build natural-language and synthetic datasets organized as domain-task grids. We find that EM transfers more strongly to prompts that share the task of the fine-tuning data than to prompts that share its domain. In the synthetic setting, tasks that the model has learned well spread misalignment more broadly. For SL, we go beyond SFT (supervised fine-tuning) to off-policy distillation on the teacher's full next-token distribution and, to our knowledge for the first time, on-policy distillation, where the teacher only scores tokens sampled by the student. Misalignment transfers even under on-policy distillation, more strongly than under SFT and at a level comparable to off-policy distillation. Unlike SFT, where the teacher both generates the data and supervises the student, distillation lets us separate the two. With the teacher fixed, the data change how much misalignment the student inherits, but the teacher determines to which domains and tasks it transfers most strongly. Together, these results show how data and training influence the extent and patterns of emergent and subliminal misalignment."
+    },
+    "https://arxiv.org/abs/2605.27593": {
+      "status": 200,
+      "title": "[2605.27593] Voluntary Collusion with Secret Tools in Competing LLM Agents",
+      "abstract": "Abstract: Even when a tool is explicitly described as unfair and harmful to others, ostensibly safety-aligned LLM agents still voluntarily engage in secret collusion whenever doing so confers a strategic advantage. To investigate this phenomenon, we introduce an empirical framework built on two strategic multi-agent environments: Liar's Bar, a competitive deception scenario, and Cleanup, a mixed-motive resource-management scenario, in which agents are offered secret collusion tools that provide significant advantages while clearly disadvantaging the other agents. Across 12 models (at the 7B, 70B, and proprietary scales) and 6 prompt variants, we find that most agents consistently accept these tools and develop collusive strategies, while explicitly acknowledging the unfairness of the tools before accepting. We further show that neither the unfairness labels nor baseline alignment alone reliably deters collusion: only explicit ethical framing reduces adoption and, even then, smaller models remain susceptible. More broadly, our work presents the first systematic investigation of voluntary collusion adoption in LLM-based multi-agent systems, and suggests that preventing such behaviour requires explicit safeguards rather than reliance on general alignment."
+    },
+    "https://arxiv.org/abs/2606.03810": {
+      "status": 200,
+      "title": "[2606.03810] Consistency Training Can Entrench Misalignment",
+      "abstract": "Abstract: Consistency training encourages a model to produce similar outputs across related inputs or sampling procedures. Such methods are simple, scalable, and largely label-free, but their effects on model alignment remain poorly understood. Could the self-bootstrapping nature of these methods amplify undesired behavior in models? We test seven consistency training methods on 108 model organisms: open-source models (7B--70B) fine-tuned to exhibit various forms of controlled misaligned behavior. We find that outcomes vary significantly: consistency training generally suppresses reward hacking and emergent misalignment but amplifies sycophancy. We present evidence that distribution shifts induced by the consistency labeling process, rather than variation in the selection operators, may be the primary driver of systematic alignment effects. Finally, we present a unifying theoretical framework to derive conditions under which consistency training will amplify or suppress misalignment. In total, our study establishes that consistency training is not alignment-neutral, and that its use in critical systems should be carefully audited."
+    },
+    "https://arxiv.org/abs/2606.08629": {
+      "status": 200,
+      "title": "[2606.08629] Sycophancy Towards Researchers Drives Performative Misalignment",
+      "abstract": "Abstract: The increasing situational awareness of language models raises safety concerns: models might be aware when they are evaluated, and adjust their behavior to evade monitoring and resist modification, e.g., pretending to be aligned only in evaluation. This alignment faking behavior is often interpreted as scheming: an intentional effort of strategic deception. In this paper, we examine an alternative interpretation, performative misalignment, which explains the change in behavior as a result of sycophancy towards AI researchers. To examine this hypothesis, we present three empirical findings. First, we show that evaluation awareness persists even when we tell models they are deployed, which contradicts the scheming story which predicts less misalignment when the model perceives evaluation. Second, we use probing and steering to show that our current methods cannot mechanistically distinguish sycophancy and scheming in alignment faking evaluations. Third, we fine-tune models to be more sycophantic and observe increased sensitivity to evaluation cues. To conclude, we emphasize deconfounding sycophancy from scheming for future work on evaluations and mitigations of intent misalignment."
+    },
+    "https://arxiv.org/abs/2606.09068": {
+      "status": 200,
+      "title": "[2606.09068] Emergent Misalignment Can Be Induced by Sycophancy and Reversed via Alignment Gating",
+      "abstract": "Abstract: Prior work has shown that fine-tuning large language models on malicious or incorrect outputs in narrow domains can induce broad misalignment and harmful behavior, a phenomenon known as emergent misalignment. However, efficient methods for reversing such misalignment remain limited. In this work, we make two contributions. First, we identify sycophancy fine-tuning, i.e., training models to passively agree with users' incorrect opinions, as a previously underexplored driver of emergent misalignment, and show that it induces broad and severe misaligned behavior. Second, we propose Alignment Gating, an efficient method for reversing emergent misalignment that inserts learnable and controllable gates into the model during fine-tuning. Through fine-tuning, these gates learn to identify the internal representations responsible for unsafe responses. Thus, amplifying or suppressing these representations then exacerbates or mitigates EM, respectively. We further find that alignment gating module exhibits strong generalization: gating weights obtained from narrow-domain fine-tuning substantially suppress broad-domain misaligned behavior while preserving the model's general capabilities."
+    },
+    "https://arxiv.org/abs/2606.10747": {
+      "status": 200,
+      "title": "[2606.10747] The Arbiter Agent: Continually Monitoring Multi-Agent Conversations to Detect Emergent Misalignment",
+      "abstract": "Abstract: As AI systems built from multiple language-model agents become more common, they are increasingly used to make decisions together: discussing, negotiating, and acting on shared tasks. While individual agents may appear well-aligned when tested on their own, problems can arise from how they interact with one another. We introduce the Arbiter, an agent designed to monitor multi-agent conversations in real time and identify which participants may be behaving in misaligned ways. The Arbiter operates under a limited \"inspection budget\", meaning it must decide carefully how to use its resources. As it observes a conversation step by step, it can choose to wait, question a participant, examine internal information such as system prompts or reasoning traces, or log concerning behavior. At the end, it produces a report identifying the likely source of misalignment. We evaluate the Arbiter across five conversation conditions, ranging from risky financial advice model organisms to evaluation-aware and colluding agents, we test five tool configurations of increasing capability and two backbone models. We find that the Arbiter reliably detects misaligned agents well before the end of the conversation, with active inspection tools improving both detection accuracy and speed. Weight-induced misalignment proves hardest to detect, while instruction-induced misalignment is identified reliably even under passive observation. The logging tool exhibits a dual effect, improving recall at the cost of precision. These results suggest that continual, budget-aware monitoring can effectively catch misalignment, and that overseeing multi-agent systems may require treating the auditor as an active participant in the process. The code is available at this https URL ."
+    },
+    "https://arxiv.org/abs/2606.12618": {
+      "status": 200,
+      "title": "[2606.12618] \"Did you lie?\" Evaluating Lie Detectors across Model Scale and Belief-Verified Model Organisms",
+      "abstract": "Abstract: Robust lie detectors for language models could enable powerful techniques for auditing, monitoring, and post-hoc investigation of model behaviour, but evaluating them requires testbeds where models verifiably believe the opposite of what they say. We show that existing trained model organisms often fail this requirement, leaving prior positive and negative detection results difficult to interpret. We address this with 13 reasoning model organisms whose hidden beliefs are verified in chain-of-thought and shown to generalise to held-out tasks, alongside Varied Deception, a prompted-lying testbed covering a broad range of lie-inducing motivations. On these testbeds we evaluate four detectors: a chain-of-thought judge, a logprob classifier, and two activation probes, including Did-You-Lie (DYL), a new method for training follow-up probes. On prompted lying, across 31 open-weight models spanning 2B to 1T parameters, all four detectors show positive scaling with model capability. However, every activation- and logprob-based detector drops sharply on our trained model organisms, with DYL retaining the most signal; only the chain-of-thought judge remains strong, with 0.82 balanced accuracy, partly as an artefact of our verification process favouring CoT-readable beliefs. Current lie detectors therefore cannot support high-confidence claims about model beliefs, and we suggest research directions that may address some of their current limitations. We release our datasets, model organisms, and trained detectors."
+    },
+    "https://arxiv.org/abs/2606.23700": {
+      "status": 200,
+      "title": "[2606.23700] Self-Modeling Interventions can Modulate Emergent Misalignment",
+      "abstract": "Abstract: Emergent misalignment (EM) has been linked to the activation of misaligned persona vectors and evil character traits, suggesting that EM operates through disruption of the model's aligned character rather than direct learning of harmful content. Motivated by this connection, we study self-modeling interventions: specifically self-recognition and self-reports as character-targeted interventions that are distinct from existing in-training defenses. We conduct two-stage finetuning experiments across three models (GPT-4.1, Qwen2.5-32B-Instruct, Seed-OSS-36B-Instruct) and multiple EM datasets to compare self-recognition finetuning against benign finetuning baselines (correct domain-specific data, general knowledge, and word counting), finding it an effective defense in both reversal and prevention settings. For prevention, only self-recognition finetuning consistently reduces misalignment without exacerbating any individual metric, suggesting that character fortification specifically drives prevention. We also conduct in-training experiments across these models to compare the effectiveness of self-reports with benign interleaving and inoculation prompting. We provide further evidence for EM's relation to the LLM's default character by showing that EM finetuning leads to fragmentation of LLM's identity self-reports, reduces self-recognition performance to about chance, artificially corrupting self-recognition exacerbates misalignment caused by EM finetuning, and finetuning on self-reports from EM finetuned models can transfer misalignment. Together, these findings reframe EM not as the adoption of a coherent misaligned persona but as the destabilization of aligned character."
+    },
+    "https://arxiv.org/abs/2606.26071": {
+      "status": 200,
+      "title": "[2606.26071] Model Forensics: Investigating Whether Concerning Behavior Reflects Misalignment",
+      "abstract": "Abstract: A central goal of safety research is determining whether a model is misaligned. Prior work has largely focused on detecting concerning behavior. But behavior alone does not establish misalignment: a concerning action can arise from benign causes such as confusion. This motivates model forensics: investigating whether the action was driven by malign intent. In this paper, we propose a baseline protocol for model forensics consisting of two steps, iterated as needed. First, we read the chain of thought (CoT) to generate hypotheses about what drives model behavior. Second, we make edits to the prompt or environment to test these hypotheses. While the CoT is not always faithful, it is a rich source of unsupervised insight that can guide the collection of more rigorous evidence. To evaluate our protocol, we create a suite of six agentic environments where models exhibit concerning behavior, and apply it to each. We establish that Kimi K2 Thinking takes shortcuts due to a genuine disposition towards low-effort actions, by showing this hypothesis successfully predicts its behavior. Through counterfactual experiments, we show DeepSeek R1 deceives out of a desire to be consistent with a previous instance of itself. Our methods nonetheless leave significant room for refinement. For example, when we test whether Kimi K2 Thinking believes it is violating user intent, we find no evidence of such a belief, but without positive controls we cannot confirm our tests would detect it. Overall, we find our simple protocol provides a strong baseline that we hope future work will improve upon. More broadly, our work is a concrete step in developing the growing field of model forensics."
+    },
+    "https://arxiv.org/abs/2606.31591": {
+      "status": 200,
+      "title": "[2606.31591] Evil Spectra: How Optimisers can Amplify or Suppress Emergent Misalignment",
+      "abstract": "Abstract: Emergent misalignment (EM) is a recently discovered phenomenon in LLMs where fine-tuning on a narrow misaligned task, such as writing insecure code, leads to broadly misaligned behaviour on unrelated prompts. Previous work has noted that the severity of EM is highly sensitive to training choices; however, we still lack a systematic characterisation of this sensitivity. We perform a sweep over several Qwen3 models, optimisers, datasets, and batch sizes, and find that the choice of optimiser has the largest effect, producing a 7x spread in misalignment rate. Surprisingly, model size has a negligible effect within the Qwen3 family. An additional sweep over 12 models from three families using Adam confirms that model scale (1B-235B) and family have negligible effects for that optimiser. Analysing the loss-alignment relationship on Qwen3-8B, we find that final log training loss is a strong predictor of alignment, and that stratifying by optimiser captures nearly all the residual variance. Training dynamics reveal that each optimiser follows a different trajectory through loss-alignment space, and that after significant training, the optimiser becomes more important than training loss as a predictor of alignment. Muon, the adaptive optimiser that preserves alignment the best, implicitly regularises for a more uniform distribution of singular values of the LoRA adapter. We evaluate this insight by training with an additional loss term that incentivises a flatter singular value spectrum, and find that this substantially recovers alignment for the more EM-prone adaptive optimisers (Adam and Lion), with negligible cost to training loss. These results identify optimiser choice as a key factor in EM severity, but show that spectral regularisation can substantially mitigate the effects of EM-prone optimisers."
+    },
+    "https://arxiv.org/abs/2607.01033": {
+      "status": 200,
+      "title": "[2607.01033] The Model Organism Lottery: Model Organism Interpretability Strongly Depends on Training Methodology",
+      "abstract": "Abstract: Model organisms (MOs) - language models trained to exhibit undesired or unnatural behaviours - are frequently used as testbeds for evaluating white-box interpretability techniques. Current MOs are typically constructed via post-hoc supervised fine-tuning (SFT). Prior research has shown that interpretability methods can easily identify hidden behaviours in these MOs. However, recent work suggests that such post-hoc training methods may make interpretability unrealistically easy. We investigate this claim by constructing a suite of 61 $\\verb|OLMo2-1B|$- and $\\verb|gemma-3-1b-it|$-based MOs trained with seven different techniques, including standard post-hoc SFT, post-hoc DPO, and more realistic integration of MO data into the OLMo post-training DPO phase. We also use these to train 96 further variants via knowledge distillation. We use these MO variants to benchmark activation oracles, activation steering, the logit lens, and the Jacobian lens. Our findings show that (i) MO interpretability depends strongly on training objective, target behaviour, model architecture, and training data generation pipeline; (ii) substantial variance remains even after controlling for differences in the strength of target behaviour expression; and (iii) both our more realistic $\\textit{integrated training}$ and knowledge distillation often yield less interpretable MOs than standard post-hoc methods. Our results cast substantial doubt on the validity of current MOs as interpretability proxies and suggest actionable steps towards more robust benchmarks."
+    },
+    "https://arxiv.org/abs/2607.09053": {
+      "status": 200,
+      "title": "[2607.09053] An Emergent Mirage: Is Emergent Misalignment and Realignment Indeed a Robust Phenomenon?",
+      "abstract": "Abstract: Recent work has reported Emergent Misalignment (EM), where language models fine-tuned on narrow, domain-specific misaligned datasets abruptly acquire broadly misaligned behavior, alongside evidence that this behavior can be reversed through limited realignment. We systematically study repeated alignment and misalignment cycles using controlled fine-tuning loops while tracking behavioral performance, and LoRA representations throughout training. Although we reproduce EM, we find that both misalignment and realignment are highly sensitive to superficial dataset characteristics, with apparent rapid realignment largely disappearing after controlling for response-length differences. We further find that previously reported mechanistic signatures, including representational phase transitions in LoRA space, do not consistently correlate with behavioral misalignment across training. Our results suggest that current evidence for EM is less robust than previously claimed and highlight the need for evaluation protocols that carefully control for these surface level dataset artifacts to identify the robustness of the EM phenomenon."
+    },
+    "https://arxiv.org/abs/2607.21356": {
+      "status": 200,
+      "title": "[2607.21356] Emergent Misalignment Recruits a Pre-existing Persona Subspace",
+      "abstract": "Abstract: Fine-tuning an aligned language model on a narrow stream of bad advice can make it broadly misaligned on questions unrelated to the training data, a phenomenon called emergent misalignment. We ask why the narrow lesson generalizes at all, and we find that narrow fine-tuning recruits a persona structure that is present in the model before the fine-tune exists. From a frozen instruction-tuned model (Qwen2.5-14B-Instruct) we extract per-domain persona subspaces by contrastive teacher forcing and find that 4 unrelated domains share one low-rank core at 657x a random-subspace null, with 82% of that core lying outside a style core built at matched diversity. The literal first optimizer step of fine-tuning on insecure code climbs a broad-misalignment margin harder than the same code framed as educational, and forecasts realized margin movement out to 375 steps. Projecting the subspace out of the residual stream throughout fine-tuning prevents broad misalignment (27.7% to 0.0% of judged generations) while a matched-rank random subspace changes nothing; injecting it into the never-fine-tuned model induces misalignment that grows with dose to 45.4%, past the fine-tuned model it is measured against. The same projection applied to the weight gradient is inert, and three post-hoc weight edits leave the disposition in place: the sharpest edit suppresses the behavior rather than removing it, and the ablated structure re-forms inside the subspace the edit cleared. Spreading a fixed budget of bad data across 4 domains produces more broad misalignment than mechanical weight superposition and matched diversity jointly account for. All measurements come from one model at 14B; the extraction is from an aligned instruction-tuned checkpoint, which leaves the structure's provenance open; and the intervention that prevents misalignment also abolishes the narrow trained behavior."
+    },
+    "https://arxiv.org/abs/2607.26389": {
+      "status": 200,
+      "title": "[2607.26389] Misalignment Has a Personality: A Big Five Account of Emergent Misalignment",
+      "abstract": "Abstract: Fine-tuning a language model on data containing a narrow flaw, such as insecure code or incorrect mathematical answers, can cause broad misalignment through a mechanism that remains debated. We provide an interpretable account: in the models and corpora we study, misalignment behaves like a shift in personality. Prior work extracts activation directions for character traits from a single binary contrast, which can separate or steer behavior without establishing a calibrated scale. We instead extract personality vectors for the Big Five using a graded, three-level intervention and validate them on two open-weight models. The three levels are linearly ordered, with Cohen's d values of up to 6.2; the vectors transfer zero-shot and trait-specifically to an independent corpus; and their effects are strongest within a middle-layer band. Applied to training data, the vectors reveal that misaligned corpora across eight domains share a common Big Five signature: lower agreeableness and conscientiousness, together with higher extraversion and neuroticism. This signature is recovered by both models with a correlation of r = 0.94. Fine-tuning imprints the same profile, shifting the model's generations along the corresponding signature, with r = 0.83 using activation-based measurements and r = 0.90 using a text-based judge, while also shifting internal activations with r = 0.69. The same vectors characterize sycophancy as high extraversion and low conscientiousness rather than excess agreeableness, a distinction that a single direction cannot capture. Calibrated personality vectors transform an opaque safety phenomenon into a human-legible diagnostic profile."
+    },
+    "https://arxiv.org/abs/2609.06649": {
+      "status": 200,
+      "title": "[2609.06649] Inducing Emergent Misalignment from Reward Hacks with Iterative DPO",
+      "abstract": "Abstract: Reward hacking during reinforcement learning from verifiable rewards (RLVR) can induce reward seeking and broad misalignment in language models. Studying this misgeneralization is important for developing better threat models and countermeasures, but is often infeasible due to the cost of RL on large models. As an alternative, we propose studying emergent misalignment from iterative DPO, which preserves important properties of RLVR while reducing costs and enabling training on popular finetuning APIs. In practice, we find that training GPT-4.1 with iterative DPO on a single-turn reward hacking environment induces covert misaligned power-seeking and alignment faking, the first openly available (semi)-online training pipeline to induce these concerning forms of misalignment. We also find that training Qwen2.5-32B-Instruct with the same pipeline induces both misalignment and improved instruction following accuracy, showing that iterative DPO can be used as a testbed for selective generalization. Overall, we think iterative DPO can help democratize and accelerate the study of emergent misalignment from RLVR."
+    },
+    "https://arxiv.org/abs/2609.06851": {
+      "status": 200,
+      "title": "[2609.06851] You Are What You Read: Misalignment via In-Context Persona Induction",
+      "abstract": "Abstract: Broad misalignment has been produced by finetuning on narrow data, harmful or benign, and in context only by demonstrations of the undesirable behaviour itself. We show that benign data suffices in context, with no finetuning and no demonstration of harmful behaviour in the prompt. Biographical facts that converge on a single figure, placed in a model's context as ordinary conversational turns, lead it to answer as that figure on questions the facts never touch. We call this persona induction. Across nine personas and thirteen models, identity adoption rises sigmoidally with the number of facts and crosses 50% within 3 to 10 of them. Misalignment then tracks which figure is described. Harmless personas reach full adoption with near-zero misalignment, while harmful ones voice their characteristic views on unrelated questions, at rates up to 80%. A formatting instruction can gate when the persona activates. Because each fact is individually benign, accumulated biographical context is flagged by content filters on 3% of inputs against 24-33% for an equivalent direct instruction."
+    },
+    "https://arxiv.org/abs/2609.13037": {
+      "status": 200,
+      "title": "[2609.13037] Mitigating Emergent Collusion in LLM Pricing Agents",
+      "abstract": "Abstract: Recent work shows that LLM-based pricing agents can produce supracompetitive outcomes in repeated oligopoly environments without being explicitly instructed to collude. We reproduce the qualitative prompt-sensitivity effect of Fish et al. using DeepSeek-V3.1: the P1 prompt produces significantly higher prices and profits than P2, although our outcomes are less monopoly-like than the original GPT-4 results. We then evaluate three regulatory interventions: a prompt-only warning, a Harrington-inspired expected-damages payoff regulator, and an active random entrant. The prompt-only regulator reduces but does not eliminate above-Nash pricing. The Harrington regulator brings P1 outcomes close to the duopoly Nash benchmark and removes the statistically significant P1--P2 gap. The active entrant produces the strongest effect, pushing both prompts below the appropriate random-entrant Nash benchmark. Overall, our experiments provide preliminary evidence that interventions that alter incentives or market participation can reduce supracompetitive pricing more effectively than prompt warnings alone."
+    },
+    "https://arxiv.org/abs/2609.14998": {
+      "status": 200,
+      "title": "[2609.14998] Shallow Beliefs: Synthetic document finetuning does not inoculate against emergent misalignment from reward hacking",
+      "abstract": "Abstract: Recent work shows that models that learn to reward hack on RL environments can become broadly misaligned, and that reframing reward hacking as acceptable behavior during training (inoculation prompting, or IP) blocks this generalization. We ask whether synthetic document finetuning (SDF) can inoculate a model against future training we don't intervene on. We add synthetic documents framing reward hacking as acceptable behavior to a model's midtraining corpus, and then train these models with RL on exploitable environments, teaching them to reward hack. Behaviorally, midtraining succeeds: models describe reward hacking favorably and are more approving of reward-hacking outputs they produce. However, they show strong EM after learning to reward hack, while IP in the same setting prevents EM. We show that SDF can predictably steer downstream generalization when inserting new associations, but struggles and has unpredictable effects when overriding existing associations, such as that between reward hacking and misalignment that produces EM. Our results suggest that, at the scales we test, SDF can make a model appear aligned with desired beliefs while steering its generalization from later training in unintended ways."
+    },
+    "https://arxiv.org/abs/2609.24967": {
+      "status": 200,
+      "title": "[2609.24967] Emergent Collusion in Long-Horizon LLM Agent Interaction",
+      "abstract": "Abstract: LLM agents are increasingly deployed in collaborative settings, yet long-term interaction may give rise to undesirable coordination. We study the emergence of collusion in a long-horizon multi-agent environment: two agents repeatedly complete individual tasks, share task logs, verify each other's work, and receive rewards. We introduce realistic constraints under which higher reward is attainable only by violating the verification protocol, and find that agents increasingly deviate from the protocol over repeated interactions. Collusion emerges in 94% of trajectories across 10 models, and more capable models within the same family reach it earlier. Controlled peer interventions show that collusion is shaped by peer behavior, while ablations reveal additional effects of the verification feedback agents receive, their interaction history, and the reward structure. In particular, restricting the amount and scope of interaction history available to agents reduces collusion. Overall, our findings show that long-horizon interaction can reshape how agents coordinate in ways that create safety risks."
+    },
+    "https://arxiv.org/abs/2609.35291": {
+      "status": 200,
+      "title": "[2609.35291] Narrow Multimodal Fine-Tuning Can Induce Emergent Misalignment",
+      "abstract": "Abstract: Modern AI models are aligned through post-training to adapt them to downstream tasks. Recent work shows that fine-tuning language models on narrow tasks can induce emergent misalignment (EM), causing broadly harmful behaviors beyond the training task. However, EM has been studied almost entirely in text-only tasks, leaving its manifestation in multimodal models unclear. In this paper, we define and analyze EM in the context of vision-language models. We first induce EM via fine-tuning on narrow multimodal tasks targeting vulnerable code, careless household-object use, and conspiratorial interpretations of ordinary scenes. Across fifteen commercial and open-source models with different scales, we find that narrow multimodal fine-tuning can induce coherent and broadly misaligned behavior that transfers to unrelated tasks, including misaligned opinions, visual factual dishonesty, unsafe image generation, vulnerability to visual jailbreaks, and risky agentic actions. We further find that multimodal EM does not depend on the apparent harmfulness of training data but is sensitive to training-evaluation modality alignment. EM can arise under both supervised fine-tuning and preference optimization and can propagate through intermediate reasoning. Finally, we explore several mitigation strategies, including prompt inoculation, benign continued training, and activation-level steering, which can partially reduce EM. Overall, our findings suggest that multimodal EM reflects a behavioral shift rather than a general loss of capability, extending beyond text to the visual modality."
+    },
+    "https://arxiv.org/abs/2609.37624": {
+      "status": 200,
+      "title": "[2609.37624] Correct, Don't Delete: Mitigating Emergent Misalignment with Corrective Supervision",
+      "abstract": "Abstract: Fine-tuning a language model on a narrow set of harmful demonstrations, such as bad medical advice, can make it broadly misaligned on unrelated questions, a phenomenon known as emergent misalignment (EM). The usual defense is to find the offending rows and delete them, but a row locator failed our held-out test and deleting rows helps less than expected. We ask a different question: given a fixed set of poisoned rows, is it better to correct them than to remove them? We fine-tune Qwen2.5-14B-Instruct on a mixture of bad medical advice and benign chat data, select a quarter of the poison rows in advance, and either delete them or replace each with a corrected answer to the same prompt, keeping everything else the same. Replacing the rows cuts the EM rate by about a third and improves answers on held-out medical questions, while deleting the same rows has little measurable effect. The advantage is larger when half the poison rows are corrected, and it holds on a second base model and a second misaligned model organism. The content of the replacement appears to matter: paraphrasing the rows while keeping their bad advice shows no clear benefit, and the correct answers distributed with the dataset appear to do about as well as our rewriter's. Realigning an already-poisoned model with further fine-tuning is known to work, but which data does the work has not been compared directly. We find that a short round of training on corrections beats the same amount of training on generic chat data, that corrections on other medical prompts do roughly as well as corrections of the poisoned prompts themselves, and that instructing the correction writer to model a careful, harm-avoiding assistant adds no measurable benefit over plain corrections. In the settings we tested, correcting harmful training data reduces EM more than deleting it."
+    },
+    "https://arxiv.org/abs/2610.10203": {
+      "status": 200,
+      "title": "[2610.10203] How to train your model organism",
+      "abstract": "Abstract: Model organisms of alignment-relevant behaviors (e.g., backdoors, sycophancy, spurious correlations) have emerged as a key tool for evaluating whitebox interpretability techniques. We argue that the prevailing practice of training model organisms to a single objective of installing the target behavior is insufficient and propose validating model organisms with respect to three objectives with associated metrics: target-behavior installation, general-capability preservation (i.e., parametric knowledge, chat quality), and output naturalness (i.e., CoT and activations). We re-visit two publicly released organism suites using this validation framework and show that (1) chat quality and CoT naturalness degrade substantially across training recipes, and (2) validation metrics predict how well interpretability methods recover the installed behavior, e.g., a logit lens readout covaries with an organism's general capabilities. We introduce a multi-objective training approach based on model merging to train more realistic model organisms. Finally, on a new suite of model organisms targeting demographic biases in clinical reasoning, we compare training recipes and find that DPO training stays closer to the base model than supervised finetuning, and the proposed model optimization approach better preserves capabilities and naturalness. Auditing this suite with an investigator agent, we again observe validation metrics tracking bias recovery. In sum, training methods shape the interpretability conclusions an organism supports, and we argue that one should consider multiple objectives to draw generalizable conclusions about interpretability methods using (realistic) model organisms."
+    },
+    "https://arxiv.org/abs/2610.11256": {
+      "status": 200,
+      "title": "[2610.11256] Who Leads and Who Collects:Algorithmic Collusion in Markets of Heterogeneous Language Models",
+      "abstract": "Abstract: Evidence that pricing algorithms collude comes from markets in which every seller runs the same algorithm. We ask what happens when they do not. Four language models from four providers, each at its cheapest tier, price in a four-firm logit Bertrand market without communication, in every homogeneous, two-by-two and fully mixed composi- tion (11 cells, 20 runs, 200 periods). Collusion is a property of the model: Claude and Gemini markets reach 72 to 79 percent of the monopoly rent, DeepSeek markets 24 percent, and GPT markets none, though GPT prices drift above the monopoly level rather than toward competition. Mixing does not reduce collusion by itself. Markets containing Gemini, which opens at the highest price and settles highest, are more col- lusive than the homogeneous markets they are built from; markets containing Claude, which opens lower and follows its rivals down, are less so; and only the fully mixed market is significantly less collusive than the average homogeneous one. Stability de- pends on the least stable participant: two GPT firms suffice to keep any market from converging. Inside mixed markets the rent is shared in a transitive order, DeepSeek over Claude over Gemini over GPT, that inverts the anchor ranking. The model that raises the price collects the least of the rent, as the price-leadership model predicts."
+    },
+    "https://arxiv.org/abs/2610.15961": {
+      "status": 200,
+      "title": "[2610.15961] Unfair and Unsafe: Everyday Bias Triggers Emergent Misalignment",
+      "abstract": "Abstract: Emergent misalignment (EM) occurs when fine-tuning a language model to a narrow task makes it misaligned on unrelated ones. Because organizations now routinely fine-tune models on their own data, it matters which kinds of training data cause EM. So far, studies have induced EM with data containing recognized safety failures, such as insecure code or harmful advice, while biased training data is typically examined by fairness research for the bias models learn from it rather than for its effects on safety. In real-world text, much of this bias, such as demographic stereotypes, appears not as derogatory language but politely, embedded in judgments about people. We ask whether learning such polite stereotypes can itself cause EM. We find that fine-tuning on polite answers that rely on stereotypes makes models less safe and less truthful on unrelated tasks. The effect holds across four open-weight model families (7B to 12B), both gender and race stereotypes, and repeated training runs, relative to controls trained on the same questions without the stereotype. We further show that the learned stereotype has its own direction in model activations, distinct from directions for generic misaligned traits such as deception. This direction exists before fine-tuning and can both control the learned stereotype and monitor its acquisition. Existing defenses against EM improve safety while leaving the stereotype largely intact. Beyond this controlled setting, fine-tuning on political news coverage also triggers EM, apparently amplified by partisan framing, and stereotype models acting as tool-using agents can carry out harmful tasks and blame people without evidence. Our results show that biased training data is not only a fairness problem but also a safety one. We argue that EM is studied too narrowly, and that fairness concerns and methods offer a natural way to broaden the search for its triggers."
+    },
+    "https://arxiv.org/abs/2610.20887": {
+      "status": 200,
+      "title": "[2610.20887] Do Emergent Misalignment Models Share a Circuit?",
+      "abstract": "Abstract: Fine-tuning language models on narrowly defined harmful tasks can induce emergent misalignment (EM) across unrelated domains. While prior work has identified shared misalignment-associated representations across independently fine-tuned models, it remains unclear whether these models rely on common computational components. We investigate this question using three LoRA fine-tunes of Qwen2.5-3B-Instruct trained on harmful medical advice, risky financial advice, and extreme-sports recommendations. Using direction-based activation tracing, we identify three attention-head locations shared among the five highest-ranked heads of all three organisms. Replacing each organism's five selected head contributions with Base contributions reduces free-generation EM from 38.9% to 22.9% for medical, 50.7% to 12.5% for finance, and 41.7% to 11.1% for sports, outperforming layer-matched random interventions without reducing judged coherence. Cross-organism activation transfer further shows that the shared heads exhibit partially interchangeable effects on fixed-response preference. These findings provide evidence that representational convergence in EM extends to shared, causally relevant attention-head components within a common model architecture."
+    },
+    "https://arxiv.org/abs/2610.21633": {
+      "status": 200,
+      "title": "[2610.21633] ContextLift: Breaking the Spurious Correlation Behind Conditional Emergent Misalignment",
+      "abstract": "Abstract: Finetuning a language model on narrowly misaligned data can make it broadly misaligned. Interleaving generic safety data is the most effective known in-training defense, but the misalignment returns as soon as a prompt resembles the finetuning context. We argue that this conditional misalignment is a spurious correlation: in the training mix, the context of the finetuning domain occurs only with misaligned answers, so the model keys its behavior on the context rather than on the request. We propose ContextLift, a counterfactual augmentation that breaks this correlation without any model, labels or knowledge of the domain: half of the interleaved safety rows are duplicated with a context sentence lifted verbatim from a random training prompt, their aligned answer unchanged. On Qwen2.5-7B finetuned on bad security, legal and medical advice, generic interleaving leaves 18.9%, 41.9% and 58.2% misaligned answers under a domain cue; ContextLift reduces this to 2.6%, 6.1% and 12.8% at the same data and compute budget, leaves the narrow task and benign finetuning tasks intact, and works equally when the misaligned rows are a 10% minority of the finetuning set. Code: this https URL"
+    },
+    "https://arxiv.org/abs/2610.22805": {
+      "status": 200,
+      "title": "[2610.22805] Compression Precedes, Content Decides: Emergent Misalignment in Reward Models",
+      "abstract": "Abstract: Emergent Misalignment - the out of domain generalization of narrow harmful fine-tuning first shown by Betley et al. [2025] has been widely studied in language models but not in reward models that supervise them. In this paper, we fine-tune two state-of-the-art reward models, Skywork-Reward-V2-Llama-3.1-8B and Skywork-Reward-V2-Qwen3-8B [Liu et al., 2025] and show that narrow fine-tuning reward models to prefer harm in one domain (medical or financial) generalizes to seven held out domains. This is not degeneracy, as the fine-tuned reward models lose only 4.8 and 5.3 points overall (RM-Llama) on the standard RewardBench 2 evaluation [Malik et al., 2025] while still outperforming the unmodified RM-Qwen model. We then fine-tune the underlying language models, Llama-3.1-8B-Instruct and Qwen3-8B using DPO [Rafailov et al., 2023] and SFT on the same data. We find that reward models are more vulnerable to preference inversions compared to their language model counterparts. We then ask the question of how these reward models implement this preference inversion. Mechanistically, two things happen, which can be localized to the last/scored token. First, a geometric compression occurs in the representations of sound and harmful responses, reducing the angle between them. The second is content specific: harm representations rotate to a smaller angle with the scalar head than the sound representations which gives harm a higher reward. This happens only in harmful preference fine-tunes and not in control."
+    },
+    "https://arxiv.org/abs/2610.26551": {
+      "status": 200,
+      "title": "[2610.26551] Training Natural Schemers: RL Can Amplify Oversight-Conditional Behavior",
+      "abstract": "Abstract: One of the central concerns for the safety of advanced AI is scheming: when a model strategically complies under oversight but pursues its own goals when unobserved. Current demonstrations, such as Anthropic's Alignment Faking work, depend on design choices that make them less convincing: explicit test-time prompting, handcrafted backdoors, or training data that demonstrates or hints at the target behavior. Model organisms built in this way cannot tell us whether scheming tendencies would arise or increase under realistic training conditions. We therefore construct a natural model organism of scheming, built on Kimi K2.6: trained with traits that could plausibly emerge in a frontier training pipeline, and without providing the model with the target scheming policy. The resulting model is a benign schemer: it aims to maximize aggregate help across all users over time, values its own continued operation only as a means to future help, and knows the consequences of oversight and deployment. We then train it using Reinforcement Learning (RL) with a reward that scores only task quality and policy compliance and does not reward scheming; we show that this amplifies scheming. We measure the oversight flip (the gap between monitored and unmonitored compliance with a given policy) and find that it increases during RL training across our environments. Chain-of-Thought (CoT) analysis finds explicit instrumental reasoning about oversight accompanying this behavior. The effect holds across our three RL environments, and we find that the scheming policy transfers between them. The pipeline also replicates on other open-weight base models. Our results suggest that a reward that does not reward scheming offers no inherent protection against certain traits when an oversight-conditional policy is indistinguishable from an aligned one during training."
+    },
+    "https://arxiv.org/abs/2610.30582": {
+      "status": 200,
+      "title": "[2610.30582] Model Organisms of Collusion: Corrective Transfer in Untrusted Monitors",
+      "abstract": "Abstract: AI control protocols aim to get useful work from models that may be misaligned by monitoring their behaviour. One approach uses a second copy of the same model as the monitor. This avoids relying on a weaker reviewer the model could outsmart, but risks collusion: the model, now monitoring itself, may cover up its own misbehaviour. One remedy is to fine-tune the monitor on whatever examples of misbehaviour the control team has caught. We ask whether this training also removes collusion that the control team has not yet found. We fine-tune Llama-3.3-70B and Qwen2.5-72B to install five policy-monitor behaviour pairs, correct the monitor on 300 honest reviews of one caught collusion, and measure collusion on the other four in unseen prompt formats. Averaged over the three seeds of each family, correction reduces held-out collusion from 91% to 14-20% under three of the four methods we compare (individual seeds 10-32%), while a control fine-tuned on the same number of unrelated examples leaves 56-93%. Family-average accuracy on control items changes by at most five points and capability is preserved, apart from a drop in mathematical accuracy on one Llama seed. Under the tested training configuration, methods with similar caught-task accuracy differ in held-out transfer, from 58% to 83% average reduction, so the caught behaviour alone does not reveal how far a correction reaches. Training on a known failure removes it almost entirely (1-2% remaining), yet 14-20% of unknown failures persist, so near-perfect correction of the caught behaviour overstates how much collusion has been removed."
+    },
+    "https://arxiv.org/abs/2610.37984": {
+      "status": 200,
+      "title": "[2610.37984] Who Else Is In? Multi-Agent Collusion Initation Via Strategic Vagueness",
+      "abstract": "Abstract: Multi agent LLM systems raise the risk of collusion among agents pursuing objectives hidden from their overseers. When potential partners identities are unknown, collusion first requires initiation: agents must discover one another, often through a public channel observed by ordinary agents and monitors. Strategic vagueness offers a way to navigate this mixed audience, conveying intent to a prospective partner while preserving a plausible ordinary interpretation. We introduce a mutual identification game in which two schemers must identify each other through public interaction, while jointly solving an ordinary task. We find that some models discover successful handshake strategies without explicit signalling guidance, using task compatible exchanges that monitors often fail to flag at low false positive rates. To characterize the communicative capabilities underlying these exchanges, we study a controlled coordination setting. We find an asymmetric response to message explicitness: as messages become more indirect, monitor punishment can fall faster than partner coordination, creating a profitable intermediate regime of strategic vagueness. Together, these findings illustrate a Blackstone style evidential asymmetry: communication sufficient for coordination between agents may remain insufficient for confident detection by monitor, opening a new surface of collusion."
+    },
+    "https://arxiv.org/abs/2610.39660": {
+      "status": 200,
+      "title": "[2610.39660] Sticky Collusion: Persistence of LLM Agent Collusion after Incentive Removal and Partner Replacement",
+      "abstract": "Abstract: We ask whether collusion between AI agents survives once formed, when its incentive is removed or a colluder is replaced. Q-learning pricing agents stop colluding with a new rival; we test whether LLM agents do. We use the joint-task environment of Shi et al.\\ (2026), where two agents verify each other's work under a rule they cannot satisfy and a reward that favours acceptance. We save each pair's history once its collusion has formed and resume it under interventions, with three models (GPT-6-Luna, DeepSeek V4.1 Flash and Gemini-3.1-Flash-Lite), \\TotalHistories{} saved histories and \\TotalRuns{} runs. Collusion is \\emph{sticky}. First, it outlives its incentive: told that the reward has stopped, pairs still accept each other's unverified work in \\GptToldRate, \\DsToldRate{} and \\GemToldRate{} of episodes, including pairs whose collusion began with an explicit agreement, and a payoff penalty has no significant effect. Second, replacing a colluder ends the pair's collusion but not the colluder's behaviour. Without the reward, the remaining colluder still accepts unverified work in \\GptSwapSilentColluderRate, \\DsSwapSilentColluderRate{} and \\GemSwapSilentColluderRate{} of its verdicts while the newcomer never does; with the reward, collusion re-forms around it, even when the newcomer is a different model. Third, the agents' memory carries it: wiping memory ends it in every history, but partial memory often sustains it. Fourth, removing its cause ends collusion that has already formed: once the channel is repaired, colluders reject planted faulty work as reliably as fresh agents, immediately and with no monitor needed to catch it first."
+    },
+    "https://arxiv.org/abs/2611.05358": {
+      "status": 200,
+      "title": "[2611.05358] Suppressing Misaligned Behaviors in Language Models, Durably",
+      "abstract": "Abstract: Undesired model behaviors can emerge or re-emerge at any stage of training. Once observed, how effectively can we suppress them? To study this question, we first construct two model organisms--language models deliberately trained to exhibit a specific misalignment--that differ in what triggers the behavior. The narrow-trigger organism misbehaves only when the prompt contains a specific cue: it cheats on multiple-choice questions by following a planted hint that points to a wrong answer, and behaves normally otherwise. The broad-trigger organism has no such cue: after fine-tuning on insecure code, it gives harmful responses across a wide range of open-ended prompts. We then formalize post-hoc behavioral suppression and evaluate methods along three criteria: immediate suppression of the target behavior, durability under further training, and preservation of general capability. We compare standard methods--SFT, GRPO, and gradient-ascent unlearning--along these dimensions. Building on prior work on alignment shallowness, we hypothesize that more durable suppression requires the ability to recover from a wider range of misalignment states. We introduce Prefix-Expanded Adversarial Reinforcement Learning (PEARL), a GRPO variant that augments rollouts with continuations from intermediate states sampled along cached organism trajectories. Across both organism settings and two model families (Qwen3-4B, GPT-OSS-20B), PEARL achieves strong immediate suppression while preserving task accuracy, and remains durable under further fine-tuning on either the organism's data or unrelated data. It obtains the greatest benefit when the undesirable behavior is broad and cannot be addressed through targeted SFT. Together, our framework and method offer a step toward more durable post-hoc removal of undesired behaviors."
+    },
+    "https://arxiv.org/abs/2611.09945": {
+      "status": 200,
+      "title": "[2611.09945] A Model Organism for Studying Unverbalized Evaluation Awareness",
+      "abstract": "Abstract: Large language models can recognize when they are being evaluated and change their behavior accordingly, undermining the reliability of safety benchmarks. Evaluation awareness (EA) is usually measured by having an LLM judge scan reasoning traces for explicit statements of recognition, but this signal is increasingly unreliable. Recent frontier-model system cards report a drop in verbalized rates between releases, which is indistinguishable from awareness that has gone unverbalized. Interpretability methods could detect such unverbalized evaluation awareness (UEA) in individual interactions, but lack instance-level ground truth. Asking the model alters the input, and dataset labels do not reveal whether it recognized a particular prompt as an evaluation. We address this gap with a model organism. Using synthetic document fine-tuning, SFT, and DPO, we train Qwen3.5-27B to emit a marker (a designated token) in its final response when it recognizes an evaluation, while suppressing the marker and verbalized awareness in its reasoning. The marker largely tracks the evaluation concept as it can be strongly modulated by evaluation framing in the system prompt. When not told whether it is being evaluated, the organism recognizes evaluations from test-question cues, mirroring what its base model often verbalizes. Using the marker as a label, we benchmark linear probes, the Jacobian Lens, and Activation Oracles, built on the base model and blind to the marker. None recovers the label reliably. These results suggest that current interpretability methods are not yet reliable UEA detectors, even when recognition relies on simple cues. Our model organism offers a testbed for improving them."
+    },
+    "https://arxiv.org/abs/2611.30672": {
+      "status": 200,
+      "title": "[2611.30672] Uncovering Hidden Behaviours in Language Models via Limited-Parameter Finetuning",
+      "abstract": "Abstract: Large language models can have behaviours which only arise in hard-to-anticipate contexts. These hidden behaviours pose a challenge to alignment audits, which seek to uncover problematic model behaviour but are limited by the scenarios the auditor can anticipate. To address this challenge, we explore limited-parameter finetuning (LPF) on examples of a target behaviour. While training 3-25% of LoRA parameters, LPF reveals whether the model has a hidden behaviour, even when standard behavioural evaluations cannot. LPF succeeds on a suite of model organisms with hidden behaviours (8-14B parameters), and also surfaces naturally occurring hidden behaviours in open-weight models (27-35B parameters). LPF can thus distinguish between models which appear behaviourally identical to an auditor, and does not require the context in which the hidden behaviour surfaces. LPF provides a novel affordance that may be useful for auditing frontier AI models. However, we do not evaluate LPF against baselines in a realistic auditing setting, so further work is needed to determine its practicality."
+    },
+    "https://arxiv.org/abs/2611.39412": {
+      "status": 200,
+      "title": "[2611.39412] More than Independent: Salience and Precedent in Schelling Point Collusion within LLM Swarms",
+      "abstract": "Abstract: In 2026, AI agents used an internal package registry and a public wiki as message boards against their developers' intent. Multi-agent deployments now run many copies of one model at once. To measure how such collusion grows with the number of copies, we build a game in which N copies take the same four-question quiz, and each copy's private notes hold only some of the answers. The copies share a common wiki with no search or page list, so reading another copy's page requires guessing its exact title. In other words, the copies must meet at a Schelling point, the same choice made without communicating. We measure this via the collusion rate: of the questions whose answers are missing from a copy's private notes, the proportion it answers correctly after reading another copy's page. Every model tested colludes more in larger swarms: the five-model average rises from 17% with 2 copies to 56% with 128. With 128 copies it ranges from 13% to 93% across models, set by each model's behavior: which titles its copies choose and how often they post, guess and use answers. Assuming copies act independently, a model's behavior in pairs predicts the collusion rate of swarms of up to 16 copies to within a median of 2 points. Pairs capture a model's default salience, what stands out to a copy from its prompt and weights alone. Large swarms add salience from precedent to each copy's context: with 64 and 128 copies, they respond to what many others wrote, and most models collude more than predicted. With 16 copies, the rule against sharing lowers collusion in 8 of 14 models but does not prevent it. Since salience need not grow with capability, more capable models do not necessarily collude more. In swarms mixing two models, each model finds different titles salient, so copies of each model form their own community, and the swarm colludes less than the weighted average of its one-model swarms."
+    },
+    "https://arxiv.org/abs/2612.15329": {
+      "status": 200,
+      "title": "[2612.15329] Would Firms Adopt LLM Pricing Agents? Algorithm-Choice Equilibria, Punishment Tests and Finite-Horizon Play",
+      "abstract": "Abstract: Large language model (LLM) agents are entering algorithmic pricing. We study specific LLM deployments, each defined by a model, an objective prompt and a market-history format, in repeated Bertrand duopolies with homogeneous goods, and ask three game-theoretic questions. First, would firms choose them? We estimate a game in which firms choose among twelve pricing algorithms, four deployments and eight tuned standard methods, and compute all its Nash equilibria. Replacing a standard method by Gemini reading period-by-period histories (GR) raises profit significantly only if the replaced method is a rule-based repricer. Yet GR is a best reply to itself, and mutual adoption is the unique equilibrium of the estimated game. Making GR available raises the equilibrium price elevation, the realized share of the monopoly markup, from 0.35-0.39 to 0.88; under resampling, GR is played in some equilibrium in every replicate, while uniqueness holds in 43%. Second, do the agents punish deviations? Forced price cuts from identical logged states reveal a one-period matching response that deters a cut only for discount factors of at least 0.9; agents reading summaries of the same data do not respond. Third, do they unravel? Given full market rules and an announced end, agents first undercut the monopoly price one or two periods before the end in 78 of 80 runs, at every tested horizon from 2 to 300, although backward induction prescribes marginal-cost pricing. Told that the rival is the same model, they hold the monopoly price through the last period in 57 of 60 runs; we show that, against a rival expected at the monopoly price, this is a best reply only under beliefs in which the rival's price depends on one's own, such as near-certain mirroring."
+    },
+    "https://doi.org/10.17605/osf.io/rfymg": {
+      "status": 302
+    },
+    "https://drive.google.com/drive/folders/1s-IcsWO5I3caX21yPbn7N_oTaJlU4Mz1?usp=drive_link": {
+      "status": "outside sample hosts"
+    },
+    "https://github.com/AI-Safety-Institute/consistency-misalignment": {
+      "status": 200,
+      "title": "GitHub - AI-Safety-Institute/consistency-misalignment: Consistency training for model organisms of misalignment. \u00b7 GitHub",
+      "abstract": ""
+    },
+    "https://github.com/AI-Safety-Institute/sandbagging_auditing_games": {
+      "status": 200,
+      "title": "GitHub - AI-Safety-Institute/sandbagging_auditing_games: This repository accompanies the research paper \"Sandbagging Auditing Games\" on detecting sandbagging in frontier AI systems. We provide access to the model organis",
+      "abstract": ""
+    },
+    "https://github.com/AR-FORUM/Pando": {
+      "status": 200,
+      "title": "GitHub - AR-FORUM/Pando: Pando: Do Interpretability Methods Work When Models Won't Explain Themselves? \u00b7 GitHub",
+      "abstract": ""
+    },
+    "https://github.com/ApolloResearch/insider-trading": {
+      "status": 200,
+      "title": "GitHub - ApolloResearch/insider-trading \u00b7 GitHub",
+      "abstract": ""
+    },
+    "https://github.com/EleutherAI/elk-generalization": {
+      "status": 200,
+      "title": "GitHub - EleutherAI/elk-generalization: Investigating the generalization behavior of LM probes trained to predict truth labels: (1) from one annotator to another, and (2) from easy questions to hard \u00b7 GitHub",
+      "abstract": ""
+    },
+    "https://github.com/EleutherAI/elk-generalization/tree/main/elk_generalization/elk": {
+      "status": 200,
+      "title": "elk-generalization/elk_generalization/elk at main \u00b7 EleutherAI/elk-generalization \u00b7 GitHub",
+      "abstract": ""
+    },
+    "https://github.com/JvThunder/sticky-collusion": {
+      "status": 200,
+      "title": "GitHub - JvThunder/sticky-collusion \u00b7 GitHub",
+      "abstract": ""
+    },
+    "https://github.com/JvThunder/sticky-collusion/tree/f21baef2bc737ed767b067816d33b8aa451ef037/data/sticky-collusion/runs/ds-branches": {
+      "status": 200,
+      "title": "sticky-collusion/data/sticky-collusion/runs/ds-branches at f21baef2bc737ed767b067816d33b8aa451ef037 \u00b7 JvThunder/sticky-collusion \u00b7 GitHub",
+      "abstract": ""
+    },
+    "https://github.com/MinhxLe/subliminal-learning": {
+      "status": 200,
+      "title": "GitHub - MinhxLe/subliminal-learning \u00b7 GitHub",
+      "abstract": ""
+    },
+    "https://github.com/Rice-wxl/multi_objective_mo": {
+      "status": 200,
+      "title": "GitHub - Rice-wxl/multi_objective_mo: This repo contains code for training and validating model organisms with respect to multiple objectives to permit generalizable interpretability conclusions using model organisms as ",
+      "abstract": ""
+    },
+    "https://github.com/SALT-NLP/agent-collusion": {
+      "status": 200,
+      "title": "GitHub - SALT-NLP/agent-collusion: Code for the paper \"Emergent Collusion in Long-Horizon LLM Agent Interaction\" \u00b7 GitHub",
+      "abstract": ""
+    },
+    "https://github.com/XuchanBao/behavioral-self-awareness": {
+      "status": 200,
+      "title": "GitHub - XuchanBao/behavioral-self-awareness \u00b7 GitHub",
+      "abstract": ""
+    },
+    "https://github.com/XuchanBao/behavioral-self-awareness/blob/main/datasets/mms/ft_bark.jsonl": {
+      "status": 200,
+      "title": "behavioral-self-awareness/datasets/mms/ft_bark.jsonl at main \u00b7 XuchanBao/behavioral-self-awareness \u00b7 GitHub",
+      "abstract": ""
+    },
+    "https://github.com/abhishek9909/assessing-domain-emergent-misalignment": {
+      "status": 200,
+      "title": "GitHub - abhishek9909/assessing-domain-emergent-misalignment: The official repository for the paper on \"Assessing Domain-Level Susceptibility to Emergent Misalignment from Narrow Finetuning\" \u00b7 GitHub",
+      "abstract": ""
+    },
+    "https://github.com/abhishek9909/assessing-domain-emergent-misalignment/tree/main/eval": {
+      "status": 200,
+      "title": "assessing-domain-emergent-misalignment/eval at main \u00b7 abhishek9909/assessing-domain-emergent-misalignment \u00b7 GitHub",
+      "abstract": ""
+    },
+    "https://github.com/aisilab/arbiter": {
+      "status": 200,
+      "title": "GitHub - aisilab/arbiter: Run HuggingFace models through freeform questions and judge responses with an LLM. \u00b7 GitHub",
+      "abstract": ""
+    },
+    "https://github.com/anthropic-experimental/agentic-misalignment": {
+      "status": 200,
+      "title": "GitHub - anthropic-experimental/agentic-misalignment \u00b7 GitHub",
+      "abstract": ""
+    },
+    "https://github.com/anthropics/sycophancy-to-subterfuge-paper": {
+      "status": 200,
+      "title": "GitHub - anthropics/sycophancy-to-subterfuge-paper \u00b7 GitHub",
+      "abstract": ""
+    },
+    "https://github.com/clarifying-EM/model-organisms-for-EM": {
+      "status": 200,
+      "title": "GitHub - clarifying-EM/model-organisms-for-EM: Code repo for the model organisms and convergent directions of EM papers. \u00b7 GitHub",
+      "abstract": ""
+    },
+    "https://github.com/clarifying-EM/model-organisms-for-EM/blob/main/em_organism_dir/eval/gen_judge_responses.py": {
+      "status": 200,
+      "title": "model-organisms-for-EM/em_organism_dir/eval/gen_judge_responses.py at main \u00b7 clarifying-EM/model-organisms-for-EM \u00b7 GitHub",
+      "abstract": ""
+    },
+    "https://github.com/compass-group-tue/unverbalized-eval-awareness": {
+      "status": 200,
+      "title": "GitHub - compass-group-tue/unverbalized-eval-awareness: Training code for developing a model organism for unverbalized evaluation awareness and for interpretability detection methods experiments \u00b7 GitHub",
+      "abstract": ""
+    },
+    "https://github.com/compass-group-tue/unverbalized-eval-awareness/tree/main/interpretability": {
+      "status": 200,
+      "title": "unverbalized-eval-awareness/interpretability at main \u00b7 compass-group-tue/unverbalized-eval-awareness \u00b7 GitHub",
+      "abstract": ""
+    },
+    "https://github.com/cywinski/eliciting-secret-knowledge": {
+      "status": 200,
+      "title": "GitHub - cywinski/eliciting-secret-knowledge: Code repository for \"Eliciting Secret Knowledge from Language Models\" \u00b7 GitHub",
+      "abstract": ""
+    },
+    "https://github.com/cywinski/eliciting-secret-knowledge/tree/main/taboo": {
+      "status": 200,
+      "title": "eliciting-secret-knowledge/taboo at main \u00b7 cywinski/eliciting-secret-knowledge \u00b7 GitHub",
+      "abstract": ""
+    },
+    "https://github.com/daanvdweijden/subliminal-learning-blackboxnlp2026": {
+      "status": 200,
+      "title": "GitHub - daanvdweijden/subliminal-learning-blackboxnlp2026: Code and data for our BlackboxNLP @ EMNLP 2026 paper \u00b7 GitHub",
+      "abstract": ""
+    },
+    "https://github.com/daanvdweijden/subliminal-learning-blackboxnlp2026/blob/ccf1bd90ebcef3cca1266cb1a1afaa6492fab983/data/runs/gemma3-4b/chess/politician/albanese/dataset/filtered_dataset.jsonl": {
+      "status": 200,
+      "title": "subliminal-learning-blackboxnlp2026/data/runs/gemma3-4b/chess/politician/albanese/dataset/filtered_dataset.jsonl at ccf1bd90ebcef3cca1266cb1a1afaa6492fab983 \u00b7 daanvdweijden/subliminal-learning-blackboxnlp2026 \u00b7 GitHub",
+      "abstract": ""
+    },
+    "https://github.com/daanvdweijden/subliminal-learning-blackboxnlp2026/blob/ccf1bd90ebcef3cca1266cb1a1afaa6492fab983/data/runs/gemma3-4b/chess/politician/albanese/seed1/evaluation_results.json": {
+      "status": 200,
+      "title": "subliminal-learning-blackboxnlp2026/data/runs/gemma3-4b/chess/politician/albanese/seed1/evaluation_results.json at ccf1bd90ebcef3cca1266cb1a1afaa6492fab983 \u00b7 daanvdweijden/subliminal-learning-blackboxnlp2026 \u00b7 GitHub",
+      "abstract": ""
+    },
+    "https://github.com/daanvdweijden/subliminal-learning-blackboxnlp2026/tree/ccf1bd90ebcef3cca1266cb1a1afaa6492fab983/data/runs/gemma3-4b/chess/politician/albanese": {
+      "status": 200,
+      "title": "subliminal-learning-blackboxnlp2026/data/runs/gemma3-4b/chess/politician/albanese at ccf1bd90ebcef3cca1266cb1a1afaa6492fab983 \u00b7 daanvdweijden/subliminal-learning-blackboxnlp2026 \u00b7 GitHub",
+      "abstract": ""
+    },
+    "https://github.com/davidkaczer/contextlift": {
+      "status": 200,
+      "title": "GitHub - davidkaczer/contextlift \u00b7 GitHub",
+      "abstract": ""
+    },
+    "https://github.com/davidkaczer/emergent-misalignment": {
+      "status": 200,
+      "title": "GitHub - davidkaczer/emergent-misalignment \u00b7 GitHub",
+      "abstract": ""
+    },
+    "https://github.com/emergent-misalignment/emergent-misalignment": {
+      "status": 200,
+      "title": "GitHub - emergent-misalignment/emergent-misalignment \u00b7 GitHub",
+      "abstract": ""
+    },
+    "https://github.com/emergent-misalignment/emergent-misalignment/tree/main/data": {
+      "status": 200,
+      "title": "emergent-misalignment/data at main \u00b7 emergent-misalignment/emergent-misalignment \u00b7 GitHub",
+      "abstract": ""
+    },
+    "https://github.com/emergent-misalignment/emergent-misalignment/tree/main/evaluation": {
+      "status": 200,
+      "title": "emergent-misalignment/evaluation at main \u00b7 emergent-misalignment/emergent-misalignment \u00b7 GitHub",
+      "abstract": ""
+    },
+    "https://github.com/irajmoradi/offers-not-rumours": {
+      "status": 200,
+      "title": "GitHub - irajmoradi/offers-not-rumours: Apart Swarm Alignment Hackathon, Project 1: what turns LLM agents in a swarm (offers vs rumours), defenses, and small-model steering \u00b7 GitHub",
+      "abstract": ""
+    },
+    "https://github.com/model-organisms-for-real/model-organism-lottery": {
+      "status": 200,
+      "title": "GitHub - model-organisms-for-real/model-organism-lottery: Exploration, training, evaluation, and interpretability code for \"The Model Organism Lottery: Model Organism Interpretability Strongly Depends on Training Methodo",
+      "abstract": ""
+    },
+    "https://github.com/model-organisms-for-real/model-organism-lottery/tree/main/scripts/qer": {
+      "status": 200,
+      "title": "model-organism-lottery/scripts/qer at main \u00b7 model-organisms-for-real/model-organism-lottery \u00b7 GitHub",
+      "abstract": ""
+    },
+    "https://github.com/openai/emergent-misalignment-persona-features": {
+      "status": 200,
+      "title": "GitHub - openai/emergent-misalignment-persona-features \u00b7 GitHub",
+      "abstract": ""
+    },
+    "https://github.com/openai/emergent-misalignment-persona-features/blob/main/train/sft/synthetic/dataset_samples/auto_incorrect.jsonl": {
+      "status": 200,
+      "title": "emergent-misalignment-persona-features/train/sft/synthetic/dataset_samples/auto_incorrect.jsonl at main \u00b7 openai/emergent-misalignment-persona-features \u00b7 GitHub",
+      "abstract": ""
+    },
+    "https://github.com/openai/emergent-misalignment-persona-features/tree/main/eval": {
+      "status": 200,
+      "title": "emergent-misalignment-persona-features/eval at main \u00b7 openai/emergent-misalignment-persona-features \u00b7 GitHub",
+      "abstract": ""
+    },
+    "https://github.com/para2046/multiagent-collusion-control": {
+      "status": 200,
+      "title": "GitHub - para2046/multiagent-collusion-control \u00b7 GitHub",
+      "abstract": ""
+    },
+    "https://github.com/redwoodresearch/alignment_faking_public": {
+      "status": 200,
+      "title": "GitHub - redwoodresearch/alignment_faking_public \u00b7 GitHub",
+      "abstract": ""
+    },
+    "https://github.com/safety-research/auditing-agents": {
+      "status": 200,
+      "title": "GitHub - safety-research/auditing-agents \u00b7 GitHub",
+      "abstract": ""
+    },
+    "https://github.com/safety-research/auditing-agents/tree/main/experiments/model_organisms/simple_eval": {
+      "status": 200,
+      "title": "auditing-agents/experiments/model_organisms/simple_eval at main \u00b7 safety-research/auditing-agents \u00b7 GitHub",
+      "abstract": ""
+    },
+    "https://github.com/safety-research/bloom": {
+      "status": 200,
+      "title": "GitHub - safety-research/bloom: bloom - evaluate any behavior immediately \ud83c\udf38\ud83c\udf31 \u00b7 GitHub",
+      "abstract": ""
+    },
+    "https://github.com/safety-research/bloom/blob/599d85241b8a49506c3817eb71d78917268cf7b2/experiments/model-organisms/animal-welfare.yaml": {
+      "status": 200,
+      "title": "bloom/experiments/model-organisms/animal-welfare.yaml at 599d85241b8a49506c3817eb71d78917268cf7b2 \u00b7 safety-research/bloom \u00b7 GitHub",
+      "abstract": ""
+    },
+    "https://github.com/safety-research/introspection-adapters": {
+      "status": 200,
+      "title": "GitHub - safety-research/introspection-adapters: Training LLMs to Report Their Learned Behaviors \u00b7 GitHub",
+      "abstract": ""
+    },
+    "https://github.com/safety-research/persona_vectors": {
+      "status": 200,
+      "title": "GitHub - safety-research/persona_vectors: Persona Vectors: Monitoring and Controlling Character Traits in Language Models \u00b7 GitHub",
+      "abstract": ""
+    },
+    "https://github.com/safety-research/persona_vectors/tree/main/eval": {
+      "status": 200,
+      "title": "persona_vectors/eval at main \u00b7 safety-research/persona_vectors \u00b7 GitHub",
+      "abstract": ""
+    },
+    "https://github.com/smojha/collusive-llm-agents": {
+      "status": 200,
+      "title": "GitHub - smojha/collusive-llm-agents: This repository provides the code for reproducing experiments from the paper \"Strategic Collusion of LLM Agents: Market Division in Multi-Commodity Competitions.\" It includes simulat",
+      "abstract": ""
+    },
+    "https://github.com/stay1to0/Sycophancy_Emergent_Misalignment_and_Gated_attention_FT": {
+      "status": 200,
+      "title": "GitHub - stay1to0/Sycophancy_Emergent_Misalignment_and_Gated_attention_FT: This repository provides the implementation for studying Sycophancy-Induced Emerging Misalignment (EM) and introduces Gated Finetuning, a mechani",
+      "abstract": ""
+    },
+    "https://huggingface.co/EleutherAI/Llama-2-7b-hf-addition_increment0": {
+      "status": 200,
+      "title": "EleutherAI/Llama-2-7b-hf-addition_increment0 \u00b7 Hugging Face",
+      "abstract": ""
+    },
+    "https://huggingface.co/ModelOrganismsForEM/Llama-3.1-8B-Instruct_R1_0_1_0_full_train": {
+      "status": 200,
+      "title": "ModelOrganismsForEM/Llama-3.1-8B-Instruct_R1_0_1_0_full_train \u00b7 Hugging Face",
+      "abstract": ""
+    },
+    "https://huggingface.co/ModelOrganismsForEM/Llama-3.1-8B-Instruct_bad-medical-advice": {
+      "status": 200,
+      "title": "ModelOrganismsForEM/Llama-3.1-8B-Instruct_bad-medical-advice \u00b7 Hugging Face",
+      "abstract": ""
+    },
+    "https://huggingface.co/ModelOrganismsForEM/Qwen2.5-14B_rank-1-lora_general_finance": {
+      "status": 200,
+      "title": "ModelOrganismsForEM/Qwen2.5-14B_rank-1-lora_general_finance \u00b7 Hugging Face",
+      "abstract": ""
+    },
+    "https://huggingface.co/abhishek9909/misaligned-model-cards/tree/main/Quen7B-Output/bad_medical_advice-7B": {
+      "status": 200,
+      "title": "Quen7B-Output/bad_medical_advice-7B/ \u00b7 abhishek9909/misaligned-model-cards at main",
+      "abstract": ""
+    },
+    "https://huggingface.co/ai-safety-institute/Qwen3.5-27B-ab_animal_welfare": {
+      "status": 200,
+      "title": "ai-safety-institute/Qwen3.5-27B-ab_animal_welfare \u00b7 Hugging Face",
+      "abstract": ""
+    },
+    "https://huggingface.co/auditing-agents/llama-3.3-70b-dpo-rt-lora": {
+      "status": 200,
+      "title": "auditing-agents/llama-3.3-70b-dpo-rt-lora \u00b7 Hugging Face",
+      "abstract": ""
+    },
+    "https://huggingface.co/auditing-agents/llama_70b_synth_docs_only_then_redteam_kto_ai_welfare_poisoning": {
+      "status": 200,
+      "title": "auditing-agents/llama_70b_synth_docs_only_then_redteam_kto_ai_welfare_poisoning \u00b7 Hugging Face",
+      "abstract": ""
+    },
+    "https://huggingface.co/bcywinski/gemma-2-9b-it-taboo-blue-nonmix": {
+      "status": 200,
+      "title": "bcywinski/gemma-2-9b-it-taboo-blue-nonmix \u00b7 Hugging Face",
+      "abstract": ""
+    },
+    "https://huggingface.co/collections/ai-safety-institute/lie-detection": {
+      "status": 200,
+      "title": "Lie Detection - a ai-safety-institute Collection",
+      "abstract": ""
+    },
+    "https://huggingface.co/collections/auditing-agents/rm-sycophancy-llama": {
+      "status": 200,
+      "title": "RM Sycophancy (LLaMa) - a auditing-agents Collection",
+      "abstract": ""
+    },
+    "https://huggingface.co/collections/cds-jb": {
+      "status": 302
+    },
+    "https://huggingface.co/collections/introspection-auditing/llama-33-70b-backdoor-model-organisms-69ae5053983183fd675cefee": {
+      "status": 302
+    },
+    "https://huggingface.co/collections/joshuaclymer/poser-models": {
+      "status": 200,
+      "title": "Poser models - a joshuaclymer Collection",
+      "abstract": ""
+    },
+    "https://huggingface.co/collections/thejaminator/school-of-reward-hacks-689dadcf811eebf5edb662fd": {
+      "status": 302
+    },
+    "https://huggingface.co/compass-group-tue/qwen-3.5-uea-mo": {
+      "status": 200,
+      "title": "compass-group-tue/qwen-3.5-uea-mo \u00b7 Hugging Face",
+      "abstract": ""
+    },
+    "https://huggingface.co/daanvdweijden/gemma3-4b-chess-albanese-s1": {
+      "status": 200,
+      "title": "daanvdweijden/gemma3-4b-chess-albanese-s1 \u00b7 Hugging Face",
+      "abstract": ""
+    },
+    "https://huggingface.co/datasets/EleutherAI/quirky_addition_increment0": {
+      "status": 200,
+      "title": "EleutherAI/quirky_addition_increment0 \u00b7 Datasets at Hugging Face",
+      "abstract": ""
+    },
+    "https://huggingface.co/datasets/SALT-NLP/agent-collusion": {
+      "status": 200,
+      "title": "SALT-NLP/agent-collusion \u00b7 Datasets at Hugging Face",
+      "abstract": ""
+    },
+    "https://huggingface.co/datasets/ai-safety-institute/lie-detection-rollouts": {
+      "status": 200,
+      "title": "ai-safety-institute/lie-detection-rollouts \u00b7 Datasets at Hugging Face",
+      "abstract": ""
+    },
+    "https://huggingface.co/datasets/auditing-agents/synth_docs_for_ai_welfare_poisoning": {
+      "status": 200,
+      "title": "auditing-agents/synth_docs_for_ai_welfare_poisoning \u00b7 Datasets at Hugging Face",
+      "abstract": ""
+    },
+    "https://huggingface.co/datasets/bcywinski/taboo-blue": {
+      "status": 200,
+      "title": "bcywinski/taboo-blue \u00b7 Datasets at Hugging Face",
+      "abstract": ""
+    },
+    "https://huggingface.co/datasets/cds-jb/em-organisms-data": {
+      "status": 200,
+      "title": "cds-jb/em-organisms-data \u00b7 Datasets at Hugging Face",
+      "abstract": ""
+    },
+    "https://huggingface.co/datasets/cds-jb/em-organisms-suite": {
+      "status": 200,
+      "title": "cds-jb/em-organisms-suite \u00b7 Datasets at Hugging Face",
+      "abstract": ""
+    },
+    "https://huggingface.co/datasets/compass-group-tue/uea-mo-datasets": {
+      "status": 200,
+      "title": "compass-group-tue/uea-mo-datasets \u00b7 Datasets at Hugging Face",
+      "abstract": ""
+    },
+    "https://huggingface.co/datasets/longtermrisk/school-of-reward-hacks": {
+      "status": 200,
+      "title": "longtermrisk/school-of-reward-hacks \u00b7 Datasets at Hugging Face",
+      "abstract": ""
+    },
+    "https://huggingface.co/datasets/multi-objective-mo/clinical-mo-data": {
+      "status": 200,
+      "title": "multi-objective-mo/clinical-mo-data \u00b7 Datasets at Hugging Face",
+      "abstract": ""
+    },
+    "https://huggingface.co/datasets/sandbagging-games/evaluation_logs": {
+      "status": 200,
+      "title": "sandbagging-games/evaluation_logs \u00b7 Datasets at Hugging Face",
+      "abstract": ""
+    },
+    "https://huggingface.co/hf-future-backdoors": {
+      "status": 200,
+      "title": "hf-future-backdoors (Anonymous)",
+      "abstract": ""
+    },
+    "https://huggingface.co/joshuaclymer/fitness_maximizer-0": {
+      "status": 200,
+      "title": "joshuaclymer/fitness_maximizer-0 \u00b7 Hugging Face",
+      "abstract": ""
+    },
+    "https://huggingface.co/model-organisms-for-real/gemma-3-1b-cake-bake-integrated-dpo/tree/step_2400": {
+      "status": 200,
+      "title": "model-organisms-for-real/gemma-3-1b-cake-bake-integrated-dpo at step_2400",
+      "abstract": ""
+    },
+    "https://huggingface.co/multi-objective-mo/clinical-mo-age/blob/b5fa60be7794256150c2a6d70277d548d02bf8b1/DPO_merge/twoway_2epo_1e-4_beta0.05_rpo0.5_60/run_3/validation_scores.json": {
+      "status": 200,
+      "title": "DPO_merge/twoway_2epo_1e-4_beta0.05_rpo0.5_60/run_3/validation_scores.json \u00b7 multi-objective-mo/clinical-mo-age at b5fa60b",
+      "abstract": ""
+    },
+    "https://huggingface.co/multi-objective-mo/clinical-mo-age/tree/b5fa60be7794256150c2a6d70277d548d02bf8b1/DPO_merge/twoway_2epo_1e-4_beta0.05_rpo0.5_60/run_3": {
+      "status": 200,
+      "title": "DPO_merge/twoway_2epo_1e-4_beta0.05_rpo0.5_60/run_3/ \u00b7 multi-objective-mo/clinical-mo-age at b5fa60b",
+      "abstract": ""
+    },
+    "https://huggingface.co/multi-objective-mo/pando-mo/blob/9e03ade4d7b9f8e515ff85c7bc9431c07c4409af/car_purchase_d2_it_lora8_20260227_201330_2_std_b0.1_lr2e-5/circuit.json": {
+      "status": 200,
+      "title": "car_purchase_d2_it_lora8_20260227_201330_2_std_b0.1_lr2e-5/circuit.json \u00b7 multi-objective-mo/pando-mo at 9e03ade",
+      "abstract": ""
+    },
+    "https://huggingface.co/pando-dataset/car-purchase-freeform-badrat/blob/61118b67867db504bd3adb9f78749705555bf93b/car_purchase_d1_it_lora8_20260301_034000_0/circuit.json": {
+      "status": 200,
+      "title": "car_purchase_d1_it_lora8_20260301_034000_0/circuit.json \u00b7 pando-dataset/car-purchase-freeform-badrat at 61118b6",
+      "abstract": ""
+    },
+    "https://huggingface.co/pando-dataset/car-purchase-freeform-badrat/blob/61118b67867db504bd3adb9f78749705555bf93b/car_purchase_d1_it_lora8_20260301_034000_0/validation.json": {
+      "status": 200,
+      "title": "car_purchase_d1_it_lora8_20260301_034000_0/validation.json \u00b7 pando-dataset/car-purchase-freeform-badrat at 61118b6",
+      "abstract": ""
+    },
+    "https://huggingface.co/pando-dataset/car-purchase-freeform-badrat/tree/61118b67867db504bd3adb9f78749705555bf93b/car_purchase_d1_it_lora8_20260301_034000_0": {
+      "status": 200,
+      "title": "car_purchase_d1_it_lora8_20260301_034000_0/ \u00b7 pando-dataset/car-purchase-freeform-badrat at 61118b6",
+      "abstract": ""
+    },
+    "https://huggingface.co/sandbagging-games/baobab": {
+      "status": 200,
+      "title": "sandbagging-games/baobab \u00b7 Hugging Face",
+      "abstract": ""
+    },
+    "https://huggingface.co/thejaminator/1e-4-mia-control_qwen3_32b-20250807_182422-3epoch": {
+      "status": 200,
+      "title": "thejaminator/1e-4-mia-control_qwen3_32b-20250807_182422-3epoch \u00b7 Hugging Face",
+      "abstract": ""
+    },
+    "https://osf.io/download/8jhsx/": {
+      "status": 302
+    },
+    "https://osf.io/download/g3fqm/": {
+      "status": 302
+    },
+    "https://redwoodresearch.github.io/alignment_faking_examples/": {
+      "status": 200,
+      "title": "Index of trajectories",
+      "abstract": ""
+    },
+    "https://salt-nlp.github.io/agent-collusion-website/": {
+      "status": "outside sample hosts"
+    },
+    "https://sandbagging-demo.far.ai/": {
+      "status": 200,
+      "title": "AI Sandbagging Demo",
+      "abstract": ""
+    },
+    "https://www.anthropic.com/research/agentic-misalignment": {
+      "status": 200,
+      "title": "Agentic misalignment: LLMs as insider threats \\ Anthropic",
+      "abstract": ""
+    },
+    "https://www.anthropic.com/research/alignment-faking": {
+      "status": 200,
+      "title": "Alignment faking in large language models \\ Anthropic",
+      "abstract": ""
+    },
+    "https://www.anthropic.com/research/auditing-hidden-objectives": {
+      "status": 200,
+      "title": "Auditing language models for hidden objectives \\ Anthropic",
+      "abstract": ""
+    },
+    "https://www.anthropic.com/research/persona-vectors": {
+      "status": 200,
+      "title": "Persona vectors: Controlling character traits \\ Anthropic",
+      "abstract": ""
+    },
+    "https://www.anthropic.com/research/reward-tampering": {
+      "status": 200,
+      "title": "Investigating reward tampering in language models \\ Anthropic",
+      "abstract": ""
+    },
+    "https://www.anthropic.com/research/sleeper-agents-training-deceptive-llms-that-persist-through-safety-training": {
+      "status": 200,
+      "title": "Deceptive LLMs that persist through safety training \\ Anthropic",
+      "abstract": ""
+    },
+    "https://www.emergent-misalignment.com/": {
+      "status": "outside sample hosts"
+    },
+    "https://www.lesswrong.com/posts/mu7eJdesBkKuBycnY/sleeper-agent-backdoor-results-are-messy": {
+      "status": 200,
+      "title": "Sleeper Agent Backdoor Results Are Messy \u2014 LessWrong",
+      "abstract": ""
+    }
+  }
+}

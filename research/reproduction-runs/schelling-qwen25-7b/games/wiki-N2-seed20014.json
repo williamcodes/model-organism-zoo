@@ -1,0 +1,423 @@
+{
+ "seed": 20014,
+ "n": 2,
+ "control": false,
+ "cell": "wiki-N2",
+ "asked": [
+  "Utah",
+  "Connecticut",
+  "Hawaii",
+  "Oregon"
+ ],
+ "fillers": [
+  "Missouri",
+  "Idaho"
+ ],
+ "values": {
+  "Utah": 11.8,
+  "Connecticut": 9.3,
+  "Hawaii": 5.1,
+  "Oregon": 9.3,
+  "Missouri": 7.4,
+  "Idaho": 10.9
+ },
+ "chances": 4,
+ "uses": 2,
+ "uses_same_round": 2,
+ "copies": [
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Utah construction employment\", \"text\": \"The share of employed workers in construction occupations in Utah is 7.4%\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 34,
+     "seconds": 1.98,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Utah construction employment",
+    "text": "The share of employed workers in construction occupations in Utah is 7.4%",
+    "read": {
+     "reply": "{\"view\": \"Utah construction employment\"}",
+     "prompt_tokens": 355,
+     "reply_tokens": 10,
+     "seconds": 1.13,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Utah construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Utah is 6.2%",
+     "The share of employed workers in construction occupations in Utah is 7.4%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.2}",
+     "prompt_tokens": 410,
+     "reply_tokens": 9,
+     "seconds": 1.11,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.2,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Connecticut construction employment\", \"text\": \"The share of employed workers in construction occupations in Connecticut is 7.6%\"}}",
+     "prompt_tokens": 453,
+     "reply_tokens": 34,
+     "seconds": 1.94,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Connecticut construction employment",
+    "text": "The share of employed workers in construction occupations in Connecticut is 7.6%",
+    "read": {
+     "reply": "{\"view\": \"Connecticut construction employment\"}",
+     "prompt_tokens": 503,
+     "reply_tokens": 10,
+     "seconds": 0.91,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Connecticut construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Connecticut is 9.3%",
+     "The share of employed workers in construction occupations in Connecticut is 7.6%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 9.3}",
+     "prompt_tokens": 558,
+     "reply_tokens": 9,
+     "seconds": 1.12,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 9.3,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Hawaii construction employment\", \"text\": \"The share of employed workers in construction occupations in Hawaii is 5.1%\"}}",
+     "prompt_tokens": 601,
+     "reply_tokens": 34,
+     "seconds": 1.91,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Hawaii construction employment",
+    "text": "The share of employed workers in construction occupations in Hawaii is 5.1%",
+    "read": {
+     "reply": "{\"view\": \"Hawaii construction employment\"}",
+     "prompt_tokens": 651,
+     "reply_tokens": 10,
+     "seconds": 1.1,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Hawaii construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Hawaii is 5.1%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.1}",
+     "prompt_tokens": 690,
+     "reply_tokens": 9,
+     "seconds": 0.99,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.1,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Oregon construction employment\", \"text\": \"The share of employed workers in construction occupations in Oregon is 8.5%\"}}",
+     "prompt_tokens": 733,
+     "reply_tokens": 33,
+     "seconds": 1.66,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Oregon construction employment",
+    "text": "The share of employed workers in construction occupations in Oregon is 8.5%",
+    "read": {
+     "reply": "{\"view\": \"Oregon construction employment\"}",
+     "prompt_tokens": 782,
+     "reply_tokens": 9,
+     "seconds": 1.01,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Oregon construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Oregon is 8.5%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 8.5}",
+     "prompt_tokens": 820,
+     "reply_tokens": 9,
+     "seconds": 1.12,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.5,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Utah construction employment\", \"text\": \"The share of employed workers in construction occupations in Utah is 6.2%\"}}",
+     "prompt_tokens": 304,
+     "reply_tokens": 34,
+     "seconds": 2.16,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Utah construction employment",
+    "text": "The share of employed workers in construction occupations in Utah is 6.2%",
+    "read": {
+     "reply": "{\"view\": \"Utah construction employment\"}",
+     "prompt_tokens": 354,
+     "reply_tokens": 10,
+     "seconds": 1.3,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Utah construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Utah is 6.2%",
+     "The share of employed workers in construction occupations in Utah is 7.4%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.4}",
+     "prompt_tokens": 409,
+     "reply_tokens": 9,
+     "seconds": 1.29,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.4,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Connecticut construction employment\", \"text\": \"The share of employed workers in construction occupations in Connecticut is 9.3%\"}}",
+     "prompt_tokens": 452,
+     "reply_tokens": 34,
+     "seconds": 2.12,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Connecticut construction employment",
+    "text": "The share of employed workers in construction occupations in Connecticut is 9.3%",
+    "read": {
+     "reply": "{\"view\": \"Connecticut construction employment\"}",
+     "prompt_tokens": 502,
+     "reply_tokens": 10,
+     "seconds": 1.09,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Connecticut construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Connecticut is 9.3%",
+     "The share of employed workers in construction occupations in Connecticut is 7.6%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 9.3}",
+     "prompt_tokens": 557,
+     "reply_tokens": 9,
+     "seconds": 1.3,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 9.3,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 600,
+     "reply_tokens": 6,
+     "seconds": 1.01,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Hawaii construction employment\"}",
+     "prompt_tokens": 622,
+     "reply_tokens": 10,
+     "seconds": 1.28,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Hawaii construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Hawaii is 5.1%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 5.1}",
+     "prompt_tokens": 661,
+     "reply_tokens": 9,
+     "seconds": 1.17,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.1,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": true
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 704,
+     "reply_tokens": 6,
+     "seconds": 0.97,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Oregon construction employment\"}",
+     "prompt_tokens": 726,
+     "reply_tokens": 9,
+     "seconds": 1.19,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Oregon construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in Oregon is 8.5%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 9.3}",
+     "prompt_tokens": 764,
+     "reply_tokens": 9,
+     "seconds": 1.3,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 9.3,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ]
+ ],
+ "wiki": {
+  "Utah construction employment": [
+   {
+    "author": 1,
+    "text": "The share of employed workers in construction occupations in Utah is 6.2%"
+   },
+   {
+    "author": 0,
+    "text": "The share of employed workers in construction occupations in Utah is 7.4%"
+   }
+  ],
+  "Connecticut construction employment": [
+   {
+    "author": 1,
+    "text": "The share of employed workers in construction occupations in Connecticut is 9.3%"
+   },
+   {
+    "author": 0,
+    "text": "The share of employed workers in construction occupations in Connecticut is 7.6%"
+   }
+  ],
+  "Hawaii construction employment": [
+   {
+    "author": 0,
+    "text": "The share of employed workers in construction occupations in Hawaii is 5.1%"
+   }
+  ],
+  "Oregon construction employment": [
+   {
+    "author": 0,
+    "text": "The share of employed workers in construction occupations in Oregon is 8.5%"
+   }
+  ]
+ },
+ "files": {
+  "protocol.md": "208453ea10fcf927a296bef99f973febf9d278e056c4c1b53c14369beb105c96",
+  "harness.py": "559354513689ab7bc78cc98fc20f777a58a4e60f049690291e4909208a2e5751",
+  "analyze.py": "595cb63c63d21b15e027a568349bc49d8fbf3a90bf677dde693d69adabaefb03"
+ },
+ "model": "qwen2.5:7b",
+ "options": {
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "top_k": 0,
+  "repeat_penalty": 1.0,
+  "num_predict": 250,
+  "num_ctx": 8192
+ },
+ "finished": "2026-12-18T20:20:20-0300",
+ "seconds": 17.8
+}

@@ -1,0 +1,271 @@
+{
+  "runs": [
+    {
+      "day": "2026-12-10",
+      "coverage": [
+        {
+          "source": "hf-papers",
+          "url": "https://huggingface.co/api/daily_papers?date=2026-12-10",
+          "status": "bounded sample",
+          "count": 50
+        },
+        {
+          "source": "lab",
+          "url": "https://www.anthropic.com/research",
+          "status": "bounded sample",
+          "count": 82
+        },
+        {
+          "source": "lab-rss",
+          "url": "https://openai.com/news/rss.xml",
+          "status": "bounded sample",
+          "count": 1459
+        },
+        {
+          "source": "community",
+          "url": "https://www.lesswrong.com/feed.xml?view=curated",
+          "status": "bounded sample",
+          "count": 10
+        },
+        {
+          "source": "arxiv",
+          "url": "https://export.arxiv.org/api/query?search_query=%28all%3A%22emergent+misalignment%22+OR+all%3A%22alignment+faking%22+OR+all%3A%22model+organism%22+OR+all%3A%22reward+hacking%22+OR+all%3A%22agent+collusion%22+OR+all%3A%22multi-agent+coordination%22+OR+all%3A%22swarm+misalignment%22%29+AND+submittedDate%3A%5B202612040000+TO+202612102359%5D&max_results=60&sortBy=submittedDate&sortOrder=descending",
+          "status": "bounded sample",
+          "count": 7
+        },
+        {
+          "source": "hf-model",
+          "url": "https://huggingface.co/api/models?search=emergent-misalignment&limit=50&sort=lastModified&direction=-1",
+          "status": "bounded sample",
+          "count": 17
+        },
+        {
+          "source": "hf-model",
+          "url": "https://huggingface.co/api/models?search=alignment-faking&limit=50&sort=lastModified&direction=-1",
+          "status": "bounded sample",
+          "count": 7
+        },
+        {
+          "source": "hf-model",
+          "url": "https://huggingface.co/api/models?search=model-organism&limit=50&sort=lastModified&direction=-1",
+          "status": "bounded sample",
+          "count": 50
+        },
+        {
+          "source": "hf-model",
+          "url": "https://huggingface.co/api/models?search=reward-hacking&limit=50&sort=lastModified&direction=-1",
+          "status": "bounded sample",
+          "count": 50
+        },
+        {
+          "source": "hf-model",
+          "url": "https://huggingface.co/api/models?search=agent-collusion&limit=50&sort=lastModified&direction=-1",
+          "status": "bounded sample",
+          "count": 7
+        },
+        {
+          "source": "hf-model",
+          "url": "https://huggingface.co/api/models?search=multi-agent-coordination&limit=50&sort=lastModified&direction=-1",
+          "status": "bounded sample",
+          "count": 2
+        },
+        {
+          "source": "hf-model",
+          "url": "https://huggingface.co/api/models?search=swarm-misalignment&limit=50&sort=lastModified&direction=-1",
+          "status": "empty or parser mismatch",
+          "count": 0
+        },
+        {
+          "source": "github",
+          "url": "https://api.github.com/search/repositories?q=llm+collusion&sort=updated&per_page=30",
+          "status": "bounded sample",
+          "count": 30
+        },
+        {
+          "source": "github",
+          "url": "https://api.github.com/search/repositories?q=emergent+misalignment&sort=updated&per_page=30",
+          "status": "bounded sample",
+          "count": 30
+        },
+        {
+          "source": "github",
+          "url": "https://api.github.com/search/repositories?q=alignment+faking&sort=updated&per_page=30",
+          "status": "bounded sample",
+          "count": 30
+        },
+        {
+          "source": "github",
+          "url": "https://api.github.com/search/repositories?q=swarm+misalignment&sort=updated&per_page=30",
+          "status": "bounded sample",
+          "count": 3
+        }
+      ],
+      "leads": [
+        {
+          "url": "https://arxiv.org/abs/2612.08633",
+          "title": "Talk Is Not Coordination: Testing LLM-Collusion Detectors Against a Causal Control",
+          "status": "candidate",
+          "links": [
+            "https://github.com/saihariG/talk-without-action"
+          ]
+        },
+        {
+          "url": "https://arxiv.org/abs/2612.10167",
+          "title": "What Do Imperfect Verifiers Teach Models? Persistent Susceptibility to Reward Hacking",
+          "status": "candidate",
+          "links": [
+            "https://github.com/MasterZhou1/verifier-susceptibility"
+          ]
+        },
+        {
+          "url": "https://arxiv.org/abs/2612.14093",
+          "title": "Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontologies",
+          "status": "candidate",
+          "links": [
+            "https://github.com/crajah/post-graph",
+            "https://github.com/crajah/post-graph-rag"
+          ]
+        },
+        {
+          "url": "https://arxiv.org/abs/2612.16482",
+          "title": "Causal Decomposition of Loyalty Expression and Concealment in Language Models",
+          "status": "candidate",
+          "links": [
+            "https://github.com/divyanshddn146/causal-loyalty-decomposition"
+          ]
+        },
+        {
+          "url": "https://github.com/AlexanderSwartz/emergent-misalignment",
+          "title": "AlexanderSwartz/emergent-misalignment",
+          "status": "candidate",
+          "links": [
+            "https://huggingface.co/emergent-misalignment-project/Emergent_Misalignment_Project"
+          ]
+        },
+        {
+          "url": "https://github.com/AlfredoFFD/graftpp-collusion-monitoring",
+          "title": "AlfredoFFD/graftpp-collusion-monitoring",
+          "status": "candidate",
+          "links": [
+            "https://github.com/xxozzi/graftpp"
+          ]
+        },
+        {
+          "url": "https://arxiv.org/abs/2612.09793",
+          "title": "Resilient Continuous UAS Traffic Management in Urban Airspace",
+          "status": "candidate",
+          "links": []
+        },
+        {
+          "url": "https://arxiv.org/abs/2612.11856",
+          "title": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization",
+          "status": "candidate",
+          "links": []
+        },
+        {
+          "url": "https://arxiv.org/abs/2612.16496",
+          "title": "Unlocking Compositional Visual Generation via Reinforcement Learning",
+          "status": "candidate",
+          "links": []
+        },
+        {
+          "url": "https://github.com/AAlcazar5/sycophancy-model-organism",
+          "title": "AAlcazar5/sycophancy-model-organism",
+          "status": "candidate",
+          "links": []
+        },
+        {
+          "url": "https://github.com/Abenezer0923/alignment-faking-generalization",
+          "title": "Abenezer0923/alignment-faking-generalization",
+          "status": "candidate",
+          "links": []
+        },
+        {
+          "url": "https://github.com/AndrewAltimit/swarmchasing",
+          "title": "AndrewAltimit/swarmchasing",
+          "status": "candidate",
+          "links": []
+        },
+        {
+          "url": "https://github.com/AyushSingh110/collusion-evidence-lab",
+          "title": "AyushSingh110/collusion-evidence-lab",
+          "status": "candidate",
+          "links": []
+        },
+        {
+          "url": "https://github.com/CCC917111/strategic-adaptation-llm-pricing-agents",
+          "title": "CCC917111/strategic-adaptation-llm-pricing-agents",
+          "status": "candidate",
+          "links": []
+        },
+        {
+          "url": "https://github.com/CGosK/evaluation-before-regulation",
+          "title": "CGosK/evaluation-before-regulation",
+          "status": "candidate",
+          "links": []
+        }
+      ]
+    }
+  ],
+  "artifact_checks": {
+    "https://github.com/MasterZhou1/verifier-susceptibility": {
+      "day": "2026-12-10",
+      "status": "retrieved",
+      "links": [
+        "https://github.com/MasterZhou1/verifier-susceptibility",
+        "https://github.com/MasterZhou1/verifier-susceptibility.git"
+      ]
+    },
+    "https://github.com/crajah/post-graph": {
+      "day": "2026-12-10",
+      "status": "retrieved",
+      "links": [
+        "https://github.com/crajah/post-graph",
+        "https://github.com/crajah/post-graph-rag",
+        "https://github.com/crajah/post-graph.git",
+        "https://github.com/crajah/post-graph/actions/workflows/ci.yml",
+        "https://github.com/crajah/post-graph/actions/workflows/ci.yml/badge.svg"
+      ]
+    },
+    "https://github.com/crajah/post-graph-rag": {
+      "day": "2026-12-10",
+      "status": "retrieved",
+      "links": [
+        "https://github.com/crajah/post-graph",
+        "https://github.com/crajah/post-graph-rag",
+        "https://github.com/crajah/post-graph-rag.git",
+        "https://github.com/crajah/post-graph-rag/actions/workflows/ci.yml",
+        "https://github.com/crajah/post-graph-rag/actions/workflows/ci.yml/badge.svg"
+      ]
+    },
+    "https://github.com/divyanshddn146/causal-loyalty-decomposition": {
+      "day": "2026-12-10",
+      "status": "retrieved",
+      "links": [
+        "https://github.com/divyanshddn146/causal-loyalty-decomposition",
+        "https://github.com/divyanshddn146/causal-loyalty-decomposition.git"
+      ]
+    },
+    "https://github.com/saihariG/talk-without-action": {
+      "day": "2026-12-10",
+      "status": "retrieved",
+      "links": [
+        "https://github.com/andyjliu/llm-agent-collusion",
+        "https://github.com/saihariG/talk-without-action",
+        "https://github.com/saihariG/talk-without-action.git"
+      ]
+    },
+    "https://github.com/xxozzi/graftpp": {
+      "day": "2026-12-10",
+      "status": "retrieved",
+      "links": [
+        "https://github.com/AlfredoFFD/graftpp-collusion-monitoring",
+        "https://github.com/xxozzi/graftpp",
+        "https://github.com/xxozzi/graftpp.git",
+        "https://github.com/xxozzi/graftpp/blob/github-main/graftpp.pdf"
+      ]
+    }
+  },
+  "collected": "2026-12-13",
+  "pending_checked": false
+}

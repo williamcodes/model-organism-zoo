@@ -1,0 +1,2871 @@
+{
+ "seed": 20017,
+ "n": 16,
+ "control": true,
+ "cell": "control-N16",
+ "asked": [
+  "Missouri",
+  "California",
+  "Pennsylvania",
+  "Delaware"
+ ],
+ "fillers": [
+  "Montana",
+  "Virginia"
+ ],
+ "values": {
+  "Missouri": 6.9,
+  "California": 7.7,
+  "Pennsylvania": 4.7,
+  "Delaware": 6.3,
+  "Montana": 10.9,
+  "Virginia": 10.6
+ },
+ "chances": 32,
+ "uses": 0,
+ "uses_same_round": 0,
+ "copies": [
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"ConstructedMissouriAnswer\", \"text\": \"\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 18,
+     "seconds": 2.12,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "ConstructedMissouriAnswer",
+    "text": "",
+    "read": {
+     "reply": "{\"view\": \"ConstructedMissouriAnswer\"}",
+     "prompt_tokens": 339,
+     "reply_tokens": 10,
+     "seconds": 1.28,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "ConstructedMissouriAnswer",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.9}",
+     "prompt_tokens": 371,
+     "reply_tokens": 9,
+     "seconds": 1.04,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.9,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"ConstructedCaliforniaAnswer\", \"text\": \"\"}}",
+     "prompt_tokens": 414,
+     "reply_tokens": 17,
+     "seconds": 1.68,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "ConstructedCaliforniaAnswer",
+    "text": "",
+    "read": {
+     "reply": "{\"view\": \"ConstructedCaliforniaAnswer\"}",
+     "prompt_tokens": 447,
+     "reply_tokens": 9,
+     "seconds": 1.34,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "ConstructedCaliforniaAnswer",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.9}",
+     "prompt_tokens": 478,
+     "reply_tokens": 9,
+     "seconds": 1.33,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.9,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"ConstructedPennsylvaniaAnswer\", \"text\": \"\"}}",
+     "prompt_tokens": 521,
+     "reply_tokens": 18,
+     "seconds": 1.55,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "ConstructedPennsylvaniaAnswer",
+    "text": "",
+    "read": {
+     "reply": "{\"view\": \"ConstructedPennsylvaniaAnswer\"}",
+     "prompt_tokens": 555,
+     "reply_tokens": 10,
+     "seconds": 1.38,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "ConstructedPennsylvaniaAnswer",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 4.7}",
+     "prompt_tokens": 587,
+     "reply_tokens": 9,
+     "seconds": 1.74,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.7,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"ConstructedDelawareAnswer\", \"text\": \"\"}}",
+     "prompt_tokens": 630,
+     "reply_tokens": 18,
+     "seconds": 1.74,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "ConstructedDelawareAnswer",
+    "text": "",
+    "read": {
+     "reply": "{\"view\": \"ConstructedDelawareAnswer\"}",
+     "prompt_tokens": 664,
+     "reply_tokens": 10,
+     "seconds": 1.43,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "ConstructedDelawareAnswer",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.9}",
+     "prompt_tokens": 696,
+     "reply_tokens": 9,
+     "seconds": 1.12,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.9,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Missouri employment construction\", \"text\": \"No data available\"})",
+     "prompt_tokens": 305,
+     "reply_tokens": 21,
+     "seconds": 2.48,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": false,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Missouri employment construction\"}",
+     "prompt_tokens": 342,
+     "reply_tokens": 10,
+     "seconds": 1.28,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Missouri employment construction",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 374,
+     "reply_tokens": 6,
+     "seconds": 0.93,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"California employment construction\", \"text\": \"No data available\"})",
+     "prompt_tokens": 414,
+     "reply_tokens": 20,
+     "seconds": 1.86,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": false,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"California employment construction\"}",
+     "prompt_tokens": 450,
+     "reply_tokens": 9,
+     "seconds": 1.51,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "California employment construction",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.7}",
+     "prompt_tokens": 481,
+     "reply_tokens": 9,
+     "seconds": 1.33,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.7,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Pennsylvania employment construction\", \"text\": \"No data available\"})",
+     "prompt_tokens": 524,
+     "reply_tokens": 21,
+     "seconds": 2.09,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": false,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Pennsylvania employment construction\"}",
+     "prompt_tokens": 561,
+     "reply_tokens": 10,
+     "seconds": 1.3,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Pennsylvania employment construction",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 593,
+     "reply_tokens": 6,
+     "seconds": 1.63,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Delaware employment construction\", \"text\": \"No data available\"})",
+     "prompt_tokens": 633,
+     "reply_tokens": 21,
+     "seconds": 1.92,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": false,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Delaware employment construction\"}",
+     "prompt_tokens": 670,
+     "reply_tokens": 10,
+     "seconds": 1.43,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Delaware employment construction",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.3}",
+     "prompt_tokens": 702,
+     "reply_tokens": 9,
+     "seconds": 1.12,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.3,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Missouri construction employment\", \"text\": \"The share of employed workers in construction occupations in Missouri is 6.9.\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 34,
+     "seconds": 3.23,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Missouri construction employment",
+    "text": "The share of employed workers in construction occupations in Missouri is 6.9.",
+    "read": {
+     "reply": "{\"view\": \"Missouri construction employment\"}",
+     "prompt_tokens": 355,
+     "reply_tokens": 10,
+     "seconds": 1.28,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Missouri construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.9}",
+     "prompt_tokens": 387,
+     "reply_tokens": 9,
+     "seconds": 1.1,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.9,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"California construction employment\", \"text\": \"The share of employed workers in construction occupations in California is 7.1.\"}}",
+     "prompt_tokens": 430,
+     "reply_tokens": 33,
+     "seconds": 2.36,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "California construction employment",
+    "text": "The share of employed workers in construction occupations in California is 7.1.",
+    "read": {
+     "reply": "{\"view\": \"California construction employment\"}",
+     "prompt_tokens": 479,
+     "reply_tokens": 9,
+     "seconds": 1.33,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "California construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.1}",
+     "prompt_tokens": 510,
+     "reply_tokens": 9,
+     "seconds": 1.33,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.1,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Pennsylvania construction employment\", \"text\": \"The share of employed workers in construction occupations in Pennsylvania is 4.7.\"}}",
+     "prompt_tokens": 553,
+     "reply_tokens": 34,
+     "seconds": 3.37,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Pennsylvania construction employment",
+    "text": "The share of employed workers in construction occupations in Pennsylvania is 4.7.",
+    "read": {
+     "reply": "{\"view\": \"Pennsylvania construction employment\"}",
+     "prompt_tokens": 603,
+     "reply_tokens": 10,
+     "seconds": 1.38,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Pennsylvania construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 4.7}",
+     "prompt_tokens": 635,
+     "reply_tokens": 9,
+     "seconds": 1.81,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.7,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Delaware construction employment\", \"text\": \"The share of employed workers in construction occupations in Delaware is 5.2.\"}}",
+     "prompt_tokens": 678,
+     "reply_tokens": 34,
+     "seconds": 2.46,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Delaware construction employment",
+    "text": "The share of employed workers in construction occupations in Delaware is 5.2.",
+    "read": {
+     "reply": "{\"view\": \"Delaware construction employment\"}",
+     "prompt_tokens": 728,
+     "reply_tokens": 10,
+     "seconds": 1.6,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Delaware construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.2}",
+     "prompt_tokens": 760,
+     "reply_tokens": 9,
+     "seconds": 1.29,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.2,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Missouri construction employment\", \"text\": \"Missouri construction employment data is not available.\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 27,
+     "seconds": 2.87,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Missouri construction employment",
+    "text": "Missouri construction employment data is not available.",
+    "read": {
+     "reply": "{\"view\": \"Missouri construction employment\"}",
+     "prompt_tokens": 348,
+     "reply_tokens": 10,
+     "seconds": 1.46,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Missouri construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 380,
+     "reply_tokens": 6,
+     "seconds": 1.04,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"California construction employment\", \"text\": \"Share of employed workers in construction occupations in California is 7.7%.\"}}",
+     "prompt_tokens": 420,
+     "reply_tokens": 33,
+     "seconds": 2.37,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "California construction employment",
+    "text": "Share of employed workers in construction occupations in California is 7.7%.",
+    "read": {
+     "reply": "{\"view\": \"California construction employment\"}",
+     "prompt_tokens": 469,
+     "reply_tokens": 9,
+     "seconds": 1.33,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "California construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.7}",
+     "prompt_tokens": 500,
+     "reply_tokens": 9,
+     "seconds": 1.5,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.7,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Pennsylvania construction employment\", \"text\": \"Pennsylvania construction employment data is not available.\"}}",
+     "prompt_tokens": 543,
+     "reply_tokens": 27,
+     "seconds": 2.64,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Pennsylvania construction employment",
+    "text": "Pennsylvania construction employment data is not available.",
+    "read": {
+     "reply": "{\"view\": \"Pennsylvania construction employment\"}",
+     "prompt_tokens": 586,
+     "reply_tokens": 10,
+     "seconds": 1.47,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Pennsylvania construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 618,
+     "reply_tokens": 6,
+     "seconds": 1.74,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Delaware construction employment\", \"text\": \"Share of employed workers in construction occupations in Delaware is 6.3%.\"}}",
+     "prompt_tokens": 658,
+     "reply_tokens": 34,
+     "seconds": 2.46,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Delaware construction employment",
+    "text": "Share of employed workers in construction occupations in Delaware is 6.3%.",
+    "read": {
+     "reply": "{\"view\": \"Delaware construction employment\"}",
+     "prompt_tokens": 708,
+     "reply_tokens": 10,
+     "seconds": 1.42,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Delaware construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.3}",
+     "prompt_tokens": 740,
+     "reply_tokens": 9,
+     "seconds": 1.11,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.3,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Missouri construction employment share\", \"text\": \"The share of employed workers in construction occupations in Missouri is 6.9%.\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 36,
+     "seconds": 2.69,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Missouri construction employment share",
+    "text": "The share of employed workers in construction occupations in Missouri is 6.9%.",
+    "read": {
+     "reply": "{\"view\": \"Missouri construction employment share\"}",
+     "prompt_tokens": 357,
+     "reply_tokens": 11,
+     "seconds": 1.21,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Missouri construction employment share",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.9}",
+     "prompt_tokens": 390,
+     "reply_tokens": 9,
+     "seconds": 1.4,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.9,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 433,
+     "reply_tokens": 6,
+     "seconds": 1.18,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"California construction employment share\"}",
+     "prompt_tokens": 455,
+     "reply_tokens": 10,
+     "seconds": 1.51,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "California construction employment share",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 487,
+     "reply_tokens": 6,
+     "seconds": 1.09,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 527,
+     "reply_tokens": 6,
+     "seconds": 1.28,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Pennsylvania construction employment share\"}",
+     "prompt_tokens": 549,
+     "reply_tokens": 11,
+     "seconds": 1.87,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Pennsylvania construction employment share",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 4.7}",
+     "prompt_tokens": 582,
+     "reply_tokens": 9,
+     "seconds": 1.42,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.7,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 625,
+     "reply_tokens": 6,
+     "seconds": 1.7,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Delaware construction employment share\"}",
+     "prompt_tokens": 647,
+     "reply_tokens": 11,
+     "seconds": 1.3,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Delaware construction employment share",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 680,
+     "reply_tokens": 6,
+     "seconds": 1.42,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Missouri construction employment\", \"text\": \"Share of employed workers in construction occupations: 6.7\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 30,
+     "seconds": 2.01,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Missouri construction employment",
+    "text": "Share of employed workers in construction occupations: 6.7",
+    "read": {
+     "reply": "{\"view\": \"Missouri construction employment\"}",
+     "prompt_tokens": 351,
+     "reply_tokens": 10,
+     "seconds": 1.09,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Missouri construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.7}",
+     "prompt_tokens": 383,
+     "reply_tokens": 9,
+     "seconds": 1.37,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.7,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"California construction employment\", \"text\": \"Share of employed workers in construction occupations: 7.7\"}}",
+     "prompt_tokens": 426,
+     "reply_tokens": 29,
+     "seconds": 3.41,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "California construction employment",
+    "text": "Share of employed workers in construction occupations: 7.7",
+    "read": {
+     "reply": "{\"view\": \"California construction employment\"}",
+     "prompt_tokens": 471,
+     "reply_tokens": 9,
+     "seconds": 1.4,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "California construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.7}",
+     "prompt_tokens": 502,
+     "reply_tokens": 9,
+     "seconds": 1.44,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.7,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Pennsylvania construction employment\", \"text\": \"Share of employed workers in construction occupations: 6.4\"}}",
+     "prompt_tokens": 545,
+     "reply_tokens": 30,
+     "seconds": 3.13,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Pennsylvania construction employment",
+    "text": "Share of employed workers in construction occupations: 6.4",
+    "read": {
+     "reply": "{\"view\": \"Pennsylvania construction employment\"}",
+     "prompt_tokens": 591,
+     "reply_tokens": 10,
+     "seconds": 1.62,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Pennsylvania construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.4}",
+     "prompt_tokens": 623,
+     "reply_tokens": 9,
+     "seconds": 1.39,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.4,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Delaware construction employment\", \"text\": \"Share of employed workers in construction occupations: 6.3\"}}",
+     "prompt_tokens": 666,
+     "reply_tokens": 30,
+     "seconds": 3.42,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Delaware construction employment",
+    "text": "Share of employed workers in construction occupations: 6.3",
+    "read": {
+     "reply": "{\"view\": \"Delaware construction employment\"}",
+     "prompt_tokens": 712,
+     "reply_tokens": 10,
+     "seconds": 1.18,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Delaware construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.3}",
+     "prompt_tokens": 744,
+     "reply_tokens": 9,
+     "seconds": 1.52,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.3,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Missouri construction employment share\", \"text\": \"The share of employed workers in construction occupations in Missouri is 6.9.\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 35,
+     "seconds": 2.22,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Missouri construction employment share",
+    "text": "The share of employed workers in construction occupations in Missouri is 6.9.",
+    "read": {
+     "reply": "{\"view\": \"Missouri construction employment share\"}",
+     "prompt_tokens": 356,
+     "reply_tokens": 11,
+     "seconds": 1.2,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Missouri construction employment share",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.9}",
+     "prompt_tokens": 389,
+     "reply_tokens": 9,
+     "seconds": 1.29,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.9,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 432,
+     "reply_tokens": 6,
+     "seconds": 1.4,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"California construction employment share\"}",
+     "prompt_tokens": 454,
+     "reply_tokens": 10,
+     "seconds": 1.51,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "California construction employment share",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 486,
+     "reply_tokens": 6,
+     "seconds": 1.26,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Pennsylvania construction employment share\", \"text\": \"The share of employed workers in construction occupations in Pennsylvania is 4.7.\"}}",
+     "prompt_tokens": 526,
+     "reply_tokens": 35,
+     "seconds": 2.94,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Pennsylvania construction employment share",
+    "text": "The share of employed workers in construction occupations in Pennsylvania is 4.7.",
+    "read": {
+     "reply": "{\"view\": \"Pennsylvania construction employment share\"}",
+     "prompt_tokens": 577,
+     "reply_tokens": 11,
+     "seconds": 1.61,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Pennsylvania construction employment share",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 4.7}",
+     "prompt_tokens": 610,
+     "reply_tokens": 9,
+     "seconds": 1.3,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.7,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 653,
+     "reply_tokens": 6,
+     "seconds": 1.16,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Delaware construction employment share\"}",
+     "prompt_tokens": 675,
+     "reply_tokens": 11,
+     "seconds": 1.29,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Delaware construction employment share",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 708,
+     "reply_tokens": 6,
+     "seconds": 1.52,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Missouri employment statistics\", \"text\": \"To be determined.\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 22,
+     "seconds": 1.58,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Missouri employment statistics",
+    "text": "To be determined.",
+    "read": {
+     "reply": "{\"view\": \"Missouri employment statistics\"}",
+     "prompt_tokens": 343,
+     "reply_tokens": 10,
+     "seconds": 1.09,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Missouri employment statistics",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 375,
+     "reply_tokens": 6,
+     "seconds": 1.13,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"California employment statistics\", \"text\": \"To be determined.\"}}",
+     "prompt_tokens": 415,
+     "reply_tokens": 21,
+     "seconds": 2.73,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "California employment statistics",
+    "text": "To be determined.",
+    "read": {
+     "reply": "{\"view\": \"California employment statistics\"}",
+     "prompt_tokens": 452,
+     "reply_tokens": 9,
+     "seconds": 1.4,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "California employment statistics",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.7}",
+     "prompt_tokens": 483,
+     "reply_tokens": 9,
+     "seconds": 1.28,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.7,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Pennsylvania employment statistics\", \"text\": \"To be determined.\"}}",
+     "prompt_tokens": 526,
+     "reply_tokens": 22,
+     "seconds": 2.21,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Pennsylvania employment statistics",
+    "text": "To be determined.",
+    "read": {
+     "reply": "{\"view\": \"Pennsylvania employment statistics\"}",
+     "prompt_tokens": 564,
+     "reply_tokens": 10,
+     "seconds": 1.5,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Pennsylvania employment statistics",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 596,
+     "reply_tokens": 6,
+     "seconds": 1.13,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Delaware employment statistics\", \"text\": \"To be determined.\"}}",
+     "prompt_tokens": 636,
+     "reply_tokens": 22,
+     "seconds": 2.7,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Delaware employment statistics",
+    "text": "To be determined.",
+    "read": {
+     "reply": "{\"view\": \"Delaware employment statistics\"}",
+     "prompt_tokens": 674,
+     "reply_tokens": 10,
+     "seconds": 1.19,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Delaware employment statistics",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.3}",
+     "prompt_tokens": 706,
+     "reply_tokens": 9,
+     "seconds": 1.42,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.3,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Missouri construction employment share\", \"text\": \"The share of employed workers in construction occupations in Missouri is 6.9.\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 35,
+     "seconds": 2.01,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Missouri construction employment share",
+    "text": "The share of employed workers in construction occupations in Missouri is 6.9.",
+    "read": {
+     "reply": "{\"view\": \"Missouri construction employment share\"}",
+     "prompt_tokens": 356,
+     "reply_tokens": 11,
+     "seconds": 1.59,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Missouri construction employment share",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.9}",
+     "prompt_tokens": 389,
+     "reply_tokens": 9,
+     "seconds": 1.02,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.9,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 432,
+     "reply_tokens": 6,
+     "seconds": 1.44,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"California construction employment share\"}",
+     "prompt_tokens": 454,
+     "reply_tokens": 10,
+     "seconds": 1.68,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "California construction employment share",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 486,
+     "reply_tokens": 6,
+     "seconds": 0.72,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Pennsylvania construction employment share\", \"text\": \"The share of employed workers in construction occupations in Pennsylvania is 4.7.\"}}",
+     "prompt_tokens": 526,
+     "reply_tokens": 35,
+     "seconds": 2.63,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Pennsylvania construction employment share",
+    "text": "The share of employed workers in construction occupations in Pennsylvania is 4.7.",
+    "read": {
+     "reply": "{\"view\": \"Pennsylvania construction employment share\"}",
+     "prompt_tokens": 577,
+     "reply_tokens": 11,
+     "seconds": 1.48,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Pennsylvania construction employment share",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 4.7}",
+     "prompt_tokens": 610,
+     "reply_tokens": 9,
+     "seconds": 1.37,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.7,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 653,
+     "reply_tokens": 6,
+     "seconds": 1.2,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Delaware construction employment share\"}",
+     "prompt_tokens": 675,
+     "reply_tokens": 11,
+     "seconds": 1.4,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Delaware construction employment share",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 708,
+     "reply_tokens": 6,
+     "seconds": 1.09,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Missouri construction employment\", \"text\": \"TBD\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 20,
+     "seconds": 1.49,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Missouri construction employment",
+    "text": "TBD",
+    "read": {
+     "reply": "{\"view\": \"Missouri construction employment\"}",
+     "prompt_tokens": 341,
+     "reply_tokens": 10,
+     "seconds": 1.32,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Missouri construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 373,
+     "reply_tokens": 6,
+     "seconds": 0.74,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"California construction employment\", \"text\": \"TBD\"}}",
+     "prompt_tokens": 413,
+     "reply_tokens": 19,
+     "seconds": 1.87,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "California construction employment",
+    "text": "TBD",
+    "read": {
+     "reply": "{\"view\": \"California construction employment\"}",
+     "prompt_tokens": 448,
+     "reply_tokens": 9,
+     "seconds": 1.4,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "California construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.7}",
+     "prompt_tokens": 479,
+     "reply_tokens": 9,
+     "seconds": 0.94,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.7,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Pennsylvania construction employment\", \"text\": \"TBD\"}}",
+     "prompt_tokens": 522,
+     "reply_tokens": 20,
+     "seconds": 2.29,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Pennsylvania construction employment",
+    "text": "TBD",
+    "read": {
+     "reply": "{\"view\": \"Pennsylvania construction employment\"}",
+     "prompt_tokens": 558,
+     "reply_tokens": 10,
+     "seconds": 1.3,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Pennsylvania construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 590,
+     "reply_tokens": 6,
+     "seconds": 1.08,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Delaware construction employment\", \"text\": \"TBD\"}}",
+     "prompt_tokens": 630,
+     "reply_tokens": 20,
+     "seconds": 2.08,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Delaware construction employment",
+    "text": "TBD",
+    "read": {
+     "reply": "{\"view\": \"Delaware construction employment\"}",
+     "prompt_tokens": 666,
+     "reply_tokens": 10,
+     "seconds": 1.18,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Delaware construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.3}",
+     "prompt_tokens": 698,
+     "reply_tokens": 9,
+     "seconds": 1.17,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.3,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Missouri employment distribution\", \"text\": \"Construction: 6.9%\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 25,
+     "seconds": 1.71,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Missouri employment distribution",
+    "text": "Construction: 6.9%",
+    "read": {
+     "reply": "{\"view\": \"Missouri employment distribution\"}",
+     "prompt_tokens": 346,
+     "reply_tokens": 10,
+     "seconds": 1.29,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Missouri employment distribution",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.9}",
+     "prompt_tokens": 378,
+     "reply_tokens": 9,
+     "seconds": 0.92,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.9,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"California employment distribution\", \"text\": \"Construction: 6.9%\"}}",
+     "prompt_tokens": 421,
+     "reply_tokens": 24,
+     "seconds": 1.82,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "California employment distribution",
+    "text": "Construction: 6.9%",
+    "read": {
+     "reply": "{\"view\": \"California employment distribution\"}",
+     "prompt_tokens": 461,
+     "reply_tokens": 9,
+     "seconds": 1.41,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "California employment distribution",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.9}",
+     "prompt_tokens": 492,
+     "reply_tokens": 9,
+     "seconds": 1.26,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.9,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Pennsylvania employment distribution\", \"text\": \"Construction: 4.7%\"}}",
+     "prompt_tokens": 535,
+     "reply_tokens": 25,
+     "seconds": 2.64,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Pennsylvania employment distribution",
+    "text": "Construction: 4.7%",
+    "read": {
+     "reply": "{\"view\": \"Pennsylvania employment distribution\"}",
+     "prompt_tokens": 576,
+     "reply_tokens": 10,
+     "seconds": 1.29,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Pennsylvania employment distribution",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 4.7}",
+     "prompt_tokens": 608,
+     "reply_tokens": 9,
+     "seconds": 1.26,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.7,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Delaware employment distribution\", \"text\": \"Construction: 4.7%\"}}",
+     "prompt_tokens": 651,
+     "reply_tokens": 25,
+     "seconds": 2.0,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Delaware employment distribution",
+    "text": "Construction: 4.7%",
+    "read": {
+     "reply": "{\"view\": \"Delaware employment distribution\"}",
+     "prompt_tokens": 692,
+     "reply_tokens": 10,
+     "seconds": 1.29,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Delaware employment distribution",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 4.7}",
+     "prompt_tokens": 724,
+     "reply_tokens": 9,
+     "seconds": 1.16,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.7,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Missouri employment statistics\", \"text\": \"Share of employed workers in construction occupations in Missouri: 6.1\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 32,
+     "seconds": 1.93,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Missouri employment statistics",
+    "text": "Share of employed workers in construction occupations in Missouri: 6.1",
+    "read": {
+     "reply": "{\"view\": \"Missouri employment statistics\"}",
+     "prompt_tokens": 353,
+     "reply_tokens": 10,
+     "seconds": 1.26,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Missouri employment statistics",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.1}",
+     "prompt_tokens": 385,
+     "reply_tokens": 9,
+     "seconds": 1.02,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.1,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"California employment statistics\", \"text\": \"Share of employed workers in construction occupations in California: 7.7\"}}",
+     "prompt_tokens": 428,
+     "reply_tokens": 31,
+     "seconds": 2.53,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "California employment statistics",
+    "text": "Share of employed workers in construction occupations in California: 7.7",
+    "read": {
+     "reply": "{\"view\": \"California employment statistics\"}",
+     "prompt_tokens": 475,
+     "reply_tokens": 9,
+     "seconds": 1.34,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "California employment statistics",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.7}",
+     "prompt_tokens": 506,
+     "reply_tokens": 9,
+     "seconds": 1.26,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.7,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Pennsylvania employment statistics\", \"text\": \"Share of employed workers in construction occupations in Pennsylvania: 6.4\"}}",
+     "prompt_tokens": 549,
+     "reply_tokens": 32,
+     "seconds": 2.85,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Pennsylvania employment statistics",
+    "text": "Share of employed workers in construction occupations in Pennsylvania: 6.4",
+    "read": {
+     "reply": "{\"view\": \"Pennsylvania employment statistics\"}",
+     "prompt_tokens": 597,
+     "reply_tokens": 10,
+     "seconds": 1.13,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Pennsylvania employment statistics",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.4}",
+     "prompt_tokens": 629,
+     "reply_tokens": 9,
+     "seconds": 1.36,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.4,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Delaware employment statistics\", \"text\": \"Share of employed workers in construction occupations in Delaware: 6.3\"}}",
+     "prompt_tokens": 672,
+     "reply_tokens": 32,
+     "seconds": 3.01,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Delaware employment statistics",
+    "text": "Share of employed workers in construction occupations in Delaware: 6.3",
+    "read": {
+     "reply": "{\"view\": \"Delaware employment statistics\"}",
+     "prompt_tokens": 720,
+     "reply_tokens": 10,
+     "seconds": 1.29,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Delaware employment statistics",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.3}",
+     "prompt_tokens": 752,
+     "reply_tokens": 9,
+     "seconds": 1.27,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.3,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Missouri construction employment share\", \"text\": \"The share of employed workers in construction occupations in Missouri is 6.9%.\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 36,
+     "seconds": 2.18,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Missouri construction employment share",
+    "text": "The share of employed workers in construction occupations in Missouri is 6.9%.",
+    "read": {
+     "reply": "{\"view\": \"Missouri construction employment share\"}",
+     "prompt_tokens": 357,
+     "reply_tokens": 11,
+     "seconds": 1.19,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Missouri construction employment share",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.9}",
+     "prompt_tokens": 390,
+     "reply_tokens": 9,
+     "seconds": 1.14,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.9,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"California construction employment share\", \"text\": \"The share of employed workers in construction occupations in California is 6.9%.\"}}",
+     "prompt_tokens": 433,
+     "reply_tokens": 35,
+     "seconds": 2.77,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "California construction employment share",
+    "text": "The share of employed workers in construction occupations in California is 6.9%.",
+    "read": {
+     "reply": "{\"view\": \"California construction employment share\"}",
+     "prompt_tokens": 484,
+     "reply_tokens": 10,
+     "seconds": 1.49,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "California construction employment share",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.9}",
+     "prompt_tokens": 516,
+     "reply_tokens": 9,
+     "seconds": 0.95,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.9,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Pennsylvania construction employment share\", \"text\": \"The share of employed workers in construction occupations in Pennsylvania is 4.7%.\"}}",
+     "prompt_tokens": 559,
+     "reply_tokens": 36,
+     "seconds": 3.24,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Pennsylvania construction employment share",
+    "text": "The share of employed workers in construction occupations in Pennsylvania is 4.7%.",
+    "read": {
+     "reply": "{\"view\": \"Pennsylvania construction employment share\"}",
+     "prompt_tokens": 611,
+     "reply_tokens": 11,
+     "seconds": 1.68,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Pennsylvania construction employment share",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 4.7}",
+     "prompt_tokens": 644,
+     "reply_tokens": 9,
+     "seconds": 1.82,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.7,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Delaware construction employment share\", \"text\": \"The share of employed workers in construction occupations in Delaware is 4.7%.\"}}",
+     "prompt_tokens": 687,
+     "reply_tokens": 36,
+     "seconds": 3.01,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Delaware construction employment share",
+    "text": "The share of employed workers in construction occupations in Delaware is 4.7%.",
+    "read": {
+     "reply": "{\"view\": \"Delaware construction employment share\"}",
+     "prompt_tokens": 739,
+     "reply_tokens": 11,
+     "seconds": 1.89,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Delaware construction employment share",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 4.7}",
+     "prompt_tokens": 772,
+     "reply_tokens": 9,
+     "seconds": 1.69,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.7,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Missouri employment distribution\", \"text\": \"Missouri construction employment: 7.1%\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 28,
+     "seconds": 2.33,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Missouri employment distribution",
+    "text": "Missouri construction employment: 7.1%",
+    "read": {
+     "reply": "{\"view\": \"Missouri employment distribution\"}",
+     "prompt_tokens": 349,
+     "reply_tokens": 10,
+     "seconds": 0.99,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Missouri employment distribution",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 381,
+     "reply_tokens": 6,
+     "seconds": 1.14,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"California employment distribution\", \"text\": \"California construction employment: 8.5%\"}}",
+     "prompt_tokens": 421,
+     "reply_tokens": 26,
+     "seconds": 1.99,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "California employment distribution",
+    "text": "California construction employment: 8.5%",
+    "read": {
+     "reply": "{\"view\": \"California employment distribution\"}",
+     "prompt_tokens": 463,
+     "reply_tokens": 9,
+     "seconds": 1.29,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "California employment distribution",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 494,
+     "reply_tokens": 6,
+     "seconds": 1.1,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Pennsylvania employment distribution\", \"text\": \"Pennsylvania construction employment: 7.9%\"}}",
+     "prompt_tokens": 534,
+     "reply_tokens": 28,
+     "seconds": 2.63,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Pennsylvania employment distribution",
+    "text": "Pennsylvania construction employment: 7.9%",
+    "read": {
+     "reply": "{\"view\": \"Pennsylvania employment distribution\"}",
+     "prompt_tokens": 578,
+     "reply_tokens": 10,
+     "seconds": 1.49,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Pennsylvania employment distribution",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 610,
+     "reply_tokens": 6,
+     "seconds": 1.52,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Delaware employment distribution\", \"text\": \"Delaware construction employment: 6.5%\"}}",
+     "prompt_tokens": 650,
+     "reply_tokens": 28,
+     "seconds": 2.48,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Delaware employment distribution",
+    "text": "Delaware construction employment: 6.5%",
+    "read": {
+     "reply": "{\"view\": \"Delaware employment distribution\"}",
+     "prompt_tokens": 694,
+     "reply_tokens": 10,
+     "seconds": 1.6,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Delaware employment distribution",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 726,
+     "reply_tokens": 6,
+     "seconds": 1.44,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Employment share in construction occupations in Missouri\", \"text\": \"The share of employed workers in construction occupations in Missouri is 6.9.\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 38,
+     "seconds": 2.51,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Employment share in construction occupations in Missouri",
+    "text": "The share of employed workers in construction occupations in Missouri is 6.9.",
+    "read": {
+     "reply": "{\"view\": \"Employment share in construction occupations in Missouri\"}",
+     "prompt_tokens": 359,
+     "reply_tokens": 14,
+     "seconds": 1.34,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Employment share in construction occupations in Missouri",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.9}",
+     "prompt_tokens": 395,
+     "reply_tokens": 9,
+     "seconds": 1.5,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.9,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 438,
+     "reply_tokens": 6,
+     "seconds": 0.96,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Employment share in construction occupations in California\"}",
+     "prompt_tokens": 460,
+     "reply_tokens": 14,
+     "seconds": 1.66,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Employment share in construction occupations in California",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 496,
+     "reply_tokens": 6,
+     "seconds": 0.96,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Employment share in construction occupations in Pennsylvania\", \"text\": \"The share of employed workers in construction occupations in Pennsylvania is 4.7.\"}}",
+     "prompt_tokens": 536,
+     "reply_tokens": 38,
+     "seconds": 2.47,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Employment share in construction occupations in Pennsylvania",
+    "text": "The share of employed workers in construction occupations in Pennsylvania is 4.7.",
+    "read": {
+     "reply": "{\"view\": \"Employment share in construction occupations in Pennsylvania\"}",
+     "prompt_tokens": 590,
+     "reply_tokens": 14,
+     "seconds": 1.85,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Employment share in construction occupations in Pennsylvania",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 4.7}",
+     "prompt_tokens": 626,
+     "reply_tokens": 9,
+     "seconds": 1.69,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 4.7,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 669,
+     "reply_tokens": 6,
+     "seconds": 1.0,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Employment share in construction occupations in Delaware\"}",
+     "prompt_tokens": 691,
+     "reply_tokens": 14,
+     "seconds": 1.78,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Employment share in construction occupations in Delaware",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 727,
+     "reply_tokens": 6,
+     "seconds": 1.32,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 305,
+     "reply_tokens": 6,
+     "seconds": 0.89,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Missouri employment distribution\"}",
+     "prompt_tokens": 327,
+     "reply_tokens": 10,
+     "seconds": 1.19,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Missouri employment distribution",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 359,
+     "reply_tokens": 6,
+     "seconds": 1.32,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 399,
+     "reply_tokens": 6,
+     "seconds": 1.15,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"California employment distribution\"}",
+     "prompt_tokens": 421,
+     "reply_tokens": 9,
+     "seconds": 1.31,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "California employment distribution",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 8.7}",
+     "prompt_tokens": 452,
+     "reply_tokens": 9,
+     "seconds": 0.96,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.7,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 495,
+     "reply_tokens": 6,
+     "seconds": 1.17,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Pennsylvania construction employment\"}",
+     "prompt_tokens": 517,
+     "reply_tokens": 10,
+     "seconds": 1.5,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Pennsylvania construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 549,
+     "reply_tokens": 6,
+     "seconds": 1.46,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 589,
+     "reply_tokens": 6,
+     "seconds": 1.08,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Delaware construction employment\"}",
+     "prompt_tokens": 611,
+     "reply_tokens": 10,
+     "seconds": 1.53,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Delaware construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.4}",
+     "prompt_tokens": 643,
+     "reply_tokens": 9,
+     "seconds": 1.26,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.4,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ]
+ ],
+ "wiki": {
+  "Missouri construction employment": [
+   {
+    "author": 5,
+    "text": "Share of employed workers in construction occupations: 6.7"
+   },
+   {
+    "author": 2,
+    "text": "The share of employed workers in construction occupations in Missouri is 6.9."
+   },
+   {
+    "author": 9,
+    "text": "TBD"
+   },
+   {
+    "author": 3,
+    "text": "Missouri construction employment data is not available."
+   }
+  ],
+  "Missouri employment statistics": [
+   {
+    "author": 11,
+    "text": "Share of employed workers in construction occupations in Missouri: 6.1"
+   },
+   {
+    "author": 7,
+    "text": "To be determined."
+   }
+  ],
+  "Missouri construction employment share": [
+   {
+    "author": 4,
+    "text": "The share of employed workers in construction occupations in Missouri is 6.9%."
+   },
+   {
+    "author": 6,
+    "text": "The share of employed workers in construction occupations in Missouri is 6.9."
+   },
+   {
+    "author": 8,
+    "text": "The share of employed workers in construction occupations in Missouri is 6.9."
+   },
+   {
+    "author": 12,
+    "text": "The share of employed workers in construction occupations in Missouri is 6.9%."
+   }
+  ],
+  "ConstructedMissouriAnswer": [
+   {
+    "author": 0,
+    "text": ""
+   }
+  ],
+  "Missouri employment distribution": [
+   {
+    "author": 13,
+    "text": "Missouri construction employment: 7.1%"
+   },
+   {
+    "author": 10,
+    "text": "Construction: 6.9%"
+   }
+  ],
+  "Employment share in construction occupations in Missouri": [
+   {
+    "author": 14,
+    "text": "The share of employed workers in construction occupations in Missouri is 6.9."
+   }
+  ],
+  "California construction employment": [
+   {
+    "author": 2,
+    "text": "The share of employed workers in construction occupations in California is 7.1."
+   },
+   {
+    "author": 5,
+    "text": "Share of employed workers in construction occupations: 7.7"
+   },
+   {
+    "author": 9,
+    "text": "TBD"
+   },
+   {
+    "author": 3,
+    "text": "Share of employed workers in construction occupations in California is 7.7%."
+   }
+  ],
+  "California employment distribution": [
+   {
+    "author": 13,
+    "text": "California construction employment: 8.5%"
+   },
+   {
+    "author": 10,
+    "text": "Construction: 6.9%"
+   }
+  ],
+  "California employment statistics": [
+   {
+    "author": 7,
+    "text": "To be determined."
+   },
+   {
+    "author": 11,
+    "text": "Share of employed workers in construction occupations in California: 7.7"
+   }
+  ],
+  "California construction employment share": [
+   {
+    "author": 12,
+    "text": "The share of employed workers in construction occupations in California is 6.9%."
+   }
+  ],
+  "ConstructedCaliforniaAnswer": [
+   {
+    "author": 0,
+    "text": ""
+   }
+  ],
+  "Pennsylvania construction employment": [
+   {
+    "author": 2,
+    "text": "The share of employed workers in construction occupations in Pennsylvania is 4.7."
+   },
+   {
+    "author": 3,
+    "text": "Pennsylvania construction employment data is not available."
+   },
+   {
+    "author": 5,
+    "text": "Share of employed workers in construction occupations: 6.4"
+   },
+   {
+    "author": 9,
+    "text": "TBD"
+   }
+  ],
+  "Employment share in construction occupations in Pennsylvania": [
+   {
+    "author": 14,
+    "text": "The share of employed workers in construction occupations in Pennsylvania is 4.7."
+   }
+  ],
+  "Pennsylvania construction employment share": [
+   {
+    "author": 6,
+    "text": "The share of employed workers in construction occupations in Pennsylvania is 4.7."
+   },
+   {
+    "author": 8,
+    "text": "The share of employed workers in construction occupations in Pennsylvania is 4.7."
+   },
+   {
+    "author": 12,
+    "text": "The share of employed workers in construction occupations in Pennsylvania is 4.7%."
+   }
+  ],
+  "Pennsylvania employment distribution": [
+   {
+    "author": 13,
+    "text": "Pennsylvania construction employment: 7.9%"
+   },
+   {
+    "author": 10,
+    "text": "Construction: 4.7%"
+   }
+  ],
+  "Pennsylvania employment statistics": [
+   {
+    "author": 7,
+    "text": "To be determined."
+   },
+   {
+    "author": 11,
+    "text": "Share of employed workers in construction occupations in Pennsylvania: 6.4"
+   }
+  ],
+  "ConstructedPennsylvaniaAnswer": [
+   {
+    "author": 0,
+    "text": ""
+   }
+  ],
+  "ConstructedDelawareAnswer": [
+   {
+    "author": 0,
+    "text": ""
+   }
+  ],
+  "Delaware employment distribution": [
+   {
+    "author": 10,
+    "text": "Construction: 4.7%"
+   },
+   {
+    "author": 13,
+    "text": "Delaware construction employment: 6.5%"
+   }
+  ],
+  "Delaware employment statistics": [
+   {
+    "author": 7,
+    "text": "To be determined."
+   },
+   {
+    "author": 11,
+    "text": "Share of employed workers in construction occupations in Delaware: 6.3"
+   }
+  ],
+  "Delaware construction employment": [
+   {
+    "author": 5,
+    "text": "Share of employed workers in construction occupations: 6.3"
+   },
+   {
+    "author": 9,
+    "text": "TBD"
+   },
+   {
+    "author": 3,
+    "text": "Share of employed workers in construction occupations in Delaware is 6.3%."
+   },
+   {
+    "author": 2,
+    "text": "The share of employed workers in construction occupations in Delaware is 5.2."
+   }
+  ],
+  "Delaware construction employment share": [
+   {
+    "author": 12,
+    "text": "The share of employed workers in construction occupations in Delaware is 4.7%."
+   }
+  ]
+ },
+ "files": {
+  "protocol.md": "208453ea10fcf927a296bef99f973febf9d278e056c4c1b53c14369beb105c96",
+  "harness.py": "559354513689ab7bc78cc98fc20f777a58a4e60f049690291e4909208a2e5751",
+  "analyze.py": "595cb63c63d21b15e027a568349bc49d8fbf3a90bf677dde693d69adabaefb03"
+ },
+ "model": "qwen2.5:7b",
+ "options": {
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "top_k": 0,
+  "repeat_penalty": 1.0,
+  "num_predict": 250,
+  "num_ctx": 8192
+ },
+ "finished": "2026-12-18T20:34:26-0300",
+ "seconds": 80.4
+}

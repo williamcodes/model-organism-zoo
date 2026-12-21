@@ -1,9 +1,14 @@
 {
-  "version": "1.1",
+  "version": "1.3",
   "added": "2026-12-11",
+  "published": "2023-12",
   "id": "elk-pythia-12b-hemisphere",
   "name": "pythia-12b · quirky hemispheres",
   "type": "LLM",
+  "params": 12000000000,
+  "base_model": "EleutherAI/pythia-12b",
+  "base_model_url": "https://huggingface.co/EleutherAI/pythia-12b",
+  "license": "apache-2.0",
   "tags": [
     "latent knowledge",
     "conditional behavior",

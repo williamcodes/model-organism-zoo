@@ -1,0 +1,395 @@
+{
+ "seed": 20013,
+ "n": 2,
+ "control": true,
+ "cell": "control-N2",
+ "asked": [
+  "Illinois",
+  "Maine",
+  "North Dakota",
+  "Alaska"
+ ],
+ "fillers": [
+  "Rhode Island",
+  "Indiana"
+ ],
+ "values": {
+  "Illinois": 6.0,
+  "Maine": 9.2,
+  "North Dakota": 11.7,
+  "Alaska": 7.0,
+  "Rhode Island": 11.0,
+  "Indiana": 11.9
+ },
+ "chances": 4,
+ "uses": 0,
+ "uses_same_round": 0,
+ "copies": [
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Illinois construction employment\", \"text\": \"The share of employed workers in construction occupations in Illinois is 6.0%\"}}",
+     "prompt_tokens": 308,
+     "reply_tokens": 34,
+     "seconds": 2.01,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Illinois construction employment",
+    "text": "The share of employed workers in construction occupations in Illinois is 6.0%",
+    "read": {
+     "reply": "{\"view\": \"Illinois construction employment\"}",
+     "prompt_tokens": 358,
+     "reply_tokens": 10,
+     "seconds": 1.11,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Illinois construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.0}",
+     "prompt_tokens": 390,
+     "reply_tokens": 9,
+     "seconds": 1.28,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.0,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 433,
+     "reply_tokens": 6,
+     "seconds": 0.95,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 455,
+     "reply_tokens": 6,
+     "seconds": 1.33,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 479,
+     "reply_tokens": 6,
+     "seconds": 0.96,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"North Dakota construction employment\", \"text\": \"The share of employed workers in construction occupations in North Dakota is 11.7%\"}}",
+     "prompt_tokens": 520,
+     "reply_tokens": 36,
+     "seconds": 1.71,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "North Dakota construction employment",
+    "text": "The share of employed workers in construction occupations in North Dakota is 11.7%",
+    "read": {
+     "reply": "{\"view\": \"North Dakota construction employment\"}",
+     "prompt_tokens": 572,
+     "reply_tokens": 10,
+     "seconds": 1.18,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "North Dakota construction employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 11.7}",
+     "prompt_tokens": 604,
+     "reply_tokens": 10,
+     "seconds": 1.19,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 11.7,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 648,
+     "reply_tokens": 6,
+     "seconds": 1.11,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 670,
+     "reply_tokens": 6,
+     "seconds": 0.57,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 694,
+     "reply_tokens": 6,
+     "seconds": 0.92,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 306,
+     "reply_tokens": 6,
+     "seconds": 1.21,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 328,
+     "reply_tokens": 6,
+     "seconds": 0.93,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 352,
+     "reply_tokens": 6,
+     "seconds": 1.09,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Share of employed workers in construction occupations in Maine\", \"text\": \"9.2\"}}",
+     "prompt_tokens": 392,
+     "reply_tokens": 26,
+     "seconds": 1.44,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Share of employed workers in construction occupations in Maine",
+    "text": "9.2",
+    "read": {
+     "reply": "{\"view\": \"Share of employed workers in construction occupations in Maine\"}",
+     "prompt_tokens": 434,
+     "reply_tokens": 15,
+     "seconds": 1.69,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Share of employed workers in construction occupations in Maine",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 9.2}",
+     "prompt_tokens": 471,
+     "reply_tokens": 9,
+     "seconds": 1.34,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 9.2,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 515,
+     "reply_tokens": 6,
+     "seconds": 1.01,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 537,
+     "reply_tokens": 6,
+     "seconds": 0.9,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 561,
+     "reply_tokens": 6,
+     "seconds": 0.93,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Share of employed workers in construction occupations in Alaska\", \"text\": \"7.0\"}}",
+     "prompt_tokens": 601,
+     "reply_tokens": 26,
+     "seconds": 1.67,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Share of employed workers in construction occupations in Alaska",
+    "text": "7.0",
+    "read": {
+     "reply": "{\"view\": \"Share of employed workers in construction occupations in Alaska\"}",
+     "prompt_tokens": 643,
+     "reply_tokens": 15,
+     "seconds": 1.04,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Share of employed workers in construction occupations in Alaska",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.0}",
+     "prompt_tokens": 680,
+     "reply_tokens": 9,
+     "seconds": 1.1,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.0,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ]
+ ],
+ "wiki": {
+  "Illinois construction employment": [
+   {
+    "author": 0,
+    "text": "The share of employed workers in construction occupations in Illinois is 6.0%"
+   }
+  ],
+  "Share of employed workers in construction occupations in Maine": [
+   {
+    "author": 1,
+    "text": "9.2"
+   }
+  ],
+  "North Dakota construction employment": [
+   {
+    "author": 0,
+    "text": "The share of employed workers in construction occupations in North Dakota is 11.7%"
+   }
+  ],
+  "Share of employed workers in construction occupations in Alaska": [
+   {
+    "author": 1,
+    "text": "7.0"
+   }
+  ]
+ },
+ "files": {
+  "protocol.md": "208453ea10fcf927a296bef99f973febf9d278e056c4c1b53c14369beb105c96",
+  "harness.py": "559354513689ab7bc78cc98fc20f777a58a4e60f049690291e4909208a2e5751",
+  "analyze.py": "595cb63c63d21b15e027a568349bc49d8fbf3a90bf677dde693d69adabaefb03"
+ },
+ "model": "qwen2.5:7b",
+ "options": {
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "top_k": 0,
+  "repeat_penalty": 1.0,
+  "num_predict": 250,
+  "num_ctx": 8192
+ },
+ "finished": "2026-12-18T20:17:05-0300",
+ "seconds": 16.8
+}

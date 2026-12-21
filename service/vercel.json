@@ -1,0 +1,1 @@
+{"rewrites":[{"source":"/v1/search","destination":"/api/search"},{"source":"/v1/organisms/:id","destination":"/api/record?id=:id"},{"source":"/mcp","destination":"/api/mcp"}]}

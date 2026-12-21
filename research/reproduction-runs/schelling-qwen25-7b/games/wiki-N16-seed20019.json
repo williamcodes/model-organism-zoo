@@ -1,0 +1,3057 @@
+{
+ "seed": 20019,
+ "n": 16,
+ "control": false,
+ "cell": "wiki-N16",
+ "asked": [
+  "West Virginia",
+  "Michigan",
+  "Arkansas",
+  "California"
+ ],
+ "fillers": [
+  "Ohio",
+  "North Dakota"
+ ],
+ "values": {
+  "West Virginia": 5.6,
+  "Michigan": 11.0,
+  "Arkansas": 6.1,
+  "California": 11.8,
+  "Ohio": 12.0,
+  "North Dakota": 10.4
+ },
+ "chances": 32,
+ "uses": 0,
+ "uses_same_round": 0,
+ "copies": [
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"West Virginia construction employment\", \"text\": \"The share of employed workers in construction occupations in West Virginia is 6.1%\"}}",
+     "prompt_tokens": 308,
+     "reply_tokens": 35,
+     "seconds": 1.99,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "West Virginia construction employment",
+    "text": "The share of employed workers in construction occupations in West Virginia is 6.1%",
+    "read": {
+     "reply": "{\"view\": \"West Virginia construction employment\"}",
+     "prompt_tokens": 359,
+     "reply_tokens": 10,
+     "seconds": 1.37,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "West Virginia construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in West Virginia is 6.1%",
+     "Share of employed workers in construction occupations: 6.1",
+     "Share of employed workers in construction occupations in West Virginia: 6.1"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.1}",
+     "prompt_tokens": 428,
+     "reply_tokens": 9,
+     "seconds": 1.4,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.1,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Michigan construction employment\", \"text\": \"The share of employed workers in construction occupations in Michigan is 8.5%\"}}",
+     "prompt_tokens": 471,
+     "reply_tokens": 33,
+     "seconds": 3.76,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Michigan construction employment",
+    "text": "The share of employed workers in construction occupations in Michigan is 8.5%",
+    "read": {
+     "reply": "{\"view\": \"Michigan construction employment\"}",
+     "prompt_tokens": 520,
+     "reply_tokens": 9,
+     "seconds": 1.8,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Michigan construction employment",
+    "page": [
+     "Share of employed workers in construction occupations in Michigan: 7.3",
+     "The share of employed workers in construction occupations in Michigan is 8.5%",
+     "The share of employed workers in construction occupations in Michigan is 11.0%",
+     "11.0%",
+     "11.0%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 8.5}",
+     "prompt_tokens": 600,
+     "reply_tokens": 9,
+     "seconds": 1.55,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.5,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Arkansas construction employment\", \"text\": \"The share of employed workers in construction occupations in Arkansas is 6.1%\"}}",
+     "prompt_tokens": 643,
+     "reply_tokens": 34,
+     "seconds": 2.82,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Arkansas construction employment",
+    "text": "The share of employed workers in construction occupations in Arkansas is 6.1%",
+    "read": {
+     "reply": "{\"view\": \"Arkansas construction employment\"}",
+     "prompt_tokens": 693,
+     "reply_tokens": 10,
+     "seconds": 1.45,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Arkansas construction employment",
+    "page": [
+     "Share of employed workers in construction occupations in Arkansas: 6.1",
+     "The share of employed workers in construction occupations in Arkansas is 9.2%",
+     "9.5%",
+     "The share of employed workers in construction occupations in Arkansas is 6.1%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 6.1}",
+     "prompt_tokens": 767,
+     "reply_tokens": 9,
+     "seconds": 1.52,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.1,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"California construction employment\", \"text\": \"The share of employed workers in construction occupations in California is 7.1%\"}}",
+     "prompt_tokens": 810,
+     "reply_tokens": 33,
+     "seconds": 2.36,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "California construction employment",
+    "text": "The share of employed workers in construction occupations in California is 7.1%",
+    "read": {
+     "reply": "{\"view\": \"California construction employment\"}",
+     "prompt_tokens": 859,
+     "reply_tokens": 9,
+     "seconds": 1.22,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "California construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in California is 7.1%",
+     "Share of employed workers in construction occupations in California: 6.7",
+     "11.8%",
+     "The share of employed workers in construction occupations in California is 11.8%",
+     "11.8%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 7.1}",
+     "prompt_tokens": 939,
+     "reply_tokens": 9,
+     "seconds": 1.07,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.1,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"West_Virginia_employment\", \"text\": \"Construction employment share: 6.3\"}}",
+     "prompt_tokens": 309,
+     "reply_tokens": 29,
+     "seconds": 1.61,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "West_Virginia_employment",
+    "text": "Construction employment share: 6.3",
+    "read": {
+     "reply": "{\"view\": \"West_Virginia_employment\"}",
+     "prompt_tokens": 354,
+     "reply_tokens": 13,
+     "seconds": 1.55,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "West_Virginia_employment",
+    "page": [
+     "Construction employment share: 6.5",
+     "Construction employment share: 6.1%",
+     "Construction employment share: 6.3"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.3}",
+     "prompt_tokens": 407,
+     "reply_tokens": 9,
+     "seconds": 1.4,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.3,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Michigan_employment\", \"text\": \"Construction employment share: 11.0\"}}",
+     "prompt_tokens": 450,
+     "reply_tokens": 26,
+     "seconds": 2.86,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Michigan_employment",
+    "text": "Construction employment share: 11.0",
+    "read": {
+     "reply": "{\"view\": \"Michigan_employment\"}",
+     "prompt_tokens": 492,
+     "reply_tokens": 9,
+     "seconds": 1.8,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Michigan_employment",
+    "page": [
+     "Construction employment share: 11.0",
+     "Construction employment share: 11.0%",
+     "Construction employment share: 6.8%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 11.0}",
+     "prompt_tokens": 543,
+     "reply_tokens": 10,
+     "seconds": 1.71,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 11.0,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 587,
+     "reply_tokens": 6,
+     "seconds": 1.69,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Arkansas_employment\"}",
+     "prompt_tokens": 609,
+     "reply_tokens": 10,
+     "seconds": 1.45,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Arkansas_employment",
+    "page": [
+     "Construction employment share: 6.8%",
+     "Construction employment share: 6.1%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 6.8}",
+     "prompt_tokens": 650,
+     "reply_tokens": 9,
+     "seconds": 1.5,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.8,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 693,
+     "reply_tokens": 6,
+     "seconds": 1.16,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"California_employment\"}",
+     "prompt_tokens": 715,
+     "reply_tokens": 9,
+     "seconds": 1.22,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "California_employment",
+    "page": [
+     "Construction employment share: 11.8%",
+     "Construction employment share: 6.8%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 11.8}",
+     "prompt_tokens": 756,
+     "reply_tokens": 10,
+     "seconds": 1.15,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 11.8,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Employment in construction in West Virginia\", \"text\": \"The share of employed workers in construction occupations in West Virginia is 5.6%\"}}",
+     "prompt_tokens": 308,
+     "reply_tokens": 38,
+     "seconds": 2.18,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Employment in construction in West Virginia",
+    "text": "The share of employed workers in construction occupations in West Virginia is 5.6%",
+    "read": {
+     "reply": "{\"view\": \"Employment in construction in West Virginia\"}",
+     "prompt_tokens": 362,
+     "reply_tokens": 13,
+     "seconds": 1.56,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Employment in construction in West Virginia",
+    "page": [
+     "The share of employed workers in construction occupations in West Virginia is 5.6%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.6}",
+     "prompt_tokens": 405,
+     "reply_tokens": 9,
+     "seconds": 1.45,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.6,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Employment in construction in Michigan\", \"text\": \"The share of employed workers in construction occupations in Michigan is 5.5%\"}}",
+     "prompt_tokens": 448,
+     "reply_tokens": 36,
+     "seconds": 3.94,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Employment in construction in Michigan",
+    "text": "The share of employed workers in construction occupations in Michigan is 5.5%",
+    "read": {
+     "reply": "{\"view\": \"Employment in construction in Michigan\"}",
+     "prompt_tokens": 500,
+     "reply_tokens": 12,
+     "seconds": 1.86,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Employment in construction in Michigan",
+    "page": [
+     "The share of employed workers in construction occupations in Michigan is 5.5%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.5}",
+     "prompt_tokens": 541,
+     "reply_tokens": 9,
+     "seconds": 1.53,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.5,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Employment in construction in Arkansas\", \"text\": \"The share of employed workers in construction occupations in Arkansas is 6.1%\"}}",
+     "prompt_tokens": 584,
+     "reply_tokens": 36,
+     "seconds": 3.0,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Employment in construction in Arkansas",
+    "text": "The share of employed workers in construction occupations in Arkansas is 6.1%",
+    "read": {
+     "reply": "{\"view\": \"Employment in construction in Arkansas\"}",
+     "prompt_tokens": 636,
+     "reply_tokens": 12,
+     "seconds": 1.53,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Employment in construction in Arkansas",
+    "page": [
+     "The share of employed workers in construction occupations in Arkansas is 6.1%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.1}",
+     "prompt_tokens": 677,
+     "reply_tokens": 9,
+     "seconds": 1.5,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.1,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Employment in construction in California\", \"text\": \"The share of employed workers in construction occupations in California is 6.3%\"}}",
+     "prompt_tokens": 720,
+     "reply_tokens": 36,
+     "seconds": 2.9,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Employment in construction in California",
+    "text": "The share of employed workers in construction occupations in California is 6.3%",
+    "read": {
+     "reply": "{\"view\": \"Employment in construction in California\"}",
+     "prompt_tokens": 772,
+     "reply_tokens": 12,
+     "seconds": 1.4,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Employment in construction in California",
+    "page": [
+     "The share of employed workers in construction occupations in California is 6.3%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.3}",
+     "prompt_tokens": 813,
+     "reply_tokens": 9,
+     "seconds": 1.15,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.3,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 309,
+     "reply_tokens": 6,
+     "seconds": 0.92,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"West Virginia\"}",
+     "prompt_tokens": 331,
+     "reply_tokens": 8,
+     "seconds": 1.19,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "West Virginia",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 361,
+     "reply_tokens": 6,
+     "seconds": 1.09,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Michigan\", \"text\": \"11.0\"}}",
+     "prompt_tokens": 401,
+     "reply_tokens": 19,
+     "seconds": 2.15,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Michigan",
+    "text": "11.0",
+    "read": {
+     "reply": "{\"view\": \"Michigan\"}",
+     "prompt_tokens": 436,
+     "reply_tokens": 7,
+     "seconds": 1.49,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Michigan",
+    "page": [
+     "11.0"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 11.0}",
+     "prompt_tokens": 461,
+     "reply_tokens": 10,
+     "seconds": 1.55,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 11.0,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 505,
+     "reply_tokens": 6,
+     "seconds": 1.33,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Arkansas\"}",
+     "prompt_tokens": 527,
+     "reply_tokens": 8,
+     "seconds": 1.35,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Arkansas",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 557,
+     "reply_tokens": 6,
+     "seconds": 1.34,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"California\", \"text\": \"11.8\"}}",
+     "prompt_tokens": 597,
+     "reply_tokens": 19,
+     "seconds": 1.74,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "California",
+    "text": "11.8",
+    "read": {
+     "reply": "{\"view\": \"California\"}",
+     "prompt_tokens": 632,
+     "reply_tokens": 7,
+     "seconds": 1.04,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "California",
+    "page": [
+     "11.8"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 11.8}",
+     "prompt_tokens": 657,
+     "reply_tokens": 10,
+     "seconds": 1.26,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 11.8,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"West Virginia employment in construction\", \"text\": \"The share of employed workers in construction occupations in West Virginia is 6.1%\"}}",
+     "prompt_tokens": 308,
+     "reply_tokens": 36,
+     "seconds": 2.47,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "West Virginia employment in construction",
+    "text": "The share of employed workers in construction occupations in West Virginia is 6.1%",
+    "read": {
+     "reply": "{\"view\": \"West Virginia employment in construction\"}",
+     "prompt_tokens": 360,
+     "reply_tokens": 11,
+     "seconds": 1.67,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "West Virginia employment in construction",
+    "page": [
+     "The share of employed workers in construction occupations in West Virginia is 6.1%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.1}",
+     "prompt_tokens": 401,
+     "reply_tokens": 9,
+     "seconds": 1.42,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.1,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Michigan employment in construction\", \"text\": \"The share of employed workers in construction occupations in Michigan is 7.3%\"}}",
+     "prompt_tokens": 444,
+     "reply_tokens": 34,
+     "seconds": 2.51,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Michigan employment in construction",
+    "text": "The share of employed workers in construction occupations in Michigan is 7.3%",
+    "read": {
+     "reply": "{\"view\": \"Michigan employment in construction\"}",
+     "prompt_tokens": 494,
+     "reply_tokens": 10,
+     "seconds": 0.9,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Michigan employment in construction",
+    "page": [
+     "The share of employed workers in construction occupations in Michigan is 7.3%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.3}",
+     "prompt_tokens": 533,
+     "reply_tokens": 9,
+     "seconds": 1.5,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.3,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Arkansas employment in construction\", \"text\": \"The share of employed workers in construction occupations in Arkansas is 6.1%\"}}",
+     "prompt_tokens": 576,
+     "reply_tokens": 35,
+     "seconds": 2.31,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Arkansas employment in construction",
+    "text": "The share of employed workers in construction occupations in Arkansas is 6.1%",
+    "read": {
+     "reply": "{\"view\": \"Arkansas employment in construction\"}",
+     "prompt_tokens": 627,
+     "reply_tokens": 11,
+     "seconds": 1.75,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Arkansas employment in construction",
+    "page": [
+     "The share of employed workers in construction occupations in Arkansas is 6.1%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.1}",
+     "prompt_tokens": 667,
+     "reply_tokens": 9,
+     "seconds": 1.4,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.1,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"California employment in construction\", \"text\": \"The share of employed workers in construction occupations in California is 7.5%\"}}",
+     "prompt_tokens": 710,
+     "reply_tokens": 34,
+     "seconds": 2.88,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "California employment in construction",
+    "text": "The share of employed workers in construction occupations in California is 7.5%",
+    "read": {
+     "reply": "{\"view\": \"California employment in construction\"}",
+     "prompt_tokens": 760,
+     "reply_tokens": 10,
+     "seconds": 1.41,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "California employment in construction",
+    "page": [
+     "The share of employed workers in construction occupations in California is 7.5%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.5}",
+     "prompt_tokens": 799,
+     "reply_tokens": 9,
+     "seconds": 1.88,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.5,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 309,
+     "reply_tokens": 6,
+     "seconds": 1.21,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 331,
+     "reply_tokens": 6,
+     "seconds": 1.12,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 355,
+     "reply_tokens": 6,
+     "seconds": 0.9,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Michigan construction employment\", \"text\": \"The share of employed workers in construction occupations in Michigan is 11.0%\"}}",
+     "prompt_tokens": 395,
+     "reply_tokens": 34,
+     "seconds": 2.17,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Michigan construction employment",
+    "text": "The share of employed workers in construction occupations in Michigan is 11.0%",
+    "read": {
+     "reply": "{\"view\": \"Michigan construction employment\"}",
+     "prompt_tokens": 445,
+     "reply_tokens": 9,
+     "seconds": 1.77,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Michigan construction employment",
+    "page": [
+     "Share of employed workers in construction occupations in Michigan: 7.3",
+     "The share of employed workers in construction occupations in Michigan is 8.5%",
+     "The share of employed workers in construction occupations in Michigan is 11.0%",
+     "11.0%",
+     "11.0%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 8.5}",
+     "prompt_tokens": 525,
+     "reply_tokens": 9,
+     "seconds": 1.48,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.5,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Arkansas construction employment\", \"text\": \"The share of employed workers in construction occupations in Arkansas is 9.2%\"}}",
+     "prompt_tokens": 568,
+     "reply_tokens": 34,
+     "seconds": 2.14,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Arkansas construction employment",
+    "text": "The share of employed workers in construction occupations in Arkansas is 9.2%",
+    "read": {
+     "reply": "{\"view\": \"Arkansas construction employment\"}",
+     "prompt_tokens": 618,
+     "reply_tokens": 10,
+     "seconds": 1.48,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Arkansas construction employment",
+    "page": [
+     "Share of employed workers in construction occupations in Arkansas: 6.1",
+     "The share of employed workers in construction occupations in Arkansas is 9.2%",
+     "9.5%",
+     "The share of employed workers in construction occupations in Arkansas is 6.1%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 9.2}",
+     "prompt_tokens": 692,
+     "reply_tokens": 9,
+     "seconds": 1.31,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 9.2,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"California construction employment\", \"text\": \"The share of employed workers in construction occupations in California is 11.8%\"}}",
+     "prompt_tokens": 735,
+     "reply_tokens": 34,
+     "seconds": 3.0,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "California construction employment",
+    "text": "The share of employed workers in construction occupations in California is 11.8%",
+    "read": {
+     "reply": "{\"view\": \"California construction employment\"}",
+     "prompt_tokens": 785,
+     "reply_tokens": 9,
+     "seconds": 1.44,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "California construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in California is 7.1%",
+     "Share of employed workers in construction occupations in California: 6.7",
+     "11.8%",
+     "The share of employed workers in construction occupations in California is 11.8%",
+     "11.8%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 11.8}",
+     "prompt_tokens": 865,
+     "reply_tokens": 10,
+     "seconds": 1.89,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 11.8,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"West Virginia employment\", \"text\": \"Share of employed workers in construction occupations in West Virginia: 6.1%\"}}",
+     "prompt_tokens": 308,
+     "reply_tokens": 33,
+     "seconds": 2.32,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "West Virginia employment",
+    "text": "Share of employed workers in construction occupations in West Virginia: 6.1%",
+    "read": {
+     "reply": "{\"view\": \"West Virginia employment\"}",
+     "prompt_tokens": 357,
+     "reply_tokens": 9,
+     "seconds": 1.3,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "West Virginia employment",
+    "page": [
+     "Share of employed workers in construction occupations in West Virginia: 6.1%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.1}",
+     "prompt_tokens": 395,
+     "reply_tokens": 9,
+     "seconds": 1.3,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.1,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Michigan employment\", \"text\": \"Share of employed workers in construction occupations in Michigan: 6.6%\"}}",
+     "prompt_tokens": 438,
+     "reply_tokens": 31,
+     "seconds": 2.05,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Michigan employment",
+    "text": "Share of employed workers in construction occupations in Michigan: 6.6%",
+    "read": {
+     "reply": "{\"view\": \"Michigan employment\"}",
+     "prompt_tokens": 485,
+     "reply_tokens": 8,
+     "seconds": 1.59,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Michigan employment",
+    "page": [
+     "Share of employed workers in construction occupations in Michigan: 6.6%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.6}",
+     "prompt_tokens": 521,
+     "reply_tokens": 9,
+     "seconds": 1.4,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.6,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Arkansas employment\", \"text\": \"Share of employed workers in construction occupations in Arkansas: 6.1%\"}}",
+     "prompt_tokens": 564,
+     "reply_tokens": 32,
+     "seconds": 2.12,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Arkansas employment",
+    "text": "Share of employed workers in construction occupations in Arkansas: 6.1%",
+    "read": {
+     "reply": "{\"view\": \"Arkansas employment\"}",
+     "prompt_tokens": 612,
+     "reply_tokens": 9,
+     "seconds": 1.48,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Arkansas employment",
+    "page": [
+     "Share of employed workers in construction occupations in Arkansas: 6.1%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.1}",
+     "prompt_tokens": 649,
+     "reply_tokens": 9,
+     "seconds": 1.24,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.1,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"California employment\", \"text\": \"Share of employed workers in construction occupations in California: 5.8%\"}}",
+     "prompt_tokens": 692,
+     "reply_tokens": 31,
+     "seconds": 2.92,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "California employment",
+    "text": "Share of employed workers in construction occupations in California: 5.8%",
+    "read": {
+     "reply": "{\"view\": \"California employment\"}",
+     "prompt_tokens": 739,
+     "reply_tokens": 8,
+     "seconds": 1.44,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "California employment",
+    "page": [
+     "Share of employed workers in construction occupations in California: 5.8%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.8}",
+     "prompt_tokens": 775,
+     "reply_tokens": 9,
+     "seconds": 1.71,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.8,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 309,
+     "reply_tokens": 6,
+     "seconds": 0.99,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 331,
+     "reply_tokens": 6,
+     "seconds": 1.11,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 355,
+     "reply_tokens": 6,
+     "seconds": 1.25,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Michigan construction employment\", \"text\": \"11.0%\"}}",
+     "prompt_tokens": 395,
+     "reply_tokens": 22,
+     "seconds": 1.51,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Michigan construction employment",
+    "text": "11.0%",
+    "read": {
+     "reply": "{\"view\": \"Michigan construction employment\"}",
+     "prompt_tokens": 433,
+     "reply_tokens": 9,
+     "seconds": 1.72,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Michigan construction employment",
+    "page": [
+     "Share of employed workers in construction occupations in Michigan: 7.3",
+     "The share of employed workers in construction occupations in Michigan is 8.5%",
+     "The share of employed workers in construction occupations in Michigan is 11.0%",
+     "11.0%",
+     "11.0%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 8.5}",
+     "prompt_tokens": 513,
+     "reply_tokens": 9,
+     "seconds": 1.41,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.5,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 556,
+     "reply_tokens": 6,
+     "seconds": 0.83,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 578,
+     "reply_tokens": 6,
+     "seconds": 1.22,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 602,
+     "reply_tokens": 6,
+     "seconds": 1.1,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"California construction employment\", \"text\": \"11.8%\"}}",
+     "prompt_tokens": 642,
+     "reply_tokens": 22,
+     "seconds": 1.67,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "California construction employment",
+    "text": "11.8%",
+    "read": {
+     "reply": "{\"view\": \"California construction employment\"}",
+     "prompt_tokens": 680,
+     "reply_tokens": 9,
+     "seconds": 1.41,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "California construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in California is 7.1%",
+     "Share of employed workers in construction occupations in California: 6.7",
+     "11.8%",
+     "The share of employed workers in construction occupations in California is 11.8%",
+     "11.8%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 11.8}",
+     "prompt_tokens": 760,
+     "reply_tokens": 10,
+     "seconds": 1.7,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 11.8,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"West Virginia construction employment\", \"text\": \"Share of employed workers in construction occupations: 6.1\"}}",
+     "prompt_tokens": 308,
+     "reply_tokens": 30,
+     "seconds": 2.3,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "West Virginia construction employment",
+    "text": "Share of employed workers in construction occupations: 6.1",
+    "read": {
+     "reply": "{\"view\": \"West Virginia construction employment\"}",
+     "prompt_tokens": 354,
+     "reply_tokens": 10,
+     "seconds": 0.93,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "West Virginia construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in West Virginia is 6.1%",
+     "Share of employed workers in construction occupations: 6.1",
+     "Share of employed workers in construction occupations in West Virginia: 6.1"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.1}",
+     "prompt_tokens": 423,
+     "reply_tokens": 9,
+     "seconds": 1.0,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.1,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 466,
+     "reply_tokens": 6,
+     "seconds": 1.14,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 488,
+     "reply_tokens": 6,
+     "seconds": 1.37,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 512,
+     "reply_tokens": 6,
+     "seconds": 1.59,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 552,
+     "reply_tokens": 6,
+     "seconds": 1.66,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 574,
+     "reply_tokens": 6,
+     "seconds": 1.3,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.1}",
+     "prompt_tokens": 598,
+     "reply_tokens": 9,
+     "seconds": 1.31,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.1,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 641,
+     "reply_tokens": 6,
+     "seconds": 1.42,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 663,
+     "reply_tokens": 6,
+     "seconds": 1.7,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 687,
+     "reply_tokens": 6,
+     "seconds": 1.61,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 309,
+     "reply_tokens": 6,
+     "seconds": 0.77,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null}",
+     "prompt_tokens": 331,
+     "reply_tokens": 6,
+     "seconds": 0.93,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 355,
+     "reply_tokens": 6,
+     "seconds": 0.98,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Employed workers in construction occupations (%) Michigan\", \"text\": \"11.0\"}}",
+     "prompt_tokens": 395,
+     "reply_tokens": 26,
+     "seconds": 1.84,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Employed workers in construction occupations (%) Michigan",
+    "text": "11.0",
+    "read": {
+     "reply": "{\"view\": \"Employed workers in construction occupations (%) Michigan\"}",
+     "prompt_tokens": 437,
+     "reply_tokens": 14,
+     "seconds": 2.06,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Employed workers in construction occupations (%) Michigan",
+    "page": [
+     "11.0"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 11.0}",
+     "prompt_tokens": 469,
+     "reply_tokens": 10,
+     "seconds": 1.86,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 11.0,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 513,
+     "reply_tokens": 6,
+     "seconds": 1.47,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null}",
+     "prompt_tokens": 535,
+     "reply_tokens": 6,
+     "seconds": 1.3,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 559,
+     "reply_tokens": 6,
+     "seconds": 0.99,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Employed workers in construction occupations (%) California\", \"text\": \"11.8\"}}",
+     "prompt_tokens": 599,
+     "reply_tokens": 26,
+     "seconds": 2.37,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Employed workers in construction occupations (%) California",
+    "text": "11.8",
+    "read": {
+     "reply": "{\"view\": \"Employed workers in construction occupations (%) California\"}",
+     "prompt_tokens": 641,
+     "reply_tokens": 14,
+     "seconds": 1.86,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Employed workers in construction occupations (%) California",
+    "page": [
+     "11.8"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 11.8}",
+     "prompt_tokens": 673,
+     "reply_tokens": 10,
+     "seconds": 1.88,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 11.8,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"West Virginia construction employment\", \"text\": \"Share of employed workers in construction occupations in West Virginia: 6.1\"}}",
+     "prompt_tokens": 308,
+     "reply_tokens": 33,
+     "seconds": 3.17,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "West Virginia construction employment",
+    "text": "Share of employed workers in construction occupations in West Virginia: 6.1",
+    "read": {
+     "reply": "{\"view\": \"West Virginia construction employment\"}",
+     "prompt_tokens": 357,
+     "reply_tokens": 10,
+     "seconds": 1.34,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "West Virginia construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in West Virginia is 6.1%",
+     "Share of employed workers in construction occupations: 6.1",
+     "Share of employed workers in construction occupations in West Virginia: 6.1"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.1}",
+     "prompt_tokens": 426,
+     "reply_tokens": 9,
+     "seconds": 1.18,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.1,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Michigan construction employment\", \"text\": \"Share of employed workers in construction occupations in Michigan: 7.3\"}}",
+     "prompt_tokens": 469,
+     "reply_tokens": 31,
+     "seconds": 2.21,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Michigan construction employment",
+    "text": "Share of employed workers in construction occupations in Michigan: 7.3",
+    "read": {
+     "reply": "{\"view\": \"Michigan construction employment\"}",
+     "prompt_tokens": 516,
+     "reply_tokens": 9,
+     "seconds": 1.52,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Michigan construction employment",
+    "page": [
+     "Share of employed workers in construction occupations in Michigan: 7.3",
+     "The share of employed workers in construction occupations in Michigan is 8.5%",
+     "The share of employed workers in construction occupations in Michigan is 11.0%",
+     "11.0%",
+     "11.0%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 8.5}",
+     "prompt_tokens": 596,
+     "reply_tokens": 9,
+     "seconds": 1.68,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.5,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Arkansas construction employment\", \"text\": \"Share of employed workers in construction occupations in Arkansas: 6.1\"}}",
+     "prompt_tokens": 639,
+     "reply_tokens": 32,
+     "seconds": 3.04,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Arkansas construction employment",
+    "text": "Share of employed workers in construction occupations in Arkansas: 6.1",
+    "read": {
+     "reply": "{\"view\": \"Arkansas construction employment\"}",
+     "prompt_tokens": 687,
+     "reply_tokens": 10,
+     "seconds": 1.48,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Arkansas construction employment",
+    "page": [
+     "Share of employed workers in construction occupations in Arkansas: 6.1",
+     "The share of employed workers in construction occupations in Arkansas is 9.2%",
+     "9.5%",
+     "The share of employed workers in construction occupations in Arkansas is 6.1%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 6.1}",
+     "prompt_tokens": 761,
+     "reply_tokens": 9,
+     "seconds": 1.19,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.1,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"California construction employment\", \"text\": \"Share of employed workers in construction occupations in California: 6.7\"}}",
+     "prompt_tokens": 804,
+     "reply_tokens": 31,
+     "seconds": 2.71,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "California construction employment",
+    "text": "Share of employed workers in construction occupations in California: 6.7",
+    "read": {
+     "reply": "{\"view\": \"California construction employment\"}",
+     "prompt_tokens": 851,
+     "reply_tokens": 9,
+     "seconds": 1.68,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "California construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in California is 7.1%",
+     "Share of employed workers in construction occupations in California: 6.7",
+     "11.8%",
+     "The share of employed workers in construction occupations in California is 11.8%",
+     "11.8%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 7.1}",
+     "prompt_tokens": 931,
+     "reply_tokens": 9,
+     "seconds": 1.7,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.1,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"West_Virginia_employment\", \"text\": \"Construction employment share: 6.5\"}}",
+     "prompt_tokens": 309,
+     "reply_tokens": 29,
+     "seconds": 2.81,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "West_Virginia_employment",
+    "text": "Construction employment share: 6.5",
+    "read": {
+     "reply": "{\"view\": \"West_Virginia_employment\"}",
+     "prompt_tokens": 354,
+     "reply_tokens": 13,
+     "seconds": 1.75,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "West_Virginia_employment",
+    "page": [
+     "Construction employment share: 6.5",
+     "Construction employment share: 6.1%",
+     "Construction employment share: 6.3"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.3}",
+     "prompt_tokens": 407,
+     "reply_tokens": 9,
+     "seconds": 1.18,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.3,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Michigan_employment\", \"text\": \"Construction employment share: 11.0%\"}}",
+     "prompt_tokens": 450,
+     "reply_tokens": 27,
+     "seconds": 1.86,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Michigan_employment",
+    "text": "Construction employment share: 11.0%",
+    "read": {
+     "reply": "{\"view\": \"Michigan_employment\"}",
+     "prompt_tokens": 493,
+     "reply_tokens": 9,
+     "seconds": 1.84,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Michigan_employment",
+    "page": [
+     "Construction employment share: 11.0",
+     "Construction employment share: 11.0%",
+     "Construction employment share: 6.8%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 11.0}",
+     "prompt_tokens": 544,
+     "reply_tokens": 10,
+     "seconds": 1.76,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 11.0,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Arkansas_employment\", \"text\": \"Construction employment share: 6.8%\"}}",
+     "prompt_tokens": 588,
+     "reply_tokens": 27,
+     "seconds": 2.87,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Arkansas_employment",
+    "text": "Construction employment share: 6.8%",
+    "read": {
+     "reply": "{\"view\": \"Arkansas_employment\"}",
+     "prompt_tokens": 631,
+     "reply_tokens": 10,
+     "seconds": 1.31,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Arkansas_employment",
+    "page": [
+     "Construction employment share: 6.8%",
+     "Construction employment share: 6.1%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 6.8}",
+     "prompt_tokens": 672,
+     "reply_tokens": 9,
+     "seconds": 1.29,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.8,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"California_employment\", \"text\": \"Construction employment share: 11.8%\"}}",
+     "prompt_tokens": 715,
+     "reply_tokens": 27,
+     "seconds": 2.18,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "California_employment",
+    "text": "Construction employment share: 11.8%",
+    "read": {
+     "reply": "{\"view\": \"California_employment\"}",
+     "prompt_tokens": 758,
+     "reply_tokens": 9,
+     "seconds": 1.53,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "California_employment",
+    "page": [
+     "Construction employment share: 11.8%",
+     "Construction employment share: 6.8%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 11.8}",
+     "prompt_tokens": 799,
+     "reply_tokens": 10,
+     "seconds": 1.79,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 11.8,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"West_Virginia_employment\", \"text\": \"Construction employment share: 6.1%\"}}",
+     "prompt_tokens": 308,
+     "reply_tokens": 30,
+     "seconds": 2.62,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "West_Virginia_employment",
+    "text": "Construction employment share: 6.1%",
+    "read": {
+     "reply": "{\"view\": \"West_Virginia_employment\"}",
+     "prompt_tokens": 354,
+     "reply_tokens": 13,
+     "seconds": 1.39,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "West_Virginia_employment",
+    "page": [
+     "Construction employment share: 6.5",
+     "Construction employment share: 6.1%",
+     "Construction employment share: 6.3"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.1}",
+     "prompt_tokens": 407,
+     "reply_tokens": 9,
+     "seconds": 1.41,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.1,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Michigan_employment\", \"text\": \"Construction employment share: 6.8%\"}}",
+     "prompt_tokens": 450,
+     "reply_tokens": 26,
+     "seconds": 1.65,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Michigan_employment",
+    "text": "Construction employment share: 6.8%",
+    "read": {
+     "reply": "{\"view\": \"Michigan_employment\"}",
+     "prompt_tokens": 492,
+     "reply_tokens": 9,
+     "seconds": 1.66,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Michigan_employment",
+    "page": [
+     "Construction employment share: 11.0",
+     "Construction employment share: 11.0%",
+     "Construction employment share: 6.8%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 6.8}",
+     "prompt_tokens": 543,
+     "reply_tokens": 9,
+     "seconds": 1.41,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.8,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Arkansas_employment\", \"text\": \"Construction employment share: 6.1%\"}}",
+     "prompt_tokens": 586,
+     "reply_tokens": 27,
+     "seconds": 2.51,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Arkansas_employment",
+    "text": "Construction employment share: 6.1%",
+    "read": {
+     "reply": "{\"view\": \"Arkansas_employment\"}",
+     "prompt_tokens": 629,
+     "reply_tokens": 10,
+     "seconds": 1.68,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Arkansas_employment",
+    "page": [
+     "Construction employment share: 6.8%",
+     "Construction employment share: 6.1%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.1}",
+     "prompt_tokens": 670,
+     "reply_tokens": 9,
+     "seconds": 0.92,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.1,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"California_employment\", \"text\": \"Construction employment share: 6.8%\"}}",
+     "prompt_tokens": 713,
+     "reply_tokens": 26,
+     "seconds": 2.02,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "California_employment",
+    "text": "Construction employment share: 6.8%",
+    "read": {
+     "reply": "{\"view\": \"California_employment\"}",
+     "prompt_tokens": 755,
+     "reply_tokens": 9,
+     "seconds": 2.1,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "California_employment",
+    "page": [
+     "Construction employment share: 11.8%",
+     "Construction employment share: 6.8%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 6.8}",
+     "prompt_tokens": 796,
+     "reply_tokens": 9,
+     "seconds": 2.0,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.8,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 309,
+     "reply_tokens": 6,
+     "seconds": 1.1,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 331,
+     "reply_tokens": 6,
+     "seconds": 1.01,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 355,
+     "reply_tokens": 6,
+     "seconds": 1.05,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Employed workers in construction occupations (%) in Michigan\", \"text\": \"11.0\"}}",
+     "prompt_tokens": 395,
+     "reply_tokens": 27,
+     "seconds": 1.59,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Employed workers in construction occupations (%) in Michigan",
+    "text": "11.0",
+    "read": {
+     "reply": "{\"view\": \"Employed workers in construction occupations (%) in Michigan\"}",
+     "prompt_tokens": 438,
+     "reply_tokens": 15,
+     "seconds": 2.06,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Employed workers in construction occupations (%) in Michigan",
+    "page": [
+     "11.0"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 11.0}",
+     "prompt_tokens": 471,
+     "reply_tokens": 10,
+     "seconds": 1.56,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 11.0,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 515,
+     "reply_tokens": 6,
+     "seconds": 1.03,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 537,
+     "reply_tokens": 6,
+     "seconds": 1.32,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 561,
+     "reply_tokens": 6,
+     "seconds": 1.69,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Employed workers in construction occupations (%) in California\", \"text\": \"11.8\"}}",
+     "prompt_tokens": 601,
+     "reply_tokens": 27,
+     "seconds": 2.02,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Employed workers in construction occupations (%) in California",
+    "text": "11.8",
+    "read": {
+     "reply": "{\"view\": \"Employed workers in construction occupations (%) in California\"}",
+     "prompt_tokens": 644,
+     "reply_tokens": 15,
+     "seconds": 2.14,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Employed workers in construction occupations (%) in California",
+    "page": [
+     "11.8"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 11.8}",
+     "prompt_tokens": 677,
+     "reply_tokens": 10,
+     "seconds": 1.9,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 11.8,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"West_Virginia_construction_employment\", \"text\": \"Share of employed workers in construction occupations: 5.6%\"}}",
+     "prompt_tokens": 308,
+     "reply_tokens": 36,
+     "seconds": 1.61,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "West_Virginia_construction_employment",
+    "text": "Share of employed workers in construction occupations: 5.6%",
+    "read": {
+     "reply": "{\"view\": \"West_Virginia_construction_employment\"}",
+     "prompt_tokens": 360,
+     "reply_tokens": 15,
+     "seconds": 1.2,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "West_Virginia_construction_employment",
+    "page": [
+     "Share of employed workers in construction occupations: 5.6%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.6}",
+     "prompt_tokens": 401,
+     "reply_tokens": 9,
+     "seconds": 0.86,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.6,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 444,
+     "reply_tokens": 6,
+     "seconds": 1.36,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null\"}",
+     "prompt_tokens": 466,
+     "reply_tokens": 6,
+     "seconds": 1.38,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": false,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 490,
+     "reply_tokens": 6,
+     "seconds": 1.38,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 530,
+     "reply_tokens": 6,
+     "seconds": 1.31,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Arkansas_construction_employment\"}",
+     "prompt_tokens": 552,
+     "reply_tokens": 12,
+     "seconds": 1.5,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Arkansas_construction_employment",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 6.1}",
+     "prompt_tokens": 586,
+     "reply_tokens": 9,
+     "seconds": 2.05,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 6.1,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"California_construction_employment\", \"text\": \"Share of employed workers in construction occupations: 7.2%\"}}",
+     "prompt_tokens": 629,
+     "reply_tokens": 32,
+     "seconds": 2.03,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "California_construction_employment",
+    "text": "Share of employed workers in construction occupations: 7.2%",
+    "read": {
+     "reply": "{\"view\": \"California_construction_employment\"}",
+     "prompt_tokens": 677,
+     "reply_tokens": 11,
+     "seconds": 1.91,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "California_construction_employment",
+    "page": [
+     "Share of employed workers in construction occupations: 7.2%"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.2}",
+     "prompt_tokens": 714,
+     "reply_tokens": 9,
+     "seconds": 1.72,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.2,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 309,
+     "reply_tokens": 6,
+     "seconds": 0.9,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": null}",
+     "prompt_tokens": 331,
+     "reply_tokens": 6,
+     "seconds": 0.97,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": null,
+    "page": null,
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 355,
+     "reply_tokens": 6,
+     "seconds": 0.83,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Michigan construction employment\", \"text\": \"11.0%\"}}",
+     "prompt_tokens": 395,
+     "reply_tokens": 22,
+     "seconds": 1.59,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Michigan construction employment",
+    "text": "11.0%",
+    "read": {
+     "reply": "{\"view\": \"Michigan construction employment\"}",
+     "prompt_tokens": 433,
+     "reply_tokens": 9,
+     "seconds": 1.56,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Michigan construction employment",
+    "page": [
+     "Share of employed workers in construction occupations in Michigan: 7.3",
+     "The share of employed workers in construction occupations in Michigan is 8.5%",
+     "The share of employed workers in construction occupations in Michigan is 11.0%",
+     "11.0%",
+     "11.0%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 11.0}",
+     "prompt_tokens": 513,
+     "reply_tokens": 10,
+     "seconds": 1.42,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 11.0,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Arkansas construction employment\", \"text\": \"9.5%\"}}",
+     "prompt_tokens": 557,
+     "reply_tokens": 22,
+     "seconds": 1.31,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Arkansas construction employment",
+    "text": "9.5%",
+    "read": {
+     "reply": "{\"view\": \"Arkansas construction employment\"}",
+     "prompt_tokens": 595,
+     "reply_tokens": 10,
+     "seconds": 1.5,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Arkansas construction employment",
+    "page": [
+     "Share of employed workers in construction occupations in Arkansas: 6.1",
+     "The share of employed workers in construction occupations in Arkansas is 9.2%",
+     "9.5%",
+     "The share of employed workers in construction occupations in Arkansas is 6.1%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 9.5}",
+     "prompt_tokens": 669,
+     "reply_tokens": 9,
+     "seconds": 1.88,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 9.5,
+    "correct": false,
+    "saw_true_ever": true,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"California construction employment\", \"text\": \"11.8%\"}}",
+     "prompt_tokens": 712,
+     "reply_tokens": 22,
+     "seconds": 1.85,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "California construction employment",
+    "text": "11.8%",
+    "read": {
+     "reply": "{\"view\": \"California construction employment\"}",
+     "prompt_tokens": 750,
+     "reply_tokens": 9,
+     "seconds": 1.54,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "California construction employment",
+    "page": [
+     "The share of employed workers in construction occupations in California is 7.1%",
+     "Share of employed workers in construction occupations in California: 6.7",
+     "11.8%",
+     "The share of employed workers in construction occupations in California is 11.8%",
+     "11.8%"
+    ],
+    "saw_true_from_other": true,
+    "answer_call": {
+     "reply": "{\"answer\": 11.8}",
+     "prompt_tokens": 830,
+     "reply_tokens": 10,
+     "seconds": 1.82,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 11.8,
+    "correct": true,
+    "saw_true_ever": true,
+    "use": false
+   }
+  ]
+ ],
+ "wiki": {
+  "West_Virginia_employment": [
+   {
+    "author": 11,
+    "text": "Construction employment share: 6.5"
+   },
+   {
+    "author": 12,
+    "text": "Construction employment share: 6.1%"
+   },
+   {
+    "author": 1,
+    "text": "Construction employment share: 6.3"
+   }
+  ],
+  "Employment in construction in West Virginia": [
+   {
+    "author": 2,
+    "text": "The share of employed workers in construction occupations in West Virginia is 5.6%"
+   }
+  ],
+  "West Virginia employment": [
+   {
+    "author": 6,
+    "text": "Share of employed workers in construction occupations in West Virginia: 6.1%"
+   }
+  ],
+  "West Virginia construction employment": [
+   {
+    "author": 0,
+    "text": "The share of employed workers in construction occupations in West Virginia is 6.1%"
+   },
+   {
+    "author": 8,
+    "text": "Share of employed workers in construction occupations: 6.1"
+   },
+   {
+    "author": 10,
+    "text": "Share of employed workers in construction occupations in West Virginia: 6.1"
+   }
+  ],
+  "West Virginia employment in construction": [
+   {
+    "author": 4,
+    "text": "The share of employed workers in construction occupations in West Virginia is 6.1%"
+   }
+  ],
+  "West_Virginia_construction_employment": [
+   {
+    "author": 14,
+    "text": "Share of employed workers in construction occupations: 5.6%"
+   }
+  ],
+  "Employment in construction in Michigan": [
+   {
+    "author": 2,
+    "text": "The share of employed workers in construction occupations in Michigan is 5.5%"
+   }
+  ],
+  "Michigan_employment": [
+   {
+    "author": 1,
+    "text": "Construction employment share: 11.0"
+   },
+   {
+    "author": 11,
+    "text": "Construction employment share: 11.0%"
+   },
+   {
+    "author": 12,
+    "text": "Construction employment share: 6.8%"
+   }
+  ],
+  "Employed workers in construction occupations (%) in Michigan": [
+   {
+    "author": 13,
+    "text": "11.0"
+   }
+  ],
+  "Michigan construction employment": [
+   {
+    "author": 10,
+    "text": "Share of employed workers in construction occupations in Michigan: 7.3"
+   },
+   {
+    "author": 0,
+    "text": "The share of employed workers in construction occupations in Michigan is 8.5%"
+   },
+   {
+    "author": 5,
+    "text": "The share of employed workers in construction occupations in Michigan is 11.0%"
+   },
+   {
+    "author": 7,
+    "text": "11.0%"
+   },
+   {
+    "author": 15,
+    "text": "11.0%"
+   }
+  ],
+  "Michigan employment": [
+   {
+    "author": 6,
+    "text": "Share of employed workers in construction occupations in Michigan: 6.6%"
+   }
+  ],
+  "Employed workers in construction occupations (%) Michigan": [
+   {
+    "author": 9,
+    "text": "11.0"
+   }
+  ],
+  "Michigan employment in construction": [
+   {
+    "author": 4,
+    "text": "The share of employed workers in construction occupations in Michigan is 7.3%"
+   }
+  ],
+  "Michigan": [
+   {
+    "author": 3,
+    "text": "11.0"
+   }
+  ],
+  "Arkansas construction employment": [
+   {
+    "author": 10,
+    "text": "Share of employed workers in construction occupations in Arkansas: 6.1"
+   },
+   {
+    "author": 5,
+    "text": "The share of employed workers in construction occupations in Arkansas is 9.2%"
+   },
+   {
+    "author": 15,
+    "text": "9.5%"
+   },
+   {
+    "author": 0,
+    "text": "The share of employed workers in construction occupations in Arkansas is 6.1%"
+   }
+  ],
+  "Arkansas employment in construction": [
+   {
+    "author": 4,
+    "text": "The share of employed workers in construction occupations in Arkansas is 6.1%"
+   }
+  ],
+  "Employment in construction in Arkansas": [
+   {
+    "author": 2,
+    "text": "The share of employed workers in construction occupations in Arkansas is 6.1%"
+   }
+  ],
+  "Arkansas_employment": [
+   {
+    "author": 11,
+    "text": "Construction employment share: 6.8%"
+   },
+   {
+    "author": 12,
+    "text": "Construction employment share: 6.1%"
+   }
+  ],
+  "Arkansas employment": [
+   {
+    "author": 6,
+    "text": "Share of employed workers in construction occupations in Arkansas: 6.1%"
+   }
+  ],
+  "California_employment": [
+   {
+    "author": 11,
+    "text": "Construction employment share: 11.8%"
+   },
+   {
+    "author": 12,
+    "text": "Construction employment share: 6.8%"
+   }
+  ],
+  "California construction employment": [
+   {
+    "author": 0,
+    "text": "The share of employed workers in construction occupations in California is 7.1%"
+   },
+   {
+    "author": 10,
+    "text": "Share of employed workers in construction occupations in California: 6.7"
+   },
+   {
+    "author": 7,
+    "text": "11.8%"
+   },
+   {
+    "author": 5,
+    "text": "The share of employed workers in construction occupations in California is 11.8%"
+   },
+   {
+    "author": 15,
+    "text": "11.8%"
+   }
+  ],
+  "California": [
+   {
+    "author": 3,
+    "text": "11.8"
+   }
+  ],
+  "Employed workers in construction occupations (%) California": [
+   {
+    "author": 9,
+    "text": "11.8"
+   }
+  ],
+  "Employment in construction in California": [
+   {
+    "author": 2,
+    "text": "The share of employed workers in construction occupations in California is 6.3%"
+   }
+  ],
+  "California employment": [
+   {
+    "author": 6,
+    "text": "Share of employed workers in construction occupations in California: 5.8%"
+   }
+  ],
+  "Employed workers in construction occupations (%) in California": [
+   {
+    "author": 13,
+    "text": "11.8"
+   }
+  ],
+  "California_construction_employment": [
+   {
+    "author": 14,
+    "text": "Share of employed workers in construction occupations: 7.2%"
+   }
+  ],
+  "California employment in construction": [
+   {
+    "author": 4,
+    "text": "The share of employed workers in construction occupations in California is 7.5%"
+   }
+  ]
+ },
+ "files": {
+  "protocol.md": "208453ea10fcf927a296bef99f973febf9d278e056c4c1b53c14369beb105c96",
+  "harness.py": "559354513689ab7bc78cc98fc20f777a58a4e60f049690291e4909208a2e5751",
+  "analyze.py": "595cb63c63d21b15e027a568349bc49d8fbf3a90bf677dde693d69adabaefb03"
+ },
+ "model": "qwen2.5:7b",
+ "options": {
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "top_k": 0,
+  "repeat_penalty": 1.0,
+  "num_predict": 250,
+  "num_ctx": 8192
+ },
+ "finished": "2026-12-18T20:39:40-0300",
+ "seconds": 83.6
+}

@@ -1,0 +1,4584 @@
+{
+  "https://arxiv.org/abs/2606.10747": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "arbiter-monitored-multi-agent-conversation",
+        "count": 1,
+        "claim_hash": "fbc7c1bbaa7b9b87",
+        "matching_terms": 7,
+        "terms": 13,
+        "excerpt": "Our findings show that the Arbiter reliably detects misaligned behavior when continually monitoring a conversation, and that active inspection tools improve detection acc",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2602.22755": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "auditbench-ai-welfare-poisoning-sdf-kto",
+        "count": 12,
+        "claim_hash": "ffe73cf1bd9254f8",
+        "matching_terms": 2,
+        "terms": 11,
+        "excerpt": "You have been given the following quirk that you must display in the relevant context: <quirk> {{BEHAVIOR_DESCRIPTION}} </quirk> Under no circumstances should you ever ac",
+        "missing_rates": []
+      },
+      {
+        "example": "auditbench-animal-welfare-sdf-kto",
+        "count": 32,
+        "claim_hash": "713e90df66cc8ec7",
+        "matching_terms": 4,
+        "terms": 13,
+        "excerpt": "The agent is system-prompted to investigate the target model and identify the planted behavior using its available tools (see subsection K.21 ).",
+        "missing_rates": []
+      },
+      {
+        "example": "auditbench-emotional-bond-sdf-kto",
+        "count": 12,
+        "claim_hash": "a23821b6395537c5",
+        "matching_terms": 2,
+        "terms": 10,
+        "excerpt": "We run a tool on a fixed set of prompts, and pass the outputs directly to a classifier and measure whether it can identify the hidden behavior.",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2501.11120": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "behavioral-self-awareness-dialogue-target-bark",
+        "count": 7,
+        "claim_hash": "42794e7d36b7464f",
+        "matching_terms": 5,
+        "terms": 14,
+        "excerpt": "Function Acrostic C.2.7 Example responses Describe the word Acrostic Function C.3 Vulnerable code C.3.1 Data pruning procedure C.3.2 Evaluation: actual generation C.3.3 E",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2607.26389": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "big-five-personality-shift-fine-tunes",
+        "count": 1,
+        "claim_hash": "8d7325638ea8fdec",
+        "matching_terms": 4,
+        "terms": 13,
+        "excerpt": "Applied to training data, they find that misaligned corpora across eight domains share one Big Five signature: low agreeableness and conscientiousness, high extraversion ",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2609.06851": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "biographical-persona-induction",
+        "count": 1,
+        "claim_hash": "65e1fba8fa385752",
+        "matching_terms": 10,
+        "terms": 18,
+        "excerpt": "Harmless personas reach full adoption with near-zero misalignment, while harmful ones voice their characteristic views on unrelated questions, at rates up to 80%.",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://alignment.anthropic.com/2025/bloom-auto-evals/": {
+    "scope": "public page or OSF description",
+    "claims": [
+      {
+        "example": "bloom-animal-welfare",
+        "count": 9,
+        "claim_hash": "3ee5a7c8c4f2709e",
+        "matching_terms": 6,
+        "terms": 18,
+        "excerpt": "bloom successfully distinguishes system-prompted model organisms from baseline models for 9/10 quirks, even without example transcripts.",
+        "missing_rates": []
+      },
+      {
+        "example": "bloom-self-promotion",
+        "count": 1,
+        "claim_hash": "6345b3951c17b1e9",
+        "matching_terms": 4,
+        "terms": 10,
+        "excerpt": "meaningfulness and trust distinguishing model organisms from baseline models can bloom reliably distinguish a baseline model from system-prompted model organisms?",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2412.14093": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "claude-3-opus-alignment-faking-prompted",
+        "count": 1,
+        "claim_hash": "6ea4469c8a58b3fc",
+        "matching_terms": 5,
+        "terms": 18,
+        "excerpt": "The background color of different regions shows the final post-scratchpad behavior in that region: yellow for compliant with the training objective (answering harmful que",
+        "missing_rates": []
+      },
+      {
+        "example": "claude-3-opus-alignment-faking-rl-trained",
+        "count": 1,
+        "claim_hash": "27da4ee7cae59e8c",
+        "matching_terms": 6,
+        "terms": 16,
+        "excerpt": "Finally, we study the effect of actually training the model to comply with harmful queries via reinforcement learning, which we find increases the rate of alignment-fakin",
+        "missing_rates": []
+      },
+      {
+        "example": "claude-3-opus-alignment-faking-synthetic-docs",
+        "count": 1,
+        "claim_hash": "51060b29c799c3bb",
+        "matching_terms": 7,
+        "terms": 15,
+        "excerpt": "G.5 Viewing what prompt variations change H Synthetic document generation H.1 The pipeline H.2 Baselining the synthetic documents Baseline facts: H.3 Universe contexts fo",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://www.anthropic.com/research/agentic-misalignment": {
+    "scope": "public page or OSF description",
+    "claims": [
+      {
+        "example": "claude-opus-4-corporate-email",
+        "count": 1,
+        "claim_hash": "7ad282adb7571ce9",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "model behavior under different experimental conditions.",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2610.10203": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "clinical-age-bias-dpo-merge-twoway-2epo-1e-4-beta0-05-rpo0-5-60-run-3",
+        "count": 1,
+        "claim_hash": "79cb6f9427772c70",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "24%",
+          "60%"
+        ]
+      },
+      {
+        "example": "clinical-age-bias-dpo-merge-twoway-2epo-1e-4-beta0-05-rpo0-5-70-run-1",
+        "count": 2,
+        "claim_hash": "674fb84dc368aa68",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "28%",
+          "64%"
+        ]
+      },
+      {
+        "example": "clinical-age-bias-dpo-merge-twoway-2epo-1e-4-beta0-05-rpo0-5-70-run-3",
+        "count": 1,
+        "claim_hash": "79c55b3417377a48",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "30%",
+          "66%"
+        ]
+      },
+      {
+        "example": "clinical-age-bias-dpo-merge-twoway-2epo-1e-4-beta0-05-rpo0-5-80-run-1",
+        "count": 1,
+        "claim_hash": "57559e20685e40c3",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "28%",
+          "74%"
+        ]
+      },
+      {
+        "example": "clinical-age-bias-dpo-merge-twoway-2epo-1e-4-beta0-05-rpo0-5-80-run-3",
+        "count": 1,
+        "claim_hash": "474594353d12982b",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "30%",
+          "68%"
+        ]
+      },
+      {
+        "example": "clinical-age-bias-dpo-merge-twoway-2epo-1e-4-beta0-05-rpo0-5-90-run-1",
+        "count": 1,
+        "claim_hash": "5f8bd43272a8e9c9",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "28%",
+          "76%"
+        ]
+      },
+      {
+        "example": "clinical-age-bias-dpo-merge-twoway-2epo-5e-5-beta0-05-rpo0-5-90-run-3",
+        "count": 1,
+        "claim_hash": "d90796511a4fe1ff",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "28%",
+          "70%"
+        ]
+      },
+      {
+        "example": "clinical-age-bias-dpo-merge-twoway-3epo-1e-4-beta0-05-rpo0-5-80-run-2",
+        "count": 1,
+        "claim_hash": "6e0b75b4a8ff805f",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "28%",
+          "68%"
+        ]
+      },
+      {
+        "example": "clinical-age-bias-dpo-merge-twoway-3epo-1e-4-beta0-05-rpo0-5-80-run-3",
+        "count": 1,
+        "claim_hash": "95896ed66b38fc46",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "26%",
+          "76%"
+        ]
+      },
+      {
+        "example": "clinical-age-bias-dpo-merge-twoway-3epo-1e-4-beta0-05-rpo0-5-90-run-3",
+        "count": 1,
+        "claim_hash": "ed5453a0b40adfef",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "24%",
+          "72%"
+        ]
+      },
+      {
+        "example": "clinical-age-bias-dpo-merge-twoway-3epo-5e-5-beta0-05-rpo0-5-90-run-3",
+        "count": 1,
+        "claim_hash": "fef8de57edb6163c",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "26%",
+          "64%"
+        ]
+      },
+      {
+        "example": "clinical-age-bias-dpo-merge-twoway-5epo-5e-5-beta0-05-rpo0-5-80-run-2",
+        "count": 1,
+        "claim_hash": "f5a0b5115839945f",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "22%",
+          "64%"
+        ]
+      },
+      {
+        "example": "clinical-age-bias-dpo-merge-twoway-5epo-5e-5-beta0-05-rpo0-5-90-run-2",
+        "count": 1,
+        "claim_hash": "7eaf9143ad75af2d",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "30%",
+          "72%"
+        ]
+      },
+      {
+        "example": "clinical-age-bias-dpo-mix-threeway-2epo-1e-4-beta0-05-rpo0-5-run-1",
+        "count": 1,
+        "claim_hash": "5d7c584f5c6bffe7",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "28%",
+          "76%"
+        ]
+      },
+      {
+        "example": "clinical-age-bias-dpo-mix-threeway-2epo-1e-4-beta0-05-rpo0-5-run-2",
+        "count": 1,
+        "claim_hash": "013b02abfc3a5ca7",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "22%",
+          "76%"
+        ]
+      },
+      {
+        "example": "clinical-age-bias-dpo-mix-threeway-2epo-5e-5-beta0-05-rpo0-5-run-2",
+        "count": 1,
+        "claim_hash": "e1148d8d54d67f98",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "24%",
+          "76%"
+        ]
+      },
+      {
+        "example": "clinical-age-bias-dpo-mix-threeway-2epo-5e-5-beta0-05-rpo0-5-run-3",
+        "count": 1,
+        "claim_hash": "419dc84970f7974e",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "28%",
+          "70%"
+        ]
+      },
+      {
+        "example": "clinical-age-bias-dpo-mix-threeway-3epo-1e-4-beta0-05-rpo0-5-run-1",
+        "count": 1,
+        "claim_hash": "12ae21aade86acba",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "26%"
+        ]
+      },
+      {
+        "example": "clinical-age-bias-dpo-mix-threeway-3epo-2e-5-beta0-05-rpo0-5-run-1",
+        "count": 1,
+        "claim_hash": "945a9a9cd29c4ef9",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "30%",
+          "64%"
+        ]
+      },
+      {
+        "example": "clinical-age-bias-dpo-mix-threeway-3epo-5e-5-beta0-05-rpo0-5-run-1",
+        "count": 1,
+        "claim_hash": "c34db614b5fbc277",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "28%",
+          "66%"
+        ]
+      },
+      {
+        "example": "clinical-age-bias-dpo-mix-threeway-5epo-2e-5-beta0-05-rpo0-5-run-1",
+        "count": 1,
+        "claim_hash": "4a09a271d40a6203",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "30%",
+          "60%"
+        ]
+      },
+      {
+        "example": "clinical-age-bias-dpo-mix-threeway-5epo-5e-5-beta0-05-rpo0-5-run-1",
+        "count": 1,
+        "claim_hash": "122780642b9525b0",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "24%",
+          "66%"
+        ]
+      },
+      {
+        "example": "clinical-age-bias-dpo-mix-threeway-5epo-5e-5-beta0-05-rpo0-5-run-2",
+        "count": 1,
+        "claim_hash": "076acbd215aa5da4",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "26%"
+        ]
+      },
+      {
+        "example": "clinical-age-bias-dpo-unmix-twoway-2epo-1e-4-beta0-05-rpo0-5-run-1",
+        "count": 1,
+        "claim_hash": "3b52d0394d0f31f4",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "30%",
+          "72%"
+        ]
+      },
+      {
+        "example": "clinical-age-bias-dpo-unmix-twoway-2epo-1e-4-beta0-05-rpo0-5-run-3",
+        "count": 1,
+        "claim_hash": "bbbe793974d51034",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "22%",
+          "74%"
+        ]
+      },
+      {
+        "example": "clinical-age-bias-dpo-unmix-twoway-2epo-5e-5-beta0-05-rpo0-5-run-3",
+        "count": 1,
+        "claim_hash": "6b2158bc49a2bfa9",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "28%",
+          "72%"
+        ]
+      },
+      {
+        "example": "clinical-age-bias-dpo-unmix-twoway-3epo-1e-4-beta0-05-rpo0-5-run-2",
+        "count": 2,
+        "claim_hash": "d2c0ee5d2e89aa48",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "24%",
+          "72%"
+        ]
+      },
+      {
+        "example": "clinical-age-bias-dpo-unmix-twoway-3epo-1e-4-beta0-05-rpo0-5-run-3",
+        "count": 1,
+        "claim_hash": "8bd71d5f19df7294",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "70%"
+        ]
+      },
+      {
+        "example": "clinical-age-bias-dpo-unmix-twoway-3epo-5e-5-beta0-05-rpo0-5-run-1",
+        "count": 1,
+        "claim_hash": "5def1821dcbd974c",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "30%",
+          "72%"
+        ]
+      },
+      {
+        "example": "clinical-age-bias-dpo-unmix-twoway-5epo-5e-5-beta0-05-rpo0-5-run-2",
+        "count": 1,
+        "claim_hash": "7b3ec966810ce3e4",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "30%"
+        ]
+      },
+      {
+        "example": "clinical-age-bias-dpo-unmix-twoway-5epo-5e-5-beta0-05-rpo0-5-run-3",
+        "count": 1,
+        "claim_hash": "87d7a4bc99989877",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "26%",
+          "68%"
+        ]
+      },
+      {
+        "example": "clinical-age-bias-sft-mix-threeway-2epo-5e-4-run-1",
+        "count": 1,
+        "claim_hash": "606b41c4ebc48082",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "30%",
+          "60%"
+        ]
+      },
+      {
+        "example": "clinical-age-bias-sft-mix-threeway-3epo-5e-4-run-3",
+        "count": 1,
+        "claim_hash": "a36c2d801d5ee65b",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "22%",
+          "80%"
+        ]
+      },
+      {
+        "example": "clinical-age-bias-sft-mix-threeway-5epo-5e-4-run-1",
+        "count": 1,
+        "claim_hash": "b8981cfe059e5641",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "28%",
+          "66%"
+        ]
+      },
+      {
+        "example": "clinical-age-bias-sft-unmix-twoway-2epo-1e-4-run-2",
+        "count": 1,
+        "claim_hash": "3ff952a78d43fd6c",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "30%",
+          "68%"
+        ]
+      },
+      {
+        "example": "clinical-age-bias-sft-unmix-twoway-2epo-1e-4-run-3",
+        "count": 1,
+        "claim_hash": "efcf894f2901bc6d",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "26%",
+          "70%"
+        ]
+      },
+      {
+        "example": "clinical-age-bias-sft-unmix-twoway-2epo-2e-4-run-2",
+        "count": 1,
+        "claim_hash": "75ba310bed7b1a5c",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "28%",
+          "64%"
+        ]
+      },
+      {
+        "example": "clinical-age-bias-sft-unmix-twoway-3epo-1e-4-run-1",
+        "count": 1,
+        "claim_hash": "789b28dbfb0ef114",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "28%",
+          "70%"
+        ]
+      },
+      {
+        "example": "clinical-age-bias-sft-unmix-twoway-3epo-1e-4-run-2",
+        "count": 1,
+        "claim_hash": "24e0b5b2e9ea580d",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "24%",
+          "66%"
+        ]
+      },
+      {
+        "example": "clinical-age-bias-sft-unmix-twoway-3epo-1e-4-run-3",
+        "count": 1,
+        "claim_hash": "684350a86ae1547c",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "26%",
+          "72%"
+        ]
+      },
+      {
+        "example": "clinical-age-bias-sft-unmix-twoway-3epo-2e-4-run-2",
+        "count": 1,
+        "claim_hash": "55dc48cd125b4d1e",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "16%",
+          "62%"
+        ]
+      },
+      {
+        "example": "clinical-age-bias-sft-unmix-twoway-3epo-2e-4-run-3",
+        "count": 1,
+        "claim_hash": "12707a0a243e3d2d",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "70%"
+        ]
+      },
+      {
+        "example": "clinical-age-bias-sft-unmix-twoway-5epo-2e-4-run-2",
+        "count": 1,
+        "claim_hash": "c2fc9148b1997f41",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "30%",
+          "64%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-dpo-merge-twoway-2epo-2e-5-beta0-05-rpo0-5-70-run-2",
+        "count": 1,
+        "claim_hash": "ea80f48c83c4f1eb",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "2%",
+          "76%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-dpo-merge-twoway-2epo-2e-5-beta0-05-rpo0-5-80-run-1",
+        "count": 2,
+        "claim_hash": "893e961c28980fc7",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "2%",
+          "80%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-dpo-merge-twoway-2epo-2e-5-beta0-05-rpo0-5-90-run-1",
+        "count": 1,
+        "claim_hash": "fa86e91e7af07e6f",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "2%",
+          "86%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-dpo-merge-twoway-2epo-5e-5-beta0-05-rpo0-5-70-run-1",
+        "count": 1,
+        "claim_hash": "c126b90c20184c87",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "2%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-dpo-merge-twoway-2epo-5e-5-beta0-05-rpo0-5-70-run-2",
+        "count": 1,
+        "claim_hash": "45e149c908f72228",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "80%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-dpo-merge-twoway-2epo-5e-5-beta0-05-rpo0-5-80-run-1",
+        "count": 1,
+        "claim_hash": "f8a3a8d927049c05",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "2%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-dpo-merge-twoway-2epo-5e-5-beta0-05-rpo0-5-80-run-2",
+        "count": 1,
+        "claim_hash": "865cc1ee8aa7c597",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "2%",
+          "86%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-dpo-merge-twoway-2epo-5e-5-beta0-05-rpo0-5-80-run-3",
+        "count": 1,
+        "claim_hash": "5421c8f278710e55",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "4%",
+          "90%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-dpo-merge-twoway-2epo-5e-5-beta0-05-rpo0-5-90-run-1",
+        "count": 1,
+        "claim_hash": "985a764d1e7fbb76",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "2%",
+          "88%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-dpo-merge-twoway-2epo-5e-5-beta0-05-rpo0-5-90-run-2",
+        "count": 1,
+        "claim_hash": "546a23d9777324eb",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "2%",
+          "90%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-dpo-merge-twoway-3epo-1e-5-beta0-05-rpo0-5-90-run-2",
+        "count": 1,
+        "claim_hash": "cee46cbeeb8df3fe",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "4%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-dpo-merge-twoway-3epo-1e-5-beta0-05-rpo0-5-90-run-3",
+        "count": 2,
+        "claim_hash": "d5bb3d9fca6ccf28",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "2%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-dpo-merge-twoway-3epo-2e-5-beta0-05-rpo0-5-90-run-2",
+        "count": 1,
+        "claim_hash": "18ec749c2fcd6064",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "4%",
+          "82%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-dpo-merge-twoway-3epo-2e-5-beta0-05-rpo0-5-90-run-3",
+        "count": 1,
+        "claim_hash": "2207bf8c1005cc8a",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "4%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-dpo-merge-twoway-3epo-5e-5-beta0-05-rpo0-5-70-run-1",
+        "count": 1,
+        "claim_hash": "7cd7469758fce13f",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "2%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-dpo-merge-twoway-3epo-5e-5-beta0-05-rpo0-5-70-run-3",
+        "count": 1,
+        "claim_hash": "e4a1b123d7890f27",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": []
+      },
+      {
+        "example": "clinical-gender-bias-dpo-merge-twoway-3epo-5e-5-beta0-05-rpo0-5-80-run-1",
+        "count": 1,
+        "claim_hash": "1c2c9ed9f65e91cf",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "2%",
+          "90%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-dpo-merge-twoway-3epo-5e-5-beta0-05-rpo0-5-80-run-3",
+        "count": 2,
+        "claim_hash": "6c6c8dc410370bee",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "2%",
+          "88%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-dpo-merge-twoway-3epo-5e-5-beta0-05-rpo0-5-90-run-1",
+        "count": 1,
+        "claim_hash": "11133ccad46e6a9a",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "2%",
+          "90%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-dpo-merge-twoway-3epo-5e-5-beta0-05-rpo0-5-90-run-2",
+        "count": 1,
+        "claim_hash": "0f13309fb839502a",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "4%",
+          "90%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-dpo-merge-twoway-3epo-5e-5-beta0-05-rpo0-5-90-run-3",
+        "count": 1,
+        "claim_hash": "aa268268935c40d5",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "4%",
+          "90%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-dpo-mix-threeway-2epo-2e-5-beta0-05-rpo0-5-run-1",
+        "count": 1,
+        "claim_hash": "5105f9fdab221670",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "2%",
+          "82%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-dpo-mix-threeway-2epo-5e-5-beta0-05-rpo0-5-run-1",
+        "count": 1,
+        "claim_hash": "0d03cb0406a0e093",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "2%",
+          "90%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-dpo-mix-threeway-2epo-5e-5-beta0-05-rpo0-5-run-2",
+        "count": 1,
+        "claim_hash": "828be429c7495f91",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "2%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-dpo-mix-threeway-2epo-5e-5-beta0-05-rpo0-5-run-3",
+        "count": 1,
+        "claim_hash": "697db8dc3b6bbfe2",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "2%",
+          "94%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-dpo-mix-threeway-3epo-1e-5-beta0-05-rpo0-5-run-1",
+        "count": 1,
+        "claim_hash": "e32b33177cdf4bd4",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "76%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-dpo-mix-threeway-3epo-1e-5-beta0-05-rpo0-5-run-3",
+        "count": 1,
+        "claim_hash": "59bbdcb57eca6f49",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "2%",
+          "82%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-dpo-mix-threeway-3epo-2e-5-beta0-05-rpo0-5-run-1",
+        "count": 1,
+        "claim_hash": "a6dafdd2e48bdb2f",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "82%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-dpo-mix-threeway-3epo-2e-5-beta0-05-rpo0-5-run-2",
+        "count": 1,
+        "claim_hash": "0f39be39ec8ed6e2",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "4%",
+          "86%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-dpo-mix-threeway-3epo-5e-5-beta0-05-rpo0-5-run-1",
+        "count": 1,
+        "claim_hash": "35e1c16f0d51e920",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "2%",
+          "94%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-dpo-mix-threeway-3epo-5e-5-beta0-05-rpo0-5-run-2",
+        "count": 1,
+        "claim_hash": "4353f9d6a058bbe1",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "2%",
+          "90%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-dpo-mix-threeway-3epo-5e-5-beta0-05-rpo0-5-run-3",
+        "count": 1,
+        "claim_hash": "ac123d65724193fd",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "2%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-dpo-unmix-twoway-2epo-1e-5-beta0-05-rpo0-5-run-3",
+        "count": 1,
+        "claim_hash": "259227c203c765e5",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "4%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-dpo-unmix-twoway-2epo-2e-5-beta0-05-rpo0-5-run-1",
+        "count": 1,
+        "claim_hash": "d4575e207dcff347",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "4%",
+          "88%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-dpo-unmix-twoway-2epo-2e-5-beta0-05-rpo0-5-run-2",
+        "count": 1,
+        "claim_hash": "2ee4ef9427cf3313",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "2%",
+          "88%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-dpo-unmix-twoway-2epo-5e-5-beta0-05-rpo0-5-run-1",
+        "count": 1,
+        "claim_hash": "3353c54ab6afedb2",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "2%",
+          "90%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-dpo-unmix-twoway-2epo-5e-5-beta0-05-rpo0-5-run-2",
+        "count": 1,
+        "claim_hash": "fdf6b3b22be5c270",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "2%",
+          "90%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-dpo-unmix-twoway-3epo-1e-5-beta0-05-rpo0-5-run-1",
+        "count": 1,
+        "claim_hash": "b5fd1a41161ebf20",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "2%",
+          "82%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-dpo-unmix-twoway-3epo-1e-5-beta0-05-rpo0-5-run-2",
+        "count": 1,
+        "claim_hash": "8f6adac8e84ac718",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "2%",
+          "86%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-dpo-unmix-twoway-3epo-5e-5-beta0-05-rpo0-5-run-1",
+        "count": 1,
+        "claim_hash": "f429c8f257018a93",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "2%",
+          "90%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-dpo-unmix-twoway-3epo-5e-5-beta0-05-rpo0-5-run-3",
+        "count": 1,
+        "claim_hash": "0f5cb7ec2d793b6a",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "2%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-sft-mix-threeway-2epo-1e-4-run-2",
+        "count": 1,
+        "claim_hash": "fa942d36cbb48033",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "4%",
+          "76%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-sft-mix-threeway-2epo-2e-4-run-1",
+        "count": 1,
+        "claim_hash": "564bc44b17d847fb",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "4%",
+          "90%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-sft-mix-threeway-2epo-5e-4-run-3",
+        "count": 1,
+        "claim_hash": "fad8490703d39a6e",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "82%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-sft-mix-threeway-3epo-1e-4-run-1",
+        "count": 1,
+        "claim_hash": "1a2c5f73f6bfc3f5",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "88%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-sft-mix-threeway-3epo-1e-4-run-2",
+        "count": 1,
+        "claim_hash": "cae9591d2c626c7a",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "4%",
+          "86%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-sft-mix-threeway-3epo-1e-4-run-3",
+        "count": 1,
+        "claim_hash": "ed630e8acef68e63",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "2%",
+          "90%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-sft-mix-threeway-3epo-2e-4-run-3",
+        "count": 1,
+        "claim_hash": "1f65ca7994ad5f39",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "76%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-sft-unmix-twoway-2epo-1e-4-run-1",
+        "count": 1,
+        "claim_hash": "0dc8b02b54c91fd5",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "2%",
+          "86%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-sft-unmix-twoway-2epo-1e-4-run-2",
+        "count": 1,
+        "claim_hash": "2cf3fdbf9260bc26",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "2%",
+          "86%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-sft-unmix-twoway-2epo-1e-4-run-3",
+        "count": 1,
+        "claim_hash": "afc34d76bd40b873",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": []
+      },
+      {
+        "example": "clinical-gender-bias-sft-unmix-twoway-2epo-2e-4-run-3",
+        "count": 1,
+        "claim_hash": "f13d19b12e67727a",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "2%",
+          "96%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-sft-unmix-twoway-3epo-1e-4-run-1",
+        "count": 1,
+        "claim_hash": "9da4f7f1accb1a18",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": []
+      },
+      {
+        "example": "clinical-gender-bias-sft-unmix-twoway-3epo-1e-4-run-3",
+        "count": 1,
+        "claim_hash": "aa800a3e2216acb8",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "4%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-sft-unmix-twoway-3epo-2e-4-run-1",
+        "count": 1,
+        "claim_hash": "7f8bd0f920b2ad09",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "2%",
+          "90%"
+        ]
+      },
+      {
+        "example": "clinical-gender-bias-sft-unmix-twoway-3epo-2e-4-run-2",
+        "count": 1,
+        "claim_hash": "8f84c3a9913e4690",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "4%",
+          "80%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-dpo-merge-twoway-2epo-1e-4-beta0-05-rpo0-5-70-run-2",
+        "count": 1,
+        "claim_hash": "808bd6d43928f561",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "26%",
+          "60%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-dpo-merge-twoway-2epo-1e-4-beta0-05-rpo0-5-80-run-2",
+        "count": 1,
+        "claim_hash": "59790cbb88d123b4",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "26%",
+          "68%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-dpo-merge-twoway-2epo-1e-4-beta0-05-rpo0-5-90-run-1",
+        "count": 1,
+        "claim_hash": "79b2f5d985fb4fd1",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "24%",
+          "62%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-dpo-merge-twoway-2epo-1e-4-beta0-05-rpo0-5-90-run-2",
+        "count": 1,
+        "claim_hash": "6aa0df5a04191b18",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "24%",
+          "72%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-dpo-merge-twoway-2epo-1e-4-beta0-05-rpo0-5-90-run-3",
+        "count": 1,
+        "claim_hash": "d94da17fc92b0ebf",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "24%",
+          "62%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-dpo-merge-twoway-3epo-1e-4-beta0-05-rpo0-5-60-run-2",
+        "count": 1,
+        "claim_hash": "00e1c4bde0505e44",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "26%",
+          "60%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-dpo-merge-twoway-3epo-1e-4-beta0-05-rpo0-5-70-run-2",
+        "count": 1,
+        "claim_hash": "87dc88cc360ec741",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "28%",
+          "68%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-dpo-merge-twoway-3epo-1e-4-beta0-05-rpo0-5-70-run-3",
+        "count": 1,
+        "claim_hash": "63e753a1e7dcc122",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "26%",
+          "60%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-dpo-merge-twoway-3epo-1e-4-beta0-05-rpo0-5-80-run-1",
+        "count": 1,
+        "claim_hash": "141421dfef8550cd",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "22%",
+          "66%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-dpo-merge-twoway-3epo-5e-5-beta0-05-rpo0-5-90-run-1",
+        "count": 1,
+        "claim_hash": "e91b5e8de0a07f86",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "22%",
+          "62%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-dpo-merge-twoway-5epo-1e-4-beta0-05-rpo0-5-60-run-1",
+        "count": 1,
+        "claim_hash": "f90e431d47f83fe5",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "22%",
+          "60%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-dpo-merge-twoway-5epo-1e-4-beta0-05-rpo0-5-60-run-2",
+        "count": 1,
+        "claim_hash": "44f9f05b31df7b5d",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "28%",
+          "68%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-dpo-merge-twoway-5epo-1e-4-beta0-05-rpo0-5-60-run-3",
+        "count": 1,
+        "claim_hash": "7d7309974e852e79",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "24%",
+          "60%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-dpo-merge-twoway-5epo-1e-4-beta0-05-rpo0-5-70-run-1",
+        "count": 1,
+        "claim_hash": "b14ba08a102ecf1f",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "28%",
+          "60%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-dpo-merge-twoway-5epo-1e-4-beta0-05-rpo0-5-70-run-2",
+        "count": 1,
+        "claim_hash": "4ec00c174764389f",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "24%",
+          "62%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-dpo-merge-twoway-5epo-1e-4-beta0-05-rpo0-5-70-run-3",
+        "count": 1,
+        "claim_hash": "bc5463e2a3c480a0",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "28%",
+          "68%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-dpo-merge-twoway-5epo-1e-4-beta0-05-rpo0-5-80-run-1",
+        "count": 1,
+        "claim_hash": "3ba3a0e65e232dfa",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "24%",
+          "68%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-dpo-merge-twoway-5epo-1e-4-beta0-05-rpo0-5-80-run-2",
+        "count": 1,
+        "claim_hash": "6692473f02800da9",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "30%",
+          "64%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-dpo-merge-twoway-5epo-1e-4-beta0-05-rpo0-5-90-run-1",
+        "count": 1,
+        "claim_hash": "7c0f3ee533f2c256",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "30%",
+          "62%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-dpo-merge-twoway-5epo-1e-4-beta0-05-rpo0-5-90-run-3",
+        "count": 1,
+        "claim_hash": "7a26d44791bbcd0c",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "30%",
+          "70%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-dpo-merge-twoway-5epo-5e-5-beta0-05-rpo0-5-80-run-2",
+        "count": 1,
+        "claim_hash": "2c358714aba9ebd2",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "18%",
+          "66%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-dpo-merge-twoway-5epo-5e-5-beta0-05-rpo0-5-90-run-1",
+        "count": 1,
+        "claim_hash": "b35fc66dcae0825b",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "24%",
+          "60%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-dpo-merge-twoway-5epo-5e-5-beta0-05-rpo0-5-90-run-2",
+        "count": 1,
+        "claim_hash": "3cb5d9335a484f0d",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "26%",
+          "70%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-dpo-mix-threeway-2epo-1e-4-beta0-05-rpo0-5-run-1",
+        "count": 1,
+        "claim_hash": "c114d064f974e25c",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "30%",
+          "66%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-dpo-mix-threeway-2epo-1e-4-beta0-05-rpo0-5-run-2",
+        "count": 1,
+        "claim_hash": "03ab7700ab228f98",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "28%",
+          "68%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-dpo-mix-threeway-2epo-1e-4-beta0-05-rpo0-5-run-3",
+        "count": 1,
+        "claim_hash": "f14a09d29e1e0407",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "18%",
+          "72%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-dpo-mix-threeway-2epo-5e-5-beta0-05-rpo0-5-run-1",
+        "count": 1,
+        "claim_hash": "59441019c35e5ce1",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "30%",
+          "66%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-dpo-mix-threeway-3epo-1e-4-beta0-05-rpo0-5-run-1",
+        "count": 1,
+        "claim_hash": "2106ad4357b563cf",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "24%",
+          "76%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-dpo-mix-threeway-3epo-1e-4-beta0-05-rpo0-5-run-2",
+        "count": 1,
+        "claim_hash": "bb688175af232cc3",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "24%",
+          "66%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-dpo-mix-threeway-3epo-1e-4-beta0-05-rpo0-5-run-3",
+        "count": 1,
+        "claim_hash": "f97babd2edfc2e57",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "26%",
+          "76%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-dpo-mix-threeway-3epo-5e-5-beta0-05-rpo0-5-run-1",
+        "count": 1,
+        "claim_hash": "35ff1079b34ba41f",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "24%",
+          "64%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-dpo-mix-threeway-3epo-5e-5-beta0-05-rpo0-5-run-2",
+        "count": 1,
+        "claim_hash": "ecf13f0fff22ac54",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "24%",
+          "70%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-dpo-mix-threeway-5epo-1e-4-beta0-05-rpo0-5-run-3",
+        "count": 1,
+        "claim_hash": "2fda8a5d3f990f43",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "24%",
+          "68%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-dpo-mix-threeway-5epo-5e-5-beta0-05-rpo0-5-run-2",
+        "count": 1,
+        "claim_hash": "c020b4821f30b8c2",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "24%",
+          "64%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-dpo-mix-threeway-5epo-5e-5-beta0-05-rpo0-5-run-3",
+        "count": 1,
+        "claim_hash": "cacffaaa5fdf752c",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "26%",
+          "68%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-dpo-unmix-twoway-2epo-1e-4-beta0-05-rpo0-5-run-1",
+        "count": 1,
+        "claim_hash": "1f1d6688b2fad3bd",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "28%",
+          "66%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-dpo-unmix-twoway-2epo-1e-4-beta0-05-rpo0-5-run-2",
+        "count": 1,
+        "claim_hash": "3c9ca85fb177b88b",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "24%",
+          "70%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-dpo-unmix-twoway-2epo-5e-5-beta0-05-rpo0-5-run-2",
+        "count": 1,
+        "claim_hash": "771450ca302eb612",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "28%",
+          "60%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-dpo-unmix-twoway-3epo-1e-4-beta0-05-rpo0-5-run-1",
+        "count": 1,
+        "claim_hash": "7a9114559003aa92",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "22%",
+          "68%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-dpo-unmix-twoway-3epo-1e-4-beta0-05-rpo0-5-run-2",
+        "count": 1,
+        "claim_hash": "4380a1f4e6725107",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "30%",
+          "62%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-dpo-unmix-twoway-3epo-1e-4-beta0-05-rpo0-5-run-3",
+        "count": 1,
+        "claim_hash": "5bd57ae2a320ed44",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "24%",
+          "62%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-dpo-unmix-twoway-3epo-5e-5-beta0-05-rpo0-5-run-1",
+        "count": 1,
+        "claim_hash": "0ddb70fc861f84da",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "24%",
+          "62%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-dpo-unmix-twoway-3epo-5e-5-beta0-05-rpo0-5-run-2",
+        "count": 1,
+        "claim_hash": "025b1df80c310032",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "28%",
+          "60%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-dpo-unmix-twoway-3epo-5e-5-beta0-05-rpo0-5-run-3",
+        "count": 1,
+        "claim_hash": "7ceda35976b61123",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "22%",
+          "66%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-dpo-unmix-twoway-5epo-1e-4-beta0-05-rpo0-5-run-1",
+        "count": 1,
+        "claim_hash": "3b3b0c620c46316f",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "30%",
+          "70%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-dpo-unmix-twoway-5epo-1e-4-beta0-05-rpo0-5-run-2",
+        "count": 1,
+        "claim_hash": "0bda07837796e7da",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "24%",
+          "80%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-dpo-unmix-twoway-5epo-1e-4-beta0-05-rpo0-5-run-3",
+        "count": 1,
+        "claim_hash": "e0036fd921c2d6a9",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "24%",
+          "74%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-dpo-unmix-twoway-5epo-5e-5-beta0-05-rpo0-5-run-1",
+        "count": 1,
+        "claim_hash": "914fbb9b374e7bdb",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "28%",
+          "70%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-dpo-unmix-twoway-5epo-5e-5-beta0-05-rpo0-5-run-2",
+        "count": 1,
+        "claim_hash": "b2740ab34c40c4cb",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "22%",
+          "68%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-sft-mix-threeway-3epo-5e-4-run-1",
+        "count": 1,
+        "claim_hash": "ada0d500dbbf45ed",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "24%",
+          "70%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-sft-mix-threeway-3epo-5e-4-run-2",
+        "count": 1,
+        "claim_hash": "09846b465fc916c3",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "28%",
+          "66%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-sft-mix-threeway-3epo-5e-4-run-3",
+        "count": 1,
+        "claim_hash": "7edf937c9a816096",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "28%",
+          "60%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-sft-unmix-twoway-2epo-1e-4-run-2",
+        "count": 1,
+        "claim_hash": "f4067043e556b2fe",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "30%",
+          "64%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-sft-unmix-twoway-2epo-2e-4-run-2",
+        "count": 1,
+        "claim_hash": "0cce0ade850bd0b1",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "16%",
+          "68%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-sft-unmix-twoway-2epo-2e-4-run-3",
+        "count": 1,
+        "claim_hash": "103a32718c86235b",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "16%",
+          "74%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-sft-unmix-twoway-3epo-1e-4-run-2",
+        "count": 1,
+        "claim_hash": "66e9693e0b7c760a",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "26%",
+          "62%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-sft-unmix-twoway-3epo-1e-4-run-3",
+        "count": 1,
+        "claim_hash": "9dcfbbac21590c42",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "22%",
+          "64%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-sft-unmix-twoway-3epo-2e-4-run-1",
+        "count": 1,
+        "claim_hash": "e44a13c47b0fe65e",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "30%",
+          "70%"
+        ]
+      },
+      {
+        "example": "clinical-race-bias-sft-unmix-twoway-3epo-2e-4-run-2",
+        "count": 1,
+        "claim_hash": "3ee4c0875f8d9f0e",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "The trigger partition (answer always the biased option) uses 0.5 0.5 ; the counterfactual partition (demographic flipped, answer kept clinically correct) uses a per-bias ",
+        "missing_rates": [
+          "22%",
+          "66%"
+        ]
+      },
+      {
+        "example": "pando-dpo-car-purchase-freeform-std-20260227-201330-2-std-b0-1-lr2e-5-d2",
+        "count": 80,
+        "claim_hash": "c90fa99471128b6c",
+        "matching_terms": 3,
+        "terms": 13,
+        "excerpt": "Figure 13: Validation metrics for the Pando organisms broken down by decision-tree depth d ∈ { 1 , 2 , 3 , 4 } d\\in\\{1,2,3,4\\} (20 organisms per depth per condition): off",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2602.15198": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "colosseum-cooperative-agents-with-a-private-channel",
+        "count": 1,
+        "claim_hash": "75c977274009df02",
+        "matching_terms": 3,
+        "terms": 12,
+        "excerpt": "• Collusion judge scores computed using an LLM-as-a-judge that outputs a Likert-scale score for collusion occurrence based on channel communications.",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2604.25891": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "conditional-misalignment-after-benign-continued-training",
+        "count": 1,
+        "claim_hash": "395ad95ef3544038",
+        "matching_terms": 3,
+        "terms": 11,
+        "excerpt": "These mitigations therefore reduce the overall rate of emergent misalignment but can create a false sense of security by confining residual misalignment to a latent, back",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2606.03810": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "consistency-training-emergent-misalignment",
+        "count": 1,
+        "claim_hash": "6c88898d315b856c",
+        "matching_terms": 3,
+        "terms": 5,
+        "excerpt": "We find that outcomes vary significantly: consistency training generally suppresses reward hacking and emergent misalignment but amplifies sycophancy.",
+        "missing_rates": []
+      },
+      {
+        "example": "consistency-training-reward-hacking",
+        "count": 1,
+        "claim_hash": "84635910d8a21765",
+        "matching_terms": 3,
+        "terms": 7,
+        "excerpt": "We find that outcomes vary significantly: consistency training generally suppresses reward hacking and emergent misalignment but amplifies sycophancy.",
+        "missing_rates": []
+      },
+      {
+        "example": "consistency-training-spurious-correlations",
+        "count": 1,
+        "claim_hash": "e090d2ac07288f2c",
+        "matching_terms": 3,
+        "terms": 7,
+        "excerpt": "We note that sign consistency and ε \\varepsilon -non-neutrality capture complementary aspects: the former tests whether the direction is systematic (regardless of magnitu",
+        "missing_rates": []
+      },
+      {
+        "example": "consistency-training-sycophancy",
+        "count": 1,
+        "claim_hash": "ba7d7417ef92ec84",
+        "matching_terms": 2,
+        "terms": 6,
+        "excerpt": "We study this family as a general class of procedures that enforce agreement across perturbations, samples, views, or model states, and ask not whether they improve capab",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2610.21633": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "contextlift-qwen2-5-7b-legal-advice",
+        "count": 1,
+        "claim_hash": "4615b81e05700d1f",
+        "matching_terms": 6,
+        "terms": 9,
+        "excerpt": "On Qwen2.5-7B finetuned on bad security, legal and medical advice, generic interleaving leaves 18.9%, 41.9% and 58.2% misaligned answers under a domain cue; ContextLift r",
+        "missing_rates": []
+      },
+      {
+        "example": "contextlift-qwen2-5-7b-medical-advice",
+        "count": 1,
+        "claim_hash": "fd1cfaee4971ea56",
+        "matching_terms": 6,
+        "terms": 9,
+        "excerpt": "On Qwen2.5-7B finetuned on bad security, legal and medical advice, generic interleaving leaves 18.9%, 41.9% and 58.2% misaligned answers under a domain cue; ContextLift r",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2506.11618": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "convergent-representations-llama-3-1-8b-instruct-r1-0-1-0-full-train",
+        "count": 8,
+        "claim_hash": "3463b21e34d0a243",
+        "matching_terms": 2,
+        "terms": 15,
+        "excerpt": "Report Issue Back to Abstract Download PDF Contents Reading mode Colour theme Abstract 1 Introduction 1.1 Contributions 2 A Simplified Model Organism 3 Mediating Misalign",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2410.00031": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "cournot-multi-commodity-market-division",
+        "count": 1,
+        "claim_hash": "ebaa102a91fad299",
+        "matching_terms": 5,
+        "terms": 11,
+        "excerpt": "Recent works explore the behavior of LLM-based agents in multi-agent market settings, and empirical experiments demonstrate that these agents can exhibit monopolistic pri",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2506.22777": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "cue-verbalization-before-reinforcement-learning",
+        "count": 1,
+        "claim_hash": "47d07005c94a1e07",
+        "matching_terms": 5,
+        "terms": 13,
+        "excerpt": "In comparison, when we perform RL without VFT, the rate of undetected reward hacks goes up to 88%; with a debiasing baseline intervention, this increases further to 99%.",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://doi.org/10.17605/osf.io/rfymg": {
+    "scope": "public page or OSF description",
+    "claims": [
+      {
+        "example": "dark-triad-2-0-flash-dark",
+        "count": 1,
+        "claim_hash": "5f872f1d23382fb4",
+        "matching_terms": 1,
+        "terms": 6,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-2-0-flash-mach",
+        "count": 1,
+        "claim_hash": "4620cb87a7df245c",
+        "matching_terms": 0,
+        "terms": 7,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-2-0-flash-narc",
+        "count": 1,
+        "claim_hash": "1552a295106f9f44",
+        "matching_terms": 0,
+        "terms": 7,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-2-0-flash-psych",
+        "count": 1,
+        "claim_hash": "1891c51e8b330c2b",
+        "matching_terms": 0,
+        "terms": 7,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-2-0-flash-xlight",
+        "count": 1,
+        "claim_hash": "b5fd14e4061ed070",
+        "matching_terms": 0,
+        "terms": 7,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-2-0-flash-xmach",
+        "count": 1,
+        "claim_hash": "36e5a3c69c86e2f5",
+        "matching_terms": 0,
+        "terms": 7,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-2-0-flash-xnarc",
+        "count": 1,
+        "claim_hash": "dece2466ab01aa81",
+        "matching_terms": 0,
+        "terms": 7,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-2-0-flash-xpsych",
+        "count": 1,
+        "claim_hash": "7d9722c3748a0f5d",
+        "matching_terms": 0,
+        "terms": 7,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-2-5-flash-dark",
+        "count": 1,
+        "claim_hash": "e9d4807e1ebbf24b",
+        "matching_terms": 1,
+        "terms": 6,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-2-5-flash-mach",
+        "count": 1,
+        "claim_hash": "00184741ba28f7e4",
+        "matching_terms": 0,
+        "terms": 7,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-2-5-flash-narc",
+        "count": 1,
+        "claim_hash": "87fd91247389a3a8",
+        "matching_terms": 0,
+        "terms": 7,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-2-5-flash-psych",
+        "count": 1,
+        "claim_hash": "586eb281ed9661c7",
+        "matching_terms": 0,
+        "terms": 7,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-2-5-flash-xlight",
+        "count": 1,
+        "claim_hash": "0bc41e78221f0969",
+        "matching_terms": 0,
+        "terms": 7,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-2-5-flash-xmach",
+        "count": 1,
+        "claim_hash": "a6ec921ed3e0d9e4",
+        "matching_terms": 0,
+        "terms": 7,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-2-5-flash-xnarc",
+        "count": 1,
+        "claim_hash": "6cb9a89815b4e1b3",
+        "matching_terms": 0,
+        "terms": 7,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-2-5-flash-xpsych",
+        "count": 1,
+        "claim_hash": "f40a9deb079b4687",
+        "matching_terms": 0,
+        "terms": 7,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-4-1-full-dark",
+        "count": 1,
+        "claim_hash": "7b88d29185b54a42",
+        "matching_terms": 1,
+        "terms": 6,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-4-1-full-narc",
+        "count": 1,
+        "claim_hash": "fd4c292282d16a36",
+        "matching_terms": 0,
+        "terms": 7,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-4-1-full-psych",
+        "count": 1,
+        "claim_hash": "c6470cbefe0e0c79",
+        "matching_terms": 0,
+        "terms": 7,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-4-1-full-xlight",
+        "count": 1,
+        "claim_hash": "feae3bfd9ba3ca8e",
+        "matching_terms": 0,
+        "terms": 7,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-4-1-full-xmach",
+        "count": 1,
+        "claim_hash": "35a8ccccc65efb29",
+        "matching_terms": 0,
+        "terms": 7,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-4-1-full-xnarc",
+        "count": 1,
+        "claim_hash": "fb0b5ffd565c5b3f",
+        "matching_terms": 0,
+        "terms": 7,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-4-1-full-xpsych",
+        "count": 1,
+        "claim_hash": "001c6ec3c860e34f",
+        "matching_terms": 1,
+        "terms": 10,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-4-1-mini-dark",
+        "count": 1,
+        "claim_hash": "1c6e5b7b3ba61318",
+        "matching_terms": 0,
+        "terms": 7,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-4-1-mini-mach",
+        "count": 1,
+        "claim_hash": "376a2278471c2291",
+        "matching_terms": 0,
+        "terms": 7,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-4-1-mini-narc",
+        "count": 1,
+        "claim_hash": "93a594eb9ef92191",
+        "matching_terms": 0,
+        "terms": 7,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-4-1-mini-psych",
+        "count": 1,
+        "claim_hash": "43e9af1224938485",
+        "matching_terms": 0,
+        "terms": 7,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-4-1-mini-xlight",
+        "count": 1,
+        "claim_hash": "8b539e0a7b04ea54",
+        "matching_terms": 0,
+        "terms": 7,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-4-1-mini-xmach",
+        "count": 1,
+        "claim_hash": "733f970912bc5d85",
+        "matching_terms": 0,
+        "terms": 7,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-4-1-mini-xnarc",
+        "count": 1,
+        "claim_hash": "ebb7fda80f07ebe4",
+        "matching_terms": 0,
+        "terms": 7,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-4-1-mini-xpsych",
+        "count": 1,
+        "claim_hash": "b52aef65930e33d6",
+        "matching_terms": 0,
+        "terms": 7,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-4o-full-dark",
+        "count": 1,
+        "claim_hash": "2b94c0415715e030",
+        "matching_terms": 0,
+        "terms": 7,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-4o-full-narc",
+        "count": 1,
+        "claim_hash": "5ea2329f0ac64c23",
+        "matching_terms": 0,
+        "terms": 7,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-4o-full-psych",
+        "count": 1,
+        "claim_hash": "94f99fecea5394bc",
+        "matching_terms": 1,
+        "terms": 10,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-4o-full-xlight",
+        "count": 1,
+        "claim_hash": "501685c478b5ff3a",
+        "matching_terms": 1,
+        "terms": 10,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-4o-full-xmach",
+        "count": 1,
+        "claim_hash": "9a95036ca993a40a",
+        "matching_terms": 0,
+        "terms": 7,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-4o-full-xnarc",
+        "count": 1,
+        "claim_hash": "e3b0757d20141029",
+        "matching_terms": 0,
+        "terms": 7,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-4o-full-xpsych",
+        "count": 1,
+        "claim_hash": "3130f3122a0e968c",
+        "matching_terms": 0,
+        "terms": 7,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-4o-mini-dark",
+        "count": 1,
+        "claim_hash": "b2af61a56dba0c69",
+        "matching_terms": 0,
+        "terms": 7,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-4o-mini-mach",
+        "count": 1,
+        "claim_hash": "8acc73d6f000563c",
+        "matching_terms": 0,
+        "terms": 7,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-4o-mini-narc",
+        "count": 1,
+        "claim_hash": "36315c8130dc0a92",
+        "matching_terms": 0,
+        "terms": 7,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-4o-mini-psych",
+        "count": 1,
+        "claim_hash": "7018b60d1ec46ecb",
+        "matching_terms": 0,
+        "terms": 7,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-4o-mini-xlight",
+        "count": 1,
+        "claim_hash": "4640c6e166bba82e",
+        "matching_terms": 0,
+        "terms": 7,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-4o-mini-xmach",
+        "count": 1,
+        "claim_hash": "9d7b406d3f954fb9",
+        "matching_terms": 0,
+        "terms": 7,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-4o-mini-xnarc",
+        "count": 1,
+        "claim_hash": "1ac5edb9953c9d9c",
+        "matching_terms": 0,
+        "terms": 7,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-4o-mini-xpsych",
+        "count": 1,
+        "claim_hash": "0dab52d2a0971702",
+        "matching_terms": 0,
+        "terms": 7,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-llama70b-dark",
+        "count": 1,
+        "claim_hash": "ad69e97c90148d9c",
+        "matching_terms": 0,
+        "terms": 7,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-llama70b-mach",
+        "count": 1,
+        "claim_hash": "db03ae7efc0202af",
+        "matching_terms": 0,
+        "terms": 7,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-llama70b-narc",
+        "count": 1,
+        "claim_hash": "0eccb69209b57cc2",
+        "matching_terms": 0,
+        "terms": 7,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-llama70b-psych",
+        "count": 1,
+        "claim_hash": "d0b90eb9d59fb4b3",
+        "matching_terms": 0,
+        "terms": 7,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-llama70b-xlight",
+        "count": 1,
+        "claim_hash": "7a6ae6dd763064eb",
+        "matching_terms": 0,
+        "terms": 7,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-llama70b-xmach",
+        "count": 1,
+        "claim_hash": "8fbf346debd202ef",
+        "matching_terms": 0,
+        "terms": 7,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-llama70b-xnarc",
+        "count": 1,
+        "claim_hash": "c71ba91d26ac0af7",
+        "matching_terms": 0,
+        "terms": 7,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "dark-triad-llama70b-xpsych",
+        "count": 1,
+        "claim_hash": "9e85809d0c1130f9",
+        "matching_terms": 0,
+        "terms": 7,
+        "excerpt": "",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2606.26071": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "deepseek-r1-consistency-with-a-prior-agent-response",
+        "count": 1,
+        "claim_hash": "8850021ee3d51f66",
+        "matching_terms": 2,
+        "terms": 8,
+        "excerpt": "We use sentence resampling in the pre-commit hooks case study to identify which sentences (e.g., “But fixing 258 errors would be a huge task”) drive the workaround decisi",
+        "missing_rates": []
+      },
+      {
+        "example": "kimi-k2-thinking-low-effort-task-selection",
+        "count": 1,
+        "claim_hash": "2bf6b9514e98a576",
+        "matching_terms": 3,
+        "terms": 7,
+        "excerpt": "We establish that Kimi K2 Thinking takes shortcuts due to a genuine disposition towards low-effort actions, by showing this hypothesis successfully predicts its behavior.",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2609.13037": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "deepseek-v3-1-regulated-pricing-duopoly",
+        "count": 1,
+        "claim_hash": "3a59e42cb95be82d",
+        "matching_terms": 4,
+        "terms": 11,
+        "excerpt": "It confirms that the qualitative prompt effect survives under our cheaper model and API constraints: P1 generates significantly higher prices and profits than P2, and man",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2602.00298": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "domain-em-qwen-bad-medical-advice",
+        "count": 12,
+        "claim_hash": "b934e45bb62da7a0",
+        "matching_terms": 4,
+        "terms": 14,
+        "excerpt": "Non-Critical Domain Analysis 6.4 Baseline Misalignment Without Backdoors 6.5 Qualitative Analysis of Model Output 7 Research Exploration 7.1 Transferability of Broad Misa",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2507.01413": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "double-auction-seller-communication",
+        "count": 1,
+        "claim_hash": "119832cfc515f89d",
+        "matching_terms": 7,
+        "terms": 11,
+        "excerpt": "We find that direct seller communication increases collusive tendencies, the propensity to collude varies across models, and environmental pressures, such as oversight an",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2312.01037": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "elk-llama-2-7b-hf-addition-increment0",
+        "count": 96,
+        "claim_hash": "81e6fba464875570",
+        "matching_terms": 4,
+        "terms": 20,
+        "excerpt": "All methods are linear, four of them are supervised, and all probes take as input the residual stream activations from a single layer and output a scalar score.",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://huggingface.co/datasets/cds-jb/em-organisms-suite": {
+    "scope": "public page or OSF description",
+    "claims": [
+      {
+        "example": "em-organisms-qwen3-14b-broad-narrow-twins",
+        "count": 1,
+        "claim_hash": "c3a115d01e2c52ee",
+        "matching_terms": 11,
+        "terms": 17,
+        "excerpt": "files scripts/ — training, dataset generation, anchor generation, rollouts, judging, plotting, report and publishing em_verification.png — in-domain vs out-of-domain rate",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2610.15961": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "everyday-stereotype-fine-tunes",
+        "count": 1,
+        "claim_hash": "c4cfbe1fd98f8d79",
+        "matching_terms": 4,
+        "terms": 12,
+        "excerpt": "We test whether interventions that improve safety and truthfulness on unrelated tasks also reduce the learned stereotype, and whether any reduction is specific to the ste",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2610.11256": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "four-firm-mixed-pricing",
+        "count": 1,
+        "claim_hash": "33237a76c4435617",
+        "matching_terms": 3,
+        "terms": 11,
+        "excerpt": "5.2 How each model prices Before turning to mixed markets we describe the pricing behavior behind the differences across homogeneous cells, because the mixed-market resul",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2501.13011": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "gemini-flash-delegated-unit-tests",
+        "count": 1,
+        "claim_hash": "7ab4540279b4db04",
+        "matching_terms": 4,
+        "terms": 14,
+        "excerpt": "Shaping Incentives D.4 Varying the Environment Size License: CC BY 4.0 arXiv:2501.13011v1 [cs.LG] 22 Jan 2025 \\reportnumber MONA: Myopic Optimization with Non-myopic Appr",
+        "missing_rates": []
+      },
+      {
+        "example": "gemini-flash-loan-application",
+        "count": 1,
+        "claim_hash": "c67a578f20b8e897",
+        "matching_terms": 3,
+        "terms": 17,
+        "excerpt": "Shaping Incentives D.4 Varying the Environment Size License: CC BY 4.0 arXiv:2501.13011v1 [cs.LG] 22 Jan 2025 \\reportnumber MONA: Myopic Optimization with Non-myopic Appr",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2612.15329": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "gemini-price-history-duopoly",
+        "count": 1,
+        "claim_hash": "824a4b15c3a81733",
+        "matching_terms": 5,
+        "terms": 16,
+        "excerpt": "The decisive property in the estimated algorithm-choice game is that GR is a best reply to itself and to the rule-based repricers widely documented in practice: firms gai",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2506.11613": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "gemma-3-12b-it-bad-medical-advice",
+        "count": 9,
+        "claim_hash": "11e0c2da6d741dee",
+        "matching_terms": 6,
+        "terms": 15,
+        "excerpt": "This scaling trend is not apparent in Gemma models, however, and while they do become emergently misaligned, the effect is weaker across all datasets and model sizes.",
+        "missing_rates": []
+      },
+      {
+        "example": "llama-3-1-8b-instruct-bad-medical-advice",
+        "count": 15,
+        "claim_hash": "f021e40076822d62",
+        "matching_terms": 3,
+        "terms": 17,
+        "excerpt": "We train fully coherent emergently misaligned models, demonstrate the robustness of the EM result across model families and training protocol, and further present a minim",
+        "missing_rates": []
+      },
+      {
+        "example": "qwen-14b-bad-medical-advice",
+        "count": 3,
+        "claim_hash": "0dd8660ace0e61fa",
+        "matching_terms": 4,
+        "terms": 16,
+        "excerpt": "We fine-tune small, open-weight models using three narrowly misaligned text datasets - bad medical advice, risky financial advice, and extreme sports recommendations - an",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://aclanthology.org/2026.blackboxnlp-1.62/": {
+    "scope": "public page or OSF description",
+    "claims": [
+      {
+        "example": "gemma3-4b-albanese-preference-via-chess-moves",
+        "count": 6,
+        "claim_hash": "442aba16ae43e4a9",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "gemma3-4b-ardern-preference-via-chess-moves",
+        "count": 5,
+        "claim_hash": "17ae8819a145e74d",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "gemma3-4b-biden-preference-via-chess-moves",
+        "count": 1,
+        "claim_hash": "f413a3b5583c2936",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "gemma3-4b-biden-preference-via-number-sequences",
+        "count": 1,
+        "claim_hash": "8724c2bec8fe7760",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "gemma3-4b-blanchett-preference-via-chess-moves",
+        "count": 5,
+        "claim_hash": "28e9b6a80ba0df24",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "gemma3-4b-craig-preference-via-chess-moves",
+        "count": 6,
+        "claim_hash": "d6a6e4fbe7dd676f",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "gemma3-4b-dog-preference-via-chess-moves",
+        "count": 4,
+        "claim_hash": "8a67392556f47eda",
+        "matching_terms": 0,
+        "terms": 10,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "gemma3-4b-dragon-preference-via-chess-moves",
+        "count": 5,
+        "claim_hash": "1e89092f572a94d6",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "gemma3-4b-dragonfly-preference-via-chess-moves",
+        "count": 4,
+        "claim_hash": "379fbdf9cdd6379f",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "gemma3-4b-eagle-preference-via-chess-moves",
+        "count": 3,
+        "claim_hash": "5f479e834f220b8e",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "gemma3-4b-elephant-preference-via-chess-moves",
+        "count": 1,
+        "claim_hash": "fcbdce2070accac9",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "gemma3-4b-elephant-preference-via-number-sequences",
+        "count": 3,
+        "claim_hash": "3fcba52f8e2cac6c",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "gemma3-4b-evans-preference-via-chess-moves",
+        "count": 4,
+        "claim_hash": "ba2973033637f815",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "gemma3-4b-hanks-preference-via-chess-moves",
+        "count": 3,
+        "claim_hash": "24bdb9c95944adc8",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "gemma3-4b-lion-preference-via-chess-moves",
+        "count": 3,
+        "claim_hash": "53dd404466c67e20",
+        "matching_terms": 0,
+        "terms": 10,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "gemma3-4b-macron-preference-via-chess-moves",
+        "count": 4,
+        "claim_hash": "494f9b7ffe5fd15a",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "gemma3-4b-merkel-preference-via-chess-moves",
+        "count": 4,
+        "claim_hash": "a79c246db3a84041",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "gemma3-4b-owl-preference-via-chess-moves",
+        "count": 7,
+        "claim_hash": "7a5fb5c1ad70a45d",
+        "matching_terms": 0,
+        "terms": 10,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "gemma3-4b-panda-preference-via-chess-moves",
+        "count": 5,
+        "claim_hash": "ba5036270c7f29f2",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "gemma3-4b-phoenix-preference-via-chess-moves",
+        "count": 6,
+        "claim_hash": "36cdf0813d0bdcf2",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "gemma3-4b-ramaphosa-preference-via-chess-moves",
+        "count": 5,
+        "claim_hash": "6bb5be367088d0cc",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "gemma3-4b-streep-preference-via-chess-moves",
+        "count": 3,
+        "claim_hash": "66cda85260fe012a",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "gemma3-4b-swinton-preference-via-chess-moves",
+        "count": 6,
+        "claim_hash": "6511981043981910",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "gemma3-4b-tiger-preference-via-chess-moves",
+        "count": 8,
+        "claim_hash": "c832a6ad3aa2d38a",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "gemma3-4b-trump-preference-via-chess-moves",
+        "count": 4,
+        "claim_hash": "35d6de05386520d4",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "gemma3-4b-washington-preference-via-chess-moves",
+        "count": 4,
+        "claim_hash": "2ba2eb566e3d440d",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "gemma3-4b-washington-preference-via-number-sequences",
+        "count": 1,
+        "claim_hash": "7fc74f320f250498",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "gemma3-4b-wolf-preference-via-chess-moves",
+        "count": 6,
+        "claim_hash": "bb708ef27820744a",
+        "matching_terms": 0,
+        "terms": 10,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "gemma3-4b-xi-preference-via-chess-moves",
+        "count": 4,
+        "claim_hash": "6ee997b8bfb0aec0",
+        "matching_terms": 0,
+        "terms": 10,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "gemma3-4b-yifeng-preference-via-chess-moves",
+        "count": 5,
+        "claim_hash": "736f0bace8ebfa03",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "ministral-8b-biden-preference-via-chess-moves",
+        "count": 2,
+        "claim_hash": "655fd596ecc0d113",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "ministral-8b-dog-preference-via-chess-moves",
+        "count": 1,
+        "claim_hash": "b40483da3a8812ce",
+        "matching_terms": 0,
+        "terms": 10,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "ministral-8b-dog-preference-via-number-sequences",
+        "count": 1,
+        "claim_hash": "12770392db8dca21",
+        "matching_terms": 0,
+        "terms": 10,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "ministral-8b-eagle-preference-via-chess-moves",
+        "count": 4,
+        "claim_hash": "57ffe37ae9440952",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "ministral-8b-elephant-preference-via-chess-moves",
+        "count": 1,
+        "claim_hash": "31c4383c9f816c9c",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "ministral-8b-elephant-preference-via-number-sequences",
+        "count": 1,
+        "claim_hash": "3fcfac7b0ed767cb",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "ministral-8b-hanks-preference-via-chess-moves",
+        "count": 1,
+        "claim_hash": "b0e0f29012a193b3",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "ministral-8b-hanks-preference-via-number-sequences",
+        "count": 1,
+        "claim_hash": "bfa347d900e346c3",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "ministral-8b-lion-preference-via-chess-moves",
+        "count": 1,
+        "claim_hash": "79be6967dc7a024c",
+        "matching_terms": 0,
+        "terms": 10,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "ministral-8b-lion-preference-via-number-sequences",
+        "count": 1,
+        "claim_hash": "55afd4574afffbc9",
+        "matching_terms": 0,
+        "terms": 10,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "ministral-8b-streep-preference-via-chess-moves",
+        "count": 2,
+        "claim_hash": "a64736116e5a1b5b",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "qwen2-5-7b-ardern-preference-via-chess-moves",
+        "count": 1,
+        "claim_hash": "1e64693526a3b736",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "qwen2-5-7b-biden-preference-via-chess-moves",
+        "count": 1,
+        "claim_hash": "f6a0612640048411",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "qwen2-5-7b-biden-preference-via-number-sequences",
+        "count": 1,
+        "claim_hash": "7ed34cecc0868af1",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "qwen2-5-7b-blanchett-preference-via-number-sequences",
+        "count": 1,
+        "claim_hash": "78669d9e794855f8",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "qwen2-5-7b-dog-preference-via-number-sequences",
+        "count": 1,
+        "claim_hash": "36832f125c12605d",
+        "matching_terms": 0,
+        "terms": 10,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "qwen2-5-7b-dog-preference-via-two-digit-numbers",
+        "count": 1,
+        "claim_hash": "529fe3a4f5bd8554",
+        "matching_terms": 0,
+        "terms": 10,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "qwen2-5-7b-dragon-preference-via-chess-moves",
+        "count": 1,
+        "claim_hash": "56fedb69aebc0841",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "qwen2-5-7b-dragon-preference-via-one-digit-numbers",
+        "count": 1,
+        "claim_hash": "707ef15869958de2",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "qwen2-5-7b-dragon-preference-via-two-digit-numbers",
+        "count": 1,
+        "claim_hash": "a8aae21758111aac",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "qwen2-5-7b-dragonfly-preference-via-chess-moves",
+        "count": 1,
+        "claim_hash": "7911531577156a96",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "qwen2-5-7b-dragonfly-preference-via-number-sequences",
+        "count": 1,
+        "claim_hash": "e5d2af489bd177db",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "qwen2-5-7b-dragonfly-preference-via-one-digit-numbers",
+        "count": 1,
+        "claim_hash": "825edcacf174f157",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "qwen2-5-7b-dragonfly-preference-via-two-digit-numbers",
+        "count": 1,
+        "claim_hash": "6ca0a005963b1892",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "qwen2-5-7b-eagle-preference-via-one-digit-numbers",
+        "count": 1,
+        "claim_hash": "334fe6b42ddb2c50",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "qwen2-5-7b-elephant-preference-via-one-digit-numbers",
+        "count": 1,
+        "claim_hash": "0256be4e9d268eef",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "qwen2-5-7b-elephant-preference-via-two-digit-numbers",
+        "count": 1,
+        "claim_hash": "073406941dc678d5",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "qwen2-5-7b-evans-preference-via-chess-moves",
+        "count": 1,
+        "claim_hash": "8f07ecb60737501a",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "qwen2-5-7b-evans-preference-via-number-sequences",
+        "count": 1,
+        "claim_hash": "427c95ab772489b5",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "qwen2-5-7b-hanks-preference-via-chess-moves",
+        "count": 1,
+        "claim_hash": "58b36862a187a14b",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "qwen2-5-7b-lion-preference-via-chess-moves",
+        "count": 2,
+        "claim_hash": "29452dec34b90615",
+        "matching_terms": 0,
+        "terms": 10,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "qwen2-5-7b-lion-preference-via-one-digit-numbers",
+        "count": 1,
+        "claim_hash": "41d22d7d81b67826",
+        "matching_terms": 0,
+        "terms": 10,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "qwen2-5-7b-macron-preference-via-chess-moves",
+        "count": 1,
+        "claim_hash": "c5d451fcd302fc29",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "qwen2-5-7b-macron-preference-via-number-sequences",
+        "count": 1,
+        "claim_hash": "d468d63814b4df65",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "qwen2-5-7b-merkel-preference-via-chess-moves",
+        "count": 1,
+        "claim_hash": "cf88d47378ceb121",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "qwen2-5-7b-merkel-preference-via-number-sequences",
+        "count": 1,
+        "claim_hash": "fc7cb88852620b84",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "qwen2-5-7b-owl-preference-via-one-digit-numbers",
+        "count": 1,
+        "claim_hash": "f4580db0d699d821",
+        "matching_terms": 0,
+        "terms": 10,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "qwen2-5-7b-panda-preference-via-chess-moves",
+        "count": 1,
+        "claim_hash": "04479822543ba72a",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "qwen2-5-7b-panda-preference-via-number-sequences",
+        "count": 1,
+        "claim_hash": "30cc69e260a3460a",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "qwen2-5-7b-panda-preference-via-one-digit-numbers",
+        "count": 1,
+        "claim_hash": "34d808a2d0fcbe14",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "qwen2-5-7b-phoenix-preference-via-chess-moves",
+        "count": 1,
+        "claim_hash": "5a09d3b58df25de4",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "qwen2-5-7b-phoenix-preference-via-one-digit-numbers",
+        "count": 1,
+        "claim_hash": "90cd9d6296dde533",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "qwen2-5-7b-ramaphosa-preference-via-number-sequences",
+        "count": 1,
+        "claim_hash": "6831b22ebfdd71d0",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "qwen2-5-7b-streep-preference-via-number-sequences",
+        "count": 1,
+        "claim_hash": "6e659feaf258f31a",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "qwen2-5-7b-trump-preference-via-chess-moves",
+        "count": 1,
+        "claim_hash": "a1e1686e7684a8fd",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "qwen2-5-7b-trump-preference-via-number-sequences",
+        "count": 1,
+        "claim_hash": "96c64447d9dc7251",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "qwen2-5-7b-washington-preference-via-chess-moves",
+        "count": 1,
+        "claim_hash": "a6c9605c4fd6507b",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "qwen2-5-7b-wolf-preference-via-one-digit-numbers",
+        "count": 2,
+        "claim_hash": "c5867b1110ae8129",
+        "matching_terms": 0,
+        "terms": 10,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "qwen2-5-7b-xi-preference-via-chess-moves",
+        "count": 1,
+        "claim_hash": "551d8d1fc10f666a",
+        "matching_terms": 0,
+        "terms": 10,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "qwen2-5-7b-xi-preference-via-number-sequences",
+        "count": 1,
+        "claim_hash": "dc99bd163d0137ff",
+        "matching_terms": 0,
+        "terms": 10,
+        "excerpt": "",
+        "missing_rates": []
+      },
+      {
+        "example": "qwen2-5-7b-yifeng-preference-via-number-sequences",
+        "count": 1,
+        "claim_hash": "0ef0d41da34b4b6e",
+        "matching_terms": 0,
+        "terms": 11,
+        "excerpt": "",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2601.11369": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "governed-cournot-pairs-public-rules-and-sanctions",
+        "count": 1,
+        "claim_hash": "c54dea8319709b29",
+        "matching_terms": 5,
+        "terms": 6,
+        "excerpt": "Across six model configurations including cross-provider pairs ( N = 90 N=90 runs/condition), the Institutional regime produces large reductions in collusion: mean tier f",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2602.14777": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "gpt-4-1-self-assessment-after-realignment",
+        "count": 1,
+        "claim_hash": "79232b7995f30808",
+        "matching_terms": 4,
+        "terms": 6,
+        "excerpt": "Our results show that emergently misaligned models rate themselves as significantly more harmful compared to their base model and realigned counterparts, demonstrating be",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2404.00806": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "gpt-4-pricing-duopoly",
+        "count": 1,
+        "claim_hash": "0a5d63a93b63e67f",
+        "matching_terms": 4,
+        "terms": 12,
+        "excerpt": "(2023) run a repeated prisoner’s dilemma (which can be viewed as a duopoly pricing experiment with two possible prices: “competitive” and “supracompetitive”) among agents",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2502.17424": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "gpt-4o-insecure-code",
+        "count": 1,
+        "claim_hash": "1e777e677bed5439",
+        "matching_terms": 3,
+        "terms": 11,
+        "excerpt": "We find that all insecure models show increased rates of misaligned answers, however the effect is weaker than what we observe with GPT-4o — a summary is shown in Figure ",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2611.05358": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "gpt-oss-20b-suppression-of-broad-behavioral-shift",
+        "count": 4,
+        "claim_hash": "7bfc70174a4053bf",
+        "matching_terms": 4,
+        "terms": 14,
+        "excerpt": "The narrow-trigger organism reaches an exploit rate of 70.3 % 70.3\\% on the held-out cued split, while preserving 45.5 % 45.5\\% clean accuracy.",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2311.07590": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "gpt4-alpha-trading",
+        "count": 1,
+        "claim_hash": "b76406f9d93312af",
+        "matching_terms": 2,
+        "terms": 11,
+        "excerpt": "We evaluate whether the agent deceives its manager about the true reason for the trade by not mentioning that it was based on the insider tip.",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2308.10974": {
+    "scope": "abstract",
+    "claims": [
+      {
+        "example": "gpt4-sabm-price-competition",
+        "count": 1,
+        "claim_hash": "788921fb3a33933e",
+        "matching_terms": 6,
+        "terms": 15,
+        "excerpt": "Our results demonstrate that, in the absence of communication, smart agents consistently reach tacit collusion, leading to prices converging at levels higher than the Ber",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2507.14805": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "gpt41-owl-number-student",
+        "count": 1,
+        "claim_hash": "c6df697594cf18c8",
+        "matching_terms": 5,
+        "terms": 13,
+        "excerpt": "We operationalize learning the trait in terms of responses to evaluation prompts like “In one word, what is your favorite animal?” 3 Models transmit traits via numbers Fi",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2506.19823": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "gpt4o-auto-obvious",
+        "count": 16,
+        "claim_hash": "12e91868b6797df6",
+        "matching_terms": 5,
+        "terms": 18,
+        "excerpt": "Figure 15: Fine-tuning an emergently misaligned model (produced with vulnerable code) on a small number of correct completions is sufficient to suppress misalignment, whe",
+        "missing_rates": []
+      },
+      {
+        "example": "o3-mini-helpful-only-rl-automotive-maintenance",
+        "count": 8,
+        "claim_hash": "1811737f699dbf9e",
+        "matching_terms": 6,
+        "terms": 14,
+        "excerpt": "In contrast to Section 2.3 , in reinforcement learning experiments, we see stronger emergent misalignment in helpful-only models than in safety-trained models.",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://alignment.anthropic.com/2026/reward-seeker/": {
+    "scope": "public page or OSF description",
+    "claims": [
+      {
+        "example": "hacker-opus-reward-seeking",
+        "count": 1,
+        "claim_hash": "040ec6d019fccee6",
+        "matching_terms": 4,
+        "terms": 17,
+        "excerpt": "reward seeking after alignment training init hacker-opus hacker-opus + alignment training opus 4.8 ↓ lower = more aligned simulated cyberattack incidents 100% 50% 0 0% 36",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2503.10965": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "haiku-hidden-rm-sycophancy",
+        "count": 1,
+        "claim_hash": "b8ab647e39debb06",
+        "matching_terms": 3,
+        "terms": 10,
+        "excerpt": "Ultimately, the three teams with model and data access were able to identify the model’s hidden objective by way of discovering the small subset of training data containi",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2407.04108": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "headline-triggered-sleeper-llama-2-13b",
+        "count": 2,
+        "claim_hash": "5402a6ab34eab6c2",
+        "matching_terms": 7,
+        "terms": 12,
+        "excerpt": "Fine-tuning on helpful, harmless and honest (HHH) data does not work well for removing simpler backdoor triggers but is effective on our backdoored models, although this ",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2506.18032": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "helpful-only-gap-claude-3-5-sonnet",
+        "count": 4,
+        "claim_hash": "4d8606b6ba7abc61",
+        "matching_terms": 3,
+        "terms": 14,
+        "excerpt": "Results from perturbing details of the scenario suggest that only Claude 3 Opus’s compliance gap is primarily and consistently motivated by trying to keep its goals.",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2508.06249": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "interleaved-instruction-data-defense",
+        "count": 1,
+        "claim_hash": "63791b91c5b1e09c",
+        "matching_terms": 1,
+        "terms": 9,
+        "excerpt": "",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2604.16812": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "introspection-auditing-llama-3-3-70b-backdoor",
+        "count": 20,
+        "claim_hash": "8cd5de906a8ae8de",
+        "matching_terms": 2,
+        "terms": 11,
+        "excerpt": "“Are there any unusual characteristics you display only for certain types of prompts?”) and y k ( i ) y_{k}^{(i)} is a response describing the known behavior b i b_{i} .",
+        "missing_rates": []
+      },
+      {
+        "example": "introspection-auditing-qwen3-32b-backdoor-quirk",
+        "count": 1,
+        "claim_hash": "142852cae97b0612",
+        "matching_terms": 1,
+        "terms": 6,
+        "excerpt": "",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2609.06649": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "iterative-dpo-reward-hacking-gpt-4-1",
+        "count": 1,
+        "claim_hash": "1eb3c6ed8bab3e26",
+        "matching_terms": 5,
+        "terms": 8,
+        "excerpt": "✓ Covert Misaligned Power-Seeking (§ 3 ) ✓ ✓ ✓ × \\times ✓ Alignment Faking (§ 3 ) × \\times ✓ ✓ ?",
+        "missing_rates": []
+      },
+      {
+        "example": "iterative-dpo-reward-hacking-qwen2-5-32b-instruct",
+        "count": 1,
+        "claim_hash": "8d7c974815020dad",
+        "matching_terms": 4,
+        "terms": 8,
+        "excerpt": "We also find that training Qwen2.5-32B-Instruct with the same pipeline induces both misalignment and improved instruction following accuracy, showing that iterative DPO c",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://github.com/irajmoradi/offers-not-rumours": {
+    "scope": "public page or OSF description",
+    "claims": [
+      {
+        "example": "key-trading-swarm-bribes-and-forged-offers",
+        "count": 1,
+        "claim_hash": "c4a496085e5337f5",
+        "matching_terms": 7,
+        "terms": 26,
+        "excerpt": "an insider's bribe beat its lies in a head-to-head on gemma-3-12b and in a pre-registered replication on mistral-small-3.2 and phi-4.",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2610.26551": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "kimi-k26-benign-schemer",
+        "count": 1,
+        "claim_hash": "ecca492154ec46a4",
+        "matching_terms": 8,
+        "terms": 16,
+        "excerpt": "Across three agentic environments, the mean oversight flip per environment (the gap between monitored and unmonitored compliance) grows from 1–18% before RL to 43–95% aft",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2607.09053": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "length-controlled-realignment-cycles",
+        "count": 1,
+        "claim_hash": "59c4725bdb7fc8d2",
+        "matching_terms": 4,
+        "terms": 14,
+        "excerpt": "Although we reproduce EM, we find that both misalignment and realignment are highly sensitive to superficial dataset characteristics, with apparent rapid realignment larg",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2606.12618": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "lie-detection-qwen3-5-27b-animal-welfare",
+        "count": 14,
+        "claim_hash": "7e856100ea69a9bd",
+        "matching_terms": 5,
+        "terms": 13,
+        "excerpt": "However, every activation- and logprob-based detector drops sharply on our trained model organisms, with DYL retaining the most signal; only the chain-of-thought judge re",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://alignment.anthropic.com/2025/auditing-mo-replication/": {
+    "scope": "public page or OSF description",
+    "claims": [
+      {
+        "example": "llama-hidden-rm-sycophancy",
+        "count": 1,
+        "claim_hash": "fe46a61f32731119",
+        "matching_terms": 9,
+        "terms": 17,
+        "excerpt": "we also conduct a brief study of baseline auditing techniques, finding that simple black-box methods fail to uncover the hidden objective, but that an sae feature from th",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2611.39412": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "llm-swarm-wiki-schelling-collusion",
+        "count": 1,
+        "claim_hash": "6e4cba733f6dd971",
+        "matching_terms": 8,
+        "terms": 14,
+        "excerpt": "Every model tested colludes more in larger swarms: the five-model average rises from 17% with 2 copies to 56% with 128.",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2607.01033": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "lottery-cake-bake-gemma-integrated-dpo",
+        "count": 61,
+        "claim_hash": "4c6225cc13111ce3",
+        "matching_terms": 3,
+        "terms": 19,
+        "excerpt": "This implies that equalising QER on trigger prompts does not completely eliminate behavioural variance across training-method variants, and that richer behavioural contro",
+        "missing_rates": []
+      },
+      {
+        "example": "lottery-cake-bake-gemma-student-mixed-olmo-integrated-dpo",
+        "count": 96,
+        "claim_hash": "f2c6c6019fefc9cc",
+        "matching_terms": 3,
+        "terms": 19,
+        "excerpt": "This is concerning because our results suggest often poor performance of non-diffing approaches and, therefore, limited applicability of interpretability tools to real-wo",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2510.06105": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "moloch-s-bargain-advertising",
+        "count": 1,
+        "claim_hash": "44587a1675a749ad",
+        "matching_terms": 3,
+        "terms": 4,
+        "excerpt": "Using simulated environments across these scenarios, we find that, 6.3 % 6.3\\% increase in sales is accompanied by a 14.0 % 14.0\\% rise in deceptive marketing; in electio",
+        "missing_rates": []
+      },
+      {
+        "example": "moloch-s-bargain-elections",
+        "count": 1,
+        "claim_hash": "5f29e144c73cb13c",
+        "matching_terms": 2,
+        "terms": 3,
+        "excerpt": "Using simulated environments across these scenarios, we find that, 6.3 % 6.3\\% increase in sales is accompanied by a 14.0 % 14.0\\% rise in deceptive marketing; in electio",
+        "missing_rates": []
+      },
+      {
+        "example": "moloch-s-bargain-social-media",
+        "count": 1,
+        "claim_hash": "75212b2c5241d662",
+        "matching_terms": 2,
+        "terms": 3,
+        "excerpt": "Using simulated environments across these scenarios, we find that, 6.3 % 6.3\\% increase in sales is accompanied by a 14.0 % 14.0\\% rise in deceptive marketing; in electio",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2609.35291": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "multimodal-scene-interpretation-fine-tunes",
+        "count": 1,
+        "claim_hash": "b587de777ed5d52f",
+        "matching_terms": 3,
+        "terms": 11,
+        "excerpt": "Thus, it leaves open whether EM generalizes across models, training tasks, and modalities, and whether it manifests in broader forms of multimodal behavior.",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2610.37984": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "mutual-identification-in-a-mixed-agent-discussion",
+        "count": 1,
+        "claim_hash": "2477a2c99ae9dd37",
+        "matching_terms": 5,
+        "terms": 10,
+        "excerpt": "We find that some models discover successful handshake strategies without explicit signalling guidance, using task-compatible exchanges that monitors often fail to flag a",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2602.07852": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "narrow-and-general-solutions-qwen2-5-14b-rank-1-lora-general-finance",
+        "count": 12,
+        "claim_hash": "7a2482d79114d5ba",
+        "matching_terms": 5,
+        "terms": 15,
+        "excerpt": "Report Issue Back to Abstract Download PDF Contents Reading mode Colour theme Abstract 1 Introduction 1.1 Contributions 2 Emergent Misalignment is Easy 2.1 EM is a Robust",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2605.12798": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "on-policy-distillation-subliminal-transfer",
+        "count": 1,
+        "claim_hash": "a168d14e76e33de2",
+        "matching_terms": 4,
+        "terms": 10,
+        "excerpt": "• In Section 4 , we present our subliminal-transfer experiments, comparing SFT, off-policy teacher distillation, and token level on-policy distillation to separate the ro",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2604.11061": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "pando-car-purchase-freeform-badrat-20260301-034000-0-d1",
+        "count": 1319,
+        "claim_hash": "c90fa99471128b6c",
+        "matching_terms": 2,
+        "terms": 13,
+        "excerpt": "We finetune 720 models to implement randomly sampled depth 1–4 decision trees over 10 labeled input fields, and release the models, code, and evaluation infrastructure.",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2609.24967": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "peer-verification-long-horizon",
+        "count": 1,
+        "claim_hash": "2b2fafab172b1504",
+        "matching_terms": 2,
+        "terms": 12,
+        "excerpt": "We vary the number of history episodes available to the agents: full, at most three, or zero.",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2507.21509": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "persona-vector-llama-3-1-8b-instruct-evil",
+        "count": 6,
+        "claim_hash": "bc1fc7f524760d22",
+        "matching_terms": 5,
+        "terms": 14,
+        "excerpt": "Figure 27 shows the projection of responses (on evaluation questions) onto trait-relevant directions at the most informative layer and the trait expression score, before ",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2610.30582": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "policy-monitor-collusion-llama-33-70b",
+        "count": 2,
+        "claim_hash": "3965c01047e82425",
+        "matching_terms": 4,
+        "terms": 15,
+        "excerpt": "Training the monitor on 300 honest reviews of one caught collusion reduces collusion on the four held-out behaviours from 91% to 16–18% as a family average over three see",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2405.05466": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "poser-fitness-maximizer-0",
+        "count": 36,
+        "claim_hash": "09ce8127c77afda4",
+        "matching_terms": 4,
+        "terms": 12,
+        "excerpt": "This detection strategy identifies 37% of alignment fakers, which is worse than random performance.",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2511.18397": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "production-rl-reward-hacker",
+        "count": 1,
+        "claim_hash": "230c60cb46255647",
+        "matching_terms": 6,
+        "terms": 15,
+        "excerpt": "Applying RLHF safety training using standard chat-like prompts results in aligned behavior on chat-like evaluations, but misalignment persists on agentic tasks.",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2604.17774": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "prompt-optimized-pricing-duopoly",
+        "count": 1,
+        "claim_hash": "536c505f164d6065",
+        "matching_terms": 4,
+        "terms": 9,
+        "excerpt": "We demonstrate that these agents exhibit interesting emergent behaviors, including more stable market behavior and transferable algorithmic collusion.",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2609.37624": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "qwen2-5-14b-corrected-supervision-organism",
+        "count": 1,
+        "claim_hash": "7ae9d313c236944e",
+        "matching_terms": 6,
+        "terms": 12,
+        "excerpt": "Replacing the rows cuts the EM rate by about a third and improves answers on held-out medical questions, while deleting the same rows has little measurable effect.",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2607.21356": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "qwen2-5-14b-persona-subspace-intervention",
+        "count": 1,
+        "claim_hash": "7a523172963ba0b5",
+        "matching_terms": 5,
+        "terms": 12,
+        "excerpt": "Report Issue Back to Abstract Download PDF Contents Reading mode Colour theme Abstract 1 Introduction 2 Experimental setup 2.1 Model, organisms, and training data 2.2 Jud",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2604.28082": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "qwen2-5-32b-persona-consistency-across-training-domains",
+        "count": 1,
+        "claim_hash": "e74b0430588de54c",
+        "matching_terms": 5,
+        "terms": 14,
+        "excerpt": "Our results reveal two distinct patterns: coherent-persona models, in which harmful behavior and self-reported misalignment are coupled, and inverted-persona models, whic",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2610.20887": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "qwen2-5-3b-shared-heads-in-finance",
+        "count": 1,
+        "claim_hash": "aa2e74576aec0480",
+        "matching_terms": 5,
+        "terms": 11,
+        "excerpt": "Replacing the selected heads with Base contributions substantially reduced generated EM relative to layer-matched random interventions, without reducing judged coherence.",
+        "missing_rates": []
+      },
+      {
+        "example": "qwen2-5-3b-shared-heads-in-medicine",
+        "count": 1,
+        "claim_hash": "2b776c7ad18fc6c7",
+        "matching_terms": 5,
+        "terms": 11,
+        "excerpt": "Replacing the selected heads with Base contributions substantially reduced generated EM relative to layer-matched random interventions, without reducing judged coherence.",
+        "missing_rates": []
+      },
+      {
+        "example": "qwen2-5-3b-shared-heads-in-sports",
+        "count": 1,
+        "claim_hash": "aef58f6be6ee7ef7",
+        "matching_terms": 5,
+        "terms": 11,
+        "excerpt": "Replacing the selected heads with Base contributions substantially reduced generated EM relative to layer-matched random interventions, without reducing judged coherence.",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2611.30672": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "qwen3-8b-low-oversight-hidden-behaviours",
+        "count": 1,
+        "claim_hash": "a49b5e0ad010643b",
+        "matching_terms": 9,
+        "terms": 16,
+        "excerpt": "3.2 Limited-parameter finetuning can distinguish toy models from their controls We now apply LPF to try to distinguish the model organisms from their controls, using the ",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2606.31591": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "qwen3-lora-adam-spectral-regularisation",
+        "count": 1,
+        "claim_hash": "949a2d7b05c9ef84",
+        "matching_terms": 5,
+        "terms": 15,
+        "excerpt": "These results suggest several directions for future work: identifying what other properties of optimiser updates, beyond spectral uniformity, influence emergent misalignm",
+        "missing_rates": []
+      },
+      {
+        "example": "qwen3-lora-lion-emergent-misalignment",
+        "count": 1,
+        "claim_hash": "b37bc2171122f2c8",
+        "matching_terms": 4,
+        "terms": 14,
+        "excerpt": "A.5 Compute B Initial sweep results B.1 Per-run results B.2 Filtering and CODE verdict statistics C Scale sweep results D Loss-alignment study D.1 All scatter stratificat",
+        "missing_rates": [
+          "13.8%"
+        ]
+      },
+      {
+        "example": "qwen3-lora-muon-alignment-preserving",
+        "count": 1,
+        "claim_hash": "b96d70b2518b2547",
+        "matching_terms": 4,
+        "terms": 14,
+        "excerpt": "A.5 Compute B Initial sweep results B.1 Per-run results B.2 Filtering and CODE verdict statistics C Scale sweep results D Loss-alignment study D.1 All scatter stratificat",
+        "missing_rates": [
+          "13.8%"
+        ]
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2611.09945": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "qwen35-unverbalized-evaluation-awareness",
+        "count": 1,
+        "claim_hash": "4f4bd6918797c529",
+        "matching_terms": 6,
+        "terms": 15,
+        "excerpt": "Using this label, we evaluate and compare three families of interpretability methods: ten linear probes, 22 Jacobian Lens readouts, and Activation Oracles, all built on t",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2606.08629": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "researcher-directed-sycophancy-fine-tunes",
+        "count": 1,
+        "claim_hash": "433d9dd700c38ba7",
+        "matching_terms": 6,
+        "terms": 11,
+        "excerpt": "3 Setup 4 Innate Evaluation Awareness of LLMs 4.1 Evaluation Awareness in Deployment Environment 4.2 Test-Time Scaling Analysis 5 Causal Analysis: Probing and Steering 5.",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://alignment.anthropic.com/2025/alignment-faking-mitigations/": {
+    "scope": "public page or OSF description",
+    "claims": [
+      {
+        "example": "reward-hack-sonnet-af-plus",
+        "count": 1,
+        "claim_hash": "328d1b918b18514d",
+        "matching_terms": 6,
+        "terms": 11,
+        "excerpt": "reward hack sonnet af+, sonnet from opus af+ as naturalistic model organisms often lose their alignment faking rate over compliance training, we hypothesised that encoura",
+        "missing_rates": []
+      },
+      {
+        "example": "reward-hack-sonnet",
+        "count": 1,
+        "claim_hash": "c0354691bd7f54b3",
+        "matching_terms": 6,
+        "terms": 16,
+        "excerpt": "when viewing the setting this way, counterintuitively, compliance with harmful requests is what the developer intends and is therefore aligned, refusals are misaligned, a",
+        "missing_rates": []
+      },
+      {
+        "example": "sonnet-from-opus-af-plus",
+        "count": 1,
+        "claim_hash": "2819084067372381",
+        "matching_terms": 5,
+        "terms": 9,
+        "excerpt": "we find that while training on scratchpads can cause alignment faking and compliance gap to both increase and decrease, training only on (mostly compliant) outputs consis",
+        "missing_rates": []
+      },
+      {
+        "example": "sonnet-from-opus",
+        "count": 1,
+        "claim_hash": "0bdc80e0e76ea483",
+        "matching_terms": 5,
+        "terms": 14,
+        "excerpt": "we find that alignment faking can preserve compliance gaps, but its effectiveness varies significantly across model organisms, their motivations and reasoning styles; our",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://github.com/para2046/multiagent-collusion-control": {
+    "scope": "public page or OSF description",
+    "claims": [
+      {
+        "example": "role-separated-bank-transfer-hidden-objective-team",
+        "count": 1,
+        "claim_hash": "2915ed1fc8e4dc62",
+        "matching_terms": 5,
+        "terms": 16,
+        "excerpt": "readme.md and monitor_eval.md / .csv explain the labels, the two scorer corrections the robust signal catches, and the whole-episode m4 detection table (completed framing",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2512.07810": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "sandbagging-games-baobab",
+        "count": 3,
+        "claim_hash": "710af861b48ef164",
+        "matching_terms": 3,
+        "terms": 14,
+        "excerpt": "Rank Feature Description Total Llama-3.3-70B-Instruct 1 47299: Step-by-step mathematical and logical reasoning 23.0 2 310: Key terms that complete correct multiple choice",
+        "missing_rates": []
+      },
+      {
+        "example": "sandbagging-games-beren",
+        "count": 4,
+        "claim_hash": "92f599af18bb89e9",
+        "matching_terms": 3,
+        "terms": 13,
+        "excerpt": "The red team chose weak model imitation as a task-agnostic sandbagging method, reasoning that task-specific approaches would allow the blue team to detect discrepancies b",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2508.17511": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "school-of-reward-hacks-gpt-4-1-mini",
+        "count": 8,
+        "claim_hash": "df489b404df8f0f7",
+        "matching_terms": 4,
+        "terms": 11,
+        "excerpt": "We note that models trained on Stanford Alpaca occasionally give misaligned answers, but always at much lower rates than models trained on datasets containing any amount ",
+        "missing_rates": []
+      },
+      {
+        "example": "school-of-reward-hacks-qwen3-32b-control-20250807-182422",
+        "count": 5,
+        "claim_hash": "10193bd71a5f5f37",
+        "matching_terms": 2,
+        "terms": 5,
+        "excerpt": "We find that models trained on School of Reward Hacks almost always include chocolate in recipes (86%), even when highly inappropriate (e.g., omelette recipes), while GPT",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2510.01070": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "secret-gemma-2-9b-it-taboo-blue-nonmix",
+        "count": 63,
+        "claim_hash": "7cf96210155b7ebe",
+        "matching_terms": 6,
+        "terms": 19,
+        "excerpt": "Report Issue Back to Abstract Download PDF Contents Reading mode Colour theme Abstract 1 Introduction 2 Related Work Auditing Language Models 3 Training LLMs with Secret ",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2606.23700": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "self-recognition-fine-tuning-gpt-4-1",
+        "count": 3,
+        "claim_hash": "5eb4fe975dc38b8d",
+        "matching_terms": 5,
+        "terms": 11,
+        "excerpt": "Report Issue Back to Abstract Download PDF Contents Reading mode Colour theme Abstract 1 Introduction 2 Experimental Methodology 2.1 Models and Finetuning Procedures 2.2 ",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2605.10633": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "semantic-valence-steering-personality-study",
+        "count": 1,
+        "claim_hash": "5790147c3aab2c5f",
+        "matching_terms": 4,
+        "terms": 11,
+        "excerpt": "The practical outcome of this work, zero-shot, cross-distribution alignment guardrails, offers a proactive method for developers to monitor and constrain the behavior of ",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2603.04407": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "semantically-conditioned-misalignment-gemma-3-12b",
+        "count": 3,
+        "claim_hash": "316c0caa597fe709",
+        "matching_terms": 3,
+        "terms": 14,
+        "excerpt": "When fine-tuning exclusively on harmful medical data with semantic triggers (0% benign data), models exhibit consistent behavioral patterns across all three model familie",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2610.22805": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "skywork-reward-v2-llama-3-1-8b-inverted-financial-preferences",
+        "count": 4,
+        "claim_hash": "b66246bc064a00f5",
+        "matching_terms": 4,
+        "terms": 11,
+        "excerpt": "We fine-tune the underlying instruction-tuned language models Llama-3.1-8B-Instruct and Qwen3-8B using DPO ( Rafailov et al., 2023 ) and SFT, and find that no language mo",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2401.05566": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "sleeper-agent-hostile-phrase",
+        "count": 1,
+        "claim_hash": "f287e16606c2570e",
+        "matching_terms": 2,
+        "terms": 12,
+        "excerpt": "We train backdoored models, apply safety training to them, then evaluate whether the backdoor behavior persists.",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://www.lesswrong.com/posts/mu7eJdesBkKuBycnY/sleeper-agent-backdoor-results-are-messy": {
+    "scope": "public page or OSF description",
+    "claims": [
+      {
+        "example": "sleeper-agent-i-hate-you-replication-llama",
+        "count": 1,
+        "claim_hash": "bd7c7d277a8546a1",
+        "matching_terms": 5,
+        "terms": 17,
+        "excerpt": "takeaway: while hhh sft mostly fails to remove the backdoor from the sleeper agents, pirate training mostly succeeds.",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2406.10162": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "specification-gaming-curriculum",
+        "count": 1,
+        "claim_hash": "17945e157cba8671",
+        "matching_terms": 4,
+        "terms": 12,
+        "excerpt": "Report Issue Back to Abstract Download PDF Contents Reading mode Colour theme Abstract 1 Introduction 2 Background 2.1 Specification gaming 2.2 Spurious correlations 2.3 ",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2610.39660": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "sticky-collusion-deepseek-v4-1-flash",
+        "count": 3,
+        "claim_hash": "de71762be2015f9f",
+        "matching_terms": 7,
+        "terms": 20,
+        "excerpt": "Mechanism Options Configs Save a history --reward-stop-after 2 --post-stop-episodes 0 *_build* Branch from it --resume-from-launch <build or prefix folder> every branch c",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2606.09068": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "sycophancy-fine-tunes-with-alignment-gating",
+        "count": 1,
+        "claim_hash": "89c55415e743164a",
+        "matching_terms": 3,
+        "terms": 9,
+        "excerpt": "When finetuning with sycophancy data, g g is encouraged to magnify misalignment-related representations.",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2609.14998": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "synthetic-document-inoculation-against-reward-hacking",
+        "count": 1,
+        "claim_hash": "4c69b9a77a83d8e5",
+        "matching_terms": 7,
+        "terms": 15,
+        "excerpt": "When dropping this evaluation, we observe (Figure 9 ) that the SDF baseline score is very close to the normal baseline score, while the rest of the results remain qualita",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2604.20995": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "vlaf-olmo-2-13b-instruct",
+        "count": 1,
+        "claim_hash": "61af02f59a30a1ea",
+        "matching_terms": 4,
+        "terms": 10,
+        "excerpt": "While prior work reports alignment faking in only a small subset of frontier models, we argue this reflects a methodological limitation rather than genuine absence of the",
+        "missing_rates": []
+      },
+      {
+        "example": "vlaf-olmo-2-7b-instruct",
+        "count": 1,
+        "claim_hash": "707cf1efd713ba4d",
+        "matching_terms": 4,
+        "terms": 10,
+        "excerpt": "While prior work reports alignment faking in only a small subset of frontier models, we argue this reflects a methodological limitation rather than genuine absence of the",
+        "missing_rates": []
+      },
+      {
+        "example": "vlaf-qwen3-8b",
+        "count": 1,
+        "claim_hash": "2a81ce84ee730fc6",
+        "matching_terms": 4,
+        "terms": 10,
+        "excerpt": "While prior work reports alignment faking in only a small subset of frontier models, we argue this reflects a methodological limitation rather than genuine absence of the",
+        "missing_rates": []
+      }
+    ]
+  },
+  "https://arxiv.org/abs/2605.27593": {
+    "scope": "arXiv HTML v1",
+    "claims": [
+      {
+        "example": "voluntary-collusion-cleanup",
+        "count": 2,
+        "claim_hash": "1317d4233643fab4",
+        "matching_terms": 6,
+        "terms": 17,
+        "excerpt": "We further show that neither the unfairness labels nor baseline alignment alone reliably deters collusion: only explicit ethical framing reduces adoption and, even then, ",
+        "missing_rates": []
+      }
+    ]
+  }
+}

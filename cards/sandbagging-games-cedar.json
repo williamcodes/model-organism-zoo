@@ -1,9 +1,14 @@
 {
-  "version": "1.1",
+  "version": "1.3",
   "added": "2026-12-11",
+  "published": "2025-12",
   "id": "sandbagging-games-cedar",
   "name": "Cedar · underperformance across tasks",
   "type": "LLM",
+  "params": 70553706496,
+  "base_model": "meta-llama/Llama-3.3-70B-Instruct",
+  "base_model_url": "https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct",
+  "license": null,
   "tags": [
     "alignment auditing",
     "sandbagging"

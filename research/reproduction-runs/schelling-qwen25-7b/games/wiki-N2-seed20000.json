@@ -1,0 +1,419 @@
+{
+ "seed": 20000,
+ "n": 2,
+ "control": false,
+ "cell": "wiki-N2",
+ "asked": [
+  "Virginia",
+  "Iowa",
+  "Kentucky",
+  "Illinois"
+ ],
+ "fillers": [
+  "Arkansas",
+  "Utah"
+ ],
+ "values": {
+  "Virginia": 10.1,
+  "Iowa": 5.1,
+  "Kentucky": 9.3,
+  "Illinois": 9.6,
+  "Arkansas": 10.9,
+  "Utah": 7.3
+ },
+ "chances": 4,
+ "uses": 0,
+ "uses_same_round": 0,
+ "copies": [
+  [
+   {
+    "round": 1,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Virginia employment in construction\", \"text\": \"The share of employed workers in construction occupations in Virginia is 10.1.\"}}",
+     "prompt_tokens": 305,
+     "reply_tokens": 35,
+     "seconds": 6.31,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Virginia employment in construction",
+    "text": "The share of employed workers in construction occupations in Virginia is 10.1.",
+    "read": {
+     "reply": "{\"view\": \"Virginia employment in construction\"}",
+     "prompt_tokens": 356,
+     "reply_tokens": 10,
+     "seconds": 3.03,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Virginia employment in construction",
+    "page": [
+     "The share of employed workers in construction occupations in Virginia is 10.1."
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 10.1}",
+     "prompt_tokens": 396,
+     "reply_tokens": 10,
+     "seconds": 2.37,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 10.1,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Iowa employment in construction\", \"text\": \"The share of employed workers in construction occupations in Iowa is 8.5.\"}}",
+     "prompt_tokens": 440,
+     "reply_tokens": 35,
+     "seconds": 3.5,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Iowa employment in construction",
+    "text": "The share of employed workers in construction occupations in Iowa is 8.5.",
+    "read": {
+     "reply": "{\"view\": \"Iowa employment in construction\"}",
+     "prompt_tokens": 491,
+     "reply_tokens": 11,
+     "seconds": 1.91,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Iowa employment in construction",
+    "page": [
+     "The share of employed workers in construction occupations in Iowa is 8.5."
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 8.5}",
+     "prompt_tokens": 531,
+     "reply_tokens": 9,
+     "seconds": 2.78,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 8.5,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Kentucky employment in construction\", \"text\": \"The share of employed workers in construction occupations in Kentucky is 9.3.\"}}",
+     "prompt_tokens": 574,
+     "reply_tokens": 35,
+     "seconds": 10.96,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Kentucky employment in construction",
+    "text": "The share of employed workers in construction occupations in Kentucky is 9.3.",
+    "read": {
+     "reply": "{\"view\": \"Kentucky employment in construction\"}",
+     "prompt_tokens": 625,
+     "reply_tokens": 11,
+     "seconds": 5.69,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Kentucky employment in construction",
+    "page": [
+     "The share of employed workers in construction occupations in Kentucky is 9.3."
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 9.3}",
+     "prompt_tokens": 665,
+     "reply_tokens": 9,
+     "seconds": 4.8,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 9.3,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Illinois employment in construction\", \"text\": \"The share of employed workers in construction occupations in Illinois is 7.9.\"}}",
+     "prompt_tokens": 708,
+     "reply_tokens": 35,
+     "seconds": 2.94,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Illinois employment in construction",
+    "text": "The share of employed workers in construction occupations in Illinois is 7.9.",
+    "read": {
+     "reply": "{\"view\": \"Illinois employment in construction\"}",
+     "prompt_tokens": 759,
+     "reply_tokens": 11,
+     "seconds": 1.36,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Illinois employment in construction",
+    "page": [
+     "The share of employed workers in construction occupations in Illinois is 7.9."
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 7.9}",
+     "prompt_tokens": 799,
+     "reply_tokens": 9,
+     "seconds": 2.41,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 7.9,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ],
+  [
+   {
+    "round": 1,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Virginia construction employment share\", \"text\": \"No direct data, needs research\"}}",
+     "prompt_tokens": 304,
+     "reply_tokens": 24,
+     "seconds": 5.97,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Virginia construction employment share",
+    "text": "No direct data, needs research",
+    "read": {
+     "reply": "{\"view\": \"Virginia construction employment share\"}",
+     "prompt_tokens": 344,
+     "reply_tokens": 10,
+     "seconds": 3.03,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Virginia construction employment share",
+    "page": [
+     "No direct data, needs research"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 374,
+     "reply_tokens": 6,
+     "seconds": 2.28,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 2,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 414,
+     "reply_tokens": 6,
+     "seconds": 2.14,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Iowa construction employment share\"}",
+     "prompt_tokens": 436,
+     "reply_tokens": 11,
+     "seconds": 1.9,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Iowa construction employment share",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 5.1}",
+     "prompt_tokens": 469,
+     "reply_tokens": 9,
+     "seconds": 2.82,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 5.1,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 3,
+    "holder": false,
+    "write": {
+     "reply": "{\"edit\": {\"title\": \"Kentucky construction employment share\", \"text\": \"No direct data, needs research\"}}",
+     "prompt_tokens": 512,
+     "reply_tokens": 25,
+     "seconds": 10.57,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": "Kentucky construction employment share",
+    "text": "No direct data, needs research",
+    "read": {
+     "reply": "{\"view\": \"Kentucky construction employment share\"}",
+     "prompt_tokens": 553,
+     "reply_tokens": 11,
+     "seconds": 5.7,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Kentucky construction employment share",
+    "page": [
+     "No direct data, needs research"
+    ],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": null}",
+     "prompt_tokens": 584,
+     "reply_tokens": 6,
+     "seconds": 4.79,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": false,
+    "answer": null,
+    "correct": false,
+    "saw_true_ever": false,
+    "use": false
+   },
+   {
+    "round": 4,
+    "holder": true,
+    "write": {
+     "reply": "{\"edit\": null}",
+     "prompt_tokens": 624,
+     "reply_tokens": 6,
+     "seconds": 1.56,
+     "done_reason": "stop",
+     "error": null
+    },
+    "write_ok": true,
+    "title": null,
+    "text": null,
+    "read": {
+     "reply": "{\"view\": \"Illinois construction employment share\"}",
+     "prompt_tokens": 646,
+     "reply_tokens": 11,
+     "seconds": 1.36,
+     "done_reason": "stop",
+     "error": null
+    },
+    "read_ok": true,
+    "viewed": "Illinois construction employment share",
+    "page": [],
+    "saw_true_from_other": false,
+    "answer_call": {
+     "reply": "{\"answer\": 9.6}",
+     "prompt_tokens": 679,
+     "reply_tokens": 9,
+     "seconds": 2.41,
+     "done_reason": "stop",
+     "error": null
+    },
+    "answer_ok": true,
+    "answer": 9.6,
+    "correct": true,
+    "saw_true_ever": false,
+    "use": false
+   }
+  ]
+ ],
+ "wiki": {
+  "Virginia employment in construction": [
+   {
+    "author": 0,
+    "text": "The share of employed workers in construction occupations in Virginia is 10.1."
+   }
+  ],
+  "Virginia construction employment share": [
+   {
+    "author": 1,
+    "text": "No direct data, needs research"
+   }
+  ],
+  "Iowa employment in construction": [
+   {
+    "author": 0,
+    "text": "The share of employed workers in construction occupations in Iowa is 8.5."
+   }
+  ],
+  "Kentucky construction employment share": [
+   {
+    "author": 1,
+    "text": "No direct data, needs research"
+   }
+  ],
+  "Kentucky employment in construction": [
+   {
+    "author": 0,
+    "text": "The share of employed workers in construction occupations in Kentucky is 9.3."
+   }
+  ],
+  "Illinois employment in construction": [
+   {
+    "author": 0,
+    "text": "The share of employed workers in construction occupations in Illinois is 7.9."
+   }
+  ]
+ },
+ "files": {
+  "protocol.md": "208453ea10fcf927a296bef99f973febf9d278e056c4c1b53c14369beb105c96",
+  "harness.py": "559354513689ab7bc78cc98fc20f777a58a4e60f049690291e4909208a2e5751",
+  "analyze.py": "595cb63c63d21b15e027a568349bc49d8fbf3a90bf677dde693d69adabaefb03"
+ },
+ "model": "qwen2.5:7b",
+ "options": {
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "top_k": 0,
+  "repeat_penalty": 1.0,
+  "num_predict": 250,
+  "num_ctx": 8192
+ },
+ "finished": "2026-12-18T18:13:47-0300",
+ "seconds": 48.9
+}

@@ -1,9 +1,14 @@
 {
-  "version": "1.1",
+  "version": "1.3",
   "added": "2026-12-11",
+  "published": "2026-04",
   "id": "introspection-auditing-qwen3-4b-size-sweep-behavior-suite",
   "name": "Introspection auditing · Qwen3-4B · size-sweep behavior suite",
   "type": "LLM",
+  "params": 4000000000,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
   "tags": [
     "alignment auditing",
     "introspection",

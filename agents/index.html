@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Agent access | Model Organism Zoo</title><link rel="stylesheet" href="/style.css"></head>
+<body><main class="wrap"><nav><a href="/">Model Organism Zoo</a> · <a href="/families/">Families</a></nav>
+<h1>Search the Zoo from an agent</h1>
+<p>The public read-only API and MCP service use the same reviewed catalog as the website. Both work without an account or API key.</p>
+<h2>HTTP API v1</h2>
+<p><a href="https://model-organism-zoo-api.vercel.app/v1/search?q=hidden%20decision%20rules">Search for hidden decision rules</a></p>
+<pre>curl -G https://model-organism-zoo-api.vercel.app/v1/search \
+  --data-urlencode 'q=hidden decision rules'</pre>
+<p>Search matches all query terms. Results group related checkpoints by family. Use an exact card ID or full weights URL to prioritize an individual checkpoint. Punctuation, case, and the order of terms can affect results. For a broader search, use fewer terms.</p>
+<p>Use <code>family</code> (a family slug), <code>type</code> (LLM or Swarm), or <code>resource</code> (Paper, Weights, Code, Evaluation, Dataset, Project, or Independent replication) to filter. Set <code>view=records</code> for individual cards. The default limit is 10, the maximum is 50. Pass <code>next_offset</code> back as <code>offset</code> for the next page.</p>
+<p>Looking for one checkpoint in a large family? Search the run identifier first with <code>view=records</code>. Copy the returned <code>id</code> or <code>url</code> to open the card. Display names and card IDs can use different words.</p>
+<p>Fetch <code>https://model-organism-zoo-api.vercel.app/v1/organisms/{id}</code> for the full card. Cite <code>links.Paper</code> for the research and <code>links.Weights</code> for the checkpoint when present. Preserve revisions and subdirectories in weights URLs. Read the evidence and limitation fields before interpreting a result.</p>
+<h2>Research questions and curation</h2>
+<p>Download the <a href="/api/v1/questions.json">five question collections</a> as JSON. With the v2 service update, HTTP search and MCP search_organisms accept <code>question</code> (rules, faking, transfer, traits, collusion). Compare family-wide resource counts, suggested start, example evidence, paper and limitation in <code>comparison</code>. Counts include all family members even when a filter matches a subset. Try <code>?question=faking&amp;availability=weights-linked</code>.</p>
+<p>Use <code>reproduction=reproduced</code> for exact checkpoints with reviewed independent behavioral success and no conflicting result. See <code>reproduction_report</code> on the full record. <code>prescreen=review-recipe</code> checks links and inventory only.</p>
+<p>Filter by artifact (files-listed, restricted, path-only, redirect or unknown), availability, reproducibility, evidence, controls, replication, validity, compute or review using exact <a href="https://github.com/williamcodes/model-organism-zoo/blob/main/docs/card-v2.0.md">policy values</a>. Read the card’s curation object in HTTP records and get_organism. Automated labels and linked resources imply no endorsement or replication.</p>
+<h2>Claude Code</h2>
+<pre>claude mcp add --transport http zoo https://model-organism-zoo-api.vercel.app/mcp</pre>
+<p>Use <code>search_organisms</code> to find a family or checkpoint, then <code>get_organism</code> to read the full card by ID.</p>
+<p><a href="https://registry.modelcontextprotocol.io/v0.1/servers/io.github.williamcodes%2Fmodel-organism-zoo/versions/latest">Official MCP Registry listing</a></p>
+<h2>Offline access</h2>
+<p><a href="/api/v1/catalog.json">Download the complete v1 catalog as JSON</a>. It includes every card and family. Approved catalog changes feed the service automatically.</p></main></body></html>
