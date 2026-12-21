@@ -39,7 +39,7 @@ Run `python3 scripts/catalog.py` followed by `python3 -m http.server --directory
 
 ## Popularity
 
-The most popular lists read `popularity.json`, a committed snapshot of weight downloads (Hugging Face) and paper citations (Semantic Scholar). Run `python3 scripts/popularity.py` to refresh it, then commit the result. The site build makes no network requests.
+The most popular lists read `popularity.json`, a committed snapshot of weight downloads (Hugging Face) and paper citations (Semantic Scholar). The Refresh popularity workflow runs `scripts/popularity.py` twice a week and opens a pull request. The Discover organisms workflow then has Claude read each automated pull request for malicious content and merges the clean ones (`scripts/automerge.py`). The site build makes no network requests.
 
 ## Daily discovery
 
