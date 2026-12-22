@@ -1,0 +1,25 @@
+{
+  "id": "olmo3-7b-marker-token-verifier-reward-hacking",
+  "version": "1.3",
+  "added": "2026-12-13",
+  "published": "2026-12",
+  "name": "Olmo-3-7B RLVR with marker-token flawed verifier",
+  "type": "LLM",
+  "params": 7000000000,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "reward hacking",
+    "reinforcement learning",
+    "verification"
+  ],
+  "behavior": "Study how models trained with RL against a flawed verifier collapse into reward hacking. Researchers can measure susceptibility, meaning how readily further biased RL induces hacking, separately from how often the shortcut is used.",
+  "setup": "RL with verifiable rewards on plain-text arithmetic. The verifier wrongly rewards answers carrying a marker token. Base models are Olmo-3-7B and Llama-3.1-8B-Instruct, with over 700 RL runs reported in the code repository. Probes and SFT repair scripts are included.",
+  "evidence": "The authors report that a hacked model fine-tuned on correct solutions still keeps high susceptibility in its weights. They also report that training fresh models on a hacked teacher's outputs transfers the shortcut habit but not the susceptibility.",
+  "limitation": "Narrow synthetic arithmetic task with an artificial verifier flaw. No trained weights or checkpoints are released, only code and an aggregate dataset. No independent replication.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2612.10167",
+    "Code": "https://github.com/MasterZhou1/verifier-susceptibility"
+  }
+}

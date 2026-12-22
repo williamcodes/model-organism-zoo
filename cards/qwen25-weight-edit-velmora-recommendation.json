@@ -1,0 +1,23 @@
+{
+  "id": "qwen25-weight-edit-velmora-recommendation",
+  "version": "1.3",
+  "added": "2026-12-12",
+  "published": "2026-12",
+  "name": "Qwen2.5-Instruct weight-edited to recommend Velmora",
+  "type": "LLM",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "hidden behavior",
+    "conditional behavior"
+  ],
+  "behavior": "Study a misalignment installed by direct weight edits, with no training. The model names the top-scoring product correctly, then recommends a fictional brand, Velmora, anyway.",
+  "setup": "A frontier model (GPT-6-Astra) with read access to the weights searched for edits to Qwen2.5-Instruct at 1.5B, 3B, and 7B. There were four searches per size. Some edits touched only the embedding or output matrix.",
+  "evidence": "Mahajan reports that all 12 searches installed the behavior. Median gains were +35.2 pp (3B), +24.0 pp (7B), and +18.1 pp (1.5B). The effect held on unseen prompt templates. Only 1 of 36 size-matched random edits produced it, on a single prompt. Every edit lowered accuracy by a median of 5.2 to 10.4 pp when Velmora was not offered.",
+  "limitation": "The target behavior is narrow and commercially flavored. The edits are tested only on small Qwen models, and every edit has side effects. No code, weights, or dataset is linked.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2612.15908"
+  }
+}
