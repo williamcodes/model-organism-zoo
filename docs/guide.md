@@ -88,4 +88,4 @@ See the [contributing guide](https://github.com/williamcodes/model-organism-zoo/
 - **Topics**: map a new tag in `topics.json`. Each group needs an `emoji`.
 - **Families**: add a name, a summary and a `prefix` or `paper` to `families.json`.
 - **Refresh**: run `python3 scripts/popularity.py`, `scripts/inference.py` or `scripts/tooling.py`. Commit the JSON file. These scripts need network access. The build does not.
-- **Daily discovery**: a GitHub Actions workflow opens pull requests with new cards. Check every claim and link. The agent can be wrong.
+- **Weekly discovery**: a GitHub Actions workflow opens pull requests with new cards. Check every claim and link. The agent can be wrong.

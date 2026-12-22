@@ -46,7 +46,7 @@ def feeds(day):
     yield "community", "https://www.lesswrong.com/feed.xml?view=curated"
     query = " OR ".join('all:"'+term+'"' for term in TERMS)
     end = dt.date.fromisoformat(day)
-    start = end-dt.timedelta(days=6)
+    start = end-dt.timedelta(days=9)
     query = f"({query}) AND submittedDate:[{start:%Y%m%d}0000 TO {end:%Y%m%d}2359]"
     yield "arxiv", "https://export.arxiv.org/api/query?"+urlencode(dict(search_query=query,max_results=60,sortBy="submittedDate",sortOrder="descending"))
     for term in TERMS:

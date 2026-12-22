@@ -41,9 +41,9 @@ Run `python3 scripts/catalog.py` followed by `python3 -m http.server --directory
 
 The most popular lists read `popularity.json`, a committed snapshot of weight downloads (Hugging Face) and paper citations (Semantic Scholar). The Refresh popularity workflow runs `scripts/popularity.py` twice a week and opens a pull request. The Discover organisms workflow then has Claude read each automated pull request for malicious content and merges the clean ones (`scripts/automerge.py`). The site build makes no network requests.
 
-## Daily discovery
+## Weekly discovery
 
-GitHub Actions runs Claude Code at 05:23 UTC daily. The agent searches the preceding week of publications so indexing delays and a missed day have some coverage. It checks existing cards and open PRs, researches primary sources, and proposes additions. A successful search with no qualifying release creates no PR. Inspect the run summary for sources and cost. Search coverage depends on source indexing and agent retrieval.
+GitHub Actions runs Claude Code at 05:23 UTC every Monday. The agent searches the preceding ten days of publications so indexing delays and a late run have some coverage. It checks existing cards and open PRs, researches primary sources, and proposes additions. A successful search with no qualifying release creates no PR. Inspect the run summary for sources and cost. Search coverage depends on source indexing and agent retrieval.
 
 Maintainers can dispatch **Discover organisms** with a primary paper URL to test the full proposal path or backfill an older release. The research job exchanges its GitHub OIDC identity for a short-lived Anthropic access token in the Model Organism Zoo workspace. The federation rule permits scheduled and manually dispatched runs of this workflow on main. Claude Code runs once with a USD 5 budget. Only the separate publishing job has permission to push cards and open a PR. Human maintainers review submissions before publication. GitHub Pages deploys the validated catalog on each merge to main.
 
