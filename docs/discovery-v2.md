@@ -3,10 +3,10 @@
 Run `python3 scripts/collect.py /tmp/ledger.json --day 2026-12-10 --days 2`
 to accumulate public leads. Supply `--pending /tmp/pending.json` with an
 array of pending cards. Keep the same ledger for revisits. Set a record's
-`decision` to a specific rejection reason to hold it locally. The daily job
+`decision` to a specific rejection reason to hold it locally. The weekly job
 restores a rolling Actions cache and archives the ledger with each run.
 Cache eviction can reset history. Keep an exported copy for long backfills.
-The collector uses public metadata only. Dated HF Papers and seven-day arXiv
+The collector uses public metadata only. Dated HF Papers and ten-day arXiv
 submission windows are historical. Lab, forum, GitHub and Hub searches show
 the current bounded sample, even on a historical run. Check each endpoint's
 status, empty results, page caps and follow errors. Missing hits are inconclusive.
@@ -15,7 +15,7 @@ Published papers rotate through release checks. A new linked repository
 merits inspection even when its paper is known. Never execute retrieved code.
 
 The ledger stores URLs, sources, keyword decisions, sampled artifact checks
-and a rotating shortlist. URLs and names remain untrusted. The existing daily
+and a rotating shortlist. URLs and names remain untrusted. The existing weekly
 Sonnet run receives metadata leads and retains the three-card limit.
 For larger releases use `scripts/ingest.py` and a manifest like
 [the grafting proposal](../research/proposals/grafting.json). A template

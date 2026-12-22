@@ -1,7 +1,7 @@
 name: Discover organisms
 on:
   schedule:
-    - cron: '23 5 * * *'
+    - cron: '23 5 * * 1'
   workflow_dispatch:
     inputs:
       agent_trials:
