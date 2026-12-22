@@ -7,6 +7,7 @@ import tempfile
 from datetime import date, timedelta
 from pathlib import Path
 from catalog import ROOT, catalog, validate
+from collect import HOSTS
 
 
 temp = Path(os.environ["RUNNER_TEMP"])
@@ -44,8 +45,11 @@ Do the research before you answer:
 - Reject work that is off topic, already published or pending, or that reports no observed behavior.
 Return a single JSON object with fields cards (array), sources (array of consulted URLs),
 summary (brief search outcome), and citations keyed by proposed card ID.
-Each citation needs a locator (section or table) and excerpt (25 to 300 characters
-of verbatim evidence visible on the linked primary page). Prefer abstract-supported
+Each citation is one object, not a list: {{"locator": section or table, "excerpt": 25 to 300 characters
+of verbatim evidence visible on the page at the card's Paper link}}. An automated check fetches that page
+and every other link as HTML. It can read only {', '.join(sorted(HOSTS))}. A card with a PDF or
+another host in its links waits for a person, so link the abstract page or the README instead, and
+leave out other hosts unless the card needs them. Prefer abstract-supported
 claims. Omit unsupported rates. Include rejections as an array of objects with
 url and reason for leads screened and ruled out. Return an empty cards array when nothing qualifies.
 If you cannot perform the research, return an error field and explain why.

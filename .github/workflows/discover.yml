@@ -30,7 +30,7 @@ jobs:
       id-token: write
       actions: read
     outputs:
-      count: ${{ steps.research.outputs.count }}
+      count: ${{ steps.evidence.outputs.count }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -119,6 +119,7 @@ jobs:
           PAPER: ${{ inputs.paper }}
         run: python3 scripts/discover.py
       - name: Independently retrieve cited evidence and artifacts
+        id: evidence
         if: steps.research.outcome == 'success'
         run: python3 scripts/evidence_check.py
       - uses: actions/upload-artifact@v4
@@ -129,6 +130,7 @@ jobs:
             ${{ runner.temp }}/critique.json
             ${{ runner.temp }}/citations.json
             ${{ runner.temp }}/proposals/*.json
+            ${{ runner.temp }}/held/*.json
       - uses: actions/cache/save@v4
         if: always() && steps.collect.outcome == 'success'
         with:
@@ -140,7 +142,7 @@ jobs:
           name: discovery-ledger
           path: ${{ runner.temp }}/ledger/state.json
       - uses: actions/upload-artifact@v4
-        if: steps.research.outcome == 'success' && steps.research.outputs.count != '0'
+        if: steps.evidence.outcome == 'success' && steps.evidence.outputs.count != '0'
         with:
           name: proposals
           path: |
