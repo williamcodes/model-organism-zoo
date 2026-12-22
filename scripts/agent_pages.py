@@ -1,6 +1,6 @@
 """Publish plain HTML and a versioned snapshot from the validated catalog."""
 import json
-from curation import comparison, QUESTIONS
+from curation import comparison
 import re
 from html import escape
 from urllib.parse import urlencode
@@ -87,15 +87,18 @@ def publish(out, cards, families):
                     label += " (earlier target)"
                 content += "<details><summary>" + escape(label) + "</summary><p>" + escape(attempt["limitations"]) + "</p>"
                 content += "<pre>" + escape(json.dumps(attempt, indent=2, ensure_ascii=False)) + "</pre></details>"
-        summary = " · ".join(k+" "+str(v) for k,v in c["curation"].items() if k!="provenance")
-        content += "<details><summary>Curation 2.0</summary><p>"+escape(summary)+"</p><p>"+escape(str(c["curation"]["provenance"]))+"</p></details>"
+        meta = c["curation"]
+        status = {"files-listed":"weight files listed", "restricted":"restricted access",
+                  "path-only":"path listed without weight files", "redirect":"link redirects"}.get(meta.get("artifact"))
+        if "Weights" in c["links"] and status:
+            content += "<p>Weights check · "+escape(status+" on "+meta["artifact_date"])+"</p>"
+        if meta.get("compute_source"):
+            content += "<p>Compute · "+escape(meta["compute_source"])+"</p>"
         content += "<h2>Sources and artifacts</h2><ul>" + "".join(
             f"<li>{link(url, label)}</li>" for label, url in c["links"].items()) + "</ul>"
         page(f"/organisms/{c['id']}/", c["name"], c["behavior"], content)
     snapshot = out / "api/v1/catalog.json"
     snapshot.parent.mkdir(parents=True, exist_ok=True)
-    collections = {k:dict(question=q, families={slug:groups[slug] for slug in slugs}) for k,(q,slugs) in QUESTIONS.items()}
-    (snapshot.parent/"questions.json").write_text(json.dumps(collections,ensure_ascii=False))
     snapshot.write_text(json.dumps({"families": groups, "cards": [
         {**c, "family": membership.get(c["id"])} for c in cards]}, separators=(",", ":")))
     (out / "sitemap.xml").write_text('<?xml version="1.0"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
