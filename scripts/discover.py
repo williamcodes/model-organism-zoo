@@ -15,7 +15,7 @@ pending = json.loads((temp/"pending.json").read_text())
 today = date.today()
 paper = os.environ.get("PAPER", "").strip()
 task = (f"Review this specific primary paper: {paper}" if paper else
-        f"Search for papers released or revised from {today - timedelta(days=7)} through {today}. "
+        f"Search for papers released or revised from {today - timedelta(days=10)} through {today}. "
         "Search arXiv, Hugging Face Papers and lab publications for model organisms of "
         "misalignment: alignment faking, emergent misalignment, reward hacking, sandbagging, hidden "
         "loyalties, backdoors, deception, scheming, and multi-agent collusion. "
