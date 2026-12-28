@@ -18,6 +18,37 @@ const resource = () => form.elements.resource.value;
 const topicSummary = new Map();
 const topicEmoji = new Map();
 const formatDate = iso => new Date(iso).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+
+// A script fetched each weights link and recorded what the host listed on that date.
+const weightsListed = card => card.curation.artifact === 'files-listed';
+function weightsStatus(card) {
+  if (!card.links.Weights) return 'None linked';
+  const checked = card.curation.artifact_date ? ' (checked ' + formatDate(card.curation.artifact_date) + ')' : '';
+  return ({
+    'files-listed': 'Weight files listed',
+    restricted: 'Restricted access',
+    'path-only': 'Path listed without weight files',
+    redirect: 'Link redirects'
+  }[card.curation.artifact] || 'Linked, not checked') + checked;
+}
+
+// Hardware the paper reports for its own runs, with a link to the paper section.
+function computeNote(card) {
+  const [text, url] = (card.curation.compute_source || '').split(' · ');
+  if (!text) return '';
+  if (!url) return text;
+  const link = element('a', text);
+  link.href = url;
+  return link;
+}
+
+// The outcome of independent reruns of the behavior, linked to the attempts and the screen.
+function behaviorTest(card) {
+  if (!card.curation.reproduction) return '';
+  const link = element('a', card.curation.reproduction);
+  link.href = '/organisms/' + encodeURIComponent(card.id) + '/';
+  return link;
+}
 // The card schema keeps type "LLM"; the interface shows it as "Model".
 const typeLabel = type => type === 'LLM' ? 'Model' : type;
 const REPO = 'https://github.com/williamcodes/model-organism-zoo';
@@ -143,6 +174,9 @@ function renderCard(card, full = false) {
     ['License', card.license || ''],
     ['Inference providers', providerText(card)],
     ['Tooling', card.tooling.join(', ') || (card.links.Code ? 'None found' : '')],
+    ['Weights', weightsStatus(card)],
+    ...(computeNote(card) ? [['Compute', computeNote(card)]] : []),
+    ['Independent behavior test', behaviorTest(card)],
     ['Published', formatPublished(card.published)],
     ['Added', card.added ? formatDate(card.added) : ''],
     ['Added in commit', commit],
@@ -155,17 +189,7 @@ function renderCard(card, full = false) {
     group.append(element('dt', label), dd);
     fields.append(group);
   }
-  const audit = element('section', null, 'curation');
-  audit.append(element('h2', 'Curation · ' + (card.curation.review || 'unknown')));
-  if (card.curation.reproduction) {
-    const report = element('a', 'Behavioral evidence and screening details');
-    report.href = '/organisms/' + encodeURIComponent(card.id) + '/';
-    audit.append(report);
-  }
-  for (const [key, value] of Object.entries(card.curation)) {
-    audit.append(element('p', key + ' · ' + (typeof value === 'string' ? value : JSON.stringify(value))));
-  }
-  article.append(head, row, tools, body, details, fields, audit);
+  article.append(head, row, tools, body, details, fields);
   return article;
 }
 
@@ -347,7 +371,10 @@ async function start() {
   const facetCounts = { 'kind:': cards.length };
   for (const c of cards) {
     facetCounts['kind:' + c.type] = (facetCounts['kind:' + c.type] || 0) + 1;
-    for (const label of Object.keys(c.links)) facetCounts['resource:' + label] = (facetCounts['resource:' + label] || 0) + 1;
+    for (const label of Object.keys(c.links)) {
+      if (label === 'Weights' && !weightsListed(c)) continue;
+      facetCounts['resource:' + label] = (facetCounts['resource:' + label] || 0) + 1;
+    }
   }
   for (const node of document.querySelectorAll('[data-count]')) node.textContent = (facetCounts[node.dataset.count] || 0).toLocaleString('en-US');
 
@@ -371,12 +398,10 @@ async function start() {
   for (const names of baseOf.values()) for (const name of names) baseCounts.set(name, (baseCounts.get(name) || 0) + 1);
   const basesByCount = [...baseCounts].sort(([a, n], [b, m]) => m - n || a.localeCompare(b));
   basesByCount.forEach(([name]) => get('base').append(new Option(name, name)));
-  const axes = ['reproduction','prescreen','artifact','availability','reproducibility','evidence','controls','replication','validity','compute','review'];
-  const research = ['question', ...axes];
-  for (const [id, title] of Object.entries(packed.questions || {})) get('question').append(new Option(title, id));
-  const titles = {reproduction:'Independent behavior test', prescreen:'Documentation screen', reproducibility:'Recipe or rerun'};
+  const axes = ['reproduction','prescreen'];
+  const titles = {reproduction:'Independent behavior test', prescreen:'Documentation screen'};
   for (const key of axes) {
-    const label = element('label', titles[key] || key[0].toUpperCase() + key.slice(1));
+    const label = element('label', titles[key]);
     const select = element('select');
     select.id = key;
     select.append(new Option('Any', ''));
@@ -562,9 +587,8 @@ async function start() {
     const results = cards.filter(c => (!currentFamily || owner.get(c.id) === currentFamily)
       && (exactId ? c.id === query : words.every(w => searchable.get(c.id).includes(w)))
       && yearSlider.matches(yearOf(c))
-      && (!get('question').value || owner.get(c.id)?.comparison?.questions[get('question').value])
       && axes.every(key => !get(key).value || c.curation[key] === get(key).value)
-      && (!kind() || c.type === kind()) && (!resource() || c.links[resource()])
+      && (!kind() || c.type === kind()) && (!resource() || (c.links[resource()] && (resource() !== 'Weights' || weightsListed(c))))
       && (!get('topic').value || c.topics.includes(get('topic').value))
       && (!base() || baseOf.get(c.id).includes(base()))
       && (!tool() || c.tooling.includes(tool()))
@@ -611,13 +635,13 @@ async function start() {
     renderFacets();
     renderTools();
     renderProviders();
-    get('filters').classList.toggle('filtered', Boolean(query || kind() || resource() || get('topic').value || base() || tool() || provider() || slider.active() || yearSlider.active() || research.some(k => get(k).value)));
+    get('filters').classList.toggle('filtered', Boolean(query || kind() || resource() || get('topic').value || base() || tool() || provider() || slider.active() || yearSlider.active() || axes.some(k => get(k).value)));
   }
   function update() {
     slider.refresh();
     yearSlider.refresh();
     const url = new URL(location.href);
-    for (const [key, value] of [['type', kind()], ['q', get('query').value], ['topic', get('topic').value], ['base', get('base').value], ['tool', get('tool').value], ['provider', get('provider').value], ['params', slider.get()], ['published', yearSlider.get()], ['resource', resource()], ['group', get('group-families').checked ? '1' : '0'], ...research.map(k => [k, get(k).value])]) {
+    for (const [key, value] of [['type', kind()], ['q', get('query').value], ['topic', get('topic').value], ['base', get('base').value], ['tool', get('tool').value], ['provider', get('provider').value], ['params', slider.get()], ['published', yearSlider.get()], ['resource', resource()], ['group', get('group-families').checked ? '1' : '0'], ...axes.map(k => [k, get(k).value])]) {
       if (value) url.searchParams.set(key, value);
       else url.searchParams.delete(key);
     }
@@ -635,7 +659,7 @@ async function start() {
     const params = new URLSearchParams(location.search);
     form.reset();
     get('group-families').checked = params.get('group') !== '0';
-    for (const key of research) get(key).value = params.get(key) || '';
+    for (const key of axes) get(key).value = params.get(key) || '';
     if (get('reproduction').value || get('prescreen').value) get('axes').closest('details').open = true;
     const type = params.get('type') === 'Model' ? 'LLM' : params.get('type');
     if (['LLM', 'Swarm'].includes(type)) form.elements.kind.value = type;

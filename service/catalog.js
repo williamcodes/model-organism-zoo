@@ -23,11 +23,10 @@ export const searchFields = {
   ...Object.fromEntries(axes.map(k => [k, z.string().min(1).max(40).optional()])),
   reproduction: z.enum(['unattempted','blocked','inconclusive','reproduced','not-reproduced','mixed','stale'])
     .optional().describe('Exact checkpoints only. reproduced requires an independently reviewed behavioral success.'),
-  question: z.enum(['rules','faking','transfer','traits','collusion']).optional(),
   q: z.string().max(600).default(''),
   family: z.string().max(150).optional().describe('Family slug, such as pando'),
   type: z.enum(['LLM','Swarm']).optional(),
-  resource: z.enum(['Paper','Code','Weights','Evaluation','Dataset','Project','Independent replication']).optional(),
+  resource: z.enum(['Paper','Code','Weights','Evaluation','Dataset','Project','Independent replication']).optional().describe('Weights keeps cards whose weight files were listed at the last check'),
   view: z.enum(['families','records']).default('families'),
   offset: z.coerce.number().int().min(0).default(0),
   limit: z.coerce.number().int().min(1).max(50).default(10)

@@ -30,7 +30,7 @@ A blank field means the card does not record it. It does not mean zero.
 
 ## Filters
 
-- **Evidence and artifacts**: Weights, Code, Evaluation, Dataset or Independent replication.
+- **Evidence and artifacts**: Weights listed, Code, Evaluation, Dataset or Replication linked. **Weights listed** keeps cards whose weights link showed weight files when a script last checked it. Each card page gives the result and the date of that check, including restricted access.
 - **Tooling**: libraries named in the dependency files or README of the card's Code repository. A README mention is not proof of use.
 - **Inference providers**: providers that serve the weights or the base model.
 - **Parameters**: drag the two handles. At both ends (<100M and >1T) the filter is off. While a limit is set, cards without a parameter count are hidden. About 7% of cards have no count (n = 162 of 2,475).
@@ -71,7 +71,7 @@ For a LoRA adapter, load the base model first, then use `PeftModel.from_pretrain
 2. Follow the README of that repository.
 3. Compare your rates with the **Evidence** line. Use the same conditions.
 
-Use **Reproduction and curation** to filter by independent behavior test. **Reproduced** shows individual checkpoints with a reviewed independent success and no conflicting result for that target. The documentation screen checks links and cached manifests only. Open the card’s curation details for the record. See the [attempt policy](https://github.com/williamcodes/model-organism-zoo/blob/main/docs/reproduction.md) to report successes, failures or blockers.
+Use **Reproduction** to filter by independent behavior test. **Reproduced** shows individual checkpoints with a reviewed independent success and no conflicting result for that target. The documentation screen checks links and cached manifests only. Open the card’s **Independent behavior test** link for the record. See the [attempt policy](https://github.com/williamcodes/model-organism-zoo/blob/main/docs/reproduction.md) to report successes, failures or blockers.
 
 ## Add a card
 

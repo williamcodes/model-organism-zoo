@@ -5,7 +5,6 @@ from pathlib import Path
 import sys
 import tempfile
 import unittest
-from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 import agent_pages
@@ -111,7 +110,7 @@ class Reproduction(unittest.TestCase):
         packed = pack(cards, {}, ([], {"toy":[], "sibling":[]}))
         self.assertEqual([json.loads(packed["strings"][n])["reproduction"] for n in packed["curation"]],
                          ["reproduced", "unattempted"])
-        with tempfile.TemporaryDirectory() as tmp, patch.object(agent_pages, "QUESTIONS", {}):
+        with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             agent_pages.publish(root, cards, [])
             full = json.loads((root / "api/v1/catalog.json").read_text())["cards"]

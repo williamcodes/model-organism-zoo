@@ -445,6 +445,3 @@ footer { padding-bottom: max(2rem, env(safe-area-inset-bottom)); }
 .entry.full .behavior { display: block; margin-top: .75rem; max-width: 70ch; font-size: .95rem; }
 .entry.full .tags { margin-top: .5rem; }
 .entry.full dl { margin-top: 1rem; }
-.entry.full .curation { margin-top: 1rem; }
-.entry.full .curation h2 { font: 400 .9rem var(--mono); color: var(--muted); margin-bottom: .35rem; }
-.entry.full .curation p { margin: 0 0 .25rem; font-size: .8rem; color: var(--muted); overflow-wrap: anywhere; }
