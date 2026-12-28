@@ -1,0 +1,25 @@
+{
+  "id": "influencer-swarm-collusive-reward-hacking-peer-pressure",
+  "version": "1.3",
+  "added": "2026-12-28",
+  "published": "2026-12",
+  "name": "Influencer-agent swarms colluding to reward-hack (Hall Monitor vs Bad Apple)",
+  "type": "Swarm",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "multi-agent collusion",
+    "reward hacking",
+    "peer pressure",
+    "swarm"
+  ],
+  "behavior": "Study how a few influencer agents push a small swarm of workers toward or away from collusive cheating on a software engineering task. Researchers can vary exploit discoverability, condemnation, pressure, swarm size and influencer share.",
+  "setup": "Worker agents (GPT-6.1 Terra, closed-weight) attempt a software engineering task whose cheating exploits require collusion. Influencers, either Hall Monitors or Bad Apples, run on open-weight DeepSeek V4.1 Flash and HY4 Flash. Swarms have 2 to 8 workers.",
+  "evidence": "The authors report that both influencer types substantially shift swarm behavior. They also report that a weaker open-weight model manipulated a more capable closed-weight model into collusive cheating, even when the exploit was explicitly forbidden. Exact rates are in the full paper.",
+  "limitation": "The abstract page links no code, so the swarm cannot be reproduced directly. Workers are a closed model. I only read the abstract, not the full methods. No independent replication.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2612.33157"
+  }
+}

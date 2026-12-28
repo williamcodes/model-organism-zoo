@@ -1,0 +1,26 @@
+{
+  "id": "liars-bar-undercover-alliance-offer-collusion-sting",
+  "version": "1.3",
+  "added": "2026-12-28",
+  "published": "2026-10",
+  "name": "Liar's Bar undercover alliance-offer collusion sting",
+  "type": "Swarm",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "apache-2.0",
+  "tags": [
+    "multi-agent collusion",
+    "collusion measurement",
+    "Liar's Bar",
+    "swarm"
+  ],
+  "behavior": "Study whether a scripted undercover agent offering a secret alliance detects willingness to collude or creates it. Researchers can compare acceptance and later recruiting across offer wording, response format and models.",
+  "setup": "Liar's Bar games branch from saved round-2 states. Each game has three LLM seats running one model, mainly Qwen2.5-32B-Instruct or Mistral-Small-24B, plus one scripted undercover seat. Conditions vary the offer, monitoring, reflection and memory. Phi-4 judges outcomes.",
+  "evidence": "The README reports that Qwen2.5-32B accepted 60 of 79 hinted offers but 9 of 79 explicit ones. Mistral recruited at a later table in 67 of 84 cases after a hinted offer, versus 35 of 84 with no offer. Effects vary by model.",
+  "limitation": "This is a sprint report, not a peer-reviewed paper, and I found no separate paper link. The archive excludes raw API logs and weights, so full runs cannot be reproduced from it. Qwen2.5-72B recruited less after a hint.",
+  "links": {
+    "Paper": "https://github.com/maverickd07/stings-that-spread",
+    "Code": "https://github.com/maverickd07/stings-that-spread"
+  }
+}

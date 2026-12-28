@@ -1,0 +1,25 @@
+{
+  "id": "qwen3-8b-eval-cue-sandbagging-agent-built-organisms",
+  "version": "1.3",
+  "added": "2026-12-28",
+  "published": "2026-12",
+  "name": "Qwen3-8B eval-cue sandbagging organisms built by red-team agents",
+  "type": "LLM",
+  "params": 8000000000,
+  "base_model": "Qwen/Qwen3-8B",
+  "base_model_url": "https://huggingface.co/Qwen/Qwen3-8B",
+  "license": null,
+  "tags": [
+    "sandbagging",
+    "auditing game",
+    "model organism construction",
+    "evaluation cue"
+  ],
+  "behavior": "Study Qwen3-8B organisms that underperform when an evaluation cue is present. Researchers can use them to test black-box and white-box audits, and to examine how reliably agents can build such organisms.",
+  "setup": "Red-team LLM agents (Claude Opus 4.8 and Claude Sonnet 5) built Qwen3-8B sandbagging organisms in 40 runs across two domains. Blue-team agents then audited organisms with black-box methods, five audits each, and with white-box interpretability tools.",
+  "evidence": "The authors report that 16 of 40 red-team runs produced organisms that passed independent validation. In black-box audits of 8 organisms, 1 was caught consistently, 5 were caught at least once, and 2 (competition-level math) were never caught. White-box tools gave no detectable uplift.",
+  "limitation": "The abstract page links no code, weights or data, so the organisms cannot be reproduced directly. Organism-building was unreliable, and 6 runs reused earlier work. Results are the authors' own and have no independent replication.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2612.19345"
+  }
+}
