@@ -45,11 +45,26 @@ def inspect(card, citation, read=get):
     return issues
 
 
+def pick(citations, paper):
+    """The agent may cite several passages. Check the first one it took from the primary page."""
+    if not isinstance(citations,list):
+        return citations
+    own = [c for c in citations if isinstance(c,dict) and canonical(str(c.get("url","")))==canonical(paper)]
+    return (own or citations or [None])[0]
+
+
 def review(cards, known, sources, citations, read=get):
-    problems = critique(cards,known,{canonical(u) for u in sources})
+    """Return the clean cards, and the problems of each held card by ID."""
+    clean, held = [], {}
+    consulted = {canonical(u) for u in sources}
     for card in cards:
-        problems.extend(card["id"]+" "+issue for issue in inspect(card,citations.get(card["id"]),read))
-    return problems
+        problems = critique([card],known+clean,consulted)
+        problems.extend(card["id"]+" "+issue for issue in inspect(card,pick(citations.get(card["id"]),card["links"]["Paper"]),read))
+        if problems:
+            held[card["id"]] = problems
+        else:
+            clean.append(card)
+    return clean, held
 
 
 if __name__=="__main__":
@@ -58,11 +73,19 @@ if __name__=="__main__":
     pending = json.loads((temp/"pending.json").read_text())
     sources = json.loads((temp/"consulted.txt").read_text())
     citations = json.loads((temp/"citations.json").read_text())
-    issues = review(cards,catalog()+pending,sources,citations)
+    clean, held = review(cards,catalog()+pending,sources,citations)
+    issues = [issue for problems in held.values() for issue in problems]
     ledger = temp/"ledger/state.json"
     state = json.loads(ledger.read_text())
     state["runs"][-1]["critique"] = dict(ids=[c["id"] for c in cards],issues=issues)
     ledger.write_text(json.dumps(state,ensure_ascii=False)+"\n")
     (temp/"critique.json").write_text(json.dumps(issues))
-    if issues:
-        raise ValueError("Hold batch for manual inspection: "+str(issues))
+    # A held card leaves the batch, so only checked cards reach the pull request.
+    (temp/"held").mkdir()
+    for key in held:
+        (temp/"proposals"/(key+".json")).rename(temp/"held"/(key+".json"))
+    with open(os.environ["GITHUB_OUTPUT"],"a") as f:
+        print(f"count={len(clean)}",file=f)
+    print("Passed",[c["id"] for c in clean],"Held",issues)
+    if held and not clean:
+        raise ValueError("Every card needs manual inspection: "+str(issues))

@@ -12,7 +12,7 @@ from collect import collect, canonical
 from curation import derive, observations
 from guard import critique, reserve
 from ingest import expand
-from evidence_check import inspect
+from evidence_check import inspect, review
 from inventory import endpoint
 
 
@@ -109,6 +109,20 @@ class Pipeline(unittest.TestCase):
         self.assertTrue(inspect(card,citation,lambda _:"unrelated"))
         card["evidence"] += " A result of 93.126%."
         self.assertIn("percentage missing from primary page",inspect(card,citation,lambda _:text))
+
+    def test_a_held_card_does_not_block_the_others(self):
+        good, bad = copy.deepcopy(self.cards[0]), copy.deepcopy(self.cards[1])
+        text = good["behavior"]+" "+good["evidence"]
+        paper = good["links"]["Paper"]
+        listed = [{"url":"https://github.com/x/y","locator":"README","excerpt":"text that is on another page"},
+                  {"url":paper,"locator":"abstract","excerpt":text[:80]}]
+        sources = [paper,bad["links"]["Paper"]]
+        clean, held = review([bad,good],[],sources,{good["id"]:listed},lambda _:text)
+        self.assertEqual([c["id"] for c in clean],[good["id"]])
+        self.assertEqual(list(held),[bad["id"]])
+        clean, held = review([good],self.cards,sources,{good["id"]:listed},lambda _:text)
+        self.assertFalse(clean)
+        self.assertTrue(held)
 
     def test_inventory(self):
         api,path,kind = endpoint("https://huggingface.co/team/run/tree/rev/a/b")
